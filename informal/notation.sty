@@ -1,26 +1,31 @@
 % notation.sty: the notation of this text, shared by every section.
 %
 % `cf informalize init' wrote this file once from formal-companion's template;
-% the conventions task fills it in, and the editor keeps it.  Section drafters
-% use these macros and define no global notation of their own (STYLE.md).
+% it is the maintainer's from then on.  Sections use these macros and define
+% no global notation of their own (STYLE.md).
 %
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
-% the macro and the key hypotheses.json names, and the words the text prints:
-%
-%   \fcdefhyp{\hypOpen}{open}{$U$ and $V$ are open}
-%
-% "Suppose that \hypOpen." then prints the words and records the hypothesis
-% for the item or part it is written in; \hypOpen* prints the words only.
+% the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/11/03 v1.0 notation]
+\ProvidesPackage{notation}[2026/12/14 v1.1 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
+\RequirePackage{tikz}
 
-% Number systems.
+% Number systems and the prime field.
 \providecommand\N{\mathbb{N}}
-\providecommand\Z{\mathbb{Z}}
+\providecommand\Fp{\mathbb{F}_p}
+
+% Local rings: the maximal ideal, and the identity of a ring.
+\newcommand\fm{\mathfrak{m}}
+\newcommand\id{\mathrm{id}}
+
+% Polynomials and power series in the variables X_1, ..., X_n.
+\newcommand\pol[1]{#1[X_1,\dots,X_n]}
+\newcommand\pow[1]{#1[\mkern-2mu[X_1,\dots,X_n]\mkern-2mu]}
 
 % Standing hypotheses (one \fcdefhyp per key of hypotheses.json).
+\fcdefhyp{\hypCompleteLocal}{complete-local}{$R$ is a complete local ring containing a field}
 
 \endinput

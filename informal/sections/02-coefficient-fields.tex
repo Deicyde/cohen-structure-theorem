@@ -1,0 +1,60 @@
+A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if, for every
+$k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra homomorphism
+$A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
+
+A ring $R$ is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for an ideal $I$ if
+the natural map $R\longrightarrow\varprojlim R/I^n$ is an isomorphism. Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
+\fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$, and write
+\fcnotion[Reduction map]{IsLocalRing.residue}{$\pi:R\longrightarrow\kappa$} for the reduction map
+to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
+We call $R$ a \emph{complete local ring} if it is complete for $\fm$. If
+$s:\kappa\longrightarrow R$ is a ring homomorphism with $\pi\circ s=\id_\kappa$, its image is
+called a \emph{coefficient field} of $R$.
+
+\begin{theorem}[id=2.1]{Lifting the residue field}
+Let $R$ be a complete local ring that is an algebra over a ring $k$. If $\kappa$ is formally smooth
+over $k$, then there is a $k$-algebra homomorphism $s:\kappa\longrightarrow R$ with
+$\pi\circ s=\id_\kappa$. If $\kappa$ is also formally unramified over $k$, then $s$ is unique.
+\leanref{TauCeti.residueFieldSection}
+\leanref{TauCeti.residue_residueFieldSection}
+\leanref{TauCeti.eq_residueFieldSection}
+\end{theorem}
+
+\begin{proofpassage}{2.1-successive}{Proof}{Successive lifting}
+\proofstep{2.1-s01-nilpotent}{Lift along nilpotent ideals}{Lifting successively through
+$B/I^2,B/I^4,B/I^8,\dots$, both lifting properties hold for every nilpotent ideal $I\subseteq B$.}
+
+\proofstep{2.1-s02-start}{Start from the identity}{Let $s_1:\kappa\longrightarrow R/\fm$ be the identity.}
+\proofstep{2.1-s03-kernel}{The kernel at each stage is nilpotent}{For $n\ge1$, the kernel
+$\fm^n/\fm^{n+1}$ of $R/\fm^{n+1}\longrightarrow R/\fm^n$ is nilpotent,}
+\proofstep{2.1-s04-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
+homomorphism $s_{n+1}:\kappa\longrightarrow R/\fm^{n+1}$.}
+\proofstep{2.1-s05-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
+$s:\kappa\longrightarrow\varprojlim R/\fm^n=R$,}
+\proofstep{2.1-s06-section}{The limit is a section of the reduction map}{and $\pi\circ s=s_1=\id_\kappa$.}
+
+Suppose that $\kappa$ is formally unramified over $k$, and let $s$ and $t$ be two such homomorphisms.
+\proofstep{2.1-s07-agree}{Two sections agree modulo every power}{For $n\ge1$, the maps
+$\kappa\longrightarrow R/\fm^n$ induced by $s$ and $t$ agree modulo the nilpotent ideal $\fm/\fm^n$,
+so they are equal.}
+\proofstep{2.1-s08-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
+complete, $\bigcap_n\fm^n=0$,}
+\proofstep{2.1-s09-equal}{Conclude that the sections agree}{and therefore $s=t$.}
+\end{proofpassage}
+
+\begin{theorem}[id=2.2]{Existence of a coefficient field}
+Suppose that \hypCompleteLocal. Then there is a ring homomorphism
+$s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$.
+\leanref{TauCeti.exists_residueFieldSection}
+\end{theorem}
+
+\begin{proofpassage}{2.2-perfect}{Proof}{Reduction to a perfect field}
+Let $k\subseteq R$ be a field.
+\proofstep{2.2-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic zero,
+then $k$ is perfect, so $\kappa$ is formally smooth over $k$ by \itemref{1.2}, and
+\itemref{2.1} gives $s$.}
+\proofstep{2.2-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, then
+$R$ is an algebra over the prime field $\Fp\subseteq k$.}
+\proofstep{2.2-s03-charp}{Apply the argument over the prime field}{Since $\Fp$ is perfect, the same
+argument over $\Fp$ gives $s$.}
+\end{proofpassage}

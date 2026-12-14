@@ -11,6 +11,9 @@
 % (\pdftrailerid{}, \pdfsuppressptexinfo=-1, SOURCE_DATE_EPOCH).
 \documentclass[11pt]{article}
 
+% Keep the lead-in to a displayed equation with the preceding line.
+\displaywidowpenalty=10000
+
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
 \usepackage[letterpaper,margin=1.15in]{geometry}
@@ -28,6 +31,7 @@
 }
 \usepackage{fcmarkers}
 \usepackage{notation}
+\usepackage{proofsteps}
 
 \title{The Cohen structure theorem, after TauCeti}
 \author{Jack McCarthy}
@@ -37,19 +41,22 @@
 
 \maketitle
 
-This is an informal account of selected definitions and results from
-TauCeti~\cite{library}.
+This is an informal account of how Cohen's structure theorem~\cite{cohen} for complete
+local rings containing a field is proved in TauCeti~\cite{library}.  This paper
+is intended to be read with the Literature Links viewer.
 
-\input{sections/00-conventions}
 \input{sections}
 
 \begin{thebibliography}{9}
 \raggedright
-
+\bibitem{cohen} I. S. Cohen, On the structure and ideal theory of complete local
+  rings, \emph{Trans. Amer. Math. Soc.} \textbf{59} (1946), 54--106.
 \bibitem{library}
   The TauCeti contributors, \emph{TauCeti}, a library of
   formal mathematics in Lean~4, \url{https://github.com/TauCetiProject/TauCeti}, commit
   \texttt{37f5e9dce5ac83d2825198ac72d7f5d64eb26c85}.
+\bibitem{reference} The Stacks project authors, \emph{The Stacks project},
+  \url{https://stacks.math.columbia.edu}, 2026.
 \end{thebibliography}
 
 \end{document}

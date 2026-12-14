@@ -1,0 +1,2919 @@
+{
+  "schema": "cohen-tauceti/proof-steps",
+  "schema_version": 2,
+  "library": {
+    "url": "https://github.com/TauCetiProject/TauCeti",
+    "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85"
+  },
+  "dependencies": {
+    "mathlib": {
+      "url": "https://github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    }
+  },
+  "steps": [
+    {
+      "id": "1.1-s01-frobenius",
+      "item": "1.1",
+      "label": "Step",
+      "title": "The $p$-th power map is a ring endomorphism",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "lines": [
+            36,
+            41
+          ],
+          "sha256": "ebd711c895ceb9871918674b4aa724edf2259c082bfec2051a0eed367b89b422",
+          "title": "The $p$-th power map is a ring endomorphism",
+          "role": "key",
+          "context": {
+            "declaration": "Ideal.Quotient.powLift",
+            "lines": [
+              34,
+              44
+            ],
+            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
+            "conclusion": "When $p=0$ in $B$, the $p$-th power map preserves sums as well as products.",
+            "notation": [
+              {
+                "math": "$b\\mapsto b^p$",
+                "lean": "(· ^ p)"
+              },
+              {
+                "math": "The hypothesis $p=0$ in $B$",
+                "lean": "hpB"
+              }
+            ],
+            "bookkeeping": "`add_pow_prime_eq'` writes $(x+y)^p$ as $x^p+y^p$ plus a multiple of $p$, and `hpB` makes that multiple zero."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.1-s02-vanish",
+      "item": "1.1",
+      "label": "Step",
+      "title": "The endomorphism vanishes on the ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "lines": [
+            42,
+            44
+          ],
+          "sha256": "a05abfb1f80f755114dbe04b1b7f98a4ef0e4bc0f86c848750bc4204eac982d4",
+          "title": "The endomorphism vanishes on the ideal",
+          "role": "key",
+          "context": {
+            "declaration": "Ideal.Quotient.powLift",
+            "lines": [
+              34,
+              44
+            ],
+            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
+            "conclusion": "Every element of $I$ has $p$-th power zero.",
+            "notation": [
+              {
+                "math": "$i\\in I$",
+                "lean": "hi"
+              },
+              {
+                "math": "$i^2=0$",
+                "lean": "hi2"
+              }
+            ],
+            "bookkeeping": "This is the condition that `lift I` needs to factor the homomorphism through $B/I$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s01-basis",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Choose a transcendence basis",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            257,
+            257
+          ],
+          "sha256": "2cf97966038b15ea9dd2a14573e348efbbcaee53a7da0868cf6d336ec214884a",
+          "title": "Choose a transcendence basis",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The extension $L/K$ has a transcendence basis $S$.",
+            "notation": [
+              {
+                "math": "$S$",
+                "lean": "s"
+              },
+              {
+                "math": "$S$ is a transcendence basis",
+                "lean": "hs"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s02-separable",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The remaining algebraic extension is separable",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            258,
+            261
+          ],
+          "sha256": "c78166ce24357afbd570d8c1cff15ebbc05af38429b536f1aafbe17307b64d10",
+          "title": "The remaining algebraic extension is separable",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The extension $L/E$ is algebraic, and $E$ is perfect because it has characteristic zero, so $L/E$ is separable.",
+            "notation": [
+              {
+                "math": "$E=K(S)$",
+                "lean": "IntermediateField.adjoin K (Set.range ((↑) : s → L))"
+              }
+            ],
+            "bookkeeping": "Lean derives that $L$ has characteristic zero; the same property of the subfield $E$ is found automatically."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s03-polynomial",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Lift on the polynomial algebra",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Field",
+          "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
+          "lines": [
+            28,
+            29
+          ],
+          "sha256": "cd4d1c6e1ffad8c82d52ffde8d981f64b7135f48d90a87d85fabaa760a2a4b34",
+          "title": "Lift on the polynomial algebra",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
+            "lines": [
+              25,
+              33
+            ],
+            "sha256": "34e6cc40c4560221f0cd8ae88c9608f66fdc2f1aa8cbf1ce0d67095d362dc10d",
+            "conclusion": "The polynomial algebra $K[S]$ is formally smooth over $K$.",
+            "notation": [
+              {
+                "math": "$K[S]$",
+                "lean": "adjoin K (Set.range v)"
+              },
+              {
+                "math": "The isomorphism from the polynomial ring",
+                "lean": "hb.aevalEquiv"
+              }
+            ],
+            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The lift itself is determined by choosing images of the variables."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s04-fractions",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Extend the lift to the fraction field",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.of_isLocalization",
+          "lines": [
+            483,
+            489
+          ],
+          "sha256": "e5771d95693b826736c41e991ce3a4ba088d7e61c4e016fc4c4218deb42584ee",
+          "title": "Extend the lift to the fraction field",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.of_isLocalization",
+            "lines": [
+              481,
+              494
+            ],
+            "sha256": "03e30cc1c66531d90f8a46e7f4772d15782d924ae6e50adef6989fdbe30409da",
+            "conclusion": "Every element that must be inverted has a unit as its image in $B$, so the lift extends to the localization.",
+            "notation": [
+              {
+                "math": "The ring $B$",
+                "lean": "Q"
+              },
+              {
+                "math": "The nonzero elements of $K[S]$",
+                "lean": "M"
+              },
+              {
+                "math": "$E$, the fraction field of $K[S]$",
+                "lean": "Rₘ"
+              },
+              {
+                "math": "$I^2=0$",
+                "lean": "e"
+              }
+            ],
+            "bookkeeping": "The lemma is stated for any localization. In this proof it is applied to the nonzero elements of $K[S]$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s05-algebra",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Reduce to the extension over the intermediate field",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.comp",
+          "lines": [
+            409,
+            411
+          ],
+          "sha256": "fcc700b161b1679e69be466440d913064f1350eb119920c26a43327ed52aa778",
+          "title": "Reduce to the extension over the intermediate field",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.comp",
+            "lines": [
+              407,
+              413
+            ],
+            "sha256": "227fdbf59e08da50cadbd47894340601e915bbddb6a9df9fd10b4a662b73aa80",
+            "conclusion": "A lift on $E$ makes $B$ an $E$-algebra, and the remaining problem is to lift $f$ over $E$.",
+            "notation": [
+              {
+                "math": "The lift $E\\to B$",
+                "lean": "f'"
+              },
+              {
+                "math": "The fields $K$, $E$, $L$",
+                "lean": "R, A, B"
+              },
+              {
+                "math": "The ring $B$",
+                "lean": "C"
+              }
+            ],
+            "bookkeeping": "This is Mathlib's proof that formally smooth algebras compose. The letters in the lemma differ from those in the text."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s06-approximate",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The chosen lift is a root modulo the ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+          "lines": [
+            74,
+            75
+          ],
+          "sha256": "a10a2181e8d9a6cb8a43cd1115d7c7ea2cb4a6db915eb221086eb9fc13b48992",
+          "title": "The chosen lift is a root modulo the ideal",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [
+              56,
+              95
+            ],
+            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
+            "conclusion": "Since $P(\\alpha)=0$, the image of $P(b)$ in $B/I$ is zero.",
+            "notation": [
+              {
+                "math": "$b$",
+                "lean": "x"
+              },
+              {
+                "math": "$\\alpha$",
+                "lean": "pb.gen"
+              },
+              {
+                "math": "$P$",
+                "lean": "minpoly K pb.gen"
+              }
+            ],
+            "bookkeeping": "In this lemma the base field is called `K`; here it is $E$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s07-derivative",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Separability makes the derivative a unit",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+          "lines": [
+            77,
+            84
+          ],
+          "sha256": "cf7d34db86ccf5728500d4f66e3e90b7cf6785ebf9966222b97f6461e1626793",
+          "title": "Separability makes the derivative a unit",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [
+              56,
+              95
+            ],
+            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
+            "conclusion": "The value $P'(b)$ is invertible modulo $I$, so some $u$ satisfies $1+P'(b)u\\in I$.",
+            "notation": [
+              {
+                "math": "$P'(b)$",
+                "lean": "(aeval x) (derivative (minpoly K pb.gen))"
+              },
+              {
+                "math": "$1+P'(b)u\\in I$",
+                "lean": "hu"
+              }
+            ],
+            "bookkeeping": "Separability says that $P'(\\alpha)\\ne0$. Its image under $f$ is a unit, and $u$ lifts the negative of the inverse."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s08-newton",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Correct the lift to a root",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+          "lines": [
+            89,
+            95
+          ],
+          "sha256": "58e9626b033b74adbfe35364fd0daee0b22c3d25751de76d541530218929f8e3",
+          "title": "Correct the lift to a root",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [
+              56,
+              95
+            ],
+            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
+            "conclusion": "The element $b+uP(b)$ is a root of $P$.",
+            "notation": [
+              {
+                "math": "$b+uP(b)$",
+                "lean": "x + u * aeval x (minpoly K pb.gen)"
+              },
+              {
+                "math": "$I^2=0$",
+                "lean": "h"
+              }
+            ],
+            "bookkeeping": "`Polynomial.eval_add_of_sq_eq_zero` is the expansion $P(b+\\varepsilon)=P(b)+P'(b)\\varepsilon$ for $\\varepsilon^2=0$. The result is a product of two elements of $I$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s09-simple",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Define the lift on a simple extension",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+          "lines": [
+            86,
+            88
+          ],
+          "sha256": "b19136dcd56b6d4dd837ba2b64a91f525a98f9510df8c5c513e1a903bae3109d",
+          "title": "Define the lift on a simple extension",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [
+              56,
+              95
+            ],
+            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
+            "conclusion": "Sending $\\alpha$ to the root $b+uP(b)$ defines an algebra homomorphism that lifts $f$.",
+            "notation": [
+              {
+                "math": "The homomorphism determined by a root",
+                "lean": "pb.liftEquiv.symm"
+              }
+            ],
+            "bookkeeping": "Mathlib applies this to a finite separable extension, generated by a primitive element. The text needs it only for $E(\\alpha)$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s10-unique",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The lift on a simple extension is unique",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Field",
+          "declaration": "Algebra.FormallyUnramified.of_isSeparable",
+          "lines": [
+            48,
+            56
+          ],
+          "sha256": "bd0cf5f3b608b616777703c3011aa30b83707b10f14ebe9556d457b23d6f29a9",
+          "title": "The lift on a simple extension is unique",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.of_isSeparable",
+            "lines": [
+              44,
+              56
+            ],
+            "sha256": "d255c8ff28017b546d11afb9f1408d1dd41f0700d71628814c0f80b866be0d98",
+            "conclusion": "Two lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
+            "notation": [
+              {
+                "math": "$b'+\\varepsilon$ and $b'$",
+                "lean": "f₁ x, f₂ x"
+              },
+              {
+                "math": "$\\varepsilon$",
+                "lean": "f₁ x - f₂ x"
+              },
+              {
+                "math": "$P$",
+                "lean": "minpoly K x"
+              }
+            ],
+            "bookkeeping": "This is Mathlib's proof that separable extensions are formally unramified."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s11-overlap",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The lifts are compatible",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable",
+          "lines": [
+            116,
+            126
+          ],
+          "sha256": "5e75097152b25ed3ae649db7eda149630e0d136a4629bceae0420357c06cb8d4",
+          "title": "The lifts are compatible",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable",
+            "lines": [
+              98,
+              156
+            ],
+            "sha256": "27f570a7d4a5a668d596c100fd037f080fa75968329848bb5accae945471b386",
+            "conclusion": "The lift on $E(\\alpha)$ agrees with the lift on $E(\\beta)$ when $\\beta\\in E(\\alpha)$.",
+            "notation": [
+              {
+                "math": "$\\alpha$",
+                "lean": "y"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "x"
+              },
+              {
+                "math": "The lift on $E(\\alpha)$",
+                "lean": "g y"
+              },
+              {
+                "math": "Uniqueness of the lift",
+                "lean": "hg₂"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s12-primitive",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Any two elements lie in a simple extension",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable",
+          "lines": [
+            127,
+            140
+          ],
+          "sha256": "cbddfb2dfe039e669cbbe4b785a361116d8b94b9568a29ec4d29aedf3b362d99",
+          "title": "Any two elements lie in a simple extension",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable",
+            "lines": [
+              98,
+              156
+            ],
+            "sha256": "27f570a7d4a5a668d596c100fd037f080fa75968329848bb5accae945471b386",
+            "conclusion": "Any two elements $x,y\\in L$ lie in a common simple extension $E(\\alpha)$.",
+            "notation": [
+              {
+                "math": "$E(x,y)$",
+                "lean": "K⟮x, y⟯"
+              }
+            ],
+            "bookkeeping": "`Field.exists_primitive_element` is applied to the finite separable extension $E(x,y)$ of $E$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s13-glue",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Glue the lifts",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable",
+          "lines": [
+            141,
+            156
+          ],
+          "sha256": "b05b91da173f69ecd6ff921680ada2095851fa537ba019f3e94e0a3a69708521",
+          "title": "Glue the lifts",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable",
+            "lines": [
+              98,
+              156
+            ],
+            "sha256": "27f570a7d4a5a668d596c100fd037f080fa75968329848bb5accae945471b386",
+            "conclusion": "The common lift is a homomorphism because any two elements can be compared in one $E(\\alpha)$.",
+            "notation": [
+              {
+                "math": "The value of the common lift at $x$",
+                "lean": "g x (IntermediateField.AdjoinSimple.gen K x)"
+              }
+            ],
+            "bookkeeping": "The bullets check $1$, products, $0$, sums, constants, and that the result lifts $f$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s14-charp",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The prime vanishes in the target",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            265,
+            265
+          ],
+          "sha256": "ed1451c5ebddd22d406e99bdcc608d397581440a519414dec94aa49e497d0afd",
+          "title": "The prime vanishes in the target",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The ring $B$ is a $K$-algebra, so $p=0$ in $B$.",
+            "notation": [
+              {
+                "math": "The map $K\\to B$",
+                "lean": "algebraMap K B"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s15-powers",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The $p$-th powers form an intermediate field",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.FieldTheory.Frobenius.Range",
+          "lines": [
+            37,
+            40
+          ],
+          "sha256": "4a00df49b6cb142c5904715720098c0b1cdc61c5d4f09a3c867928f9c62d34ad",
+          "title": "The $p$-th powers form an intermediate field",
+          "role": "key",
+          "context": {
+            "declaration": "frobeniusPowers",
+            "lines": [
+              35,
+              40
+            ],
+            "sha256": "60ce0e25528ded5c8b0971671d2ad517307479cd8493023632d0bec953dfbac9",
+            "conclusion": "Every element of $K$ is the $p$-th power of an element of $K$, so $K\\subseteq L^p$.",
+            "notation": [
+              {
+                "math": "$K$, $L$",
+                "lean": "k, F"
+              },
+              {
+                "math": "$L^p$, when $n=1$",
+                "lean": "(iterateFrobenius F p n).fieldRange"
+              }
+            ],
+            "bookkeeping": "The library defines $L^{p^n}$ as an intermediate field for every $n$. The proof uses $n=1$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s16-psi",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Define the lift on $p$-th powers",
+      "span": "display",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            183,
+            185
+          ],
+          "sha256": "f48fce003b520d8f7f0918f312163e1834c71220801f986213744389e9bc75ac",
+          "title": "Define the lift on $p$-th powers",
+          "role": "key",
+          "context": {
+            "declaration": "powFieldRingHom",
+            "lines": [
+              183,
+              185
+            ],
+            "sha256": "f48fce003b520d8f7f0918f312163e1834c71220801f986213744389e9bc75ac",
+            "conclusion": "Compose the inverse of $L\\cong L^p$ with $f$ and then with $\\Phi$.",
+            "notation": [
+              {
+                "math": "$L^p$",
+                "lean": "frobeniusPowers K L p 1"
+              },
+              {
+                "math": "$\\Phi$",
+                "lean": "Ideal.Quotient.powLift p hpB hI"
+              },
+              {
+                "math": "The isomorphism $L\\cong L^p$",
+                "lean": "iterateFrobeniusEquivPowers K L p 1"
+              }
+            ],
+            "bookkeeping": "`powFieldRingHom_apply`, stated next in the source, is the formula $\\psi(a^p)=\\Phi(f(a))$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s17-linear",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The lift is linear over the perfect field",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            195,
+            202
+          ],
+          "sha256": "e0391c93d1ec4dc9848f39859bc321b81fcab3092a0fc8844c879ffd18858662",
+          "title": "The lift is linear over the perfect field",
+          "role": "key",
+          "context": {
+            "declaration": "powFieldLift",
+            "lines": [
+              193,
+              202
+            ],
+            "sha256": "4eb8d875cccf095c18488cbf1f821592267518d7a855d6b686b304d11af57a97",
+            "conclusion": "For $c\\in K$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
+            "notation": [
+              {
+                "math": "$c$",
+                "lean": "d"
+              },
+              {
+                "math": "$c^p$",
+                "lean": "c"
+              }
+            ],
+            "bookkeeping": "The letters are exchanged: Lean starts with the element of $K$, called `c`, and writes it as the $p$-th power of `d`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s18-reduce",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The map on $p$-th powers lifts the given map",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            212,
+            213
+          ],
+          "sha256": "d254d3407865d5d923b43f74fe67e2d57aa5b93b7af7357fd9f101519a3e53cc",
+          "title": "The map on $p$-th powers lifts the given map",
+          "role": "key",
+          "context": {
+            "declaration": "mk_powFieldLift",
+            "lines": [
+              210,
+              213
+            ],
+            "sha256": "8554cd61654916c8b6b624a8f03bccc214fb1ab1784d6ce9d5570c50e5ad5c50",
+            "conclusion": "Modulo $I$, the value $\\psi(a^p)$ is $f(a)^p=f(a^p)$.",
+            "notation": [
+              {
+                "math": "$a$",
+                "lean": "x"
+              },
+              {
+                "math": "$a^p$",
+                "lean": "y"
+              }
+            ],
+            "bookkeeping": "The simplifier uses `mk_powLift`: the reduction of $\\Phi(z)$ modulo $I$ is $z^p$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s19-family",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Order the partial lifts by extension",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            223,
+            224
+          ],
+          "sha256": "9835314f2bda9e1ceb2d5f6190d9e0c5e0801d63fb16dbb72de523fdba7c384b",
+          "title": "Order the partial lifts by extension",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The family consists of the partial lifts of $f$ that extend $\\psi$.",
+            "notation": [
+              {
+                "math": "A pair $(M,g)$",
+                "lean": "φ"
+              },
+              {
+                "math": "$M$ and $g$",
+                "lean": "φ.carrier, φ.emb"
+              },
+              {
+                "math": "$(L^p,\\psi)$",
+                "lean": "base"
+              }
+            ],
+            "bookkeeping": "A `PartialLift` is an intermediate field with a $K$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s20-base",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The lift on $p$-th powers is a partial lift",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            222,
+            222
+          ],
+          "sha256": "16ab2da92829897586b9f1cead4f3b41d91dce37e7f584b1d1c88b70d51e9986",
+          "title": "The lift on $p$-th powers is a partial lift",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The pair $(L^p,\\psi)$ is the starting point of the argument.",
+            "notation": [
+              {
+                "math": "$L^p$",
+                "lean": "frobeniusPowers K L p 1"
+              },
+              {
+                "math": "$\\psi$",
+                "lean": "powFieldLift p hpB hI f"
+              }
+            ],
+            "bookkeeping": "`mk_powFieldLift` supplies the fact that $\\psi$ lifts $f|_{L^p}$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s21-chain",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Chains of partial lifts have upper bounds",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            94,
+            98
+          ],
+          "sha256": "0302377b90a6bbe7a49ee16ffadca8ddad245f051256522e9a2e50106da6619f",
+          "title": "Glue the homomorphisms on a chain",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.union",
+            "lines": [
+              94,
+              98
+            ],
+            "sha256": "0302377b90a6bbe7a49ee16ffadca8ddad245f051256522e9a2e50106da6619f",
+            "conclusion": "Compatible homomorphisms on a chain of fields glue to their union.",
+            "notation": [
+              {
+                "math": "The union of the fields",
+                "lean": "⨆ i : c, i.val.carrier"
+              },
+              {
+                "math": "Members of the chain agree",
+                "lean": "emb_compat hc"
+              }
+            ]
+          }
+        },
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            226,
+            231
+          ],
+          "sha256": "4f6f744bb849407ac63652c144e316bbba2f6cd7a66ca4538cc1bdb01f86cc5d",
+          "title": "The union is an upper bound in the family",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The glued homomorphism extends every member of the chain and lifts $f$.",
+            "notation": [
+              {
+                "math": "The chain",
+                "lean": "c"
+              },
+              {
+                "math": "A member of the chain",
+                "lean": "y"
+              }
+            ],
+            "bookkeeping": "Each element of the union lies in some member of the chain, where the lifting property is known."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s22-zorn",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Choose a maximal partial lift",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            225,
+            225
+          ],
+          "sha256": "cb65e55af53d18393feb0f81e15e4e460048df864b84d1122641289d194b74e2",
+          "title": "Choose a maximal partial lift",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "Zorn's lemma gives a maximal pair $(M,g)$ in the family.",
+            "notation": [
+              {
+                "math": "$(M,g)$",
+                "lean": "φ"
+              },
+              {
+                "math": "Its maximality and lifting property",
+                "lean": "hφ"
+              }
+            ],
+            "bookkeeping": "The argument of `zorn_le_nonempty₀` is the upper bound for a nonempty chain."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s23-power",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The $p$-th power lies in the domain",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            235,
+            236
+          ],
+          "sha256": "af32ee21ed72d65794350fd189ae2e40c0a772f9421379a3141d1e7d6a2b6c72",
+          "title": "The $p$-th power lies in the domain",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The domain $M$ contains $L^p$, so it contains $a^p$.",
+            "notation": [
+              {
+                "math": "$a^p$ as an element of $L^p$",
+                "lean": "ap"
+              },
+              {
+                "math": "$a^p\\in M$",
+                "lean": "hap"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s24-irreducible",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The minimal polynomial of the new element",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            129,
+            139
+          ],
+          "sha256": "5bdd5f70b8a159323325d07ac690ce6fac8f85e620ca5b0819d361dafac95cd6",
+          "title": "The minimal polynomial of the new element",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [
+              122,
+              152
+            ],
+            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
+            "conclusion": "The polynomial $X^p-a^p$ is irreducible over $M$, so it is the minimal polynomial of $a$.",
+            "notation": [
+              {
+                "math": "$a^p$ as an element of $M$",
+                "lean": "⟨a ^ p, hap⟩"
+              },
+              {
+                "math": "A supposed $p$-th root in $M$",
+                "lean": "c"
+              }
+            ],
+            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` needs only that $a^p$ has no $p$-th root in $M$. By `frobenius_inj` such a root would equal $a$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s25-choose",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Lift the value at the new element",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            237,
+            237
+          ],
+          "sha256": "df30f929ea38469a5d4e1d3a19eb5a153b27db718074cd2992f83aa1463fdc4e",
+          "title": "Lift the value at the new element",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The quotient map $B\\to B/I$ is surjective, so $f(a)$ has a lift $b$.",
+            "notation": [
+              {
+                "math": "$b$ lifts $f(a)$",
+                "lean": "hb"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s26-value",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The chosen lift has the required $p$-th power",
+      "span": "display",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            238,
+            240
+          ],
+          "sha256": "d5387a80abea547d8f9a195d98443e2b891c88c2b64b83e1daad07049eb62b0d",
+          "title": "The chosen lift has the required $p$-th power",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The value of $g$ at $a^p$ is $b^p$.",
+            "notation": [
+              {
+                "math": "$g$",
+                "lean": "φ.emb"
+              },
+              {
+                "math": "$\\psi(a^p)=\\Phi(f(a))$",
+                "lean": "powFieldLift_apply"
+              },
+              {
+                "math": "$\\Phi(b+I)=b^p$",
+                "lean": "Ideal.Quotient.powLift_mk"
+              }
+            ],
+            "bookkeeping": "The rewriting follows the three equalities in the display from left to right."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s27-extend",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Extend to the simple extension",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            143,
+            152
+          ],
+          "sha256": "2692ddb5b2db3ff714a50574a537724c65383e52ef292017816713a748181d8d",
+          "title": "Extend to the simple extension",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [
+              122,
+              152
+            ],
+            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
+            "conclusion": "The element $b$ is a root of $X^p-g(a^p)$, so $a\\mapsto b$ defines an extension of $g$ to $M(a)$.",
+            "notation": [
+              {
+                "math": "$g'$ on $M(a)$",
+                "lean": "σ"
+              },
+              {
+                "math": "$b$ is a root of the minimal polynomial",
+                "lean": "hb'"
+              }
+            ],
+            "bookkeeping": "The powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s28-lifts",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The extension still lifts the given map",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            162,
+            168
+          ],
+          "sha256": "4aa7cf5523a5ef55cd7bd2aa96cc0f901a1569893e0accbea9eb3a64884c5c34",
+          "title": "The extension still lifts the given map",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.mk_emb_of_le",
+            "lines": [
+              156,
+              168
+            ],
+            "sha256": "fe5191e1f368c566d491f63b6dd3f7d67650489ce4873aead0a7391a62417958",
+            "conclusion": "Two homomorphisms on $M(a)$ that agree on $M$ and at $a$ are equal.",
+            "notation": [
+              {
+                "math": "$g$, $g'$",
+                "lean": "φ.emb, φ'.emb"
+              },
+              {
+                "math": "$M(a)$ is generated by $M$ and $a$",
+                "lean": "hS"
+              }
+            ],
+            "bookkeeping": "The two homomorphisms are the reduction of $g'$ modulo $I$ and the restriction of $f$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s29-contradiction",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Contradict maximality",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            242,
+            244
+          ],
+          "sha256": "4a7df11d45115f997f14c0bdcdac254bb8c44dc48b1b1e251a764b6ec5d7607f",
+          "title": "Contradict maximality",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The larger pair belongs to the family, so maximality forces $a\\in M$, a contradiction.",
+            "notation": [
+              {
+                "math": "$(M(a),g')$",
+                "lean": "φ'"
+              },
+              {
+                "math": "It belongs to the family",
+                "lean": "hφ'"
+              },
+              {
+                "math": "$a\\notin M$",
+                "lean": "ha"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s30-total",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The maximal lift is defined everywhere",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            245,
+            246
+          ],
+          "sha256": "3fe93e6f80fcb05b3e6e269f6d8e73a67e144629851b3967affa7bf111e8b66b",
+          "title": "The maximal lift is defined everywhere",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "Under the identification $M=L$, the maximal homomorphism is a lift of $f$.",
+            "notation": [
+              {
+                "math": "$M=L$",
+                "lean": "htop"
+              },
+              {
+                "math": "$g$",
+                "lean": "φ.emb"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s01-nilpotent",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Lift along nilpotent ideals",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.exists_lift",
+          "lines": [
+            131,
+            143
+          ],
+          "sha256": "50e788b5560e1b069b79d485a55537d18ddaa1a65e4f7e4e3a7ca2173e13834c",
+          "title": "Existence of lifts along a nilpotent ideal",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.exists_lift",
+            "lines": [
+              125,
+              143
+            ],
+            "sha256": "bcfbfdbd7d6983746edc155c6e70e4cece1072aaf04e1eea25f3e0d6048a0279",
+            "conclusion": "Lifts along square-zero ideals compose to lifts along a nilpotent ideal.",
+            "notation": [
+              {
+                "math": "The smaller ideal, such as $I^2$",
+                "lean": "I"
+              },
+              {
+                "math": "The nilpotent ideal",
+                "lean": "J"
+              }
+            ],
+            "bookkeeping": "`Ideal.IsNilpotent.induction_on` reduces a nilpotent ideal $I$ to $I^2$ and to the square-zero ideal $I/I^2$ of $B/I^2$."
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.lift_unique",
+          "lines": [
+            128,
+            136
+          ],
+          "sha256": "8c2ed497dfa579291e8da2ba3ba61b04732ced6fcc50683fe61840489536e89d",
+          "title": "Uniqueness of lifts along a nilpotent ideal",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.lift_unique",
+            "lines": [
+              122,
+              136
+            ],
+            "sha256": "7831475d7ece3e2f2eff86236911061e921b72c257f2a1cca38ef602243fc6a8",
+            "conclusion": "Uniqueness along square-zero ideals gives uniqueness along a nilpotent ideal.",
+            "notation": [
+              {
+                "math": "The smaller ideal, such as $I^2$",
+                "lean": "I"
+              },
+              {
+                "math": "The nilpotent ideal",
+                "lean": "J"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s02-start",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Start from the identity",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            97,
+            98
+          ],
+          "sha256": "70f147aa7dc6bf3242f5bc6761494115b9d9de6df01390fbb09457432265ea40",
+          "title": "Lift the identity of the residue field",
+          "role": "key",
+          "context": {
+            "declaration": "residueFieldSection",
+            "lines": [
+              95,
+              98
+            ],
+            "sha256": "832409997b5d4d3a7edc87fb35ac1926448e41404c67caadefeda04936bf7a85",
+            "conclusion": "The map to be lifted is the identity of $\\kappa$.",
+            "notation": [
+              {
+                "math": "$\\kappa$",
+                "lean": "ResidueField R"
+              },
+              {
+                "math": "$\\mathrm{id}_\\kappa$",
+                "lean": "AlgHom.id k (ResidueField R)"
+              }
+            ]
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            40,
+            40
+          ],
+          "sha256": "82c237a7f94e70b816552535074b18ae0bda49d2d7854076a43b49c229c7008b",
+          "title": "Start the sequence of lifts",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "The first map $s_1$ is the given map to $S/I$.",
+            "notation": [
+              {
+                "math": "$s_1$",
+                "lean": "f"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
+              }
+            ],
+            "bookkeeping": "The equality $I=I^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $S/I^0$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s03-kernel",
+      "item": "2.1",
+      "label": "Step",
+      "title": "The kernel at each stage is nilpotent",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            48,
+            51
+          ],
+          "sha256": "e6e4963560607a506738839a4b7053b56c0041dd76e3ee88ee70292486ee3ba6",
+          "title": "The kernel at each stage is nilpotent",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "The ideal $\\mathfrak m^n/\\mathfrak m^{n+1}$ of $R/\\mathfrak m^{n+1}$ is nilpotent.",
+            "notation": [
+              {
+                "math": "$n$",
+                "lean": "m + 1"
+              },
+              {
+                "math": "$R/\\mathfrak m^{n+1}$",
+                "lean": "T"
+              },
+              {
+                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$",
+                "lean": "J"
+              }
+            ],
+            "bookkeeping": "Lean proves that $J^{n+1}=0$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s04-lift",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Lift to the next quotient",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            52,
+            52
+          ],
+          "sha256": "c06cdb1207ad523f838b985653ff824445053d1efd83de558c6a7c64c7eec7e8",
+          "title": "Lift to the next quotient",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "Formal smoothness lifts $s_n$ from $R/\\mathfrak m^n$ to $R/\\mathfrak m^{n+1}$.",
+            "notation": [
+              {
+                "math": "$s_n$",
+                "lean": "q"
+              },
+              {
+                "math": "$s_{n+1}$",
+                "lean": "FormallySmooth.lift J ⟨m + 1 + 1, this⟩ q"
+              }
+            ],
+            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s05-limit",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Pass to the limit",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
+          "lines": [
+            85,
+            86
+          ],
+          "sha256": "05b9778d2f90451dff284f1159d7b565f913af71ff683bf99e5e50c0cedaee59",
+          "title": "Define the map to the inverse limit",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
+            "lines": [
+              82,
+              88
+            ],
+            "sha256": "d9b9ed5485704441477a654f30ce425b9bc16badb50ecffa6e4e22718ebc2ab2",
+            "conclusion": "The compatible maps $s_n$ define a map to the completion.",
+            "notation": [
+              {
+                "math": "The maps $s_n$",
+                "lean": "liftAdicCompletionAux I f"
+              },
+              {
+                "math": "$\\varprojlim R/\\mathfrak m^n$",
+                "lean": "AdicCompletion I S"
+              }
+            ],
+            "bookkeeping": "`factorₐ_comp_liftAdicCompletionAux_of_le` states the compatibility of the maps."
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
+          "lines": [
+            97,
+            98
+          ],
+          "sha256": "877efd4708b29f7fec917a04f96ff76c2f965b76423a6060b421d9f91c22ad75",
+          "title": "Identify the ring with the inverse limit",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
+            "lines": [
+              94,
+              100
+            ],
+            "sha256": "3d75b12a4d9053520da03b30a38f051fe629c6a94746eefc782344226b8cc836",
+            "conclusion": "Since $R$ is complete, it is isomorphic to its completion.",
+            "notation": [
+              {
+                "math": "$R$",
+                "lean": "S"
+              },
+              {
+                "math": "The isomorphism with the completion",
+                "lean": "AdicCompletion.ofAlgEquiv I"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s06-section",
+      "item": "2.1",
+      "label": "Step",
+      "title": "The limit is a section of the reduction map",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            105,
+            106
+          ],
+          "sha256": "0903cf58d715db66808005730ee3203a9610a8ea792c97a971a1c4f17736f0ee",
+          "title": "The limit is a section of the reduction map",
+          "role": "key",
+          "context": {
+            "declaration": "residue_residueFieldSection",
+            "lines": [
+              102,
+              106
+            ],
+            "sha256": "ed507dc16b20319f91df1f90343c59781f8b59f877d3a378c6eaba28635b02f9",
+            "conclusion": "The lift $s$ reduces to the identity of $\\kappa$.",
+            "notation": [
+              {
+                "math": "$\\pi$",
+                "lean": "residue R"
+              },
+              {
+                "math": "$s$",
+                "lean": "residueFieldSection k R"
+              }
+            ],
+            "bookkeeping": "The reduction map `residue R` is by definition the quotient map to $R/\\mathfrak m$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s07-agree",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Two sections agree modulo every power",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+          "lines": [
+            172,
+            179
+          ],
+          "sha256": "1f4260ac864a9012e62aa7afbef39ace75b133cd651c657d14af4c454a0b232a",
+          "title": "Two sections agree modulo every power",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+            "lines": [
+              162,
+              184
+            ],
+            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
+            "conclusion": "The maps to $R/\\mathfrak m^n$ induced by $s$ and $t$ are equal.",
+            "notation": [
+              {
+                "math": "$s$, $t$",
+                "lean": "g₁, g₂"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "B, I"
+              },
+              {
+                "math": "$n$",
+                "lean": "i"
+              }
+            ],
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s08-intersection",
+      "item": "2.1",
+      "label": "Step",
+      "title": "The powers of the maximal ideal intersect in zero",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            114,
+            116
+          ],
+          "sha256": "c8a16cf501390abf88b199e7acb28e7379f20fd649989a608b9c6718ae1302dd",
+          "title": "The powers of the maximal ideal intersect in zero",
+          "role": "key",
+          "context": {
+            "declaration": "eq_residueFieldSection",
+            "lines": [
+              110,
+              119
+            ],
+            "sha256": "bb1e9de3e6faa175e1fae6624f9c81d19f4d962fecef8295f99f03423113a83e",
+            "conclusion": "The intersection of the powers of $\\mathfrak m$ is zero.",
+            "notation": [
+              {
+                "math": "$\\bigcap_n\\mathfrak m^n$",
+                "lean": "⨅ n : ℕ, maximalIdeal R ^ n"
+              }
+            ],
+            "bookkeeping": "This is the Hausdorff half of completeness."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.1-s09-equal",
+      "item": "2.1",
+      "label": "Step",
+      "title": "Conclude that the sections agree",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+          "lines": [
+            180,
+            184
+          ],
+          "sha256": "5bb4e248c3fd108cf520a829c53115965e254e14ed14ace49deb687cdbc19143",
+          "title": "Conclude that the sections agree",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+            "lines": [
+              162,
+              184
+            ],
+            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
+            "conclusion": "For every $a\\in\\kappa$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
+            "notation": [
+              {
+                "math": "$a$",
+                "lean": "x"
+              },
+              {
+                "math": "$s$, $t$",
+                "lean": "g₁, g₂"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.2-s01-charzero",
+      "item": "2.2",
+      "label": "Step",
+      "title": "A field of characteristic zero is perfect",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            134,
+            135
+          ],
+          "sha256": "8917e82d6ab3f4bd84e26401982c10db5c53469af9e0a867c1db9195c99357b1",
+          "title": "A field of characteristic zero is perfect",
+          "role": "key",
+          "context": {
+            "declaration": "exists_residueFieldSection",
+            "lines": [
+              131,
+              138
+            ],
+            "sha256": "f0f16d58731e707b8502f033f4197b70e27a5adbef5bbdc6665c00ad6d8c7287",
+            "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
+            "notation": [
+              {
+                "math": "$s$",
+                "lean": "residueFieldSection k R"
+              }
+            ],
+            "bookkeeping": "Theorem 1.2 is a typeclass instance, so Lean uses it without naming it."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.2-s02-prime",
+      "item": "2.2",
+      "label": "Step",
+      "title": "Replace the field by its prime field",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            137,
+            137
+          ],
+          "sha256": "b9b735b1139c31a1cf4cbbc761276dcfba4e1cdc94f3e500c309e607bb5f12e2",
+          "title": "Replace the field by its prime field",
+          "role": "key",
+          "context": {
+            "declaration": "exists_residueFieldSection",
+            "lines": [
+              131,
+              138
+            ],
+            "sha256": "f0f16d58731e707b8502f033f4197b70e27a5adbef5bbdc6665c00ad6d8c7287",
+            "conclusion": "The inclusion of the prime field in $k$ makes $R$ an algebra over $\\mathbb F_p$.",
+            "notation": [
+              {
+                "math": "$\\mathbb F_p$",
+                "lean": "ZMod p"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "2.2-s03-charp",
+      "item": "2.2",
+      "label": "Step",
+      "title": "Apply the argument over the prime field",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            138,
+            138
+          ],
+          "sha256": "57d3982f79e3f7e6f83fe48ca0f42fa7f4dd2ae8c44835baf8deffcf03ac9768",
+          "title": "Apply the argument over the prime field",
+          "role": "key",
+          "context": {
+            "declaration": "exists_residueFieldSection",
+            "lines": [
+              131,
+              138
+            ],
+            "sha256": "f0f16d58731e707b8502f033f4197b70e27a5adbef5bbdc6665c00ad6d8c7287",
+            "conclusion": "The prime field is perfect, so the residue field lifts over $\\mathbb F_p$.",
+            "notation": [
+              {
+                "math": "$s$",
+                "lean": "residueFieldSection (ZMod p) R"
+              }
+            ],
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.2 is used as a typeclass instance."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s01-topology",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Choose the topologies",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "lines": [
+            342,
+            346
+          ],
+          "sha256": "320ed09de825c011949b8445595b5fac0a67ce267e7164611370063c878b8f2b",
+          "title": "Choose the topologies",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "lines": [
+              336,
+              354
+            ],
+            "sha256": "8678dff66e3efc84e01d5976b2b7e88fdb070a5964ffa6a91b2d1297545de5ff",
+            "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
+            "notation": [
+              {
+                "math": "The discrete topology on $A$",
+                "lean": "UniformSpace A := ⊥"
+              },
+              {
+                "math": "The topology on $R$ is $I$-adic",
+                "lean": "hI"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s02-nilpotent",
+      "item": "3.1",
+      "label": "Step",
+      "title": "The generators are topologically nilpotent",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology",
+          "lines": [
+            141,
+            143
+          ],
+          "sha256": "3d72bb213a663d9251e7247090f798e4baaa6f3df62325871b6a46cd7813634c",
+          "title": "The generators are topologically nilpotent",
+          "role": "key",
+          "context": {
+            "declaration": "IsAdic.isTopologicallyNilpotent_of_mem",
+            "lines": [
+              141,
+              143
+            ],
+            "sha256": "3d72bb213a663d9251e7247090f798e4baaa6f3df62325871b6a46cd7813634c",
+            "conclusion": "If $a\\in I$, then $a^m\\in I^m$, so the powers of $a$ tend to zero.",
+            "notation": [
+              {
+                "math": "The element of $I$",
+                "lean": "a"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s03-continuous",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Polynomial evaluation is continuous",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+          "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
+          "lines": [
+            172,
+            191
+          ],
+          "sha256": "71a7da619636cb8b07e7ec38f8091e762f023ef9ca8547519ded38846f66b172",
+          "title": "Polynomial evaluation is continuous",
+          "role": "key",
+          "context": {
+            "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
+            "lines": [
+              155,
+              191
+            ],
+            "sha256": "ebe3736cfa3956321d77af8b4026f6361a43c12ff82d3155c93a0aebb9316a3e",
+            "conclusion": "Outside a finite set of exponents, every monomial is sent into the given open ideal.",
+            "notation": [
+              {
+                "math": "The open ideal, such as $I^m$",
+                "lean": "I"
+              },
+              {
+                "math": "The finite set of exponents",
+                "lean": "D"
+              },
+              {
+                "math": "The map on coefficients and the values of the variables",
+                "lean": "φ, a"
+              }
+            ],
+            "bookkeeping": "Mathlib treats any topology defined by ideals. If $X^d$ is not among the finitely many exceptions, one of its variables has a large enough exponent for the corresponding power of $x_i$ to lie in the ideal."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s04-extend",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Extend evaluation to power series",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+          "declaration": "MvPowerSeries.eval₂Hom",
+          "lines": [
+            226,
+            231
+          ],
+          "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
+          "title": "Extend evaluation to power series",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.eval₂Hom",
+            "lines": [
+              226,
+              231
+            ],
+            "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
+            "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "eval₂Hom hφ ha"
+              },
+              {
+                "math": "$s$ and the $x_i$",
+                "lean": "φ, a"
+              }
+            ],
+            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s05-series",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Evaluate a power series as a convergent sum",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+          "declaration": "MvPowerSeries.hasSum_eval₂",
+          "lines": [
+            264,
+            267
+          ],
+          "sha256": "98e1f914773dbe7f62b04a943ef5f6cff4cc1b50c1f77a37529614c3d09a1960",
+          "title": "Evaluate a power series as a convergent sum",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.hasSum_eval₂",
+            "lines": [
+              264,
+              272
+            ],
+            "sha256": "d61c3358623940023c0313f141baafa9ba06c993c6809fe92b392685edea5529",
+            "conclusion": "The value of $\\varphi$ is the sum of the values of the terms.",
+            "notation": [
+              {
+                "math": "$s(a_d)$",
+                "lean": "φ (coeff d f)"
+              },
+              {
+                "math": "$x^d$",
+                "lean": "d.prod fun s e => (a s) ^ e"
+              }
+            ],
+            "bookkeeping": "`HasSum` says that the series converges to the given value."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s06-complete",
+      "item": "3.1",
+      "label": "Step",
+      "title": "The power series ring is complete",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
+          "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+          "lines": [
+            210,
+            211
+          ],
+          "sha256": "c433a17213e9d73790648c76b8e0d1b8dcafb43826cf66d5f49b658c457fe1fe",
+          "title": "The power series ring is complete",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+            "lines": [
+              210,
+              219
+            ],
+            "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
+            "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
+            "notation": [
+              {
+                "math": "$J$",
+                "lean": ".span (.range X)"
+              },
+              {
+                "math": "The coefficient ring $A$",
+                "lean": "R"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s07-ideal",
+      "item": "3.1",
+      "label": "Step",
+      "title": "The ideal of the variables generates the given ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "lines": [
+            315,
+            319
+          ],
+          "sha256": "6c7d3ac6f8d9bede1769c513feba5b29629de7799059499829ac37d17c123b0e",
+          "title": "The ideal of the variables generates the given ideal",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.eval₂_surjective",
+            "lines": [
+              309,
+              328
+            ],
+            "sha256": "f94c9be36e47c8a5efaa7e20dfeec27f0ab28ebb653b298447ffafda3a1443fc",
+            "conclusion": "The images $x_i$ of the variables generate $I$.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "eval₂Hom hφ ha"
+              },
+              {
+                "math": "$J$",
+                "lean": "Ideal.span (Set.range X)"
+              },
+              {
+                "math": "$(x_1,\\dots,x_n)=I$",
+                "lean": "hspan"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s08-sequence",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Construct successive approximations",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+          "lines": [
+            421,
+            422
+          ],
+          "sha256": "8db16c83422804801b48aaeedb44a638906d6dbee07a90fb5bf8300d84a3d80c",
+          "title": "Construct successive approximations",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+            "lines": [
+              418,
+              439
+            ],
+            "sha256": "1041f670faea25dd25754e30e5215ceb8b2ca21a1dcd756004b75b04be7fdce6",
+            "conclusion": "The required sequence is Cauchy, and its images approximate the given element.",
+            "notation": [
+              {
+                "math": "$F_m$",
+                "lean": "x n"
+              },
+              {
+                "math": "The class of $y$ modulo $I^m$",
+                "lean": "eval I _ n y"
+              },
+              {
+                "math": "$J$",
+                "lean": "I"
+              },
+              {
+                "math": "$\\varphi$",
+                "lean": "f"
+              }
+            ],
+            "bookkeeping": "Mathlib proves a statement about modules over the ring $A[[X_1,\\dots,X_n]]$. Its submodule `I ^ n • ⊤` of $R$ is the ideal $I^n$ of the text."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s09-expand",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Expand the error",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+          "lines": [
+            377,
+            378
+          ],
+          "sha256": "0b214d07178dcf6865ab7df82aeeaf70e3fb5757ffe221c47a40cdc75613932b",
+          "title": "Expand the error",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+            "lines": [
+              373,
+              389
+            ],
+            "sha256": "936555766792dae3f9897d55dff5ee1a88ac7ba6b2a37358c65ec44b57a3c0c2",
+            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
+            "notation": [
+              {
+                "math": "$G_j\\in J^m$",
+                "lean": "r, hr"
+              },
+              {
+                "math": "$r_j$",
+                "lean": "y"
+              }
+            ],
+            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s10-constants",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Approximate the coefficients by constants",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "lines": [
+            325,
+            328
+          ],
+          "sha256": "eae42617ff72896c626ea1be9bfb20c7b17c4c4ce6e1f44c5c8242036a8d875a",
+          "title": "Approximate the coefficients by constants",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.eval₂_surjective",
+            "lines": [
+              309,
+              328
+            ],
+            "sha256": "f94c9be36e47c8a5efaa7e20dfeec27f0ab28ebb653b298447ffafda3a1443fc",
+            "conclusion": "Every class modulo $I$ is the image of a constant power series.",
+            "notation": [
+              {
+                "math": "$r_j$",
+                "lean": "y"
+              },
+              {
+                "math": "$a_j$",
+                "lean": "r"
+              },
+              {
+                "math": "The constant power series $a_j$",
+                "lean": "C r"
+              }
+            ],
+            "bookkeeping": "The hypothesis `hres` says that $A\\to R\\to R/I$ is surjective."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s11-correct",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Improve the approximation by one power",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+          "lines": [
+            379,
+            389
+          ],
+          "sha256": "86808a9f82c002bb0849992deee928cf61410e1f741dae510f92b292b7161a95",
+          "title": "Correct each product modulo the next power",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+            "lines": [
+              373,
+              389
+            ],
+            "sha256": "936555766792dae3f9897d55dff5ee1a88ac7ba6b2a37358c65ec44b57a3c0c2",
+            "conclusion": "Replacing $r_j$ by the image of a constant changes each product by an element of $I^{m+1}$.",
+            "notation": [
+              {
+                "math": "The constant $a_j$",
+                "lean": "x"
+              },
+              {
+                "math": "$a_jG_j$",
+                "lean": "r • x"
+              }
+            ]
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.exists_smodEq_pow_smul_top_and_smodEq_pow_add_one_smul_top",
+          "lines": [
+            396,
+            401
+          ],
+          "sha256": "8715f96445764620804c4f09f10172649d658abfdd63ca21293933312f8f77d0",
+          "title": "Add the correction to the approximation",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.exists_smodEq_pow_smul_top_and_smodEq_pow_add_one_smul_top",
+            "lines": [
+              391,
+              401
+            ],
+            "sha256": "93cdb9ee160752aa9cd10c2d9de931c7f64135f6c7a838e0690863cc63b03b3b",
+            "conclusion": "Adding the corrections gives an approximation modulo $I^{m+1}$.",
+            "notation": [
+              {
+                "math": "$F_m$",
+                "lean": "x"
+              },
+              {
+                "math": "$\\sum_j a_jG_j$",
+                "lean": "z"
+              },
+              {
+                "math": "$F_{m+1}$",
+                "lean": "x + z"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s12-limit",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Pass to the limit",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+          "lines": [
+            423,
+            427
+          ],
+          "sha256": "84fc26a699c8e0adced31975302f66b356dc46007bd2fe26119efbfb6c985605",
+          "title": "Form the limit in the completion",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+            "lines": [
+              418,
+              439
+            ],
+            "sha256": "1041f670faea25dd25754e30e5215ceb8b2ca21a1dcd756004b75b04be7fdce6",
+            "conclusion": "The Cauchy sequence defines an element of the completion of the power series ring.",
+            "notation": [
+              {
+                "math": "The sequence $F_m$",
+                "lean": "x"
+              }
+            ]
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "surjective_of_mkQ_comp_surjective",
+          "lines": [
+            451,
+            451
+          ],
+          "sha256": "3b11338d5b72e65c3c80b6b71426aaf0de66c259b6528b543f109d60cd0a7344",
+          "title": "Realize the limit as a power series",
+          "role": "key",
+          "context": {
+            "declaration": "surjective_of_mkQ_comp_surjective",
+            "lines": [
+              447,
+              453
+            ],
+            "sha256": "4057c1b07dd040382f414652a06b04f8d2713f5d2b456edc8e728a7165e739e1",
+            "conclusion": "The power series ring is complete, so the limit is a power series $F$.",
+            "notation": [
+              {
+                "math": "$F$",
+                "lean": "x"
+              },
+              {
+                "math": "The limit in the completion",
+                "lean": "x'"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s13-value",
+      "item": "3.1",
+      "label": "Step",
+      "title": "The limit has the required value",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "surjective_of_mkQ_comp_surjective",
+          "lines": [
+            452,
+            453
+          ],
+          "sha256": "0d636f34123158d89eef37ee85462bb79690dc52a71bc26561d530c0eaccc67c",
+          "title": "The limit has the required value",
+          "role": "key",
+          "context": {
+            "declaration": "surjective_of_mkQ_comp_surjective",
+            "lines": [
+              447,
+              453
+            ],
+            "sha256": "4057c1b07dd040382f414652a06b04f8d2713f5d2b456edc8e728a7165e739e1",
+            "conclusion": "The elements $\\varphi(F)$ and $y$ have the same image modulo every $I^m$, so they are equal.",
+            "notation": [
+              {
+                "math": "$F$",
+                "lean": "x"
+              },
+              {
+                "math": "The map to the completion",
+                "lean": "of I N"
+              }
+            ],
+            "bookkeeping": "`of_inj` says that $R$ embeds in its completion, which is the statement $\\bigcap_m I^m=0$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.1-s01-section",
+      "item": "4.1",
+      "label": "Step",
+      "title": "Choose a coefficient field",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            155,
+            155
+          ],
+          "sha256": "a5e9df16d45ddc12fbbdfbee76be8f4520aad3213b340ca67a2f540016200f29",
+          "title": "Choose a coefficient field",
+          "role": "key",
+          "context": {
+            "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+            "lines": [
+              148,
+              156
+            ],
+            "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
+            "conclusion": "Cohen's theorem gives the section $s$ of the reduction map.",
+            "notation": [
+              {
+                "math": "$s$ and $\\pi\\circ s=\\mathrm{id}_\\kappa$",
+                "lean": "s, hs"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.1-s02-present",
+      "item": "4.1",
+      "label": "Step",
+      "title": "Evaluate power series at the generators",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            156,
+            156
+          ],
+          "sha256": "b63be4909a5fb649e43ccd05a73d34835cc3d3a3800fca4bbd622646db6be7ae",
+          "title": "Evaluate power series at the generators",
+          "role": "key",
+          "context": {
+            "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+            "lines": [
+              148,
+              156
+            ],
+            "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
+            "conclusion": "Apply the evaluation theorem to $s$ and the given generators.",
+            "notation": [
+              {
+                "math": "Every class is reached by $s$",
+                "lean": "fun a ↦ ⟨a, hs a⟩"
+              },
+              {
+                "math": "$x_1,\\dots,x_n$ generate $\\mathfrak m$",
+                "lean": "hx"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.2-s01-generators",
+      "item": "4.2",
+      "label": "Step",
+      "title": "Choose a minimal generating family",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            169,
+            170
+          ],
+          "sha256": "159a3e66e68bd3eb8d751bc8423fa48548dc7f704f003107ec08c441ef7d386a",
+          "title": "Choose a minimal generating family",
+          "role": "key",
+          "context": {
+            "declaration": "exists_surjective_mvPowerSeries_spanFinrank",
+            "lines": [
+              164,
+              173
+            ],
+            "sha256": "39e1016cd4767f32c66b90760ba8c3f68357098eb1a269de76f16e3856ab4692",
+            "conclusion": "The maximal ideal is generated by $n$ elements.",
+            "notation": [
+              {
+                "math": "$n$",
+                "lean": "(maximalIdeal R).spanFinrank"
+              },
+              {
+                "math": "$x_1,\\dots,x_n$",
+                "lean": "x"
+              }
+            ],
+            "bookkeeping": "The lemma says that a finitely generated submodule is spanned by a family of length $n$ exactly when its minimal number of generators is at most $n$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.2-s02-apply",
+      "item": "4.2",
+      "label": "Step",
+      "title": "Apply the presentation theorem",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            171,
+            172
+          ],
+          "sha256": "142f41036ca62738680503909715199c8b85f9231f32608e6217ece075588ff7",
+          "title": "Apply the presentation theorem",
+          "role": "key",
+          "context": {
+            "declaration": "exists_surjective_mvPowerSeries_spanFinrank",
+            "lines": [
+              164,
+              173
+            ],
+            "sha256": "39e1016cd4767f32c66b90760ba8c3f68357098eb1a269de76f16e3856ab4692",
+            "conclusion": "The presentation theorem applies to these generators.",
+            "notation": [
+              {
+                "math": "$s$ and $\\varphi$",
+                "lean": "s, φ"
+              },
+              {
+                "math": "$\\varphi(X_i)=x_i$",
+                "lean": "hX"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.2-s03-generate",
+      "item": "4.2",
+      "label": "Step",
+      "title": "The images of the variables generate the maximal ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            173,
+            173
+          ],
+          "sha256": "ba88eeb40839a01e0e9dddad37c1a4e172dff23aca2e162af9589f385c117ce9",
+          "title": "The images of the variables generate the maximal ideal",
+          "role": "key",
+          "context": {
+            "declaration": "exists_surjective_mvPowerSeries_spanFinrank",
+            "lines": [
+              164,
+              173
+            ],
+            "sha256": "39e1016cd4767f32c66b90760ba8c3f68357098eb1a269de76f16e3856ab4692",
+            "conclusion": "The variables are sent to the chosen generators of $\\mathfrak m$.",
+            "notation": [
+              {
+                "math": "$\\varphi(X_i)=x_i$",
+                "lean": "hX"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    }
+  ]
+}

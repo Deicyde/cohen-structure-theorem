@@ -1,0 +1,33 @@
+{
+  "schema": "formal-companion/overlay-config",
+  "schema_version": 1,
+  "source_id": "cohen-tauceti",
+  "title": "The Cohen structure theorem, after TauCeti",
+  "lede": "Statements, proofs and constructions, with their corresponding Lean arguments.",
+  "display": {
+    "strip_prefix": "TauCeti.",
+    "minimal": true
+  },
+  "storage_key": "formal-companion-overlay-page",
+  "pdf": {
+    "file_name": "cohen-tauceti.pdf",
+    "cache_dir": ".lake/overlay-pdf",
+    "route": "/__overlay_pdf__/cohen-tauceti.pdf",
+    "publish": {
+      "license": "Apache-2.0"
+    }
+  },
+  "site": {
+    "output_root": "site",
+    "index": "index.html",
+    "mount": "pdf-overlay",
+    "link_text": "Open the annotated PDF"
+  },
+  "build": {
+    "commands": []
+  },
+  "serve": {
+    "host": "127.0.0.1",
+    "port": 8000
+  }
+}

@@ -11,6 +11,7 @@ reporting a problem.
 | Mathematical prose and diagrams | `informal/sections/*.tex` |
 | Shared notation | `informal/notation.sty` |
 | Statement links and specializations | `informal/items.json` |
+| Proof-step ranges and reading notes | `informal/proofsteps.json` |
 | Viewer presentation | `pdf-overlay/overlay.config.json` |
 | Project-specific exporters and checks | `tools/` and `tests/` |
 
@@ -20,10 +21,13 @@ Keep the README short; place detailed maintenance instructions in `docs/`.
 
 ## Validate
 
-Run `make check` from the repository root. It checks the recorded runtime,
-runs the project tests, and validates the overlay when present. Before the
-overlay stage, this checks the source scaffold only. `make site` requires the
-overlay and runs the checks before building it.
+Run `make check` from the repository root. It validates the generated files,
+the Literature Links records, the pinned proof excerpts, and the project tests,
+without Lean, TeX, or network access. `make site` runs these checks and builds
+the website; its first run downloads the released PDF.
+
+A text or annotation change also needs regeneration before the checks can pass.
+Follow [the maintenance guide](docs/maintenance.md).
 
 Add regression tests for changes to source-range validation, highlight geometry,
 or export behavior. Put additional project checks in `make check` so local

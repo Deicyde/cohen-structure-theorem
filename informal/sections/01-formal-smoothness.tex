@@ -1,0 +1,134 @@
+All rings are commutative with identity. Let $k$ be a ring. A $k$-algebra $A$ is
+\fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if, for every $k$-algebra $B$
+and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra homomorphism
+$f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism $g:A\longrightarrow B$.
+\begin{center}
+\begin{tikzpicture}[x=2.6cm,y=1.35cm,>=stealth]
+  \node (A) at (0,0) {$A$};
+  \node (B) at (1,1) {$B$};
+  \node (Q) at (1,0) {$B/I$};
+  \draw[->] (A) -- node[below] {$\scriptstyle f$} (Q);
+  \draw[->] (B) -- (Q);
+  \draw[->,dashed] (A) -- node[above left] {$\scriptstyle g$} (B);
+\end{tikzpicture}
+\end{center}
+
+\begin{lemma}[id=1.1]{Lifting $p$-th powers}
+Let $p$ be a prime, let $B$ be a ring in which $p=0$, and let $I\subseteq B$ be an
+ideal with $I^2=0$. Then $\Phi(b+I)=b^p$ defines a ring homomorphism
+$\Phi:B/I\longrightarrow B$.
+\leanref{Ideal.Quotient.powLift}
+\leanref{Ideal.Quotient.powLift_mk}
+\end{lemma}
+
+\begin{proofpassage}{1.1-descend}{Proof}{The Frobenius endomorphism}
+\proofstep{1.1-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
+the map $b\mapsto b^p$ is a ring endomorphism of $B$.}
+\proofstep{1.1-s02-vanish}{The endomorphism vanishes on the ideal}{If $i\in I$, then $i^2=0$ and
+hence $i^p=0$.}
+The endomorphism therefore factors through $B/I$.
+\end{proofpassage}
+
+\begin{theorem}[id=1.2]{Extensions of perfect fields}
+Every field extension $L$ of a \fcnotion{PerfectField}{perfect field} $K$ is formally
+smooth over $K$.
+\leanref{TauCeti.formallySmooth_of_perfectField}
+\end{theorem}
+
+\begin{proofpassage}{1.2-lift}{Proof}{Separability and Frobenius}
+Let $B$ be a $K$-algebra, let $I\subseteq B$ be an ideal with $I^2=0$, and let
+$f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a lift
+$L\longrightarrow B$ of $f$.
+
+Suppose first that $K$ has characteristic zero.
+\proofstep{1.2-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
+over $K$,} and let $E=K(S)$.
+\proofstep{1.2-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
+characteristic zero, the algebraic extension $L/E$ is separable.}
+\proofstep{1.2-s03-polynomial}{Lift on the polynomial algebra}{The $K$-algebra $K[S]$ is a
+polynomial algebra, so $f|_{K[S]}$ lifts to a homomorphism $K[S]\longrightarrow B$.}
+\proofstep{1.2-s04-fractions}{Extend the lift to the fraction field}{The image in $B$ of a nonzero
+element of $K[S]$ is a unit modulo $I$, hence a unit since $I$ is nilpotent, so this lift extends
+to $E$.}
+\proofstep{1.2-s05-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
+$E$-algebra through the extended lift.}
+
+Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and choose $b\in B$ lifting
+$f(\alpha)$.
+\proofstep{1.2-s06-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$.}
+\proofstep{1.2-s07-derivative}{Separability makes the derivative a unit}{Since $P$ is separable,
+$P'(b)$ is a unit modulo $I$, so there is $u\in B$ with $1+P'(b)u\in I$.}
+As $I^2=0$,
+\proofequation{1.2-s08-newton}{Correct the lift to a root}{
+  P\bigl(b+uP(b)\bigr)=P(b)+P'(b)uP(b)=\bigl(1+P'(b)u\bigr)P(b)=0.
+}
+\proofstep{1.2-s09-simple}{Define the lift on a simple extension}{Thus $\alpha\mapsto b+uP(b)$
+defines a lift $E(\alpha)\longrightarrow B$ of $f|_{E(\alpha)}$.}
+\proofstep{1.2-s10-unique}{The lift on a simple extension is unique}{It is the only one: if
+$b'$ and $b'+\varepsilon$ are roots of $P$ lifting $f(\alpha)$, then
+$0=P(b'+\varepsilon)=P'(b')\varepsilon$, and $\varepsilon=0$ because $P'(b')$ is a unit.}
+\proofstep{1.2-s11-overlap}{The lifts are compatible}{By uniqueness, the lift on $E(\alpha)$
+restricts to the lift on $E(\beta)$ for every $\beta\in E(\alpha)$.}
+\proofstep{1.2-s12-primitive}{Any two elements lie in a simple extension}{Any two elements of $L$
+lie in some $E(\alpha)$ by the primitive element theorem,}
+\proofstep{1.2-s13-glue}{Glue the lifts}{so these lifts together define a lift
+$L\longrightarrow B$ of $f$.}
+
+Now suppose that $K$ has characteristic $p>0$.
+\proofstep{1.2-s14-charp}{The prime vanishes in the target}{Then $p=0$ in $B$,} and
+\itemref{1.1} provides $\Phi:B/I\longrightarrow B$.
+\proofstep{1.2-s15-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
+$K=K^p\subseteq L^p$.}
+The Frobenius map $L\longrightarrow L^p$ is an isomorphism, so
+\proofequation[eq:1.2-psi]{1.2-s16-psi}{Define the lift on $p$-th powers}{
+  \psi:L^p\longrightarrow B,\qquad \psi(a^p)=\Phi(f(a))
+}
+is a ring homomorphism.
+\proofstep{1.2-s17-linear}{The lift is linear over the perfect field}{It is $K$-linear, since an
+element of $K$ has the form $c^p$ with $c\in K$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
+\proofstep{1.2-s18-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
+$\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
+
+\proofstep{1.2-s19-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$ in
+which $M$ is a field with $L^p\subseteq M\subseteq L$ and $g:M\longrightarrow B$ is a lift of
+$f|_M$ extending $\psi$, ordered by extension.}
+\proofstep{1.2-s20-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one
+of them.}
+\proofstep{1.2-s21-chain}{Chains of partial lifts have upper bounds}{The union of a nonempty chain of
+such pairs is again such a pair,}
+\proofstep{1.2-s22-zorn}{Choose a maximal partial lift}{so by Zorn's lemma there is a maximal pair
+$(M,g)$.}
+
+Suppose that there is an element $a\in L\setminus M$.
+\proofstep{1.2-s23-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
+\proofstep{1.2-s24-irreducible}{The minimal polynomial of the new element}{Since the Frobenius map of
+$L$ is injective, $a^p$ has no $p$-th root in $M$, so $X^p-a^p$ is irreducible over $M$ and is
+the minimal polynomial of $a$.}
+\proofstep{1.2-s25-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
+By \eqref{eq:1.2-psi},
+\proofequation{1.2-s26-value}{The chosen lift has the required $p$-th power}{
+  g(a^p)=\psi(a^p)=\Phi(f(a))=b^p.
+}
+\proofstep{1.2-s27-extend}{Extend to the simple extension}{Hence $g$ extends to a homomorphism
+$g':M(a)\longrightarrow B$ with $g'(a)=b$.}
+\begin{center}
+\begin{tikzpicture}[x=2.7cm,y=1.45cm,>=stealth]
+  \node (M) at (0,1) {$M$};
+  \node (N) at (1,1) {$M(a)$};
+  \node (L) at (2,1) {$L$};
+  \node (B) at (1,0) {$B$};
+  \node (Q) at (2,0) {$B/I$};
+  \draw[->] (M) -- node[above] {$\scriptstyle\subset$} (N);
+  \draw[->] (N) -- node[above] {$\scriptstyle\subset$} (L);
+  \draw[->] (M) -- node[below left] {$\scriptstyle g$} (B);
+  \draw[->] (N) -- node[right] {$\scriptstyle g'$} (B);
+  \draw[->] (L) -- node[right] {$\scriptstyle f$} (Q);
+  \draw[->] (B) -- (Q);
+\end{tikzpicture}
+\end{center}
+\proofstep{1.2-s28-lifts}{The extension still lifts the given map}{Since $g'$ lifts $f$ on $M$ and at
+$a$, it lifts $f|_{M(a)}$,}
+\proofstep{1.2-s29-contradiction}{Contradict maximality}{contradicting the maximality of $(M,g)$.}
+\proofstep{1.2-s30-total}{The maximal lift is defined everywhere}{Therefore $M=L$, and $g$ is a lift
+of $f$.}
+\end{proofpassage}

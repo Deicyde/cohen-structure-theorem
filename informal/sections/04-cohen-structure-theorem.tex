@@ -1,0 +1,58 @@
+\begin{fcassumptions}
+Suppose that \hypCompleteLocal, with maximal ideal $\fm$, residue field $\kappa$, and reduction map
+$\pi:R\longrightarrow\kappa$.
+
+\begin{theorem}[id=4.1]{Presentation from generators}
+Let $x_1,\dots,x_n$ generate $\fm$. Then there are ring homomorphisms
+$s:\kappa\longrightarrow R$ and $\varphi:\pow\kappa\longrightarrow R$ such that $\varphi$ is
+surjective, $\varphi(X_i)=x_i$ for every $i$, and the diagram
+\begin{center}
+\begin{tikzpicture}[x=2.9cm,y=1.45cm,>=stealth]
+  \node (K) at (0,1) {$\kappa$};
+  \node (P) at (1.25,1) {$\pow\kappa$};
+  \node (k) at (0,0) {$\kappa$};
+  \node (R) at (1.25,0) {$R$};
+  \draw[->] (K) -- (P);
+  \draw[->] (K) -- node[left] {$\scriptstyle\id_\kappa$} (k);
+  \draw[->] (K) -- node[above right] {$\scriptstyle s$} (R);
+  \draw[->>] (P) -- node[right] {$\scriptstyle\varphi$} (R);
+  \draw[->] (R) -- node[below] {$\scriptstyle\pi$} (k);
+\end{tikzpicture}
+\end{center}
+commutes, where the unlabelled arrow is the inclusion of constants.
+\leanref{TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal}
+\end{theorem}
+
+\begin{proofpassage}{4.1-present}{Proof}{From a coefficient field}
+\proofstep{4.1-s01-section}{Choose a coefficient field}{By \itemref{2.2}, there is a ring homomorphism
+$s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$.}
+\proofstep{4.1-s02-present}{Evaluate power series at the generators}{Since $\pi\circ s$ is
+surjective, \itemref{3.1} with $A=\kappa$ and $I=\fm$ gives $\varphi$.}
+\end{proofpassage}
+
+\begin{theorem}[id=4.2]{The Cohen structure theorem}
+\fcref{Tag 032A}
+Suppose that $\fm$ is \fcnotion{Submodule.FG}{finitely generated}, and let $n$ be its
+\fcnotion[Minimal number of generators]{Submodule.spanFinrank}{minimal number of generators}.
+Then there are ring homomorphisms
+\[
+  s:\kappa\longrightarrow R,\qquad \varphi:\pow\kappa\longrightarrow R
+\]
+with $\pi\circ s=\id_\kappa$ and $\varphi|_\kappa=s$, such that $\varphi$ is surjective and
+$\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.
+\leanref{TauCeti.exists_surjective_mvPowerSeries_spanFinrank}
+\end{theorem}
+
+\begin{proofpassage}{4.2-minimal}{Proof}{Minimal generators}
+\proofstep{4.2-s01-generators}{Choose a minimal generating family}{Choose generators $x_1,\dots,x_n$ of
+$\fm$,}
+\proofstep{4.2-s02-apply}{Apply the presentation theorem}{and take $s$ and $\varphi$ from
+\itemref{4.1}.}
+\proofstep{4.2-s03-generate}{The images of the variables generate the maximal ideal}{Since
+$\varphi(X_i)=x_i$, the elements $\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.}
+\end{proofpassage}
+
+In particular, every complete Noetherian local ring containing a field is a quotient of a power
+series ring in finitely many variables over its residue field.
+
+\end{fcassumptions}

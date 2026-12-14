@@ -1,0 +1,49 @@
+% Project-authored markers for individual proof sentences and equations.
+% Adapted from the Seifert--van Kampen companion (Apache License, Version 2.0).
+\NeedsTeXFormat{LaTeX2e}
+\ProvidesPackage{proofsteps}[2026/12/14 Sentence and equation proof links]
+\RequirePackage{fcmarkers}
+\makeatletter
+\def\cst@auxstep#1#2#3{}
+\def\cst@auxmath#1#2#3#4{}
+\newcommand*\cst@record[3]{%
+  \@ifundefined{cst@seen@#1}{}{\PackageError{proofsteps}{Duplicate proof step #1}{Use each id once.}}%
+  \expandafter\global\expandafter\let\csname cst@seen@#1\endcsname\@empty
+  \fc@auxwrite{\string\cst@auxstep{#1}{#2}{\detokenize{#3}}}}
+% Proof headings and the QED have no annotation: only explicitly marked steps link.
+\newenvironment{proofpassage}[3]{%
+  \par\addvspace{.8\baselineskip}\begingroup
+  \clubpenalty\@M\widowpenalty\@M
+  \noindent\textit{#2 (#3).}\enspace\ignorespaces
+}{%
+  \unskip\nobreak\hfill\ensuremath{\square}\par\endgroup\smallskip}
+% Save horizontal positions without adding text, spacing, or paragraph breaks.
+\newcommand{\proofstep}[3]{%
+  \begingroup\cst@record{#1}{inline}{#2}%
+  \leavevmode\fc@savepos{fc:proof:#1:start}%
+  #3\fc@savepos{fc:proof:#1:end}\endgroup}
+% Measure exactly one displayed equation, including tall fractions/aligned rows.
+% Its own dimensions bound the link; the surrounding proof is never measured.
+% A measured mathematical fragment, including a label inside an underbrace.
+% Sentence geometry assumes paragraph lines; stacked math needs its own box.
+\newsavebox{\cst@fragment}
+\newcommand{\proofmath}[3]{%
+  \begingroup\cst@record{#1}{display}{#2}%
+  \sbox{\cst@fragment}{$#3$}%
+  \fc@auxwrite{\string\cst@auxmath{#1}{\number\wd\cst@fragment}{\number\ht\cst@fragment}{\number\dp\cst@fragment}}%
+  \hbox{\fc@savepos{fc:proof:#1:start}\usebox{\cst@fragment}\fc@savepos{fc:proof:#1:end}}%
+  \endgroup}
+\newsavebox{\cst@equation}
+% An optional label numbers a cited equation without enlarging its annotation.
+\newcommand{\proofequation}[4][]{%
+  \begingroup\cst@record{#2}{display}{#3}%
+  \sbox{\cst@equation}{$\displaystyle #4$}%
+  \fc@auxwrite{\string\cst@auxmath{#2}{\number\wd\cst@equation}{\number\ht\cst@equation}{\number\dp\cst@equation}}%
+  \def\cst@display{\hbox{\fc@savepos{fc:proof:#2:start}\usebox{\cst@equation}\fc@savepos{fc:proof:#2:end}}}%
+  \if\relax\detokenize{#1}\relax
+    \[\cst@display\]%
+  \else
+    \begin{equation}\label{#1}\cst@display\end{equation}%
+  \fi
+  \endgroup\ignorespaces}
+\makeatother

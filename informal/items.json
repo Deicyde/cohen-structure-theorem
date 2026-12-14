@@ -1,0 +1,283 @@
+{
+  "schema": "formal-companion/informalize-items",
+  "schema_version": 1,
+  "library": {
+    "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+    "declarations_sha256": "0a38da0c057a97c2378d22f232c6896cf4ea9e0a33739e79062e7ccf51111eaa"
+  },
+  "reference_work": "The Stacks project authors, The Stacks project, https://stacks.math.columbia.edu",
+  "sections": [
+    {
+      "number": "1",
+      "title": "Formally smooth field extensions",
+      "slug": "formal-smoothness"
+    },
+    {
+      "number": "2",
+      "title": "Coefficient fields",
+      "slug": "coefficient-fields"
+    },
+    {
+      "number": "3",
+      "title": "Power series and complete rings",
+      "slug": "power-series"
+    },
+    {
+      "number": "4",
+      "title": "The Cohen structure theorem",
+      "slug": "cohen-structure-theorem"
+    }
+  ],
+  "items": [
+    {
+      "id": "1.1",
+      "section": "1",
+      "kind": "lemma",
+      "title": "Lifting $p$-th powers",
+      "gist": "If p = 0 in a ring B and I is an ideal of B with square zero, then sending the class of b to its p-th power is a ring homomorphism from B/I to B.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The library constructs the homomorphism and states its value on a class as a separate theorem.",
+      "declarations": [
+        {
+          "name": "Ideal.Quotient.powLift",
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "line": 34,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a prime number",
+            "the prime is zero in the ring",
+            "an ideal of the ring",
+            "the square of the ideal is zero"
+          ]
+        },
+        {
+          "name": "Ideal.Quotient.powLift_mk",
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "line": 50,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a prime number",
+            "the prime is zero in the ring",
+            "an ideal of the ring",
+            "the square of the ideal is zero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.2",
+      "section": "1",
+      "kind": "theorem",
+      "title": "Extensions of perfect fields",
+      "gist": "Every field extension of a perfect field is formally smooth over it, with no finiteness hypothesis.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "Mathlib defines formal smoothness by differentials and the cotangent complex, and proves it equivalent to the lifting property that the text uses as the definition.",
+      "declarations": [
+        {
+          "name": "TauCeti.formallySmooth_of_perfectField",
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "line": 253,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a perfect field",
+            "a field extension of it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.1",
+      "section": "2",
+      "kind": "theorem",
+      "title": "Lifting the residue field",
+      "gist": "The residue map of a complete local k-algebra R has a k-algebra section when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The library names one section and proves separately that it is a section and that it is the only one.",
+      "declarations": [
+        {
+          "name": "TauCeti.residueFieldSection",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 95,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a commutative ring of scalars",
+            "a local ring that is an algebra over it",
+            "the local ring is complete for its maximal ideal",
+            "the residue field is formally smooth over the ring of scalars"
+          ]
+        },
+        {
+          "name": "TauCeti.residue_residueFieldSection",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 102,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a commutative ring of scalars",
+            "a local ring that is an algebra over it",
+            "the local ring is complete for its maximal ideal",
+            "the residue field is formally smooth over the ring of scalars"
+          ]
+        },
+        {
+          "name": "TauCeti.eq_residueFieldSection",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 110,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a commutative ring of scalars",
+            "a local ring that is an algebra over it",
+            "the local ring is complete for its maximal ideal",
+            "the residue field is formally smooth over the ring of scalars",
+            "the residue field is formally unramified over the ring of scalars",
+            "a homomorphism of algebras from the residue field to the local ring",
+            "that homomorphism is a section of the reduction map"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "2.2",
+      "section": "2",
+      "kind": "theorem",
+      "title": "Existence of a coefficient field",
+      "gist": "The reduction map of a complete local ring containing a field has a section that is a ring homomorphism.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The hypothesis that R contains a field is stated in the library as R being an algebra over some field. The section is a ring homomorphism, not necessarily linear over that field.",
+      "declarations": [
+        {
+          "name": "TauCeti.exists_residueFieldSection",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 131,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a field",
+            "a local ring that is an algebra over the field",
+            "the local ring is complete for its maximal ideal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "3.1",
+      "section": "3",
+      "kind": "theorem",
+      "title": "Power series onto a complete ring",
+      "gist": "If R is complete for an ideal I generated by finitely many elements and a ring homomorphism s from A to R reaches every class modulo I, then there is a surjective ring homomorphism from the power series ring over A in as many variables onto R which is s on constants and sends the variables to the generators.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The library indexes the variables by any finite type; the text numbers them.",
+      "declarations": [
+        {
+          "name": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "line": 336,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a finite index set for the variables",
+            "a ring of coefficients",
+            "a ring complete for an ideal",
+            "a ring homomorphism from the coefficients",
+            "its composite with the quotient map is surjective",
+            "a family of elements generating the ideal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.1",
+      "section": "4",
+      "kind": "theorem",
+      "title": "Presentation from generators",
+      "gist": "Given finitely many generators of the maximal ideal of a complete local ring containing a field, there are a coefficient field and a surjection from the power series ring over the residue field which is the coefficient field on constants and sends the variables to the generators.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The library indexes the generators by any finite type; the text numbers them.",
+      "declarations": [
+        {
+          "name": "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 148,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a field",
+            "a local ring that is an algebra over the field",
+            "the local ring is complete for its maximal ideal",
+            "a finite index set for the variables",
+            "a family of elements generating the maximal ideal"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4.2",
+      "section": "4",
+      "kind": "theorem",
+      "title": "The Cohen structure theorem",
+      "gist": "A complete local ring containing a field whose maximal ideal is finitely generated is a quotient of the power series ring over its residue field in as many variables as the minimal number of generators, by a map that is a coefficient field on constants and sends the variables to generators of the maximal ideal.",
+      "parts": [],
+      "in_v1": true,
+      "reference": {
+        "number": "Tag 032A",
+        "source": "module docstring",
+        "declaration": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
+      },
+      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a Cohen ring in place of the field when the characteristics differ. The library's theorem is the case of a ring containing a field.",
+      "declarations": [
+        {
+          "name": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "line": 164,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a field",
+            "a local ring that is an algebra over the field",
+            "the local ring is complete for its maximal ideal",
+            "the maximal ideal is finitely generated"
+          ]
+        }
+      ]
+    }
+  ],
+  "deferred": [],
+  "decisions": []
+}

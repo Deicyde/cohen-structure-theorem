@@ -1,0 +1,11 @@
+{
+  "schema": "formal-companion/informalize-hypotheses",
+  "schema_version": 1,
+  "hypotheses": [
+    {
+      "key": "complete-local",
+      "macro": "\\hypCompleteLocal",
+      "binder_type": "Field k"
+    }
+  ]
+}

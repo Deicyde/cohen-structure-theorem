@@ -1,0 +1,1549 @@
+{
+  "schema": "formal-companion/informalize-declarations",
+  "schema_version": 1,
+  "library": {
+    "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+    "theorem": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",
+    "url": "https://github.com/TauCetiProject/TauCeti"
+  },
+  "declarations": [
+    {
+      "name": "Ideal.Quotient.mk_powLift",
+      "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+      "path": "TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean",
+      "line": 55,
+      "start_line": 53,
+      "end_line": 57,
+      "kind": "theorem",
+      "signature": "∀ {B : Type u_1} [inst : CommRing B] (p : ℕ) [hp : Fact (Nat.Prime p)] (hpB : ↑p = 0) {I : Ideal B} (hI : I ^ 2 = ⊥) (z : B ⧸ I), (Ideal.Quotient.mk I) ((Ideal.Quotient.powLift p hpB hI) z) = z ^ p",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean#L55"
+    },
+    {
+      "name": "Ideal.Quotient.powLift",
+      "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+      "path": "TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean",
+      "line": 34,
+      "start_line": 32,
+      "end_line": 44,
+      "kind": "def",
+      "signature": "{B : Type u_1} → [inst : CommRing B] → (p : ℕ) → [hp : Fact (Nat.Prime p)] → ↑p = 0 → {I : Ideal B} → I ^ 2 = ⊥ → B ⧸ I →+* B",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean#L34"
+    },
+    {
+      "name": "Ideal.Quotient.powLift_mk",
+      "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+      "path": "TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean",
+      "line": 50,
+      "start_line": 48,
+      "end_line": 51,
+      "kind": "theorem",
+      "signature": "∀ {B : Type u_1} [inst : CommRing B] (p : ℕ) [hp : Fact (Nat.Prime p)] (hpB : ↑p = 0) {I : Ideal B} (hI : I ^ 2 = ⊥) (b : B), (Ideal.Quotient.powLift p hpB hI) ((Ideal.Quotient.mk I) b) = b ^ p",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean#L50"
+    },
+    {
+      "name": "IsAdic.isTopologicallyNilpotent_of_mem",
+      "module": "TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology",
+      "path": "TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean",
+      "line": 141,
+      "start_line": 139,
+      "end_line": 143,
+      "kind": "theorem",
+      "signature": "∀ {R : Type u_1} [inst : CommRing R] [inst_1 : TopologicalSpace R] {I : Ideal R}, IsAdic I → ∀ {a : R}, a ∈ I → IsTopologicallyNilpotent a",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean#L141"
+    },
+    {
+      "name": "IsAdic.tendsto_zero_of_mem_pow",
+      "module": "TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology",
+      "path": "TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean",
+      "line": 133,
+      "start_line": 127,
+      "end_line": 137,
+      "kind": "theorem",
+      "signature": "∀ {R : Type u_1} [inst : CommRing R] [inst_1 : TopologicalSpace R] {I : Ideal R}, IsAdic I → ∀ {γ : Type u_2} {l : Filter γ} {g : γ → R} {e : γ → ℕ}, (∀ᶠ (i : γ) in l, g i ∈ I ^ e i) → Filter.Tendsto e l Filter.atTop → Filter.Tendsto g l (nhds 0)",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean#L133"
+    },
+    {
+      "name": "MvPowerSeries.eval₂_surjective",
+      "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+      "path": "TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+      "line": 309,
+      "start_line": 306,
+      "end_line": 328,
+      "kind": "theorem",
+      "signature": "∀ {σ : Type u_1} {R : Type u_2} [inst : CommRing R] [inst_1 : UniformSpace R] [IsTopologicalSemiring R] [IsUniformAddGroup R] {S : Type u_3} [inst_4 : CommRing S] [inst_5 : UniformSpace S] [IsUniformAddGroup S] [CompleteSpace S] [T2Space S] [IsTopologicalRing S] [IsLinearTopology S S] {φ : R →+* S} {a : σ → S} {I : Ideal S} [Finite σ], Continuous ⇑φ → IsAdic I → Ideal.span (Set.range a) = I → Function.Surjective ⇑((Ideal.Quotient.mk I).comp φ) → Function.Surjective (MvPowerSeries.eval₂ φ a)",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean#L309"
+    },
+    {
+      "name": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+      "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+      "path": "TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+      "line": 336,
+      "start_line": 332,
+      "end_line": 354,
+      "kind": "theorem",
+      "signature": "∀ {σ : Type u_1} {A : Type u_2} {R : Type u_3} [Finite σ] [inst : CommRing A] [inst_1 : CommRing R] {I : Ideal R} [IsAdicComplete I R] (s : A →+* R), Function.Surjective ⇑((Ideal.Quotient.mk I).comp s) → ∀ (x : σ → R), Ideal.span (Set.range x) = I → ∃ φ, Function.Surjective ⇑φ ∧ φ.comp MvPowerSeries.C = s ∧ ∀ (i : σ), φ (MvPowerSeries.X i) = x i",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean#L336"
+    },
+    {
+      "name": "MvPowerSeries.hasEval_of_finite_of_isTopologicallyNilpotent",
+      "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+      "path": "TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+      "line": 279,
+      "start_line": 276,
+      "end_line": 282,
+      "kind": "theorem",
+      "signature": "∀ {σ : Type u_1} {S : Type u_2} [inst : CommRing S] [inst_1 : TopologicalSpace S] {a : σ → S} [Finite σ], (∀ (i : σ), IsTopologicallyNilpotent (a i)) → MvPowerSeries.HasEval a",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean#L279"
+    },
+    {
+      "name": "MvPowerSeries.hasEval_of_mem",
+      "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+      "path": "TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+      "line": 293,
+      "start_line": 290,
+      "end_line": 294,
+      "kind": "theorem",
+      "signature": "∀ {σ : Type u_1} {S : Type u_2} [inst : CommRing S] [inst_1 : TopologicalSpace S] {a : σ → S} {I : Ideal S} [Finite σ], IsAdic I → (∀ (i : σ), a i ∈ I) → MvPowerSeries.HasEval a",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean#L293"
+    },
+    {
+      "name": "Submodule.FG.spanFinrank_le_iff_exists_fin_generating_family",
+      "module": "TauCeti.Algebra.Module.SpanRank",
+      "path": "TauCeti/Algebra/Module/SpanRank.lean",
+      "line": 56,
+      "start_line": 54,
+      "end_line": 81,
+      "kind": "theorem",
+      "signature": "∀ {R : Type u_1} {M : Type u_2} [inst : Semiring R] [inst_1 : AddCommMonoid M] [inst_2 : _root_.Module R M] {p : Submodule R M}, p.FG → ∀ (n : ℕ), p.spanFinrank ≤ n ↔ ∃ f, Submodule.span R (Set.range f) = p",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/Algebra/Module/SpanRank.lean#L56"
+    },
+    {
+      "name": "TauCeti.coe_iterateFrobeniusEquivPowers",
+      "module": "TauCeti.FieldTheory.Frobenius.Range",
+      "path": "TauCeti/FieldTheory/Frobenius/Range.lean",
+      "line": 67,
+      "start_line": 65,
+      "end_line": 71,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (F : Type u_2) [inst : Field k] [inst_1 : Field F] [inst_2 : Algebra k F] (p : ℕ) [inst_3 : ExpChar k p] [inst_4 : PerfectRing k p] (n : ℕ) (x : F), ↑((TauCeti.iterateFrobeniusEquivPowers k F p n) x) = x ^ p ^ n",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/FieldTheory/Frobenius/Range.lean#L67"
+    },
+    {
+      "name": "TauCeti.eq_residueFieldSection",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 110,
+      "start_line": 108,
+      "end_line": 119,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (R : Type u_2) [inst : CommRing k] [inst_1 : CommRing R] [inst_2 : IsLocalRing R] [inst_3 : Algebra k R] [inst_4 : IsAdicComplete (IsLocalRing.maximalIdeal R) R] [inst_5 : Algebra.FormallySmooth k (IsLocalRing.ResidueField R)] [Algebra.FormallyUnramified k (IsLocalRing.ResidueField R)] {s : IsLocalRing.ResidueField R →ₐ[k] R}, (∀ (a : IsLocalRing.ResidueField R), (IsLocalRing.residue R) (s a) = a) → s = TauCeti.residueFieldSection k R",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L110"
+    },
+    {
+      "name": "TauCeti.exists_residueFieldSection",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 131,
+      "start_line": 127,
+      "end_line": 138,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (R : Type u_2) [inst : Field k] [inst_1 : CommRing R] [inst_2 : IsLocalRing R] [Algebra k R] [IsAdicComplete (IsLocalRing.maximalIdeal R) R], ∃ s, ∀ (a : IsLocalRing.ResidueField R), (IsLocalRing.residue R) (s a) = a",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L131"
+    },
+    {
+      "name": "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 148,
+      "start_line": 142,
+      "end_line": 156,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (R : Type u_2) [inst : Field k] [inst_1 : CommRing R] [inst_2 : IsLocalRing R] [Algebra k R] [IsAdicComplete (IsLocalRing.maximalIdeal R) R] {σ : Type u_3} [Finite σ] (x : σ → R), Ideal.span (Set.range x) = IsLocalRing.maximalIdeal R → ∃ s, (∀ (a : IsLocalRing.ResidueField R), (IsLocalRing.residue R) (s a) = a) ∧ ∃ φ, Function.Surjective ⇑φ ∧ φ.comp MvPowerSeries.C = s ∧ ∀ (i : σ), φ (MvPowerSeries.X i) = x i",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L148"
+    },
+    {
+      "name": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 164,
+      "start_line": 160,
+      "end_line": 173,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (R : Type u_2) [inst : Field k] [inst_1 : CommRing R] [inst_2 : IsLocalRing R] [Algebra k R] [IsAdicComplete (IsLocalRing.maximalIdeal R) R], (IsLocalRing.maximalIdeal R).FG → ∃ s, (∀ (a : IsLocalRing.ResidueField R), (IsLocalRing.residue R) (s a) = a) ∧ ∃ φ, Function.Surjective ⇑φ ∧ φ.comp MvPowerSeries.C = s ∧ Ideal.span (Set.range fun i ↦ φ (MvPowerSeries.X i)) = IsLocalRing.maximalIdeal R",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L164"
+    },
+    {
+      "name": "TauCeti.formallySmooth_of_perfectField",
+      "module": "TauCeti.RingTheory.Smooth.Field",
+      "path": "TauCeti/RingTheory/Smooth/Field.lean",
+      "line": 253,
+      "start_line": 250,
+      "end_line": 265,
+      "kind": "instance",
+      "signature": "∀ {K : Type u_1} {L : Type u_2} [inst : Field K] [inst_1 : Field L] [inst_2 : Algebra K L] [PerfectField K], Algebra.FormallySmooth K L",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean#L253"
+    },
+    {
+      "name": "TauCeti.frobeniusPowers",
+      "module": "TauCeti.FieldTheory.Frobenius.Range",
+      "path": "TauCeti/FieldTheory/Frobenius/Range.lean",
+      "line": 35,
+      "start_line": 33,
+      "end_line": 40,
+      "kind": "def",
+      "signature": "(k : Type u_1) → (F : Type u_2) → [inst : Field k] → [inst_1 : Field F] → [inst_2 : Algebra k F] → (p : ℕ) → [ExpChar k p] → [PerfectRing k p] → ℕ → IntermediateField k F",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/FieldTheory/Frobenius/Range.lean#L35"
+    },
+    {
+      "name": "TauCeti.iterateFrobeniusEquivPowers",
+      "module": "TauCeti.FieldTheory.Frobenius.Range",
+      "path": "TauCeti/FieldTheory/Frobenius/Range.lean",
+      "line": 59,
+      "start_line": 57,
+      "end_line": 63,
+      "kind": "def",
+      "signature": "(k : Type u_1) → (F : Type u_2) → [inst : Field k] → [inst_1 : Field F] → [inst_2 : Algebra k F] → (p : ℕ) → [inst_3 : ExpChar k p] → [inst_4 : PerfectRing k p] → (n : ℕ) → F ≃+* ↥(TauCeti.frobeniusPowers k F p n)",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/FieldTheory/Frobenius/Range.lean#L59"
+    },
+    {
+      "name": "TauCeti.iterateFrobeniusEquivPowers_algebraMap",
+      "module": "TauCeti.FieldTheory.Frobenius.Range",
+      "path": "TauCeti/FieldTheory/Frobenius/Range.lean",
+      "line": 75,
+      "start_line": 73,
+      "end_line": 79,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (F : Type u_2) [inst : Field k] [inst_1 : Field F] [inst_2 : Algebra k F] (p : ℕ) [inst_3 : ExpChar k p] [inst_4 : PerfectRing k p] (n : ℕ) (c : k), (TauCeti.iterateFrobeniusEquivPowers k F p n) ((Algebra.algebraMap k F) c) = (Algebra.algebraMap k ↥(TauCeti.frobeniusPowers k F p n)) ((iterateFrobeniusEquiv k p n) c)",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/FieldTheory/Frobenius/Range.lean#L75"
+    },
+    {
+      "name": "TauCeti.residueFieldSection",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 95,
+      "start_line": 90,
+      "end_line": 98,
+      "kind": "def",
+      "signature": "(k : Type u_1) → (R : Type u_2) → [inst : CommRing k] → [inst_1 : CommRing R] → [inst_2 : IsLocalRing R] → [inst_3 : Algebra k R] → [IsAdicComplete (IsLocalRing.maximalIdeal R) R] → [Algebra.FormallySmooth k (IsLocalRing.ResidueField R)] → IsLocalRing.ResidueField R →ₐ[k] R",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L95"
+    },
+    {
+      "name": "TauCeti.residue_residueFieldSection",
+      "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+      "path": "TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+      "line": 102,
+      "start_line": 100,
+      "end_line": 106,
+      "kind": "theorem",
+      "signature": "∀ (k : Type u_1) (R : Type u_2) [inst : CommRing k] [inst_1 : CommRing R] [inst_2 : IsLocalRing R] [inst_3 : Algebra k R] [inst_4 : IsAdicComplete (IsLocalRing.maximalIdeal R) R] [inst_5 : Algebra.FormallySmooth k (IsLocalRing.ResidueField R)] (a : IsLocalRing.ResidueField R), (IsLocalRing.residue R) ((TauCeti.residueFieldSection k R) a) = a",
+      "source_url": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean#L102"
+    }
+  ],
+  "references": [
+    {
+      "name": "AddCommMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Monoid.html#AddCommMonoid",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AddCommMonoid.toAddMonoid",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Monoid.html#AddCommMonoid.toAddMonoid",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AddGroupWithOne.toAddGroup",
+      "module": "Mathlib.Data.Int.Cast.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Int/Cast/Defs.html#AddGroupWithOne.toAddGroup",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AddGroupWithOne.toAddMonoidWithOne",
+      "module": "Mathlib.Data.Int.Cast.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Int/Cast/Defs.html#AddGroupWithOne.toAddMonoidWithOne",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AddMonoidWithOne.toNatCast",
+      "module": "Mathlib.Data.Nat.Cast.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Cast/Defs.html#AddMonoidWithOne.toNatCast",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AlgHom",
+      "module": "Mathlib.Algebra.Algebra.Hom",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Hom.html#AlgHom",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "AlgHom.funLike",
+      "module": "Mathlib.Algebra.Algebra.Hom",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Hom.html#AlgHom.funLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra.FormallySmooth",
+      "module": "Mathlib.RingTheory.Smooth.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Smooth/Basic.html#Algebra.FormallySmooth",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra.FormallyUnramified",
+      "module": "Mathlib.RingTheory.Unramified.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Unramified/Basic.html#Algebra.FormallyUnramified",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra.algebraMap",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra.algebraMap",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra.id",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra.id",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Algebra.toModule",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#Algebra.toModule",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "And",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#And",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Bot.bot",
+      "module": "Mathlib.Order.Notation",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Notation.html#Bot.bot",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommRing.toCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing.toCommSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommRing.toNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing.toNonAssocCommRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommRing.toNonUnitalCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing.toNonUnitalCommRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommRing.toRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommRing.toRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CommSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#CommSemiring.toSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "CompleteSpace",
+      "module": "Mathlib.Topology.UniformSpace.Cauchy",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Cauchy.html#CompleteSpace",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Continuous",
+      "module": "Mathlib.Topology.Defs.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#Continuous",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "DFunLike.coe",
+      "module": "Mathlib.Basic.FunLike.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/FunLike/Basic.html#DFunLike.coe",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Distrib.toAdd",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Distrib.toAdd",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Distrib.toMul",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Distrib.toMul",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "DistribMulAction.toMulAction",
+      "module": "Mathlib.Algebra.GroupWithZero.Action.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/GroupWithZero/Action/Defs.html#DistribMulAction.toMulAction",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "DivisionRing.toRing",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#DivisionRing.toRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Eq",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Eq",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "EquivLike.toFunLike",
+      "module": "Mathlib.Basic.FunLike.Equiv",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/FunLike/Equiv.html#EquivLike.toFunLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Exists",
+      "module": "Init.Core",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Core.html#Exists",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "ExpChar",
+      "module": "Mathlib.Algebra.CharP.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/CharP/Defs.html#ExpChar",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Fact",
+      "module": "Mathlib.Basic.Logic.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Logic/Basic.html#Fact",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Field",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Field.toCommRing",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field.toCommRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Field.toDivisionRing",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field.toDivisionRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Field.toSemifield",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Field.toSemifield",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Filter",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/Defs.html#Filter",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Filter.Eventually",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/Defs.html#Filter.Eventually",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Filter.Tendsto",
+      "module": "Mathlib.Order.Filter.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/Defs.html#Filter.Tendsto",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Filter.atTop",
+      "module": "Mathlib.Order.Filter.AtTopBot.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Order/Filter/AtTopBot/Defs.html#Filter.atTop",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Fin",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Fin",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Finite",
+      "module": "Mathlib.Basic.Finite.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/Finite/Defs.html#Finite",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Function.Surjective",
+      "module": "Init.Data.Function",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Data/Function.html#Function.Surjective",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "HPow.hPow",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#HPow.hPow",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "HasQuotient.Quotient",
+      "module": "Mathlib.Algebra.Quotient",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Quotient.html#HasQuotient.Quotient",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal",
+      "module": "Mathlib.RingTheory.Ideal.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Defs.html#Ideal",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.FG",
+      "module": "Mathlib.RingTheory.Finiteness.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Finiteness/Defs.html#Ideal.FG",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.Quotient.mk",
+      "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.Quotient.mk",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.Quotient.ring",
+      "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.Quotient.ring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.Quotient.semiring",
+      "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.Quotient.semiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.instHasQuotient",
+      "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.instHasQuotient",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.instHasQuotient_1",
+      "module": "Mathlib.RingTheory.Ideal.Quotient.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Quotient/Defs.html#Ideal.instHasQuotient_1",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.instIsTwoSided_1",
+      "module": "Mathlib.RingTheory.Ideal.Defs",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Defs.html#Ideal.instIsTwoSided_1",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ideal.span",
+      "module": "Mathlib.RingTheory.Ideal.Span",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Ideal/Span.html#Ideal.span",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IdemSemiring.toSemiring",
+      "module": "Mathlib.Algebra.Order.Kleene",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Order/Kleene.html#IdemSemiring.toSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Iff",
+      "module": "Init.Core",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Core.html#Iff",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "IntermediateField",
+      "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IntermediateField/Basic.html#IntermediateField",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IntermediateField.algebra'",
+      "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IntermediateField/Basic.html#IntermediateField.algebra'",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IntermediateField.instSetLike",
+      "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IntermediateField/Basic.html#IntermediateField.instSetLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IntermediateField.instSubfieldClass",
+      "module": "Mathlib.FieldTheory.IntermediateField.Basic",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/IntermediateField/Basic.html#IntermediateField.instSubfieldClass",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsAdic",
+      "module": "Mathlib.Topology.Algebra.Nonarchimedean.AdicTopology",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Nonarchimedean/AdicTopology.html#IsAdic",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsAdicComplete",
+      "module": "Mathlib.RingTheory.AdicCompletion.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/AdicCompletion/Basic.html#IsAdicComplete",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLinearTopology",
+      "module": "Mathlib.Topology.Algebra.LinearTopology",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/LinearTopology.html#IsLinearTopology",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing",
+      "module": "Mathlib.RingTheory.LocalRing.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/Defs.html#IsLocalRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.ResidueField",
+      "module": "Mathlib.RingTheory.LocalRing.ResidueField.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Defs.html#IsLocalRing.ResidueField",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.ResidueField.algebra",
+      "module": "Mathlib.RingTheory.LocalRing.ResidueField.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Basic.html#IsLocalRing.ResidueField.algebra",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.ResidueField.field",
+      "module": "Mathlib.RingTheory.LocalRing.ResidueField.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Defs.html#IsLocalRing.ResidueField.field",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.instCommRingResidueField",
+      "module": "Mathlib.RingTheory.LocalRing.ResidueField.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Defs.html#IsLocalRing.instCommRingResidueField",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.maximalIdeal",
+      "module": "Mathlib.RingTheory.LocalRing.MaximalIdeal.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/MaximalIdeal/Defs.html#IsLocalRing.maximalIdeal",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsLocalRing.residue",
+      "module": "Mathlib.RingTheory.LocalRing.ResidueField.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/LocalRing/ResidueField/Defs.html#IsLocalRing.residue",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsScalarTower.left",
+      "module": "Mathlib.Algebra.Group.Action.Defs",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Action/Defs.html#IsScalarTower.left",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsScalarTower.right",
+      "module": "Mathlib.Algebra.Algebra.Defs",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Defs.html#IsScalarTower.right",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsTopologicalRing",
+      "module": "Mathlib.Topology.Algebra.Ring.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Ring/Basic.html#IsTopologicalRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsTopologicalSemiring",
+      "module": "Mathlib.Topology.Algebra.Ring.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/Ring/Basic.html#IsTopologicalSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsTopologicallyNilpotent",
+      "module": "Mathlib.Topology.Algebra.TopologicallyNilpotent",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/TopologicallyNilpotent.html#IsTopologicallyNilpotent",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "IsUniformAddGroup",
+      "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/IsUniformGroup/Defs.html#IsUniformAddGroup",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "LE.le",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#LE.le",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Membership.mem",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Membership.mem",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Module",
+      "module": "Mathlib.Algebra.Module.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Defs.html#Module",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Module.toDistribMulAction",
+      "module": "Mathlib.Algebra.Module.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Defs.html#Module.toDistribMulAction",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Monoid.toNPow",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Monoid.html#Monoid.toNPow",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MulZeroClass.toZero",
+      "module": "Mathlib.Algebra.GroupWithZero.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/GroupWithZero/Defs.html#MulZeroClass.toZero",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Basic.html#MvPowerSeries",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries.C",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Basic.html#MvPowerSeries.C",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries.HasEval",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Evaluation.html#MvPowerSeries.HasEval",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries.X",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Basic.html#MvPowerSeries.X",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries.eval₂",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Evaluation.html#MvPowerSeries.eval₂",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "MvPowerSeries.instSemiring",
+      "module": "Mathlib.RingTheory.MvPowerSeries.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/MvPowerSeries/Basic.html#MvPowerSeries.instSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "NPow.toPow",
+      "module": "Mathlib.Algebra.Group.Monoid",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Monoid.html#NPow.toPow",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Nat",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Nat",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Nat.Prime",
+      "module": "Mathlib.Data.Nat.Prime.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Prime/Defs.html#Nat.Prime",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Nat.cast",
+      "module": "Init.Data.Cast",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Data/Cast.html#Nat.cast",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Nat.instMonoid",
+      "module": "Mathlib.Algebra.Group.Nat.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Group/Nat/Defs.html#Nat.instMonoid",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Nat.instPreorder",
+      "module": "Mathlib.Data.Nat.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Nat/Basic.html#Nat.instPreorder",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "NonAssocCommRing.toNonAssocRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#NonAssocCommRing.toNonAssocRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#NonUnitalCommRing.toNonUnitalNonAssocCommRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#NonUnitalNonAssocCommRing.toNonUnitalNonAssocRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#NonUnitalNonAssocRing.toNonUnitalNonAssocSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "OfNat.ofNat",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#OfNat.ofNat",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "PerfectField",
+      "module": "Mathlib.FieldTheory.Perfect",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Perfect.html#PerfectField",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "PerfectRing",
+      "module": "Mathlib.FieldTheory.Perfect",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Perfect.html#PerfectRing",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ring.toAddCommGroup",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Ring.toAddCommGroup",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ring.toAddGroupWithOne",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Ring.toAddGroupWithOne",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Ring.toSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Ring.toSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "RingEquiv",
+      "module": "Mathlib.Algebra.Ring.Equiv",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Equiv.html#RingEquiv",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "RingEquiv.instEquivLike",
+      "module": "Mathlib.Algebra.Ring.Equiv",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Equiv.html#RingEquiv.instEquivLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "RingHom",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "RingHom.comp",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom.comp",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "RingHom.instFunLike",
+      "module": "Mathlib.Algebra.Ring.Hom.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Hom/Defs.html#RingHom.instFunLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semifield.toCommSemiring",
+      "module": "Mathlib.Algebra.Field.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Defs.html#Semifield.toCommSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring.toAddCommMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring.toAddCommMonoid",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring.toModule",
+      "module": "Mathlib.Algebra.Module.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Defs.html#Semiring.toModule",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring.toMonoid",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring.toMonoid",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring.toMonoidWithZero",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring.toMonoidWithZero",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Semiring.toNonAssocSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#Semiring.toNonAssocSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Set.range",
+      "module": "Mathlib.Data.Set.Operations",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Data/Set/Operations.html#Set.range",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "SetLike.instMembership",
+      "module": "Mathlib.Basic.SetLike.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/SetLike/Basic.html#SetLike.instMembership",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "SubfieldClass.toSubringClass",
+      "module": "Mathlib.Algebra.Field.Subfield.Defs",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Field/Subfield/Defs.html#SubfieldClass.toSubringClass",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule",
+      "module": "Mathlib.Algebra.Module.Submodule.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Submodule/Defs.html#Submodule",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.FG",
+      "module": "Mathlib.RingTheory.Finiteness.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Finiteness/Defs.html#Submodule.FG",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.idemSemiring",
+      "module": "Mathlib.Algebra.Algebra.Operations",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Operations.html#Submodule.idemSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.instBot",
+      "module": "Mathlib.Algebra.Module.Submodule.Lattice",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Submodule/Lattice.html#Submodule.instBot",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.instPowNat",
+      "module": "Mathlib.Algebra.Algebra.Operations",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Algebra/Operations.html#Submodule.instPowNat",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.setLike",
+      "module": "Mathlib.Algebra.Module.Submodule.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/Submodule/Defs.html#Submodule.setLike",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.span",
+      "module": "Mathlib.LinearAlgebra.Span.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/LinearAlgebra/Span/Defs.html#Submodule.span",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Submodule.spanFinrank",
+      "module": "Mathlib.Algebra.Module.SpanRank",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Module/SpanRank.html#Submodule.spanFinrank",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "SubringClass.toSubsemiringClass",
+      "module": "Mathlib.Algebra.Ring.Subring.Defs",
+      "kind": "theorem",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Subring/Defs.html#SubringClass.toSubsemiringClass",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "SubsemiringClass.toCommSemiring",
+      "module": "Mathlib.Algebra.Ring.Subsemiring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Subsemiring/Defs.html#SubsemiringClass.toCommSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Subtype",
+      "module": "Init.Prelude",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Subtype",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "Subtype.val",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#Subtype.val",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "T2Space",
+      "module": "Mathlib.Topology.Separation.Hausdorff",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Separation/Hausdorff.html#T2Space",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "TopologicalSpace",
+      "module": "Mathlib.Topology.Defs.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Basic.html#TopologicalSpace",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "UniformSpace",
+      "module": "Mathlib.Topology.UniformSpace.Defs",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Defs.html#UniformSpace",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "UniformSpace.toTopologicalSpace",
+      "module": "Mathlib.Topology.UniformSpace.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/UniformSpace/Defs.html#UniformSpace.toTopologicalSpace",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Zero.toOfNat0",
+      "module": "Init.Data.Zero",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Data/Zero.html#Zero.toOfNat0",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "instDistribOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#instDistribOfSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "instHPow",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#instHPow",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "instLENat",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#instLENat",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "instMulZeroClassOfSemiring",
+      "module": "Mathlib.Algebra.Ring.Defs",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Algebra/Ring/Defs.html#instMulZeroClassOfSemiring",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "instOfNatNat",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#instOfNatNat",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "instSMulOfMul",
+      "module": "Init.Prelude",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Init/Prelude.html#instSMulOfMul",
+      "package": "",
+      "repo": "",
+      "commit": ""
+    },
+    {
+      "name": "iterateFrobeniusEquiv",
+      "module": "Mathlib.FieldTheory.Perfect",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/Perfect.html#iterateFrobeniusEquiv",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "nhds",
+      "module": "Mathlib.Topology.Defs.Filter",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Defs/Filter.html#nhds",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    }
+  ]
+}

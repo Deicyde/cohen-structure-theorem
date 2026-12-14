@@ -3,7 +3,9 @@
 This repository describes `TauCeti.exists_surjective_mvPowerSeries_spanFinrank` in
 [TauCeti](https://github.com/TauCetiProject/TauCeti) at commit `37f5e9dce5ac83d2825198ac72d7f5d64eb26c85`.
 The current pins and file ownership are recorded in
-`informal/informalize.json` and the generated manifests.
+`informal/informalize.json` and the generated manifests. Regeneration needs
+access to formal-companion, which is currently a private repository. Checking
+this repository and building its website do not.
 
 ## Layout and ownership
 
@@ -17,9 +19,9 @@ informal/ source and curation
 
 `informal/items.json` records statement links and deliberate specializations.
 `informal/declarations.json` is the pinned Lean inventory.
-Project-specific proof-step exporters, if needed, belong in `tools/`, with
-their tests in `tests/`. Reuse Literature Links fields and existing viewer
-capabilities before adding extensions.
+`informal/proofsteps.json` records the Lean range behind each marked sentence
+or equation. Its hashes protect the excerpts and their enclosing declarations.
+`tools/proof_steps.py` exports these links beside the statement links.
 
 The root documents, Makefile, tools, and tests are project-owned. Files listed
 in a `GENERATED.json` are producer-owned. The overlay command also manages
@@ -38,33 +40,71 @@ The development PDF is `build/pdf/cohen-tauceti.pdf`. Install TeX Live with
 `pdflatex`, `latexmk`, Latin Modern, and the packages listed in
 `informal/informalize.json`. Install any additional packages the text uses.
 
-A development PDF does not update the published annotations. Their coordinates
-belong to the exact PDF whose hash they record. The canonical build requires
-Poppler's `pdftotext`, `pdftoppm`, and `pdfinfo` as well as TeX, and compares two
-clean builds on the same installation.
+A development PDF does not update the annotations. Their coordinates belong to
+the exact PDF whose hash they record.
 
-## Regenerate with formal-companion
+For a release, commit the text and curation first, then build in a fresh
+directory:
 
-In the owning workspace, continue the existing `cohen-tauceti` informalization:
+```sh
+SOURCE_COMMIT=$(git rev-parse HEAD)
+bash informal/tools/canonical_pdf.sh \
+  --source-commit "$SOURCE_COMMIT" build/release
+```
 
-1. Update and commit the text and curation. Run the item checks and keep the
-   applicable item and reference approvals current.
-2. Use `cf informalize pdf-command cohen-tauceti --host HOST`, run the printed
-   canonical-build instructions, and fetch the result with
-   `cf informalize fetch-pdf cohen-tauceti --host HOST --execute --i-have-consent`.
-3. Inspect the PDF and proof sheets and record their review through
-   `cf informalize approve cohen-tauceti proof-sheets --by NAME`.
-4. Choose a new versioned PDF asset URL and run
-   `cf informalize overlay cohen-tauceti --pdf-url URL`. Regenerate hovers if
-   needed, using `cf informalize verso-command cohen-tauceti --host HOST` and
-   its printed instructions.
-5. Run `cf informalize check-site cohen-tauceti` and `make check`. Complete the
-   publication review for this revision.
+This requires Poppler's `pdftotext`, `pdftoppm`, and `pdfinfo` as well as TeX.
+It builds twice, checks that the two PDFs have identical bytes, validates the
+statement markers, and writes a receipt and proof sheets. Another TeX
+installation may produce different bytes. Inspect the PDF and proof sheets,
+then commit the markers:
 
-Replace `HOST`, `NAME`, and `URL` with the project's configured values. These
-commands run with the owning workspace selected; use `cf --workspace PATH`
-when invoking them elsewhere. Follow formal-companion's informalization
-runbook for host setup and the full stage contracts.
+```sh
+cp build/release/a/markers.json informal/markers.json
+git add informal/markers.json
+git commit -m "Record markers for the revised text"
+```
+
+Rebuild if any other file under `informal/` changes before the export.
+
+## Export statements and proof steps
+
+Prepare checkouts of TauCeti and its Mathlib dependency at the commits in
+`informal/informalize.json` and `informal/proofsteps.json`. Mathlib must be in
+`mathlib/` under the packages directory. Choose a new, versioned URL for the PDF.
+
+```sh
+PRODUCER=/path/to/formal-companion
+TAUCETI=/path/to/pinned/TauCeti
+PDF_URL=https://example.org/NEW_TAG/cohen-tauceti.pdf
+
+python3 tools/proof_steps.py \
+  --formal-companion "$PRODUCER" \
+  --library-src "$TAUCETI" \
+  --packages-src "$TAUCETI/.lake/packages" \
+  --build-dir build/release/a \
+  --pdf-url "$PDF_URL"
+make check
+```
+
+The exporter refuses ranges that differ from the pinned sources. A marker
+selects a sentence, a clause, or an equation. Most steps have one Lean range;
+an explicit helper chain can have several.
+
+## Regenerate hovers
+
+`pdf-overlay/verso.json` supplies token hovers, so readers and CI need no Lean
+build. When snippets change, regenerate it from a Verso workspace at the same
+TauCeti and Mathlib revisions:
+
+```sh
+python3 tools/mathlib_hovers.py \
+  --formal-companion "$PRODUCER" \
+  --verso-project /path/to/prepared/verso/TauCeti
+make check
+```
+
+The workspace must contain the matching Verso package. The command refuses
+missing or stale snippets. It uses the Linux `nice` and `ionice` commands.
 
 ## Publish
 
