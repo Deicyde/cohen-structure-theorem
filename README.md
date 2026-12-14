@@ -5,7 +5,9 @@ proves Cohen's structure theorem for complete local rings containing a field.
 Statements and selected proof steps link directly to their Lean counterparts
 through [Literature Links](https://mathlib-initiative.github.io/literature-links/).
 
-<!-- Add the published viewer and versioned PDF download links here at release. -->
+**[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
+[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v1/cohen-tauceti.pdf) ·
+[Browse the annotations](annotations/)
 
 | Directory | Contents |
 | --- | --- |

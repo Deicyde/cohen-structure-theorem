@@ -22,24 +22,26 @@ Let $\varepsilon:\pol A\longrightarrow R$ be the homomorphism with $\varepsilon|
 $\varepsilon(X_i)=x_i$.
 \proofstep{3.1-s02-nilpotent}{The generators are topologically nilpotent}{Since $x_i\in I$, the powers of
 each $x_i$ tend to zero.}
-\proofstep{3.1-s03-continuous}{Polynomial evaluation is continuous}{Hence, for every $m$, all but finitely
+\proofstep{3.1-s03-continuous}{Polynomial evaluation is uniformly continuous}{Hence, for every $m$, all but finitely
 many monomials $X^d$ are sent into $I^m$. A polynomial whose coefficients at the remaining monomials
-vanish is therefore sent into $I^m$, so $\varepsilon$ is continuous.}
+vanish is therefore sent into $I^m$, so $\varepsilon$, being additive, is uniformly continuous.}
 \proofstep{3.1-s04-extend}{Extend evaluation to power series}{Since polynomials are dense in $\pow A$ and
 $R$ is complete, $\varepsilon$ extends to a continuous ring homomorphism}
 \proofequation{3.1-s05-series}{Evaluate a power series as a convergent sum}{
   \varphi:\pow A\longrightarrow R,\qquad
-  \varphi\Bigl(\sum_d a_dX^d\Bigr)=\sum_d s(a_d)x^d.
+  \varphi\Bigl(\sum_d a_dX^d\Bigr)=\sum_d s(a_d)x^d,
 }
+where the sum on the right converges in the $I$\nobreakdash-adic topology.
 \proofstep{3.1-s06-values}{Determine the values on constants and variables}{In particular,
 $\varphi|_A=s$ and $\varphi(X_i)=x_i$ for every $i$.}
 
 Let $J=(X_1,\dots,X_n)\subseteq\pow A$.
 \proofstep{3.1-s07-complete}{The power series ring is complete}{The ring $\pow A$ is the completion of
-$\pol A$ for the finitely generated ideal $(X_1,\dots,X_n)$, so it is complete for $J$,}
-\proofstep{3.1-s08-ideal}{The ideal of the variables generates the given ideal}{and $\varphi(J)$ generates
-$I$.}
-Let $y\in R$. We construct $F_0,F_1,\ldots\in\pow A$ such that
+$\pol A$ for the ideal $(X_1,\dots,X_n)$. Since this ideal is finitely generated, the completion is
+complete for the extended ideal $J$.}
+\proofstep{3.1-s08-ideal}{The ideal of the variables generates the given ideal}{Since
+$\varphi(X_i)=x_i$, the set $\varphi(J)$ generates $I$.}
+Let $y\in R$. We construct $F_0,F_1,\ldots\in\pow A$ such that, for every $m\ge0$,
 \proofequation[eq:3.1-approximation]{3.1-s09-sequence}{Construct successive approximations}{
   F_{m+1}\equiv F_m\ \ (\mathrm{mod}\ J^m),\qquad \varphi(F_m)\equiv y\ \ (\mathrm{mod}\ I^m).
 }

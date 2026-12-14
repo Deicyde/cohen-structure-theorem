@@ -1,8 +1,8 @@
 # Contributing
 
-Use the published PDF viewer to review the text and its Lean counterparts once
-the site is available. Include the item number or selected-passage link when
-reporting a problem.
+Use the [published PDF viewer](https://deicyde.github.io/cohen-tauceti/) to review
+the text and its Lean counterparts. Include the item number or selected-passage
+link when reporting a problem.
 
 ## Where to edit
 

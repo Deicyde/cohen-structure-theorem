@@ -1,4 +1,4 @@
-A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if, for every
+Let $k$ be a ring. A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if, for every
 $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra homomorphism
 $A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
 
@@ -21,10 +21,12 @@ $\pi\circ s=\id_\kappa$. If $\kappa$ is also formally unramified over $k$, then 
 \end{theorem}
 
 \begin{proofpassage}{2.1-successive}{Proof}{Successive lifting}
-\proofstep{2.1-s01-nilpotent}{Lift along nilpotent ideals}{Let $A$ and $B$ be $k$-algebras, let
-$I\subseteq B$ be a nilpotent ideal, and let $h:A\longrightarrow B/I$ be a $k$-algebra homomorphism. By lifting
-successively to $B/I^2,B/I^4,B/I^8,\dots$, we find that $h$ has a lift $A\longrightarrow B$ if $A$ is
-formally smooth over $k$, and at most one lift if $A$ is formally unramified over $k$.}
+Let $A$ and $B$ be $k$-algebras, let $I\subseteq B$ be a nilpotent ideal, and let
+$h:A\longrightarrow B/I$ be a $k$-algebra homomorphism.
+\proofstep{2.1-s01-nilpotent}{Lift along nilpotent ideals}{For $j\ge1$, the kernel of
+$B/I^{2j}\longrightarrow B/I^j$ has square zero, and $I^j=0$ for large $j$. Lifting $h$ successively to
+$B/I^2,B/I^4,B/I^8,\dots$, we find that $h$ has a lift $A\longrightarrow B$ if $A$ is formally smooth
+over $k$, and at most one lift if $A$ is formally unramified over $k$.}
 
 \proofstep{2.1-s02-start}{Start from the identity}{Let $s_1:\kappa\longrightarrow R/\fm$ be the identity.}
 \proofstep{2.1-s03-kernel}{The kernel at each stage is nilpotent}{For $n\ge1$, the kernel
@@ -56,8 +58,8 @@ Let $k\subseteq R$ be a field.
 \proofstep{2.2-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic zero,
 then $k$ is perfect, so $\kappa$ is formally smooth over $k$ by \itemref{1.2}, and
 \itemref{2.1} gives $s$.}
-\proofstep{2.2-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, then
-$R$ is an algebra over the prime field $\Fp\subseteq k$.}
+\proofstep{2.2-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, it
+need not be perfect, but $R$ is also an algebra over the prime field $\Fp\subseteq k$.}
 \proofstep{2.2-s03-charp}{Apply the argument over the prime field}{Since $\Fp$ is perfect, the same
 argument over $\Fp$ gives $s$.}
 \end{proofpassage}

@@ -46,36 +46,42 @@ over $K$,} and let $E=K(S)$.
 \proofstep{1.2-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
 characteristic zero, the algebraic extension $L/E$ is separable.}
 \proofstep{1.2-s03-polynomial}{Lift on the polynomial algebra}{The $K$-algebra $K[S]$ is a
-polynomial algebra, so $f|_{K[S]}$ lifts to a homomorphism $K[S]\longrightarrow B$.}
+polynomial algebra, so choosing a lift of $f(x)$ for each $x\in S$ gives a lift
+$K[S]\longrightarrow B$ of $f|_{K[S]}$.}
 \proofstep{1.2-s04-fractions}{Extend the lift to the fraction field}{A nonzero element of $K[S]$
 is a unit in $L$, so its image in $B$ is a unit modulo $I$, hence a unit since $I$ is nilpotent.
 The lift therefore extends to a lift $E\longrightarrow B$ of $f|_E$.}
 \proofstep{1.2-s05-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
-$E$-algebra through the extended lift.}
+$E$-algebra through this lift, which reduces to $f|_E$ modulo $I$. Then $f$ is an $E$-algebra
+homomorphism, and it suffices to lift it to an $E$-algebra homomorphism $L\longrightarrow B$.}
 
 Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and choose $b\in B$ lifting
 $f(\alpha)$.
-\proofstep{1.2-s06-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$.}
+\proofstep{1.2-s06-approximate}{The chosen lift is a root modulo the ideal}{The class of $P(b)$ in
+$B/I$ is $P(f(\alpha))=f(P(\alpha))=0$, so $P(b)\in I$.}
 \proofstep{1.2-s07-derivative}{Separability makes the derivative a unit}{Since $P$ is separable,
-$P'(b)$ is a unit modulo $I$, so there is $u\in B$ with $1+P'(b)u\in I$.}
+$P'(\alpha)\ne0$, so the class $f(P'(\alpha))$ of $P'(b)$ is a unit in $B/I$, and there is $u\in B$
+with $1+P'(b)u\in I$.}
 As $I^2=0$,
 \proofequation{1.2-s08-newton}{Correct the lift to a root}{
   P\bigl(b+uP(b)\bigr)=P(b)+P'(b)uP(b)=\bigl(1+P'(b)u\bigr)P(b)=0.
 }
 \proofstep{1.2-s09-simple}{Define the lift on a simple extension}{Thus $\alpha\mapsto b+uP(b)$
-defines a lift $E(\alpha)\longrightarrow B$ of $f|_{E(\alpha)}$.}
-\proofstep{1.2-s10-unique}{The lift on a simple extension is unique}{It is the only one: if
-$b'$ and $b'+\varepsilon$ are roots of $P$ lifting $f(\alpha)$, then
-$0=P(b'+\varepsilon)=P'(b')\varepsilon$, and $\varepsilon=0$ because $P'(b')$ is a unit.}
+defines an $E$-algebra homomorphism $E(\alpha)\longrightarrow B$ lifting $f|_{E(\alpha)}$.}
+\proofstep{1.2-s10-unique}{The lift on a simple extension is unique}{It is the only such
+homomorphism: if $b'$ and $b'+\varepsilon$ are roots of $P$ lifting $f(\alpha)$, then
+$\varepsilon\in I$ and $0=P(b'+\varepsilon)=P'(b')\varepsilon$, so $\varepsilon=0$ because $P'(b')$
+is a unit.}
 \proofstep{1.2-s11-overlap}{The lifts are compatible}{By uniqueness, the lift on $E(\alpha)$
 restricts to the lift on $E(\beta)$ for every $\beta\in E(\alpha)$.}
 \proofstep{1.2-s12-primitive}{Any two elements lie in a simple extension}{Any two elements of $L$
 lie in some $E(\alpha)$ by the primitive element theorem,}
-\proofstep{1.2-s13-glue}{Glue the lifts}{so these lifts together define a lift
-$L\longrightarrow B$ of $f$.}
+\proofstep{1.2-s13-glue}{Glue the lifts}{so these lifts together define an
+$E$-algebra homomorphism $L\longrightarrow B$ lifting $f$.}
 
-Now suppose that $K$ has characteristic $p>0$.
-\proofstep{1.2-s14-charp}{The prime $p$ is zero in $B$}{Then $p=0$ in $B$,} and
+Now suppose that $K$ has characteristic $p>0$. The extension $L/K(S)$ may then be inseparable for every
+transcendence basis $S$, so we use the Frobenius map instead.
+\proofstep{1.2-s14-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
 \itemref{1.1} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.2-s15-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
@@ -103,8 +109,9 @@ $(M,g)$.}
 Suppose that there is an element $a\in L\setminus M$.
 \proofstep{1.2-s23-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
 \proofstep{1.2-s24-irreducible}{The minimal polynomial of the new element}{Since the Frobenius map of
-$L$ is injective, $a^p$ has no $p$-th root in $M$, so $X^p-a^p$ is irreducible over $M$ and is
-the minimal polynomial of $a$.}
+$L$ is injective, $a^p$ has no $p$-th root in $M$. For a prime $p$, a polynomial $X^p-c$ over a field
+is irreducible if it has no root in that field, so $X^p-a^p$ is the minimal polynomial of $a$ over
+$M$.}
 \proofstep{1.2-s25-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
 By \eqref{eq:1.2-psi},
 \proofequation{1.2-s26-value}{The chosen lift has the required $p$-th power}{

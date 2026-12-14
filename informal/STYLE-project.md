@@ -65,6 +65,8 @@ It stands for Lean's field $k$ with an algebra structure on $R$.
   over the prime field.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
+- In the characteristic zero half of 1.2, the lifts over $E$ are $E$-algebra
+  homomorphisms. Uniqueness fails for lifts that are only $K$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. Say in the
   introduction that the ring contains a field.
 
@@ -94,6 +96,9 @@ Mark a notion only where its definition helps the reader, at its first use.
 
 ## References
 
-Cite the Stacks project by tag through `\fcref`. The only citation is
+The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
+argument in 1.2, 2.1, and 3.1.
+
+Cite the Stacks project by tag through `\fcref`. The only such citation is
 [Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorem 4.2; it also
 covers mixed characteristic. Do not add a tag without reading it.

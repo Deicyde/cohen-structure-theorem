@@ -215,7 +215,7 @@
                 "lean": "hb.aevalEquiv"
               }
             ],
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathematically, a lift is given by choosing a lift of $f(x)$ for each $x\\in S$."
+            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathlib proves that polynomial rings are formally smooth from its definition by differentials, not by choosing lifts of the $f(x)$."
           }
         }
       ],
@@ -319,6 +319,10 @@
               {
                 "math": "The ring $B$",
                 "lean": "C"
+              },
+              {
+                "math": "$f$ is an $E$-algebra homomorphism",
+                "lean": "commutes' := AlgHom.congr_fun e.symm"
               }
             ],
             "bookkeeping": "This is Mathlib's proof that formally smooth algebras compose. The letters in the lemma differ from those in the text."
@@ -426,7 +430,7 @@
                 "lean": "hu"
               }
             ],
-            "bookkeeping": "Separability says that $P'(\\alpha)\\ne0$. Its image under $f$ is a unit, and $u$ lifts the negative of the inverse."
+            "bookkeeping": "Lean chooses $u$ as a lift of the negative of the inverse of $f(P'(\\alpha))$."
           }
         }
       ],
@@ -558,7 +562,7 @@
               56
             ],
             "sha256": "d255c8ff28017b546d11afb9f1408d1dd41f0700d71628814c0f80b866be0d98",
-            "conclusion": "Two lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
+            "conclusion": "Two $E$-algebra lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
             "notation": [
               {
                 "math": "$E$",
@@ -2316,7 +2320,7 @@
       "id": "3.1-s03-continuous",
       "item": "3.1",
       "label": "Step",
-      "title": "Polynomial evaluation is continuous",
+      "title": "Polynomial evaluation is uniformly continuous",
       "span": "inline",
       "targets": [
         {
@@ -2328,7 +2332,7 @@
             191
           ],
           "sha256": "9041f27622a052bca3bccdf31bf4398dffa548120078ec829df057355fe302ba",
-          "title": "Polynomial evaluation is continuous",
+          "title": "Polynomial evaluation is uniformly continuous",
           "role": "key",
           "context": {
             "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",

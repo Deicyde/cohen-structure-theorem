@@ -12,7 +12,7 @@ surjective, $\varphi(X_i)=x_i$ for every $i$, and the diagram
   \node (P) at (1.25,1) {$\pow\kappa$};
   \node (k) at (0,0) {$\kappa$};
   \node (R) at (1.25,0) {$R$};
-  \draw[->] (K) -- (P);
+  \draw[{Hooks[right]}->] (K) -- (P);
   \draw[->] (K) -- node[left] {$\scriptstyle\id_\kappa$} (k);
   \draw[->] (K) -- node[above right] {$\scriptstyle s$} (R);
   \draw[->>] (P) -- node[right] {$\scriptstyle\varphi$} (R);
@@ -52,7 +52,6 @@ $\fm$,}
 $\varphi(X_i)=x_i$, the elements $\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.}
 \end{proofpassage}
 
-\medskip
 In particular, every complete Noetherian local ring containing a field is a quotient of a power
 series ring in finitely many variables over its residue field.
 
