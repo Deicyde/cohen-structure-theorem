@@ -44,7 +44,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | $B$, $I$ | The ring and the ideal in a lifting problem |
 | $L/K$ | Field extension, with $K$ perfect |
 | $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.1 |
-| $\psi$ | The lift on $L^p$ |
+| $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
 | $(M,g)$ | A partial lift |
 | $R$, $\kappa$, $\pi$ | Complete local ring, residue field, reduction map |
 | $s$ | Section of $\pi$; in 3.1, the map $A\to R$ |
@@ -63,7 +63,8 @@ It stands for Lean's field $k$ with an algebra structure on $R$.
 - The section $s$ need not be a $k$-algebra homomorphism, so 2.2 and Section 4
   say only that it is a ring homomorphism. In characteristic $p$ TauCeti lifts
   over the prime field.
-- TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$.
+- TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
+  with $n\ge0$.
 - The mixed characteristic case is not in TauCeti at this commit. Say in the
   introduction that the ring contains a field.
 
