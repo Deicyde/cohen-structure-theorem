@@ -7,7 +7,7 @@
         "page": 4,
         "rect": [0.770049, 0.481376, 0.099559, 0.019571]
       },
-      "title": "finitely gen-erated",
+      "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Submodule.FG@p004"
@@ -19,7 +19,7 @@
         "page": 4,
         "rect": [0.130391, 0.500947, 0.052505, 0.018308]
       },
-      "title": "finitely gen-erated",
+      "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Submodule.FG@p004#2"

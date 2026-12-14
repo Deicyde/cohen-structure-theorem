@@ -11,6 +11,7 @@ import argparse
 import json
 import os
 from pathlib import Path
+import shutil
 import subprocess
 import sys
 
@@ -24,6 +25,18 @@ def run(argv, work, *, heavy=False):
     command = ["nice", "-n", "10", "ionice", "-c3", *argv] if heavy else argv
     env = {**os.environ, "LEAN_NUM_THREADS": os.environ.get("LEAN_NUM_THREADS", "8")}
     subprocess.run(command, cwd=work, env=env, check=True)
+
+
+def uncovered(verso, value, entries):
+    """Each annotation's Lean excerpts that have no token hover yet."""
+    rows = []
+    for path, annotation in entries:
+        ends = [end for end in annotation.get("object", []) if verso.snippet_text(end)
+                and not any(len(run) > 2 and run[2] is not None
+                            for runs in value["statements"].get(verso.card_target(end), []) for run in runs)]
+        if ends:
+            rows.append((path, dict(annotation, object=ends)))
+    return rows
 
 
 def main():
@@ -85,14 +98,20 @@ def main():
 
     value, counts = verso.extract_pages(work / ".lake/build/literate-html", entries,
                                         commit=library["commit"], dependency_pages={repo: pages})
+    # The extractor finds no anchor for a declaration written `instance (priority := low) name`.
+    # Without the build's line metadata it matches an excerpt by its text, which must be unique.
+    plain = build / "library-pages"
+    shutil.rmtree(plain, ignore_errors=True)
+    shutil.copytree(work / ".lake/build/literate-html", plain)
+    verso.merge_statements(value, verso.extract_pages(plain, uncovered(verso, value, entries))[0])
+    counts["statements"] = sum(map(len, value["statements"].values()))
     problems = verso.committed_problems(value)
     stale = verso.unpinned(value, entries)
     if problems or stale:
         raise ValueError("; ".join([*problems, *([stale] if stale else [])]))
     value, joined = verso.joined(value, entries)
-    missing = [end["location"].get("declaration") or end["title"] for end in ends
-               if not any(len(run) > 2 and run[2] is not None
-                          for runs in value["statements"].get(verso.card_target(end), []) for run in runs)]
+    missing = [end["location"].get("declaration") or f'{end["location"]["module"]}:{end["location"]["lines"][0]}'
+               for _, annotation in uncovered(verso, value, entries) for end in annotation["object"]]
     if missing or joined["dropped"]:
         raise ValueError("missing or stale hover statements: " + ", ".join(missing))
     verso.write_out(ROOT / "pdf-overlay/verso.json", verso.dumps_lines(value))

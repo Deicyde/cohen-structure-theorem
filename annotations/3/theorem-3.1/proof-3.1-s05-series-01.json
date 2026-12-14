@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.270193, 0.695962, 0.459614, 0.040379]
+        "rect": [0.270193, 0.696961, 0.459614, 0.040379]
       },
       "title": "Evaluate a power series as a convergent sum",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.270193, 0.695962, 0.729807, 0.695962, 0.729807, 0.736341, 0.270193, 0.736341]
+            [0.270193, 0.696961, 0.729807, 0.696961, 0.729807, 0.73734, 0.270193, 0.73734]
           ],
           "region": "proof-3.1-s05-series@p003"
         }

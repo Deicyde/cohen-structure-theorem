@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "0c6064e3a2f0cd70a62185fe0be3ebd9a865868a547d62f7ebd50fd4fd728314"
+      "sha256": "0b864905f902434c2fbf05abf756fc555c7dd4e65de8c4dc77373f536af0e838"
     },
     "count": 83,
     "directory": "annotations",
     "export": {
-      "commit": "aa8fcf0e4eaa9d93b3411f0d9a3309f735db3512",
+      "commit": "fc173f2c9c24e87eb00c5e66dc11a6f2e5deee44",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -177,15 +177,15 @@
       },
       {
         "path": "informal/markers.json",
-        "sha256": "5e080eb3182b82718369073d06830514f3dd80911811c9a2bb51964378597240"
+        "sha256": "893d80de93fac091293e6f5cab1ea047cbd211d4144f32ab12b27e850b6ceedf"
       },
       {
         "path": "informal/notation.sty",
-        "sha256": "33d9726c05df55820fd6aaf6cf07d67bf22e8fa214dace1b04ba94cedbcd5026"
+        "sha256": "d14e04a521a80df5df5b5a4228b8658c83543e34e4800b41ded2800f245d33e4"
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "3cde9a4b1f0a648e9854c649353ff5237cdddfb7f99b91e66201f206c5ce5a0e"
+        "sha256": "23813fa9221dd279b05e3a92709ff73ac721a8e7dbfe5e0f4a651a1041312f54"
       },
       {
         "path": "informal/proofsteps.sty",
@@ -201,7 +201,7 @@
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "710e08025985f098285351bfba59a3d8d67f2aede00d21965830e6ba33f0b3fb"
+        "sha256": "903d9308879f9afbc987e2110b9890e45635d89ef26a070953e168adf97ff545"
       },
       {
         "path": "informal/sections/03-power-series.tex",
@@ -209,17 +209,17 @@
       },
       {
         "path": "informal/sections/04-cohen-structure-theorem.tex",
-        "sha256": "f5dbc746d1cf221faed9abe151896141d6816fefe50991c1f8d5d4c550262d15"
+        "sha256": "708d46a391d956e9027ca3cc5d1f7c20fdce46654efd58a37ca5da2e5cc477f5"
       },
       {
         "path": "tools/mathlib_hovers.py",
-        "sha256": "f791e2ed3b6268752a79684d4e46df6f0d80fa2a4b837b188b193d0541bdf4db"
+        "sha256": "271ecc6af1bb090e7c53d748a0719674a6d774afe65542cb0ed5993d8705a4d2"
       },
       {
         "path": "tools/proof_steps.py",
         "sha256": "a80cfbf10e73362e0ab9b3a179806a952a26235d90161fd2680856c1bf0081c8"
       }
     ],
-    "manifest_sha256": "8d7a105fd7fe2aecb445b40cd2e7b9141bb648ebbe2f94b442a2585b46e0c749"
+    "manifest_sha256": "794c08327c5700e137ee37d40c3b82b153ca546807ee2912aef3bead0bd628a6"
   }
 }

@@ -4,7 +4,7 @@
   "subject": {
     "type": "pdf",
     "uri": "https://github.com/mathlib-initiative/cohen-tauceti/releases/download/v1/cohen-tauceti.pdf",
-    "sha256": "ea6441cb2fa2ba8678668e87f2e7b6c3ff0873859cfd3ed0610d3f5a21bda40d",
+    "sha256": "9c43a9787b136641cbcf3f9f36506185d8a5d4a84201797ab81cc40bf4594421",
     "citation": {
       "type": "book",
       "URL": "https://github.com/mathlib-initiative/cohen-tauceti/releases/download/v1/cohen-tauceti.pdf",
@@ -13,7 +13,7 @@
     },
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
-        "bytes": 298757,
+        "bytes": 298762,
         "physical_page_count": 4,
         "source_id": "cohen-tauceti"
       }
