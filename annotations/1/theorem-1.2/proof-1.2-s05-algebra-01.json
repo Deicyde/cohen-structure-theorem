@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.130391, 0.823864, 0.739218, 0.035984]
+        "page": 2,
+        "rect": [0.130391, 0.191604, 0.739218, 0.034248]
       },
       "title": "Reduce to the extension over the intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.172741, 0.823864, 0.869609, 0.823864, 0.869609, 0.841541, 0.172741, 0.841541],
-            [0.130391, 0.84154, 0.854793, 0.84154, 0.854793, 0.859848, 0.130391, 0.859848]
+            [0.172741, 0.191604, 0.869609, 0.191604, 0.869609, 0.209281, 0.172741, 0.209281],
+            [0.130391, 0.20928, 0.854793, 0.20928, 0.854793, 0.225852, 0.130391, 0.225852]
           ],
-          "region": "proof-1.2-s05-algebra@p001"
+          "region": "proof-1.2-s05-algebra@p002"
         }
       }
     }
@@ -78,8 +78,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

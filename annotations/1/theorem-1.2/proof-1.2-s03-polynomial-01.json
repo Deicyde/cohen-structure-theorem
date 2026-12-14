@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.130391, 0.772727, 0.739217, 0.035512]
+        "page": 2,
+        "rect": [0.130391, 0.140467, 0.739217, 0.035512]
       },
       "title": "Lift on the polynomial algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.772727, 0.869608, 0.772727, 0.869608, 0.789772, 0.132842, 0.789772],
-            [0.130391, 0.789773, 0.350516, 0.789773, 0.350516, 0.808239, 0.130391, 0.808239]
+            [0.132842, 0.140467, 0.869608, 0.140467, 0.869608, 0.157512, 0.132842, 0.157512],
+            [0.130391, 0.157513, 0.350516, 0.157513, 0.350516, 0.175979, 0.130391, 0.175979]
           ],
-          "region": "proof-1.2-s03-polynomial@p001"
+          "region": "proof-1.2-s03-polynomial@p002"
         }
       }
     }
@@ -70,8 +70,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

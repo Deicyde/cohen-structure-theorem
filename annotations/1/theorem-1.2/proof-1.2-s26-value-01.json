@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.377159, 0.591126, 0.245682, 0.02135]
+        "rect": [0.377159, 0.701719, 0.245682, 0.02135]
       },
       "title": "The chosen lift has the required $p$-th power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.377159, 0.591126, 0.622841, 0.591126, 0.622841, 0.612476, 0.377159, 0.612476]
+            [0.377159, 0.701719, 0.622841, 0.701719, 0.622841, 0.723069, 0.377159, 0.723069]
           ],
           "region": "proof-1.2-s26-value@p002"
         }

@@ -1,0 +1,50 @@
+{
+  "id": "notion:Algebra.FormallyUnramified.iff_comp_injective",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.230763, 0.155461, 0.223356, 0.016098]
+      },
+      "title": "Uniqueness of infinitesimal lifts",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.FormallyUnramified.iff_comp_injective@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Algebra.FormallyUnramified.iff_comp_injective",
+        "module": "Mathlib.RingTheory.Unramified.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Algebra.FormallyUnramified.iff_comp_injective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L115",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Unramified/Basic.lean"
+          },
+          "snippet": {
+            "line": 115,
+            "text": "theorem iff_comp_injective :\n    FormallyUnramified R A ↔\n      ∀ ⦃B : Type u⦄ [CommRing B],\n        ∀ [Algebra R B] (I : Ideal B) (_ : I ^ 2 = ⊥),\n          Function.Injective ((Ideal.Quotient.mkₐ R I).comp : (A →ₐ[R] B) → A →ₐ[R] B ⧸ I) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      }
+    }
+  }
+}

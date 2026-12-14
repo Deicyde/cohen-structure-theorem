@@ -287,6 +287,15 @@ class ExportIntegrity(unittest.TestCase):
         with self.assertRaisesRegex(ValueError,'sentence quadrilaterals'):
             proof_steps.check_export(self.root)
 
+    def test_notion_without_its_lean_is_rejected(self):
+        p=self.root/'pdf-overlay/annotations.bundle.json'
+        v=json.loads(p.read_text())
+        row=next(r['annotation'] for r in v['annotations'] if r['annotation']['id'].startswith('notion:'))
+        row['object'][0]['extensions'][proof_steps.NS].pop('snippet')
+        p.write_text(json.dumps(v))
+        with self.assertRaisesRegex(ValueError,'no Lean excerpt'):
+            proof_steps.check_export(self.root)
+
 
 if __name__ == '__main__':
     unittest.main()

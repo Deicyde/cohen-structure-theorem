@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.674242, 0.739217, 0.173611]
+        "page": 5,
+        "rect": [0.130391, 0.104167, 0.739217, 0.177399]
       },
       "title": "Theorem 4.1 (Presentation from generators)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-4.1@p004"
+          "region": "theorem-4.1@p005"
         }
       }
     }
@@ -47,8 +47,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }

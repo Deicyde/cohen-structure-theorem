@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.413133, 0.847222, 0.157414, 0.017835]
+        "page": 3,
+        "rect": [0.411373, 0.134785, 0.157254, 0.020676]
       },
       "title": "formally unramified",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.FormallyUnramified@p002"
+          "region": "notion:Algebra.FormallyUnramified@p003"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       }
     }
   }

@@ -1,0 +1,50 @@
+{
+  "id": "notion:Algebra.FormallySmooth.iff_comp_surjective",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.459743, 0.516098, 0.223335, 0.016098]
+      },
+      "title": "Infinitesimal lifting property",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.FormallySmooth.iff_comp_surjective@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Algebra.FormallySmooth.iff_comp_surjective",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L370",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean"
+          },
+          "snippet": {
+            "line": 370,
+            "text": "theorem iff_comp_surjective :\n   FormallySmooth R A ↔ ∀ ⦃B : Type max u v⦄ [CommRing B] [Algebra R B] (I : Ideal B), I ^ 2 = ⊥ →\n      Function.Surjective ((Ideal.Quotient.mkₐ R I).comp : (A →ₐ[R] B) → A →ₐ[R] B ⧸ I) :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

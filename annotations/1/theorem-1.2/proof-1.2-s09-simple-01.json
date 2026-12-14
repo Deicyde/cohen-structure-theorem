@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.132842, 0.196338, 0.68651, 0.020833]
+        "rect": [0.132842, 0.312816, 0.68651, 0.020518]
       },
       "title": "Define the lift on a simple extension",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.196338, 0.819352, 0.196338, 0.819352, 0.217171, 0.132842, 0.217171]
+            [0.132842, 0.312816, 0.819352, 0.312816, 0.819352, 0.333334, 0.132842, 0.333334]
           ],
           "region": "proof-1.2-s09-simple@p002"
         }

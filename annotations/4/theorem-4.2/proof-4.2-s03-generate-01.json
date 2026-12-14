@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.204192, 0.233112, 0.481822, 0.019413]
+        "rect": [0.204192, 0.469697, 0.481822, 0.019255]
       },
       "title": "The images of the variables generate the maximal ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.204192, 0.233112, 0.686014, 0.233112, 0.686014, 0.252525, 0.204192, 0.252525]
+            [0.204192, 0.469697, 0.686014, 0.469697, 0.686014, 0.488952, 0.204192, 0.488952]
           ],
           "region": "proof-4.2-s03-generate@p005"
         }

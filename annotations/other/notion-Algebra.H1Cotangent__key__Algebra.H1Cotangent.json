@@ -1,0 +1,50 @@
+{
+  "id": "notion:Algebra.H1Cotangent",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.41102, 0.401199, 0.205849, 0.018624]
+      },
+      "title": "First homology of the cotangent complex",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.H1Cotangent@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Algebra.H1Cotangent",
+        "module": "Mathlib.RingTheory.Extension.Cotangent.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Algebra.H1Cotangent",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L546",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Extension/Cotangent/Basic.lean"
+          },
+          "snippet": {
+            "line": 546,
+            "text": "abbrev H1Cotangent : Type _ := (Generators.self R S).toExtension.H1Cotangent"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

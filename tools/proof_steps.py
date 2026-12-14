@@ -223,6 +223,81 @@ def pdf_subjects(step, boxes):
     return subjects
 
 
+def notion_excerpt(text, name, lean):
+    """A dependency declaration's `(line, excerpt)`, found by its full name.
+
+    The producer's index closes one block for each `end`, so it loses the names after
+    an `end A.B` that closes two nested namespaces, as in Mathlib's
+    RingTheory/Smooth/Basic.lean. Here `end A.B` closes every namespace it names.
+    """
+    lines = text.split('\n')
+    code = lean.code_line_starts(lines)
+    blocks, found = [], []
+    for i, line in enumerate(lines):
+        if not code[i]:
+            continue
+        if match := lean.NAMESPACE_RE.match(line):
+            blocks.append((True, match[1].split('.')))
+        elif match := lean.SECTION_RE.match(line):
+            blocks.append((False, match[2].strip().split('.') if match[2] else []))
+        elif lean.MUTUAL_RE.match(line):
+            blocks.append((False, []))
+        elif match := lean.END_RE.match(line):
+            wanted, closed = len(match[1].strip().split('.')) if match[1] else 0, 0
+            while blocks:
+                closed += len(blocks.pop()[1])
+                if closed >= wanted:
+                    break
+        elif match := lean.DECL_RE.match(line):
+            space = [part for is_namespace, parts in blocks if is_namespace for part in parts]
+            written = match['name']
+            full = (written.removeprefix('_root_.') if written.startswith('_root_.')
+                    else '.'.join([*space, written]))
+            if full == name:
+                found.append((i, match['kw'].split()[0]))
+    if len(found) != 1:
+        raise ValueError(f'{name}: {len(found)} declarations of this name in the pinned source')
+    i, keyword = found[0]
+    if keyword in lean.DEFINITION_KEYWORDS:
+        return i + 1, lean.definition_text(lines, i, code)
+    return i + 1, lean.statement_text(lines, i, lean.declaration_end(lines, i, code))
+
+
+def complete_notions(declarations, packages, lean, dumps):
+    """Give every dependency notion its excerpt and its source line."""
+    references = {row['name']: row for row in declarations['references']}
+    for path in sorted((ROOT / 'annotations').rglob('notion-*.json')):
+        record = json.loads(path.read_text())
+        changed = False
+        for end in record['object']:
+            ext = end['extensions'][NS]
+            row = references.get(ext['declaration']['id'])
+            if ext.get('snippet') or row is None or packages is None:
+                continue
+            source = row['module'].replace('.', '/') + '.lean'
+            line, text = notion_excerpt((packages / row['package'] / source).read_text(), row['name'], lean)
+            ext['snippet'] = {'line': line, 'text': text}
+            ext['destination'] |= {'href': f"https://{row['repo']}/blob/{row['commit']}/{source}",
+                                   'fragment': f'L{line}'}
+            changed = True
+        if changed:
+            path.write_bytes(dumps(record))
+
+
+def check_notions(bundle):
+    """Every notion card shows the Lean it names."""
+    count = 0
+    for row in bundle['annotations']:
+        if not row['annotation']['id'].startswith('notion:'):
+            continue
+        for end in row['annotation']['object']:
+            ext = end['extensions'][NS]
+            if not ext.get('snippet', {}).get('text') or '/blob/' not in ext['destination']['href']:
+                raise ValueError(f"{row['annotation']['id']}: no Lean excerpt")
+            count += 1
+    print(f'PASS {count} notion excerpts')
+
+
 def check_export(root=ROOT):
     config = json.loads((root / CONFIG).read_text())
     bundle = json.loads((root / 'pdf-overlay/annotations.bundle.json').read_text())
@@ -279,6 +354,7 @@ def check_export(root=ROOT):
     if seen != set(expected):
         raise ValueError('missing proof-step targets')
     print(f'PASS {len(config["steps"])} sentence/equation steps, {len(seen)} pinned Lean ranges')
+    check_notions(bundle)
 
 
 def main():
@@ -340,6 +416,8 @@ def main():
         finally:
             subprocess.run(['git', '-C', str(ROOT), 'worktree', 'remove', str(snapshot)],
                            check=True, capture_output=True)
+    from adapters import leansnippets
+    complete_notions(declarations, args.packages_src, leansnippets, defaults.dumps)
     manifest = json.loads((ROOT / 'pdf-overlay/GENERATED.json').read_text())['annotations']
     # Preserve the existing statement records; place steps beside an unambiguous owner.
     owner_items = {step['item'] for step in config['steps']}
