@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.362503, 0.751894, 0.369795, 0.01673]
+        "page": 4,
+        "rect": [0.362503, 0.123422, 0.369795, 0.01673]
       },
       "title": "The generators are topologically nilpotent",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.362503, 0.751894, 0.732298, 0.751894, 0.732298, 0.768624, 0.362503, 0.768624]
+            [0.362503, 0.123422, 0.732298, 0.123422, 0.732298, 0.140152, 0.362503, 0.140152]
           ],
-          "region": "proof-3.1-s02-nilpotent@p003"
+          "region": "proof-3.1-s02-nilpotent@p004"
         }
       }
     }
@@ -63,8 +63,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

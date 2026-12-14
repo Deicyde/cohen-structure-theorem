@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.550993, 0.775726, 0.09067, 0.015941]
+        "page": 3,
+        "rect": [0.550993, 0.127052, 0.09067, 0.015941]
       },
       "title": "Reduction map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:IsLocalRing.residue@p002"
+          "region": "notion:IsLocalRing.residue@p003"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       }
     }
   }

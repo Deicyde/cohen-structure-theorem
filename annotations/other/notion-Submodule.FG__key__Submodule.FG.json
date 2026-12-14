@@ -4,25 +4,25 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.770049, 0.708965, 0.099559, 0.019729]
+        "page": 5,
+        "rect": [0.770049, 0.104167, 0.099559, 0.019571]
       },
       "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.FG@p004"
+          "region": "notion:Submodule.FG@p005"
         }
       }
     },
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.728693, 0.052505, 0.018466]
+        "page": 5,
+        "rect": [0.130391, 0.123737, 0.052505, 0.018308]
       },
       "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.FG@p004#2"
+          "region": "notion:Submodule.FG@p005#2"
         }
       }
     }
@@ -54,8 +54,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }

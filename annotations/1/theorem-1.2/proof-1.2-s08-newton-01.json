@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.263495, 0.879959, 0.47301, 0.024105]
+        "page": 2,
+        "rect": [0.263495, 0.166384, 0.47301, 0.024105]
       },
       "title": "Correct the lift to a root",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.263495, 0.879959, 0.736505, 0.879959, 0.736505, 0.904064, 0.263495, 0.904064]
+            [0.263495, 0.166384, 0.736505, 0.166384, 0.736505, 0.190489, 0.263495, 0.190489]
           ],
-          "region": "proof-1.2-s08-newton@p001"
+          "region": "proof-1.2-s08-newton@p002"
         }
       }
     }
@@ -73,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

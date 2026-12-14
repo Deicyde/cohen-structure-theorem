@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.708965, 0.739217, 0.100379]
+        "page": 5,
+        "rect": [0.130391, 0.104167, 0.739217, 0.100379]
       },
       "title": "Theorem 4.2 (The Cohen structure theorem)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-4.2@p004"
+          "region": "theorem-4.2@p005"
         }
       }
     }
@@ -47,8 +47,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }

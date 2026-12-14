@@ -6,13 +6,14 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.132842, 0.762153, 0.731864, 0.018466]
+        "rect": [0.130391, 0.772727, 0.739217, 0.035512]
       },
       "title": "Lift on the polynomial algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.762153, 0.864706, 0.762153, 0.864706, 0.780619, 0.132842, 0.780619]
+            [0.132842, 0.772727, 0.869608, 0.772727, 0.869608, 0.789772, 0.132842, 0.789772],
+            [0.130391, 0.789773, 0.350516, 0.789773, 0.350516, 0.808239, 0.130391, 0.808239]
           ],
           "region": "proof-1.2-s03-polynomial@p001"
         }
@@ -43,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathematically, a lift is given by choosing a lift of $f(x)$ for each $x\\in S$.",
+            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathlib proves that polynomial rings are formally smooth from its definition by differentials, not by choosing lifts of the $f(x)$.",
             "conclusion": "The polynomial algebra $K[S]$ is formally smooth over $K$.",
             "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
             "lines": [25, 33],

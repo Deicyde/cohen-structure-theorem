@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.130391, 0.797348, 0.739218, 0.033934]
+        "rect": [0.130391, 0.823864, 0.739218, 0.035984]
       },
       "title": "Reduce to the extension over the intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.734137, 0.797348, 0.869609, 0.797348, 0.869609, 0.814709, 0.734137, 0.814709],
-            [0.130391, 0.81471, 0.418938, 0.81471, 0.418938, 0.831282, 0.130391, 0.831282]
+            [0.172741, 0.823864, 0.869609, 0.823864, 0.869609, 0.841541, 0.172741, 0.841541],
+            [0.130391, 0.84154, 0.854793, 0.84154, 0.854793, 0.859848, 0.130391, 0.859848]
           ],
           "region": "proof-1.2-s05-algebra@p001"
         }
@@ -60,6 +60,10 @@
               {
                 "lean": "C",
                 "math": "The ring $B$"
+              },
+              {
+                "lean": "commutes' := AlgHom.congr_fun e.symm",
+                "math": "$f$ is an $E$-algebra homomorphism"
               }
             ]
           },

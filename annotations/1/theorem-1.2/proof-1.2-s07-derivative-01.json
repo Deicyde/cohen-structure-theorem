@@ -5,16 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.211939, 0.848643, 0.652767, 0.016572]
+        "page": 2,
+        "rect": [0.130391, 0.123264, 0.739218, 0.036774]
       },
       "title": "Separability makes the derivative a unit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.211939, 0.848643, 0.864706, 0.848643, 0.864706, 0.865215, 0.211939, 0.865215]
+            [0.55615, 0.123264, 0.869609, 0.123264, 0.869609, 0.139836, 0.55615, 0.139836],
+            [0.130391, 0.139836, 0.760275, 0.139836, 0.760275, 0.160038, 0.130391, 0.160038]
           ],
-          "region": "proof-1.2-s07-derivative@p001"
+          "region": "proof-1.2-s07-derivative@p002"
         }
       }
     }
@@ -43,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Separability says that $P'(\\alpha)\\ne0$. Its image under $f$ is a unit, and $u$ lifts the negative of the inverse.",
+            "bookkeeping": "Lean chooses $u$ as a lift of the negative of the inverse of $f(P'(\\alpha))$.",
             "conclusion": "The value $P'(b)$ is invertible modulo $I$, so some $u$ satisfies $1+P'(b)u\\in I$.",
             "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
             "lines": [56, 95],
@@ -77,8 +78,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

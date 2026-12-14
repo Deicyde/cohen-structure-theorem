@@ -6,14 +6,15 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.130391, 0.103851, 0.739218, 0.037878]
+        "rect": [0.130391, 0.196338, 0.739218, 0.054924]
       },
       "title": "The lift on a simple extension is unique",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.57649, 0.103851, 0.869609, 0.103851, 0.869609, 0.124684, 0.57649, 0.124684],
-            [0.130391, 0.124684, 0.832937, 0.124684, 0.832937, 0.141729, 0.130391, 0.141729]
+            [0.829428, 0.196338, 0.869609, 0.196338, 0.869609, 0.217171, 0.829428, 0.217171],
+            [0.130391, 0.217172, 0.869608, 0.217172, 0.869608, 0.23406, 0.130391, 0.23406],
+            [0.130391, 0.234059, 0.601454, 0.234059, 0.601454, 0.251262, 0.130391, 0.251262]
           ],
           "region": "proof-1.2-s10-unique@p002"
         }
@@ -45,7 +46,7 @@
           },
           "proof_context": {
             "bookkeeping": "This is Mathlib's proof that separable extensions are formally unramified.",
-            "conclusion": "Two lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
+            "conclusion": "Two $E$-algebra lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
             "declaration": "Algebra.FormallyUnramified.of_isSeparable",
             "lines": [44, 56],
             "notation": [

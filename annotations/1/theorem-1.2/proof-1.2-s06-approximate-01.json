@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.130391, 0.831282, 0.739217, 0.033933]
+        "page": 2,
+        "rect": [0.130391, 0.104167, 0.739218, 0.035669]
       },
       "title": "The chosen lift is a root modulo the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.821654, 0.831282, 0.869608, 0.831282, 0.869608, 0.848643, 0.821654, 0.848643],
-            [0.130391, 0.848643, 0.2067, 0.848643, 0.2067, 0.865215, 0.130391, 0.865215]
+            [0.769719, 0.104167, 0.869609, 0.104167, 0.869609, 0.123264, 0.769719, 0.123264],
+            [0.130391, 0.123264, 0.549334, 0.123264, 0.549334, 0.139836, 0.130391, 0.139836]
           ],
-          "region": "proof-1.2-s06-approximate@p001"
+          "region": "proof-1.2-s06-approximate@p002"
         }
       }
     }
@@ -77,8 +77,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

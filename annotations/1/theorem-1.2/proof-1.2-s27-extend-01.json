@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.132842, 0.48548, 0.542064, 0.02178]
+        "rect": [0.132842, 0.619003, 0.542064, 0.02178]
       },
       "title": "Extend to the simple extension",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.48548, 0.674906, 0.48548, 0.674906, 0.50726, 0.132842, 0.50726]
+            [0.132842, 0.619003, 0.674906, 0.619003, 0.674906, 0.640783, 0.132842, 0.640783]
           ],
           "region": "proof-1.2-s27-extend@p002"
         }

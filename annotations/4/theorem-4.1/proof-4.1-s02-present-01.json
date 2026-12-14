@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.269718, 0.679451, 0.539206, 0.018782]
+        "rect": [0.269718, 0.877367, 0.539206, 0.018782]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.269718, 0.679451, 0.808924, 0.679451, 0.808924, 0.698233, 0.269718, 0.698233]
+            [0.269718, 0.877367, 0.808924, 0.877367, 0.808924, 0.896149, 0.269718, 0.896149]
           ],
           "region": "proof-4.1-s02-present@p004"
         }

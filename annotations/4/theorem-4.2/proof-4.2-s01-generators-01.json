@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.360984, 0.818497, 0.271722, 0.019255]
+        "page": 5,
+        "rect": [0.360984, 0.213699, 0.271722, 0.019413]
       },
       "title": "Choose a minimal generating family",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.360984, 0.818497, 0.632706, 0.818497, 0.632706, 0.837752, 0.360984, 0.837752]
+            [0.360984, 0.213699, 0.632706, 0.213699, 0.632706, 0.233112, 0.360984, 0.233112]
           ],
-          "region": "proof-4.2-s01-generators@p004"
+          "region": "proof-4.2-s01-generators@p005"
         }
       }
     }
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

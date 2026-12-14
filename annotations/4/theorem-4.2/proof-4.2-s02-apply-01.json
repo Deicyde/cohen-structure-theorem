@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.818497, 0.739217, 0.038511]
+        "page": 5,
+        "rect": [0.130391, 0.213699, 0.739217, 0.038826]
       },
       "title": "Apply the presentation theorem",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.636023, 0.818497, 0.869608, 0.818497, 0.869608, 0.837752, 0.636023, 0.837752],
-            [0.130391, 0.837753, 0.198721, 0.837753, 0.198721, 0.857008, 0.130391, 0.857008]
+            [0.636023, 0.213699, 0.869608, 0.213699, 0.869608, 0.233112, 0.636023, 0.233112],
+            [0.130391, 0.233112, 0.198721, 0.233112, 0.198721, 0.252525, 0.130391, 0.252525]
           ],
-          "region": "proof-4.2-s02-apply@p004"
+          "region": "proof-4.2-s02-apply@p005"
         }
       }
     }
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

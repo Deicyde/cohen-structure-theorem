@@ -5,18 +5,19 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.130391, 0.751894, 0.739218, 0.051926]
+        "page": 4,
+        "rect": [0.130391, 0.123422, 0.739218, 0.069444]
       },
-      "title": "Polynomial evaluation is continuous",
+      "title": "Polynomial evaluation is uniformly continuous",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.737476, 0.751894, 0.869609, 0.751894, 0.869609, 0.768624, 0.737476, 0.768624],
-            [0.130391, 0.768624, 0.869608, 0.768624, 0.869608, 0.786932, 0.130391, 0.786932],
-            [0.130391, 0.786932, 0.718892, 0.786932, 0.718892, 0.80382, 0.130391, 0.80382]
+            [0.737476, 0.123422, 0.869609, 0.123422, 0.869609, 0.140152, 0.737476, 0.140152],
+            [0.130391, 0.140152, 0.869608, 0.140152, 0.869608, 0.15846, 0.130391, 0.15846],
+            [0.130391, 0.15846, 0.869608, 0.15846, 0.869608, 0.17519, 0.130391, 0.17519],
+            [0.130391, 0.175189, 0.223528, 0.175189, 0.223528, 0.192866, 0.130391, 0.192866]
           ],
-          "region": "proof-3.1-s03-continuous@p003"
+          "region": "proof-3.1-s03-continuous@p004"
         }
       }
     }
@@ -31,7 +32,7 @@
         "lines": [160, 191],
         "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
       },
-      "title": "Polynomial evaluation is continuous",
+      "title": "Polynomial evaluation is uniformly continuous",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
@@ -79,8 +80,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.335758, 0.775726, 0.110915, 0.015941]
+        "page": 3,
+        "rect": [0.335758, 0.127052, 0.110915, 0.015941]
       },
       "title": "maximal ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:IsLocalRing.maximalIdeal@p002"
+          "region": "notion:IsLocalRing.maximalIdeal@p003"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       }
     }
   }

@@ -3,13 +3,13 @@
   "kind": "theorem",
   "subject": {
     "location": {
-      "page": 2,
-      "rect": [0.130391, 0.835227, 0.739217, 0.05524]
+      "page": 3,
+      "rect": [0.130391, 0.186553, 0.739217, 0.05524]
     },
     "title": "Theorem 2.1 (Lifting the residue field)",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
-        "region": "theorem-2.1@p002"
+        "region": "theorem-2.1@p003"
       }
     }
   },
@@ -27,8 +27,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       }
     }
   }

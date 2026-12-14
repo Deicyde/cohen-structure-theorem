@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.132842, 0.791667, 0.095382, 0.017677]
+        "page": 3,
+        "rect": [0.132842, 0.142992, 0.095382, 0.017677]
       },
       "title": "residue field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:IsLocalRing.ResidueField@p002"
+          "region": "notion:IsLocalRing.ResidueField@p003"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       }
     }
   }
