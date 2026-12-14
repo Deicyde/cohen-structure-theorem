@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.residueFieldSection",
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.residueFieldSection",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L95"
+          },
+          "snippet": {
+            "line": 95,
+            "text": "noncomputable def residueFieldSection [Algebra.FormallySmooth k (ResidueField R)] :\n    ResidueField R →ₐ[k] R :=\n  (Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete\n    (AlgHom.id k (ResidueField R))).choose"
+          }
+        }
+      }
+    }
+  ]
+}

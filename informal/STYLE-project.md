@@ -35,6 +35,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | `\N`, `\Fp` | Natural numbers, the field with $p$ elements |
 | `\fm` | Maximal ideal of $R$ |
 | `\id` | Identity homomorphism |
+| `\invlim` | Inverse limit |
 | `\pol A`, `\pow A` | Polynomials and power series in $X_1,\dots,X_n$ over $A$ |
 
 | Letter | Meaning |

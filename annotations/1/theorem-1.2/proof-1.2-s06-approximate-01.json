@@ -1,0 +1,91 @@
+{
+  "id": "proof-1.2-s06-approximate",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.130391, 0.824811, 0.739217, 0.033775]
+      },
+      "title": "The chosen lift is a root modulo the ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.821654, 0.824811, 0.869608, 0.824811, 0.869608, 0.842014, 0.821654, 0.842014],
+            [0.130391, 0.842014, 0.2067, 0.842014, 0.2067, 0.858586, 0.130391, 0.858586]
+          ],
+          "region": "proof-1.2-s06-approximate@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+        "lines": [74, 75],
+        "module": "Mathlib.RingTheory.Etale.Field"
+      },
+      "title": "The chosen lift is a root modulo the ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s06-approximate-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L74-L75",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Etale/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "In this lemma the base field is called `K`; here it is $E$.",
+            "conclusion": "Since $P(\\alpha)=0$, the image of $P(b)$ in $B/I$ is zero.",
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [56, 95],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "$b$"
+              },
+              {
+                "lean": "pb.gen",
+                "math": "$\\alpha$"
+              },
+              {
+                "lean": "minpoly K pb.gen",
+                "math": "$P$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 74,
+            "text": "  have hx' : Ideal.Quotient.mk I (aeval x (minpoly K pb.gen)) = 0 := by\n    rw [← helper, ← aeval_algHom_apply, helper, hx, aeval_algHom_apply, minpoly.aeval, map_zero]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "notion:PerfectField",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.726662, 0.65404, 0.093956, 0.019571]
+      },
+      "title": "perfect field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:PerfectField@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PerfectField",
+        "module": "Mathlib.FieldTheory.Perfect"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PerfectField",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L289",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/FieldTheory/Perfect.lean"
+          },
+          "snippet": {
+            "line": 289,
+            "text": "class PerfectField (K : Type*) [Field K] : Prop where\n  /-- A field is perfect if every irreducible polynomial is separable. -/\n  separable_of_irreducible : ∀ {f : K[X]}, Irreducible f → f.Separable"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

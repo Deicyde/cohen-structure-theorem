@@ -1,0 +1,80 @@
+{
+  "id": "proof-3.1-s02-nilpotent",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.362503, 0.638889, 0.369795, 0.01673]
+      },
+      "title": "The generators are topologically nilpotent",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.362503, 0.638889, 0.732298, 0.638889, 0.732298, 0.655619, 0.362503, 0.655619]
+          ],
+          "region": "proof-3.1-s02-nilpotent@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [141, 143],
+        "module": "TauCeti.Topology.Algebra.Nonarchimedean.AdicTopology"
+      },
+      "title": "The generators are topologically nilpotent",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s02-nilpotent-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L141-L143",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/Topology/Algebra/Nonarchimedean/AdicTopology.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $a\\in I$, then $a^m\\in I^m$, so the powers of $a$ tend to zero.",
+            "declaration": "IsAdic.isTopologicallyNilpotent_of_mem",
+            "lines": [141, 143],
+            "notation": [
+              {
+                "lean": "a",
+                "math": "The element of $I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 141,
+            "text": "theorem isTopologicallyNilpotent_of_mem (hI : IsAdic I) {a : R} (ha : a ∈ I) :\n    IsTopologicallyNilpotent a :=\n  hI.tendsto_zero_of_mem_pow (.of_forall (Ideal.pow_mem_pow ha)) Filter.tendsto_id"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

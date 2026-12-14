@@ -1,0 +1,91 @@
+{
+  "id": "proof-2.1-s07-agree",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.192393, 0.739217, 0.037089]
+      },
+      "title": "Two sections agree modulo every power",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.132842, 0.192393, 0.869608, 0.192393, 0.869608, 0.210228, 0.132842, 0.210228],
+            [0.130391, 0.210227, 0.273093, 0.210227, 0.273093, 0.229482, 0.130391, 0.229482]
+          ],
+          "region": "proof-2.1-s07-agree@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+        "lines": [172, 179],
+        "module": "Mathlib.RingTheory.Unramified.Basic"
+      },
+      "title": "Two sections agree modulo every power",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.1-s07-agree-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L172-L179",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Unramified/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$.",
+            "conclusion": "The maps to $R/\\mathfrak m^n$ induced by $s$ and $t$ are equal.",
+            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+            "lines": [162, 184],
+            "notation": [
+              {
+                "lean": "g₁, g₂",
+                "math": "$s$, $t$"
+              },
+              {
+                "lean": "B, I",
+                "math": "$R$ and $\\mathfrak m$"
+              },
+              {
+                "lean": "i",
+                "math": "$n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 172,
+            "text": "    apply ext (I.map (algebraMap _ _)) ⟨i, by simp [← Ideal.map_pow]⟩\n    intro x\n    dsimp\n    rw [Ideal.Quotient.eq, ← map_sub, ← Ideal.mem_comap, Ideal.comap_map_of_surjective',\n      sup_eq_left.mpr, ← Ideal.Quotient.eq]\n    · exact H _\n    · simpa using Ideal.pow_le_self hi\n    · exact Ideal.Quotient.mk_surjective"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

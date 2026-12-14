@@ -3,7 +3,7 @@ $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra ho
 $A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
 
 A ring $R$ is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for an ideal $I$ if
-the natural map $R\longrightarrow\varprojlim R/I^n$ is an isomorphism. Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
+the natural map $R\longrightarrow\invlim R/I^n$ is an isomorphism. Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$, and write
 \fcnotion[Reduction map]{IsLocalRing.residue}{$\pi:R\longrightarrow\kappa$} for the reduction map
 to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
@@ -30,7 +30,7 @@ $\fm^n/\fm^{n+1}$ of $R/\fm^{n+1}\longrightarrow R/\fm^n$ is nilpotent,}
 \proofstep{2.1-s04-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
 homomorphism $s_{n+1}:\kappa\longrightarrow R/\fm^{n+1}$.}
 \proofstep{2.1-s05-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
-$s:\kappa\longrightarrow\varprojlim R/\fm^n=R$,}
+$s:\kappa\longrightarrow\invlim R/\fm^n=R$,}
 \proofstep{2.1-s06-section}{The limit is a section of the reduction map}{and $\pi\circ s=s_1=\id_\kappa$.}
 
 Suppose that $\kappa$ is formally unramified over $k$, and let $s$ and $t$ be two such homomorphisms.

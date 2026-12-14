@@ -1,0 +1,85 @@
+{
+  "id": "proof-3.1-s01-topology",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.585227, 0.739218, 0.036458]
+      },
+      "title": "Choose the topologies",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.528614, 0.585227, 0.869609, 0.585227, 0.869609, 0.604482, 0.528614, 0.604482],
+            [0.130391, 0.604482, 0.551403, 0.604482, 0.551403, 0.621685, 0.130391, 0.621685]
+          ],
+          "region": "proof-3.1-s01-topology@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [342, 346],
+        "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Choose the topologies",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s01-topology-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L342-L346",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "lines": [336, 354],
+            "notation": [
+              {
+                "lean": "UniformSpace A := ⊥",
+                "math": "The discrete topology on $A$"
+              },
+              {
+                "lean": "hI",
+                "math": "The topology on $R$ is $I$-adic"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 342,
+            "text": "  let : WithIdeal R := ⟨I⟩\n  let : UniformSpace A := ⊥\n  -- The topology that `WithIdeal` puts on `R` is by definition `I.adicTopology`.\n  have hI : IsAdic I := rfl\n  obtain ⟨_, _⟩ := hI.isAdicComplete_iff.mp ‹_›"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

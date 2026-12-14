@@ -1,0 +1,86 @@
+{
+  "id": "proof-3.1-s13-value",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.132842, 0.123422, 0.639281, 0.019571]
+      },
+      "title": "The limit has the required value",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.132842, 0.123422, 0.772123, 0.123422, 0.772123, 0.142993, 0.132842, 0.142993]
+          ],
+          "region": "proof-3.1-s13-value@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "surjective_of_mkQ_comp_surjective",
+        "lines": [452, 453],
+        "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
+      },
+      "title": "The limit has the required value",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s13-value-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L452-L453",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`of_inj` says that $R$ embeds in its completion, which is the statement $\\bigcap_m I^m=0$.",
+            "conclusion": "The elements $\\varphi(F)$ and $y$ have the same image modulo every $I^m$, so they are equal.",
+            "declaration": "surjective_of_mkQ_comp_surjective",
+            "lines": [447, 453],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "$F$"
+              },
+              {
+                "lean": "of I N",
+                "math": "The map to the completion"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 452,
+            "text": "  use x\n  rwa [← of_inj (I := I), ← map_of, hx]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

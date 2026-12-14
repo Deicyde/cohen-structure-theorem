@@ -1,0 +1,82 @@
+{
+  "id": "proof-2.2-s01-charzero",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.281566, 0.739217, 0.036458]
+      },
+      "title": "A field of characteristic zero is perfect",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.592514, 0.281566, 0.869608, 0.281566, 0.869608, 0.301137, 0.592514, 0.301137],
+            [0.130391, 0.301136, 0.79571, 0.301136, 0.79571, 0.318024, 0.130391, 0.318024]
+          ],
+          "region": "proof-2.2-s01-charzero@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [134, 135],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "A field of characteristic zero is perfect",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s01-charzero-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L134-L135",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Theorem 1.2 is a typeclass instance, so Lean uses it without naming it.",
+            "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
+            "declaration": "exists_residueFieldSection",
+            "lines": [131, 138],
+            "notation": [
+              {
+                "lean": "residueFieldSection k R",
+                "math": "$s$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 134,
+            "text": "  · -- in characteristic zero `k` is perfect\n    exact ⟨residueFieldSection k R, residue_residueFieldSection k R⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

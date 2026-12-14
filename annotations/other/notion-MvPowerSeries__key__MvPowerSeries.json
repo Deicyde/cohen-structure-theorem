@@ -1,0 +1,50 @@
+{
+  "id": "notion:MvPowerSeries",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.268531, 0.430398, 0.134582, 0.016572]
+      },
+      "title": "Power series ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:MvPowerSeries@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "MvPowerSeries",
+        "module": "Mathlib.RingTheory.MvPowerSeries.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPowerSeries",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L86",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Basic.lean"
+          },
+          "snippet": {
+            "line": 86,
+            "text": "def MvPowerSeries (σ : Type*) (R : Type*) :=\n  (σ →₀ ℕ) → R"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      }
+    }
+  }
+}

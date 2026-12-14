@@ -1,0 +1,55 @@
+{
+  "id": "theorem-3.1",
+  "kind": "theorem",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.470644, 0.739217, 0.105429]
+      },
+      "title": "Theorem 3.1 (Power series onto a complete ring)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-3.1@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+        "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L336",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 336,
+            "text": "theorem exists_surjective_ringHom_of_isAdicComplete {σ A R : Type*} [Finite σ] [CommRing A]\n    [CommRing R] {I : Ideal R} [IsAdicComplete I R] (s : A →+* R)\n    (hs : Function.Surjective ((Ideal.Quotient.mk I).comp s)) (x : σ → R)\n    (hx : Ideal.span (Set.range x) = I) :\n    ∃ φ : MvPowerSeries σ A →+* R, Function.Surjective φ ∧ φ.comp C = s ∧ ∀ i, φ (X i) = x i := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      }
+    }
+  }
+}

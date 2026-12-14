@@ -2292,7 +2292,6 @@
         {
           "package": "mathlib",
           "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
-          "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
           "lines": [
             210,
             211

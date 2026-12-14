@@ -1,0 +1,89 @@
+{
+  "id": "proof-1.2-s16-psi",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.359408, 0.24244, 0.281183, 0.02135]
+      },
+      "title": "Define the lift on $p$-th powers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.359408, 0.24244, 0.640591, 0.24244, 0.640591, 0.26379, 0.359408, 0.26379]
+          ],
+          "region": "proof-1.2-s16-psi@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [183, 185],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Define the lift on $p$-th powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s16-psi-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L183-L185",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`powFieldRingHom_apply`, stated next in the source, is the formula $\\psi(a^p)=\\Phi(f(a))$.",
+            "conclusion": "Compose the inverse of $L\\cong L^p$ with $f$ and then with $\\Phi$.",
+            "declaration": "powFieldRingHom",
+            "lines": [183, 185],
+            "notation": [
+              {
+                "lean": "frobeniusPowers K L p 1",
+                "math": "$L^p$"
+              },
+              {
+                "lean": "Ideal.Quotient.powLift p hpB hI",
+                "math": "$\\Phi$"
+              },
+              {
+                "lean": "iterateFrobeniusEquivPowers K L p 1",
+                "math": "The isomorphism $L\\cong L^p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 183,
+            "text": "private noncomputable def powFieldRingHom (f : L →ₐ[K] B ⧸ I) : frobeniusPowers K L p 1 →+* B :=\n  ((Ideal.Quotient.powLift p hpB hI).comp f.toRingHom).comp\n    (iterateFrobeniusEquivPowers K L p 1).symm.toRingHom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

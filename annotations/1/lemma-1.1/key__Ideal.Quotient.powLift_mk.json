@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Ideal.Quotient.powLift_mk",
+        "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ideal.Quotient.powLift_mk",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L50"
+          },
+          "snippet": {
+            "line": 50,
+            "text": "theorem powLift_mk (b : B) : powLift p hpB hI (mk I b) = b ^ p :="
+          }
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,88 @@
+{
+  "id": "proof-1.2-s29-contradiction",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.477297, 0.589331, 0.305008, 0.020833]
+      },
+      "title": "Contradict maximality",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.477297, 0.589331, 0.782305, 0.589331, 0.782305, 0.610164, 0.477297, 0.610164]
+          ],
+          "region": "proof-1.2-s29-contradiction@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [242, 244],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Contradict maximality",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s29-contradiction-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L242-L244",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The larger pair belongs to the family, so maximality forces $a\\in M$, a contradiction.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ'",
+                "math": "$(M(a),g')$"
+              },
+              {
+                "lean": "hφ'",
+                "math": "It belongs to the family"
+              },
+              {
+                "lean": "ha",
+                "math": "$a\\notin M$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 242,
+            "text": "    have hφ' : φ' ∈ S := ⟨hφ.prop.1.trans hφφ',\n      mk_emb_of_le hφφ' hcarrier ha' (by rw [hφ'a, hb]) hφ.prop.2⟩\n    exact ha ((hφ.2 hφ' hφφ').1 ha')"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

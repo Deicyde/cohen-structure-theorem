@@ -1,0 +1,85 @@
+{
+  "id": "proof-4.2-s02-apply",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.130391, 0.591225, 0.739217, 0.03851]
+      },
+      "title": "Apply the presentation theorem",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.636023, 0.591225, 0.869608, 0.591225, 0.869608, 0.61048, 0.636023, 0.61048],
+            [0.130391, 0.61048, 0.198721, 0.61048, 0.198721, 0.629735, 0.130391, 0.629735]
+          ],
+          "region": "proof-4.2-s02-apply@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [171, 172],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "Apply the presentation theorem",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.2-s02-apply-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L171-L172",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The presentation theorem applies to these generators.",
+            "declaration": "exists_surjective_mvPowerSeries_spanFinrank",
+            "lines": [164, 173],
+            "notation": [
+              {
+                "lean": "s, φ",
+                "math": "$s$ and $\\varphi$"
+              },
+              {
+                "lean": "hX",
+                "math": "$\\varphi(X_i)=x_i$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 171,
+            "text": "  obtain ⟨s, hs, φ, hφ, hC, hX⟩ :=\n    exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal k R x hx"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

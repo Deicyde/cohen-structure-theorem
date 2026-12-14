@@ -1,0 +1,85 @@
+{
+  "id": "proof-3.1-s06-complete",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.489378, 0.738952, 0.339558, 0.019255]
+      },
+      "title": "The power series ring is complete",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.489378, 0.738952, 0.828936, 0.738952, 0.828936, 0.758207, 0.489378, 0.758207]
+          ],
+          "region": "proof-3.1-s06-complete@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+        "lines": [210, 211],
+        "module": "Mathlib.RingTheory.AdicCompletion.Completeness"
+      },
+      "title": "The power series ring is complete",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s06-complete-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L210-L211",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Completeness.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
+            "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+            "lines": [210, 219],
+            "notation": [
+              {
+                "lean": ".span (.range X)",
+                "math": "$J$"
+              },
+              {
+                "lean": "R",
+                "math": "The coefficient ring $A$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 210,
+            "text": "instance {σ : Type*} [Finite σ] :\n    IsAdicComplete (.span (.range X) : Ideal (MvPowerSeries σ R)) (MvPowerSeries σ R) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "proof-3.1-s04-extend",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.655619, 0.739218, 0.037563]
+      },
+      "title": "Extend evaluation to power series",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.723098, 0.655619, 0.869609, 0.655619, 0.869609, 0.673611, 0.723098, 0.673611],
+            [0.130391, 0.673611, 0.864706, 0.673611, 0.864706, 0.693182, 0.130391, 0.693182]
+          ],
+          "region": "proof-3.1-s04-extend@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "MvPowerSeries.eval₂Hom",
+        "lines": [226, 231],
+        "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Extend evaluation to power series",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s04-extend-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L226-L231",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring.",
+            "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
+            "declaration": "MvPowerSeries.eval₂Hom",
+            "lines": [226, 231],
+            "notation": [
+              {
+                "lean": "eval₂Hom hφ ha",
+                "math": "$\\varphi$"
+              },
+              {
+                "lean": "φ, a",
+                "math": "$s$ and the $x_i$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 226,
+            "text": "noncomputable def eval₂Hom (hφ : Continuous φ) (ha : HasEval a) :\n    MvPowerSeries σ R →+* S :=\n  IsDenseInducing.extendRingHom (i := coeToMvPowerSeries.ringHom)\n    toMvPowerSeries_isUniformInducing\n    denseRange_toMvPowerSeries\n    (toMvPowerSeries_uniformContinuous hφ ha)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

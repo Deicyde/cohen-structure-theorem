@@ -1,0 +1,225 @@
+{
+  "schema": "formal-companion/overlay-generated",
+  "schema_version": 3,
+  "generator": {
+    "name": "formal-companion",
+    "version": "0.2.0",
+    "commit": "b17b44686b7e6c8479fc5cfc9fda1c93795d99b1"
+  },
+  "format": {
+    "package": "literature-links",
+    "version": "1.0.1",
+    "commit": "789af9af85ae7590d7149cb8312f09cfac0752b4",
+    "tag": "v1.0.1"
+  },
+  "instance_files": [
+    "overlay.config.json"
+  ],
+  "files": [
+    {
+      "path": "README.md",
+      "sha256": "a7bdf1fdcc20d4ac7f761aeec81fca2bc232e79a3b92f472a15a1c4dde584019"
+    },
+    {
+      "path": "THIRD_PARTY.md",
+      "sha256": "5c8edbb1218a07c2ef240192ca711971c8064e9fb96dab7692fd156ad39c385b"
+    },
+    {
+      "path": "schema/overlay-config-v1.schema.json",
+      "sha256": "140262a36d8bf211774ce2be9a315116cb08bce2f40df57b21ca73bbbbe6c1c0"
+    },
+    {
+      "path": "tools/build_site.py",
+      "sha256": "c296cb98bdfb9f5fc326fa50bacf218903294c847aeeef846ff417d768299882"
+    },
+    {
+      "path": "tools/check_generated.py",
+      "sha256": "09324508a8230a1a848c511f29b897b91061684a59c684772ba0c1e5bc035ce4"
+    },
+    {
+      "path": "tools/literature_links/__init__.py",
+      "sha256": "9d1e7fb5494ee9bdd88ce05a8dcfcf478674fd06573fb38cda0fdb7eb6fa6ae2"
+    },
+    {
+      "path": "tools/literature_links/__main__.py",
+      "sha256": "42e1507a2bd4e3ab9e856c59434480b58aeb4babddd1afb0efa0191d7bf119e1"
+    },
+    {
+      "path": "tools/literature_links/cli.py",
+      "sha256": "b8a1c8e1fff7815cd0dd2a526db4e4c8cc3df7285b291a0761a97bdf757d6774"
+    },
+    {
+      "path": "tools/literature_links/companion.py",
+      "sha256": "fd7409e71c37ac51a560c841aaa27dd7f1a451e34da7112a9d78fef82d0c5186"
+    },
+    {
+      "path": "tools/literature_links/discovery.py",
+      "sha256": "dbf60c983fb4975a137352b3c9bbebfd4aec6e918aa04439b286612197c84036"
+    },
+    {
+      "path": "tools/literature_links/py.typed",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "tools/literature_links/schema/companion.schema.json",
+      "sha256": "9387537f21e69dc368357fcc8939fffa3c6846d33ab2b3a3b7c2a20a4350a797"
+    },
+    {
+      "path": "tools/literature_links/schemacheck.py",
+      "sha256": "e75c42cc8fd7a297492903f8d404618cf397e7f591155b2502e3ce69fd18bbd0"
+    },
+    {
+      "path": "tools/overlay_annotations.py",
+      "sha256": "af94fd7188dd8be8cb95eee31ba6290efda05d0092bad8972cd20969dd3599d2"
+    },
+    {
+      "path": "tools/serve.py",
+      "sha256": "acc591fb9ed489eadf16b6746931b67245af39c414e28508611c648d7975387a"
+    },
+    {
+      "path": "tools/verso_extract.py",
+      "sha256": "ea285ea7084dbbc714cbdfa7e976227105586be768671e2e285dd8577407f0f8"
+    },
+    {
+      "path": "vendor/katex/LICENSE",
+      "sha256": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+    },
+    {
+      "path": "vendor/katex/README.md",
+      "sha256": "2e2b60e1f93a18e1881be2e213ae36a92302dee75712536cecbb226a8be13390"
+    },
+    {
+      "path": "vendor/katex/katex.mjs",
+      "sha256": "5f0c3749f8b28ce1a63b68de34d3950bb4aa1a9e0130865e4b09ecc9a250c8b7"
+    },
+    {
+      "path": "vendor/pdfjs/LICENSE",
+      "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    },
+    {
+      "path": "vendor/pdfjs/PINNED.md",
+      "sha256": "fe251b44aeba59dfcf860877949bf74d3f7ce59e6d9eb08ce92b3b341ee70191"
+    },
+    {
+      "path": "vendor/pdfjs/pdf.min.mjs",
+      "sha256": "9fab0c910bf1484835c5c2aeb68f7eb3dfce7f9eb435a004526c5af86d70890c"
+    },
+    {
+      "path": "vendor/pdfjs/pdf.worker.min.mjs",
+      "sha256": "bc0d1b88ea0b66196b1d36a58ac243c6d92adfe725624e2a9fdd381bdf8ef434"
+    },
+    {
+      "path": "viewer/index.html",
+      "sha256": "fda935d001c31fb887a16e48cc99bcca1547348ad35b54300ac5e5bb2f292745"
+    },
+    {
+      "path": "viewer/viewer-core.js",
+      "sha256": "aee68d0aa4a750dc9cec590d4458d9aad70ba88f008dabb75b33fa5fa2b8f6d9"
+    },
+    {
+      "path": "viewer/viewer-layout.js",
+      "sha256": "d32c779f81b15685388d90d983709ab6737982eed35818779666cbe5712f1b45"
+    },
+    {
+      "path": "viewer/viewer-math.js",
+      "sha256": "ef0fc8e4283e134628ab94a1bf9ad17eea0c04bf8acdf91eabba5753ffc73266"
+    },
+    {
+      "path": "viewer/viewer-search.js",
+      "sha256": "ce9c6a0dafef98986f26545c1bfec467dc41cb8bcdebcd7b41be64b62dad028c"
+    },
+    {
+      "path": "viewer/viewer.css",
+      "sha256": "934ec7c907e0fe48bc9169336ff58b2c7d644a2be65ea46a1e701823f35aa93b"
+    },
+    {
+      "path": "viewer/viewer.js",
+      "sha256": "bb4b67941dbb264df434489d2568ba85f0a0a5bbdf967bb564780c561dbdc5c8"
+    }
+  ],
+  "annotations": {
+    "bundle": {
+      "path": "annotations.bundle.json",
+      "sha256": "0c6064e3a2f0cd70a62185fe0be3ebd9a865868a547d62f7ebd50fd4fd728314"
+    },
+    "count": 83,
+    "directory": "annotations",
+    "export": {
+      "commit": "aa8fcf0e4eaa9d93b3411f0d9a3309f735db3512",
+      "convention": "informal-markers",
+      "source_id": "cohen-tauceti",
+      "lean": {
+        "repo": "github.com/TauCetiProject/TauCeti",
+        "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85"
+      }
+    },
+    "extension": "org.mathlib-initiative.formal-companion.overlay",
+    "inputs": [
+      {
+        "path": "informal/declarations.json",
+        "sha256": "0a38da0c057a97c2378d22f232c6896cf4ea9e0a33739e79062e7ccf51111eaa"
+      },
+      {
+        "path": "informal/fcmarkers.sty",
+        "sha256": "09cad45b9349de1fbb5ccf82c1ddf05e351ffec1e79f5dd25e7a4410b683b963"
+      },
+      {
+        "path": "informal/informalize.json",
+        "sha256": "dde1a299515a60519a4bf8b59825dece190bd489e9f212a015630728cda8e84d"
+      },
+      {
+        "path": "informal/items.json",
+        "sha256": "8e771198581adbf6a92d970f720e5d3548984640231bf503cc4c20fdebadd00b"
+      },
+      {
+        "path": "informal/main.tex",
+        "sha256": "b58c3059bdd4654afb7a5f58544b4dba059389b74391b9e01a1cb06cb713d9ff"
+      },
+      {
+        "path": "informal/markers.json",
+        "sha256": "5e080eb3182b82718369073d06830514f3dd80911811c9a2bb51964378597240"
+      },
+      {
+        "path": "informal/notation.sty",
+        "sha256": "33d9726c05df55820fd6aaf6cf07d67bf22e8fa214dace1b04ba94cedbcd5026"
+      },
+      {
+        "path": "informal/proofsteps.json",
+        "sha256": "3cde9a4b1f0a648e9854c649353ff5237cdddfb7f99b91e66201f206c5ce5a0e"
+      },
+      {
+        "path": "informal/proofsteps.sty",
+        "sha256": "7ba2ca13814145d588490093ca4ec7cafd6b36698e8e631eb94442c4a6efbbfa"
+      },
+      {
+        "path": "informal/sections.tex",
+        "sha256": "922d0c61a9a3764eb9664dadd74b48e7ec3df48cfe4e9cb923e73a73728ace3f"
+      },
+      {
+        "path": "informal/sections/01-formal-smoothness.tex",
+        "sha256": "1c94ba10f14ce1637dedb379290a8227d4cc001c50086e87cbea98d370af06b7"
+      },
+      {
+        "path": "informal/sections/02-coefficient-fields.tex",
+        "sha256": "710e08025985f098285351bfba59a3d8d67f2aede00d21965830e6ba33f0b3fb"
+      },
+      {
+        "path": "informal/sections/03-power-series.tex",
+        "sha256": "e44ec215d9c5e3850b0a5415042f508e1b702742f988fa20565da6f63554e106"
+      },
+      {
+        "path": "informal/sections/04-cohen-structure-theorem.tex",
+        "sha256": "f5dbc746d1cf221faed9abe151896141d6816fefe50991c1f8d5d4c550262d15"
+      },
+      {
+        "path": "tools/mathlib_hovers.py",
+        "sha256": "f791e2ed3b6268752a79684d4e46df6f0d80fa2a4b837b188b193d0541bdf4db"
+      },
+      {
+        "path": "tools/proof_steps.py",
+        "sha256": "a80cfbf10e73362e0ab9b3a179806a952a26235d90161fd2680856c1bf0081c8"
+      }
+    ],
+    "manifest_sha256": "8d7a105fd7fe2aecb445b40cd2e7b9141bb648ebbe2f94b442a2585b46e0c749"
+  }
+}

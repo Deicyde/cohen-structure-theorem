@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "TauCeti.eq_residueFieldSection",
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.eq_residueFieldSection",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L110"
+          },
+          "snippet": {
+            "line": 110,
+            "text": "theorem eq_residueFieldSection [Algebra.FormallySmooth k (ResidueField R)]\n    [Algebra.FormallyUnramified k (ResidueField R)]\n    {s : ResidueField R →ₐ[k] R} (hs : ∀ a, residue R (s a) = a) :\n    s = residueFieldSection k R := by"
+          }
+        }
+      }
+    }
+  ]
+}

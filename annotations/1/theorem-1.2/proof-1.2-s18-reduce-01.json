@@ -1,0 +1,85 @@
+{
+  "id": "proof-1.2-s18-reduce",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.343975, 0.286301, 0.48761, 0.017361]
+      },
+      "title": "The map on $p$-th powers lifts the given map",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.343975, 0.286301, 0.831585, 0.286301, 0.831585, 0.303662, 0.343975, 0.303662]
+          ],
+          "region": "proof-1.2-s18-reduce@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [212, 213],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The map on $p$-th powers lifts the given map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s18-reduce-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L212-L213",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The simplifier uses `mk_powLift`: the reduction of $\\Phi(z)$ modulo $I$ is $z^p$.",
+            "conclusion": "Modulo $I$, the value $\\psi(a^p)$ is $f(a)^p=f(a^p)$.",
+            "declaration": "mk_powFieldLift",
+            "lines": [210, 213],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "$a$"
+              },
+              {
+                "lean": "y",
+                "math": "$a^p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 212,
+            "text": "  obtain ⟨x, rfl⟩ := (iterateFrobeniusEquivPowers K L p 1).surjective y\n  simp [powFieldLift_apply]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

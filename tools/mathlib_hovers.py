@@ -90,7 +90,7 @@ def main():
     if problems or stale:
         raise ValueError("; ".join([*problems, *([stale] if stale else [])]))
     value, joined = verso.joined(value, entries)
-    missing = [end["location"]["declaration"] for end in ends
+    missing = [end["location"].get("declaration") or end["title"] for end in ends
                if not any(len(run) > 2 and run[2] is not None
                           for runs in value["statements"].get(verso.card_target(end), []) for run in runs)]
     if missing or joined["dropped"]:

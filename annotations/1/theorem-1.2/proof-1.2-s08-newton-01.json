@@ -1,0 +1,86 @@
+{
+  "id": "proof-1.2-s08-newton",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.263495, 0.873347, 0.47301, 0.024105]
+      },
+      "title": "Correct the lift to a root",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.263495, 0.873347, 0.736505, 0.873347, 0.736505, 0.897452, 0.263495, 0.897452]
+          ],
+          "region": "proof-1.2-s08-newton@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+        "lines": [89, 95],
+        "module": "Mathlib.RingTheory.Etale.Field"
+      },
+      "title": "Correct the lift to a root",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s08-newton-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L89-L95",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Etale/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`Polynomial.eval_add_of_sq_eq_zero` is the expansion $P(b+\\varepsilon)=P(b)+P'(b)\\varepsilon$ for $\\varepsilon^2=0$. The result is a product of two elements of $I$.",
+            "conclusion": "The element $b+uP(b)$ is a root of $P$.",
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [56, 95],
+            "notation": [
+              {
+                "lean": "x + u * aeval x (minpoly K pb.gen)",
+                "math": "$b+uP(b)$"
+              },
+              {
+                "lean": "h",
+                "math": "$I^2=0$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 89,
+            "text": "  · rw [← eval_map_algebraMap, Polynomial.eval_add_of_sq_eq_zero, derivative_map,\n      ← one_mul (eval x _), eval_map_algebraMap, eval_map_algebraMap, ← mul_assoc, ← add_mul,\n      ← Ideal.mem_bot, ← h, pow_two, add_comm]\n    · exact Ideal.mul_mem_mul hu (Ideal.Quotient.eq_zero_iff_mem.mp hx')\n    rw [← Ideal.mem_bot, ← h]\n    apply Ideal.pow_mem_pow\n    rw [← Ideal.Quotient.eq_zero_iff_mem, map_mul, hx', mul_zero]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": "theorem-2.2",
+  "kind": "theorem",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.233902, 0.739217, 0.037879]
+      },
+      "title": "Theorem 2.2 (Existence of a coefficient field)",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "theorem-2.2@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "declaration": "TauCeti.exists_residueFieldSection",
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "TauCeti.exists_residueFieldSection",
+            "kind": "theorem"
+          },
+          "destination": {
+            "fragment": "L131",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem exists_residueFieldSection :\n    ∃ s : ResidueField R →+* R, ∀ a, residue R (s a) = a := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      }
+    }
+  }
+}

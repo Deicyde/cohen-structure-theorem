@@ -1,0 +1,125 @@
+{
+  "id": "proof-3.1-s12-limit",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.132842, 0.104167, 0.731864, 0.019255]
+      },
+      "title": "Pass to the limit",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.132842, 0.104167, 0.864706, 0.104167, 0.864706, 0.123422, 0.132842, 0.123422]
+          ],
+          "region": "proof-3.1-s12-limit@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+        "lines": [423, 427],
+        "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
+      },
+      "title": "Form the limit in the completion",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s12-limit-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L423-L427",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The Cauchy sequence defines an element of the completion of the power series ring.",
+            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+            "lines": [418, 439],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "The sequence $F_m$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 423,
+            "text": "    obtain ⟨x, hx⟩ := h\n    use AdicCompletion.mk I M ⟨x, fun h ↦\n        eq_factor_of_eq_factor_succ (fun _ _ ↦ pow_smul_top_le I M) _ (fun n ↦ (hx n).1) h⟩\n    ext n\n    simp [hx n]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "surjective_of_mkQ_comp_surjective",
+        "lines": [451, 451],
+        "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
+      },
+      "title": "Realize the limit as a power series",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s12-limit-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L451-L451",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The power series ring is complete, so the limit is a power series $F$.",
+            "declaration": "surjective_of_mkQ_comp_surjective",
+            "lines": [447, 453],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "$F$"
+              },
+              {
+                "lean": "x'",
+                "math": "The limit in the completion"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 451,
+            "text": "  obtain ⟨x, hx⟩ := of_surjective I M x'"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

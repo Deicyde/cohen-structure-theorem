@@ -1,0 +1,50 @@
+{
+  "id": "notion:Submodule.spanFinrank",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.315961, 0.500947, 0.237955, 0.018308]
+      },
+      "title": "Minimal number of generators",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Submodule.spanFinrank@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Submodule.spanFinrank",
+        "module": "Mathlib.Algebra.Module.SpanRank"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Submodule.spanFinrank",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L66",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/Algebra/Module/SpanRank.lean"
+          },
+          "snippet": {
+            "line": 66,
+            "text": "noncomputable def spanFinrank (p : Submodule R M) : ℕ := (spanRank p).toNat"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      }
+    }
+  }
+}

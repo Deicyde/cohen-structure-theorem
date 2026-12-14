@@ -1,0 +1,86 @@
+{
+  "id": "proof-3.1-s05-series",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.270193, 0.695962, 0.459614, 0.040379]
+      },
+      "title": "Evaluate a power series as a convergent sum",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.270193, 0.695962, 0.729807, 0.695962, 0.729807, 0.736341, 0.270193, 0.736341]
+          ],
+          "region": "proof-3.1-s05-series@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "MvPowerSeries.hasSum_eval₂",
+        "lines": [264, 267],
+        "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Evaluate a power series as a convergent sum",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s05-series-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L264-L267",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`HasSum` says that the series converges to the given value.",
+            "conclusion": "The value of $\\varphi$ is the sum of the values of the terms.",
+            "declaration": "MvPowerSeries.hasSum_eval₂",
+            "lines": [264, 272],
+            "notation": [
+              {
+                "lean": "φ (coeff d f)",
+                "math": "$s(a_d)$"
+              },
+              {
+                "lean": "d.prod fun s e => (a s) ^ e",
+                "math": "$x^d$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 264,
+            "text": "theorem hasSum_eval₂ (hφ : Continuous φ) (ha : HasEval a) (f : MvPowerSeries σ R) :\n    HasSum\n    (fun (d : σ →₀ ℕ) ↦ φ (coeff d f) * (d.prod fun s e => (a s) ^ e))\n    (MvPowerSeries.eval₂ φ a f) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

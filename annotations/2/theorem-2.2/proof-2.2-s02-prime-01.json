@@ -1,0 +1,81 @@
+{
+  "id": "proof-2.2-s02-prime",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.301136, 0.739218, 0.03488]
+      },
+      "title": "Replace the field by its prime field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.802154, 0.301136, 0.869609, 0.301136, 0.869609, 0.318024, 0.802154, 0.318024],
+            [0.130391, 0.318024, 0.678396, 0.318024, 0.678396, 0.336016, 0.130391, 0.336016]
+          ],
+          "region": "proof-2.2-s02-prime@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [137, 137],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "Replace the field by its prime field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s02-prime-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L137-L137",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The inclusion of the prime field in $k$ makes $R$ an algebra over $\\mathbb F_p$.",
+            "declaration": "exists_residueFieldSection",
+            "lines": [131, 138],
+            "notation": [
+              {
+                "lean": "ZMod p",
+                "math": "$\\mathbb F_p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 137,
+            "text": "    let : Algebra (ZMod p) R := ((algebraMap k R).comp (ZMod.castHom dvd_rfl k)).toAlgebra"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

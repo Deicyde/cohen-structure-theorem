@@ -1,0 +1,25 @@
+{
+  "object": [
+    {
+      "location": {
+        "declaration": "Ideal.Quotient.powLift",
+        "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Ideal.Quotient.powLift",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L34"
+          },
+          "snippet": {
+            "line": 34,
+            "text": "def powLift (hpB : (p : B) = 0) {I : Ideal B} (hI : I ^ 2 = ⊥) : B ⧸ I →+* B :=\n  lift I\n    { toFun := (· ^ p)\n      map_one' := one_pow p\n      map_mul' := fun x y ↦ mul_pow x y p\n      map_zero' := zero_pow hp.out.ne_zero\n      map_add' := fun x y ↦ by\n        simp only [add_pow_prime_eq' hp.out, hpB, zero_mul, add_zero] }\n    fun i hi ↦ by\n      have hi2 : i ^ 2 = 0 := by simpa [hI] using pow_mem_pow hi 2\n      exact pow_eq_zero_of_le hp.out.two_le hi2"
+          }
+        }
+      }
+    }
+  ]
+}

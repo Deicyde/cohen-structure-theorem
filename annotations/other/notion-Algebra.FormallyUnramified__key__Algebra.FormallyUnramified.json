@@ -1,0 +1,50 @@
+{
+  "id": "notion:Algebra.FormallyUnramified",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.270706, 0.684975, 0.156818, 0.017992]
+      },
+      "title": "formally unramified",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.FormallyUnramified@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Algebra.FormallyUnramified",
+        "module": "Mathlib.RingTheory.Unramified.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Algebra.FormallyUnramified",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L57",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Unramified/Basic.lean"
+          },
+          "snippet": {
+            "line": 57,
+            "text": "class FormallyUnramified : Prop where\n  subsingleton_kaehlerDifferential : Subsingleton Ω[A⁄R]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      }
+    }
+  }
+}

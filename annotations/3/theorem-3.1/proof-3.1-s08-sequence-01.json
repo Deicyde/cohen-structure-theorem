@@ -1,0 +1,94 @@
+{
+  "id": "proof-3.1-s08-sequence",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.294678, 0.781019, 0.410643, 0.02135]
+      },
+      "title": "Construct successive approximations",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.294678, 0.781019, 0.705321, 0.781019, 0.705321, 0.802369, 0.294678, 0.802369]
+          ],
+          "region": "proof-3.1-s08-sequence@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+        "lines": [421, 422],
+        "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
+      },
+      "title": "Construct successive approximations",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s08-sequence-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L421-L422",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Mathlib proves a statement about modules over the ring $A[[X_1,\\dots,X_n]]$. Its submodule `I ^ n • ⊤` of $R$ is the ideal $I^n$ of the text.",
+            "conclusion": "The required sequence is Cauchy, and its images approximate the given element.",
+            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+            "lines": [418, 439],
+            "notation": [
+              {
+                "lean": "x n",
+                "math": "$F_m$"
+              },
+              {
+                "lean": "eval I _ n y",
+                "math": "The class of $y$ modulo $I^m$"
+              },
+              {
+                "lean": "I",
+                "math": "$J$"
+              },
+              {
+                "lean": "f",
+                "math": "$\\varphi$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 421,
+            "text": "  suffices h : ∃ x : ℕ → M, ∀ n, x n ≡ x (n + 1) [SMOD (I ^ n • ⊤ : Submodule R M)] ∧\n      Submodule.Quotient.mk (f (x n)) = eval I _ n y by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

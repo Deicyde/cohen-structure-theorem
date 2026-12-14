@@ -1,0 +1,89 @@
+{
+  "id": "proof-3.1-s07-ideal",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.738952, 0.739217, 0.03851]
+      },
+      "title": "The ideal of the variables generates the given ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.833537, 0.738952, 0.869608, 0.738952, 0.869608, 0.758207, 0.833537, 0.758207],
+            [0.130391, 0.758207, 0.270927, 0.758207, 0.270927, 0.777462, 0.130391, 0.777462]
+          ],
+          "region": "proof-3.1-s07-ideal@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [315, 319],
+        "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "The ideal of the variables generates the given ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s07-ideal-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L315-L319",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The images $x_i$ of the variables generate $I$.",
+            "declaration": "MvPowerSeries.eval₂_surjective",
+            "lines": [309, 328],
+            "notation": [
+              {
+                "lean": "eval₂Hom hφ ha",
+                "math": "$\\varphi$"
+              },
+              {
+                "lean": "Ideal.span (Set.range X)",
+                "math": "$J$"
+              },
+              {
+                "lean": "hspan",
+                "math": "$(x_1,\\dots,x_n)=I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 315,
+            "text": "  have hmap : (Ideal.span (Set.range X)).map (eval₂Hom hφ ha) = I := by\n    rw [Ideal.map_span, ← Set.range_comp, ← hspan]\n    congr 2\n    ext i\n    simp [coe_eval₂Hom, eval₂_X]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

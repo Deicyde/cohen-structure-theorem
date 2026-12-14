@@ -1,0 +1,85 @@
+{
+  "id": "proof-1.2-s30-total",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.130391, 0.589331, 0.739218, 0.03851]
+      },
+      "title": "The maximal lift is defined everywhere",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.78739, 0.589331, 0.869609, 0.589331, 0.869609, 0.610164, 0.78739, 0.610164],
+            [0.130391, 0.610164, 0.347965, 0.610164, 0.347965, 0.627841, 0.130391, 0.627841]
+          ],
+          "region": "proof-1.2-s30-total@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [245, 246],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The maximal lift is defined everywhere",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s30-total-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L245-L246",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Under the identification $M=L$, the maximal homomorphism is a lift of $f$.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "htop",
+                "math": "$M=L$"
+              },
+              {
+                "lean": "φ.emb",
+                "math": "$g$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 245,
+            "text": "  refine ⟨φ.emb.comp ((equivOfEq htop).trans topEquiv).symm.toAlgHom, AlgHom.ext fun x ↦ ?_⟩\n  simpa using hφ.prop.2 (((equivOfEq htop).trans topEquiv).symm x)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

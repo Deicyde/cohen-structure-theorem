@@ -1,0 +1,82 @@
+{
+  "id": "proof-2.2-s03-charp",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.318024, 0.739217, 0.037089]
+      },
+      "title": "Apply the argument over the prime field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.683921, 0.318024, 0.869608, 0.318024, 0.869608, 0.336016, 0.683921, 0.336016],
+            [0.130391, 0.336016, 0.379492, 0.336016, 0.379492, 0.355113, 0.130391, 0.355113]
+          ],
+          "region": "proof-2.2-s03-charp@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [138, 138],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "Apply the argument over the prime field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s03-charp-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L138-L138",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.2 is used as a typeclass instance.",
+            "conclusion": "The prime field is perfect, so the residue field lifts over $\\mathbb F_p$.",
+            "declaration": "exists_residueFieldSection",
+            "lines": [131, 138],
+            "notation": [
+              {
+                "lean": "residueFieldSection (ZMod p) R",
+                "math": "$s$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 138,
+            "text": "    exact ⟨residueFieldSection (ZMod p) R, residue_residueFieldSection (ZMod p) R⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

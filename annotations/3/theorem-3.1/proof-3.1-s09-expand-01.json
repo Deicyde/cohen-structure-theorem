@@ -1,0 +1,87 @@
+{
+  "id": "proof-3.1-s09-expand",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.130391, 0.805556, 0.739218, 0.039299]
+      },
+      "title": "Expand the error",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.24213, 0.805556, 0.869609, 0.805556, 0.869609, 0.826547, 0.24213, 0.826547],
+            [0.130391, 0.826547, 0.342439, 0.826547, 0.342439, 0.844855, 0.130391, 0.844855]
+          ],
+          "region": "proof-3.1-s09-expand@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+        "lines": [377, 378],
+        "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
+      },
+      "title": "Expand the error",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s09-expand-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L377-L378",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums.",
+            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
+            "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+            "lines": [373, 389],
+            "notation": [
+              {
+                "lean": "r, hr",
+                "math": "$G_j\\in J^m$"
+              },
+              {
+                "lean": "y",
+                "math": "$r_j$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 377,
+            "text": "  induction hy using smul_induction_on' with\n  | smul r hr y _ =>"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
