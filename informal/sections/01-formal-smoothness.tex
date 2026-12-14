@@ -1,15 +1,25 @@
-All rings are commutative with identity. Let $k$ be a ring and let $A$ be a $k$-algebra.
+All rings are commutative with identity. Let $k$ be a ring, let $A$ be a $k$-algebra, and let $J$ be
+the kernel of the multiplication map $A\otimes_kA\longrightarrow A$. The
+\fcnotion{KaehlerDifferential}{module of differentials} of $A$ over $k$ is the $A$-module
+$\Omega_{A/k}=J/J^2$, and the \fcnotion{KaehlerDifferential.D}{universal derivation}
+$d:A\longrightarrow\Omega_{A/k}$ sends $a$ to the class of $1\otimes a-a\otimes1$
+(\itemref{5.1}).
+
 Let $k[A]$ be the polynomial algebra with one variable for each element of $A$, and let $\fa$ be
 the kernel of the natural surjection $k[A]\longrightarrow A$. The
-\fcnotion[First homology of the cotangent complex]{Algebra.H1Cotangent}{first homology
-$H_1(\NL_{A/k})$} of the naive cotangent complex is the kernel of the $A$-linear map
+\fcnotion{Algebra.Extension.cotangentComplex}{naive cotangent complex}
+$\NL_{A/k}$~\cite[Tag~00S0]{reference} is the complex of $A$-modules
 \[
-  \fa/\fa^2\longrightarrow A\otimes_{k[A]}\Omega_{k[A]/k},\qquad x+\fa^2\longmapsto 1\otimes dx.
+  \fa/\fa^2\xrightarrow{\ \delta\ }A\otimes_{k[A]}\Omega_{k[A]/k},\qquad
+  \delta(x+\fa^2)=1\otimes dx,
 \]
-The algebra $A$ is \fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if the module of
-differentials $\Omega_{A/k}$ is a projective $A$-module and $H_1(\NL_{A/k})=0$.
+with terms in degrees $1$ and $0$. Its homology in degree $0$ is $\Omega_{A/k}$ (\itemref{5.4}), and its
+\fcnotion[First homology of the cotangent complex]{Algebra.H1Cotangent}{first homology
+$H_1(\NL_{A/k})$} is the kernel of $\delta$. The algebra $A$ is
+\fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if $\Omega_{A/k}$ is a projective
+$A$-module and $H_1(\NL_{A/k})=0$.
 
-Equivalently~\cite[Tag~031J]{reference}, $A$ has the
+Equivalently (\itemref{5.8}), $A$ has the
 \fcnotion[Infinitesimal lifting property]{Algebra.FormallySmooth.iff_comp_surjective}{infinitesimal
 lifting property}: for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
 $k$-algebra homomorphism $f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism

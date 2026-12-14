@@ -7,7 +7,7 @@
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
 % the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/12/14 v1.1 notation]
+\ProvidesPackage{notation}[2026/12/14 v1.2 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
@@ -21,6 +21,10 @@
 % The kernel of k[A] -> A, and the naive cotangent complex.
 \newcommand\fa{\mathfrak{a}}
 \newcommand\NL{\mathit{N\!L}}
+
+% Linear maps and derivations.
+\DeclareMathOperator\Hom{Hom}
+\DeclareMathOperator\Der{Der}
 
 % Local rings: the maximal ideal, and the identity of a ring.
 \newcommand\fm{\mathfrak{m}}

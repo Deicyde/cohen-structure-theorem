@@ -199,6 +199,44 @@ class DependencyRangeValidation(unittest.TestCase):
             self.check()
 
 
+class MathlibResults(unittest.TestCase):
+    def setUp(self):
+        self.config = {'results': [{'id': '5.1', 'kind': 'lemma', 'title': 'Example'}], 'steps': [
+            {'id': '1.1-own', 'item': '1.1', 'targets': [{}]},
+            {'id': '5.1-dependency', 'item': '5.1', 'targets': [{'package': 'mathlib'}]}]}
+
+    def check(self):
+        return proof_steps.mathlib_results(self.config, {'1.1'})
+
+    def test_results_stand_beside_items(self):
+        self.assertEqual(self.check(), {'5.1': 'lemma'})
+
+    def test_result_cannot_link_to_tauceti(self):
+        self.config['steps'][1]['targets'].append({})
+        with self.assertRaisesRegex(ValueError, 'must link to Mathlib'):
+            self.check()
+
+    def test_unknown_item_is_rejected(self):
+        self.config['steps'][0].update(id='1.2-own', item='1.2')
+        with self.assertRaisesRegex(ValueError, 'unknown item'):
+            self.check()
+
+    def test_step_under_another_item_is_rejected(self):
+        self.config['steps'][0]['item'] = '5.1'
+        with self.assertRaisesRegex(ValueError, 'belongs to another item'):
+            self.check()
+
+    def test_result_without_a_step_is_rejected(self):
+        self.config['steps'].pop()
+        with self.assertRaisesRegex(ValueError, 'no linked step'):
+            self.check()
+
+    def test_item_listed_twice_is_rejected(self):
+        self.config['results'].append({'id': '1.1', 'kind': 'lemma', 'title': 'Example'})
+        with self.assertRaisesRegex(ValueError, 'also be an item'):
+            self.check()
+
+
 class EquationGeometry(unittest.TestCase):
     class Page:
         def from_top(self, pos):
@@ -240,7 +278,7 @@ class ExportIntegrity(unittest.TestCase):
         self.root = Path(self.temp.name)
         (self.root/'informal').mkdir()
         (self.root/'pdf-overlay').mkdir()
-        for rel in ['informal/proofsteps.json', 'pdf-overlay/annotations.bundle.json']:
+        for rel in ['informal/proofsteps.json', 'informal/items.json', 'pdf-overlay/annotations.bundle.json']:
             (self.root/rel).write_bytes((proof_steps.ROOT/rel).read_bytes())
 
     def test_exported_ranges_match_the_curation(self):

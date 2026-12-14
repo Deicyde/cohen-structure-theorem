@@ -11,6 +11,48 @@
       "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
     }
   },
+  "results": [
+    {
+      "id": "5.1",
+      "kind": "lemma",
+      "title": "The universal derivation"
+    },
+    {
+      "id": "5.2",
+      "kind": "lemma",
+      "title": "Generators and relations"
+    },
+    {
+      "id": "5.3",
+      "kind": "lemma",
+      "title": "Polynomial algebras"
+    },
+    {
+      "id": "5.4",
+      "kind": "lemma",
+      "title": "The conormal sequence"
+    },
+    {
+      "id": "5.5",
+      "kind": "lemma",
+      "title": "Lifts and derivations"
+    },
+    {
+      "id": "5.6",
+      "kind": "proposition",
+      "title": "Formally unramified algebras"
+    },
+    {
+      "id": "5.7",
+      "kind": "lemma",
+      "title": "Retractions and sections"
+    },
+    {
+      "id": "5.8",
+      "kind": "proposition",
+      "title": "Formally smooth algebras"
+    }
+  ],
   "steps": [
     {
       "id": "1.1-s01-frobenius",
@@ -3208,6 +3250,1936 @@
                 "lean": "hX"
               }
             ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s01-generate",
+      "item": "5.1",
+      "label": "Step",
+      "title": "The differentials generate the module",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.span_range_derivation",
+          "lines": [
+            251,
+            252
+          ],
+          "sha256": "434f6056d6f8d78d4439e90baf1018eb511759cdd95d1db0b59a41cd59064375",
+          "title": "The differentials generate the module",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.span_range_derivation",
+            "lines": [
+              251,
+              271
+            ],
+            "sha256": "86abd950fb4999e3419d5ca2048d374b02ab60b23aaf0c3291399fdf45a35825",
+            "conclusion": "The elements $da$ span $\\Omega_{A/k}$ over $A$.",
+            "notation": [
+              {
+                "math": "$k$, $A$",
+                "lean": "R, S"
+              },
+              {
+                "math": "$da$",
+                "lean": "KaehlerDifferential.D R S a"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s02-universal",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Derivations are linear maps on differentials",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.linearMapEquivDerivation",
+          "lines": [
+            355,
+            360
+          ],
+          "sha256": "b9532e5c3513c5ec2b2d98c25d1856d3a93947a6299a2be37d286a8e66900f8c",
+          "title": "Derivations are linear maps on differentials",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.linearMapEquivDerivation",
+            "lines": [
+              355,
+              360
+            ],
+            "sha256": "b9532e5c3513c5ec2b2d98c25d1856d3a93947a6299a2be37d286a8e66900f8c",
+            "conclusion": "Composition with $d$ is an $A$-linear equivalence $\\operatorname{Hom}_A(\\Omega_{A/k},M)\\cong\\operatorname{Der}_k(A,M)$.",
+            "notation": [
+              {
+                "math": "$k$, $A$",
+                "lean": "R, S"
+              },
+              {
+                "math": "$\\varphi\\mapsto\\varphi\\circ d$",
+                "lean": "Derivation.llcomp.flip (KaehlerDifferential.D R S)"
+              },
+              {
+                "math": "Its inverse",
+                "lean": "Derivation.liftKaehlerDifferential"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s03-leibniz",
+      "item": "5.1",
+      "label": "Step",
+      "title": "The Leibniz rule holds modulo $J^2$",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.D",
+          "lines": [
+            232,
+            244
+          ],
+          "sha256": "c19bae06ca273e3b45c1daae892124fe2ac34d95a63f2a12e3779f8bf6608920",
+          "title": "The Leibniz rule holds modulo $J^2$",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.D",
+            "lines": [
+              226,
+              244
+            ],
+            "sha256": "b589e2aa7b84f1837f9adf3411f26a9c522f38d5e90df8d64ade1112dc8d7c9b",
+            "conclusion": "The two sides of the Leibniz rule differ by a product of two elements of $J$.",
+            "notation": [
+              {
+                "math": "$J$",
+                "lean": "ideal R S"
+              },
+              {
+                "math": "$1\\otimes a-a\\otimes1\\in J$",
+                "lean": "one_smul_sub_smul_one_mem_ideal R a"
+              }
+            ],
+            "bookkeeping": "The first lines move scalars inside the quotient map `toCotangent`; `ring_nf` then checks the displayed identity."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s04-span",
+      "item": "5.1",
+      "label": "Step",
+      "title": "The kernel of multiplication is generated by differences",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.submodule_span_range_eq_ideal",
+          "lines": [
+            111,
+            126
+          ],
+          "sha256": "606d91da2478e6f0363fbf0e2ac830442a653fcf7a2ad9b75d3efacb9d36d67a",
+          "title": "The kernel of multiplication is generated by differences",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.submodule_span_range_eq_ideal",
+            "lines": [
+              104,
+              126
+            ],
+            "sha256": "ded40849a4f067fb1d2f3c6e0b1f56702670de6c2b15e4b049208ac57450362a",
+            "conclusion": "Every element of $J$ is an $A$-linear combination of the elements $1\\otimes y-y\\otimes1$.",
+            "notation": [
+              {
+                "math": "$k$, $A$",
+                "lean": "R, S"
+              },
+              {
+                "math": "$\\mu$",
+                "lean": "TensorProduct.lmul' R"
+              }
+            ],
+            "bookkeeping": "Lean subtracts $\\mu(x)\\otimes1=0$ from $x\\in J$ and then proves the claim by induction on the tensor $x$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s05-injective",
+      "item": "5.1",
+      "label": "Step",
+      "title": "A linear map is determined on differentials",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "Derivation.liftKaehlerDifferential_unique",
+          "lines": [
+            317,
+            319
+          ],
+          "sha256": "ed5c190ae3f29e6ff979a5af906bb05fc310a00028f3f9d4275c8a35cd674625",
+          "title": "A linear map is determined on differentials",
+          "role": "key",
+          "context": {
+            "declaration": "Derivation.liftKaehlerDifferential_unique",
+            "lines": [
+              317,
+              328
+            ],
+            "sha256": "9e5deadada50de4f86794db26b070b59fba86085be290d96d7e13872e4d86d5c",
+            "conclusion": "Two $A$-linear maps on $\\Omega_{A/k}$ that agree after composition with $d$ are equal.",
+            "notation": [
+              {
+                "math": "$\\varphi\\circ d$",
+                "lean": "f.compDer (KaehlerDifferential.D R S)"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s06-extend",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Extend the derivation to the tensor square",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "Derivation.tensorProductTo",
+          "lines": [
+            74,
+            75
+          ],
+          "sha256": "9e7d82ce6ee47a0d9c4b3823ebe07d95309c6f001137118701bc9c0f8b0160c9",
+          "title": "Extend the derivation to the tensor square",
+          "role": "key",
+          "context": {
+            "declaration": "Derivation.tensorProductTo",
+            "lines": [
+              74,
+              75
+            ],
+            "sha256": "9e7d82ce6ee47a0d9c4b3823ebe07d95309c6f001137118701bc9c0f8b0160c9",
+            "conclusion": "A derivation $D$ defines the $A$-linear map $\\theta$ with $\\theta(x\\otimes y)=xD(y)$.",
+            "notation": [
+              {
+                "math": "$\\theta$",
+                "lean": "D.tensorProductTo"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s07-product",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Evaluate the extension on a product",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "Derivation.tensorProductTo_mul",
+          "lines": [
+            80,
+            83
+          ],
+          "sha256": "eae62bcdc2c95f93f9dfc60ab52513592bc3013b06b5b353ce1d7dbe2a8d1537",
+          "title": "Evaluate the extension on a product",
+          "role": "key",
+          "context": {
+            "declaration": "Derivation.tensorProductTo_mul",
+            "lines": [
+              80,
+              99
+            ],
+            "sha256": "0f0ef91cf812b55f3ad45efe45bd7561c2846b43be8d07454b00a79f77b14477",
+            "conclusion": "$\\theta(uv)=\\mu(u)\\theta(v)+\\mu(v)\\theta(u)$.",
+            "notation": [
+              {
+                "math": "$\\theta$",
+                "lean": "D.tensorProductTo"
+              },
+              {
+                "math": "$\\mu$",
+                "lean": "TensorProduct.lmul' R"
+              },
+              {
+                "math": "$u$, $v$",
+                "lean": "x, y"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s08-descend",
+      "item": "5.1",
+      "label": "Step",
+      "title": "The extension vanishes on $J^2$",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "Derivation.liftKaehlerDifferential",
+          "lines": [
+            285,
+            297
+          ],
+          "sha256": "733942850bf95a8a2b88a2cf13b7c9de2911f5a6b928ccfeb66709ab5a65288a",
+          "title": "The extension vanishes on $J^2$",
+          "role": "key",
+          "context": {
+            "declaration": "Derivation.liftKaehlerDifferential",
+            "lines": [
+              285,
+              297
+            ],
+            "sha256": "733942850bf95a8a2b88a2cf13b7c9de2911f5a6b928ccfeb66709ab5a65288a",
+            "conclusion": "The map $\\theta$ restricted to $J$ factors through $J/J^2=\\Omega_{A/k}$.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "D.liftKaehlerDifferential"
+              },
+              {
+                "math": "$J^2$ as a submodule of $J$",
+                "lean": "KaehlerDifferential.ideal R S • ⊤"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s09-value",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Recover the derivation",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "Derivation.liftKaehlerDifferential_comp",
+          "lines": [
+            303,
+            309
+          ],
+          "sha256": "59d409612f69bf50a53211afbc6e8517e75ee83c39823670fbeb33c5940667e2",
+          "title": "Recover the derivation",
+          "role": "key",
+          "context": {
+            "declaration": "Derivation.liftKaehlerDifferential_comp",
+            "lines": [
+              303,
+              309
+            ],
+            "sha256": "59d409612f69bf50a53211afbc6e8517e75ee83c39823670fbeb33c5940667e2",
+            "conclusion": "The induced map $\\varphi$ satisfies $\\varphi\\circ d=D$.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "D.liftKaehlerDifferential"
+              },
+              {
+                "math": "$D(1)=0$",
+                "lean": "D.map_one_eq_zero"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s01-kernel",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The relations between differentials",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.kerTotal_eq",
+          "lines": [
+            565,
+            567
+          ],
+          "sha256": "ab970fc899f021909f79518c62c86dc806db9eba4e9de3637a66a49c3ad2f333",
+          "title": "The relations between differentials",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.kerTotal_eq",
+            "lines": [
+              565,
+              573
+            ],
+            "sha256": "e78e7ec5cc6a23ba336aadbe55c70a155e097d6e3719250ab9de34b69e75dd9e",
+            "conclusion": "The kernel of $A^{(A)}\\to\\Omega_{A/k}$ is the submodule generated by the listed relations.",
+            "notation": [
+              {
+                "math": "$A^{(A)}$",
+                "lean": "S →₀ S"
+              },
+              {
+                "math": "$[a]\\mapsto da$",
+                "lean": "Finsupp.linearCombination S (KaehlerDifferential.D R S)"
+              },
+              {
+                "math": "The submodule of relations",
+                "lean": "KaehlerDifferential.kerTotal R S"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s02-derivation",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The quotient receives a derivation",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.derivationQuotKerTotal",
+          "lines": [
+            542,
+            550
+          ],
+          "sha256": "a347e11021a0ccca445884b9a5a0dcd7893add5a93c68015f562368a5096a1cf",
+          "title": "The quotient receives a derivation",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.derivationQuotKerTotal",
+            "lines": [
+              542,
+              550
+            ],
+            "sha256": "a347e11021a0ccca445884b9a5a0dcd7893add5a93c68015f562368a5096a1cf",
+            "conclusion": "Sending $a$ to the class of $[a]$ is a $k$-derivation.",
+            "notation": [
+              {
+                "math": "$Q$",
+                "lean": "(S →₀ S) ⧸ KaehlerDifferential.kerTotal R S"
+              },
+              {
+                "math": "The class of $[a]$",
+                "lean": "1𝖣a"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s03-composite",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The composite is the quotient map",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
+          "lines": [
+            556,
+            563
+          ],
+          "sha256": "bca1633dc6fb03266bb2f361e352e5a139e374cf1991234fa78d72855a0c17c0",
+          "title": "The composite is the quotient map",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
+            "lines": [
+              556,
+              563
+            ],
+            "sha256": "bca1633dc6fb03266bb2f361e352e5a139e374cf1991234fa78d72855a0c17c0",
+            "conclusion": "The composite $A^{(A)}\\to\\Omega_{A/k}\\to Q$ is the quotient map.",
+            "notation": [
+              {
+                "math": "$\\Omega_{A/k}\\to Q$",
+                "lean": "(KaehlerDifferential.derivationQuotKerTotal R S).liftKaehlerDifferential"
+              },
+              {
+                "math": "The quotient map",
+                "lean": "Submodule.mkQ _"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s04-conclude",
+      "item": "5.2",
+      "label": "Step",
+      "title": "Conclude that there are no other relations",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.kerTotal_eq",
+          "lines": [
+            569,
+            571
+          ],
+          "sha256": "88b31bb819647fdf09bd64ff6aac55f2068903cb111a7cc5771d7c5854fca6f7",
+          "title": "Conclude that there are no other relations",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.kerTotal_eq",
+            "lines": [
+              565,
+              573
+            ],
+            "sha256": "e78e7ec5cc6a23ba336aadbe55c70a155e097d6e3719250ab9de34b69e75dd9e",
+            "conclusion": "The kernel of the first map is contained in the kernel of the composite.",
+            "notation": [
+              {
+                "math": "The submodule of relations",
+                "lean": "KaehlerDifferential.kerTotal R S"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.3-s01-basis",
+      "item": "5.3",
+      "label": "Step",
+      "title": "Differentials of a polynomial algebra",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialBasis",
+          "lines": [
+            63,
+            65
+          ],
+          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+          "title": "Differentials of a polynomial algebra",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialBasis",
+            "lines": [
+              63,
+              65
+            ],
+            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+            "conclusion": "The module $\\Omega_{P/k}$ has a basis indexed by the variables.",
+            "notation": [
+              {
+                "math": "$P=k[X_s:s\\in S]$",
+                "lean": "MvPolynomial σ R"
+              }
+            ],
+            "bookkeeping": "The lemma `mvPolynomialBasis_apply` says that the basis vector at $s$ is $dX_s$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.3-s02-gradient",
+      "item": "5.3",
+      "label": "Step",
+      "title": "Map differentials to partial derivatives",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+          "lines": [
+            36,
+            36
+          ],
+          "sha256": "fb002a954a5bd0ce5001554f3c73cc11babe73cc15e9712d6032bc091b98faae",
+          "title": "Map differentials to partial derivatives",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+            "lines": [
+              34,
+              59
+            ],
+            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
+            "conclusion": "The derivation with $X_s\\mapsto e_s$ induces $\\theta:\\Omega_{P/k}\\to F$.",
+            "notation": [
+              {
+                "math": "$F$",
+                "lean": "σ →₀ MvPolynomial σ R"
+              },
+              {
+                "math": "$e_s$",
+                "lean": "Finsupp.single s 1"
+              }
+            ],
+            "bookkeeping": "`mkDerivation` is the derivation with prescribed values on the variables; `mvPolynomialBasis_repr_apply` identifies its coordinates with the partial derivatives."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.3-s03-inverse",
+      "item": "5.3",
+      "label": "Step",
+      "title": "Define the inverse on the basis",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+          "lines": [
+            37,
+            37
+          ],
+          "sha256": "680e6164bbaa47e1f562e1182b831b223af959ec7eb85fba84b2fe538c1bc867",
+          "title": "Define the inverse on the basis",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+            "lines": [
+              34,
+              59
+            ],
+            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
+            "conclusion": "The map $\\eta$ sends $e_s$ to $dX_s$.",
+            "notation": [
+              {
+                "math": "$dX_s$",
+                "lean": "D _ _ (MvPolynomial.X s)"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.3-s04-agree",
+      "item": "5.3",
+      "label": "Step",
+      "title": "Compare two derivations on the variables",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+          "lines": [
+            44,
+            59
+          ],
+          "sha256": "54a6aa921af16afe53bbbc4bcf3e82da0377a3c919aa3fc8283f0399dff67d46",
+          "title": "Compare two derivations on the variables",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+            "lines": [
+              34,
+              59
+            ],
+            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
+            "conclusion": "The composite $\\eta\\circ\\theta$ fixes $df$ for every polynomial $f$.",
+            "notation": [
+              {
+                "math": "$f$",
+                "lean": "a"
+              }
+            ],
+            "bookkeeping": "Lean proves this by induction on the polynomial: constants, sums, and multiplication by a variable."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s01-sequence",
+      "item": "5.4",
+      "label": "Step",
+      "title": "The conormal sequence",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
+          "lines": [
+            864,
+            867
+          ],
+          "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
+          "title": "The conormal sequence",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
+            "lines": [
+              864,
+              867
+            ],
+            "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
+            "conclusion": "The sequence is exact at $A\\otimes_P\\Omega_{P/k}$.",
+            "notation": [
+              {
+                "math": "$k$, $P$, $A$",
+                "lean": "R, A, B"
+              },
+              {
+                "math": "$\\delta$",
+                "lean": "kerCotangentToTensor R A B"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "KaehlerDifferential.mapBaseChange R A B"
+              }
+            ],
+            "bookkeeping": "Exactness at $\\Omega_{A/k}$ is the next lemma, `mapBaseChange_surjective`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s02-linear",
+      "item": "5.4",
+      "label": "Step",
+      "title": "Differentials of a multiple",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.kerToTensor",
+          "lines": [
+            794,
+            797
+          ],
+          "sha256": "c6288dfc9e5c8f1ce258b7c179d4b0ef5ef3d4f53ef5f20e856b6f75f0344e1a",
+          "title": "Differentials of a multiple",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.kerToTensor",
+            "lines": [
+              790,
+              797
+            ],
+            "sha256": "f808bd7444c6962cea05113fb94efba92ab790cd8750b3c523e95e3fd77778e0",
+            "conclusion": "The map $x\\mapsto1\\otimes dx$ on $\\mathfrak a$ is $P$-linear.",
+            "notation": [
+              {
+                "math": "$p$, $x$",
+                "lean": "r, x"
+              },
+              {
+                "math": "$\\bar x=0$",
+                "lean": "RingHom.mem_ker.mp x.prop"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s03-defined",
+      "item": "5.4",
+      "label": "Step",
+      "title": "The first map is well defined",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.kerCotangentToTensor",
+          "lines": [
+            801,
+            810
+          ],
+          "sha256": "a76afa86f3f597b1691f3ad32c5078a11c2857a127846b46a28ed4e523a69cf6",
+          "title": "The first map is well defined",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.kerCotangentToTensor",
+            "lines": [
+              801,
+              810
+            ],
+            "sha256": "a76afa86f3f597b1691f3ad32c5078a11c2857a127846b46a28ed4e523a69cf6",
+            "conclusion": "The map $x\\mapsto1\\otimes dx$ vanishes on $\\mathfrak a^2$.",
+            "notation": [
+              {
+                "math": "$\\mathfrak a$",
+                "lean": "RingHom.ker (algebraMap A B)"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s04-complex",
+      "item": "5.4",
+      "label": "Step",
+      "title": "The composite is zero",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+          "lines": [
+            825,
+            828
+          ],
+          "sha256": "9e7bc238d8d95c878bfe2b9f9b3ade27e5812a979b0857b327c01a9e85010495",
+          "title": "The composite is zero",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+            "lines": [
+              818,
+              862
+            ],
+            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
+            "conclusion": "The image of $\\delta$ is contained in the kernel of $\\beta$.",
+            "notation": [
+              {
+                "math": "$\\beta(1\\otimes dx)=d\\bar x$",
+                "lean": "mapBaseChange_tmul, map_D"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s05-represent",
+      "item": "5.4",
+      "label": "Step",
+      "title": "Represent the element over the polynomial side",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+          "lines": [
+            830,
+            832
+          ],
+          "sha256": "2779662ca27f8051adf94c80f7868936840bda89e96511f82d20cb031219f935",
+          "title": "Represent the element over the polynomial side",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+            "lines": [
+              818,
+              862
+            ],
+            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
+            "conclusion": "Every element of $A\\otimes_P\\Omega_{P/k}$ has the form $1\\otimes\\omega_0$ with $\\omega_0\\in\\Omega_{P/k}$.",
+            "notation": [
+              {
+                "math": "$\\omega_0$",
+                "lean": "x"
+              }
+            ],
+            "bookkeeping": "The next step writes $\\omega_0$ as a finite sum $\\sum_ix_i\\,dp_i$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s06-lift",
+      "item": "5.4",
+      "label": "Step",
+      "title": "Lift the relations",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.ker_map_of_surjective",
+          "lines": [
+            716,
+            724
+          ],
+          "sha256": "111b2a8ded1acf521a140e0bdc5e89e4f7425fc832da3d8105b0b82b0d15034e",
+          "title": "Lift the relations",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.ker_map_of_surjective",
+            "lines": [
+              716,
+              724
+            ],
+            "sha256": "111b2a8ded1acf521a140e0bdc5e89e4f7425fc832da3d8105b0b82b0d15034e",
+            "conclusion": "An element of $\\Omega_{P/k}$ that maps to zero in $\\Omega_{A/k}$ is represented by an element of $P^{(P)}$ that maps to zero in $A^{(A)}$.",
+            "notation": [
+              {
+                "math": "$P^{(P)}\\to A^{(A)}$",
+                "lean": "finsupp_map"
+              },
+              {
+                "math": "$[p]\\mapsto dp$",
+                "lean": "Finsupp.linearCombination A (D R A)"
+              }
+            ],
+            "bookkeeping": "The lemma `kerTotal_map'` says that the relations for $A$ are the images of those for $P$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s07-fibres",
+      "item": "5.4",
+      "label": "Step",
+      "title": "Group the terms by their image",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+          "lines": [
+            845,
+            847
+          ],
+          "sha256": "2a633995a606f5a78b02ec716a1044c9b93dfb55814de2e959c6c1be082f7b71",
+          "title": "Group the terms by their image",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+            "lines": [
+              818,
+              862
+            ],
+            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
+            "conclusion": "For each $a\\in A$, the sum of the $x_i$ with $\\bar p_i=a$ lies in $\\mathfrak a$.",
+            "notation": [
+              {
+                "math": "$a$",
+                "lean": "c"
+              },
+              {
+                "math": "$p_i$, $x_i$",
+                "lean": "i, x i"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.4-s08-image",
+      "item": "5.4",
+      "label": "Step",
+      "title": "Write the element as an image",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+          "lines": [
+            848,
+            862
+          ],
+          "sha256": "73ae43c5a918a5477f4f81a2dfebe79d3a040e503b7771527593b5389097107f",
+          "title": "Write the element as an image",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+            "lines": [
+              818,
+              862
+            ],
+            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
+            "conclusion": "For each $a$, the terms with $\\bar p_i=a$ add up to an element of the image of $\\delta$.",
+            "notation": [
+              {
+                "math": "$a$, $q_a$",
+                "lean": "c, a"
+              },
+              {
+                "math": "$p_i-q_a+\\mathfrak a^2$",
+                "lean": "Ideal.toCotangent _ ⟨i - a, _⟩"
+              }
+            ],
+            "bookkeeping": "Lean treats one $a$ at a time; `sum_mem` adds the results."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s01-bijection",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Lifts correspond to derivations",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
+          "declaration": "derivationToSquareZeroEquivLift",
+          "lines": [
+            116,
+            122
+          ],
+          "sha256": "36d54996c53b2a901f2b0224a6b18542695de0849a256c1f3becf6c584f25000",
+          "title": "Lifts correspond to derivations",
+          "role": "key",
+          "context": {
+            "declaration": "derivationToSquareZeroEquivLift",
+            "lines": [
+              116,
+              122
+            ],
+            "sha256": "36d54996c53b2a901f2b0224a6b18542695de0849a256c1f3becf6c584f25000",
+            "conclusion": "Derivations $A\\to I$ correspond bijectively to lifts of $f$.",
+            "notation": [
+              {
+                "math": "$k$, $A$, $B$",
+                "lean": "R, A, B"
+              },
+              {
+                "math": "$g$",
+                "lean": "IsScalarTower.toAlgHom R A B"
+              },
+              {
+                "math": "$I^2=0$",
+                "lean": "hI"
+              }
+            ],
+            "bookkeeping": "The given lift $g$ is recorded as an $A$-algebra structure on $B$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s02-product",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Multiply two values of the sum",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
+          "declaration": "liftOfDerivationToSquareZero",
+          "lines": [
+            88,
+            94
+          ],
+          "sha256": "1060976d68ed8adda9d865e89e77e321e2e67c11a7e997a8c2cac187f4d4dbef",
+          "title": "Multiply two values of the sum",
+          "role": "key",
+          "context": {
+            "declaration": "liftOfDerivationToSquareZero",
+            "lines": [
+              81,
+              99
+            ],
+            "sha256": "7e6559f53a2ef22472617594ab1c3cb2256a09f6143df506f507681989a8057b",
+            "conclusion": "If $D$ is a derivation, then $g+D$ is multiplicative.",
+            "notation": [
+              {
+                "math": "$D$",
+                "lean": "f"
+              },
+              {
+                "math": "$g$",
+                "lean": "algebraMap A B"
+              },
+              {
+                "math": "$D(a)D(b)=0$",
+                "lean": "this"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s03-leibniz",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Multiplicativity is the Leibniz rule",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
+          "declaration": "derivationToSquareZeroOfLift",
+          "lines": [
+            57,
+            69
+          ],
+          "sha256": "af3335e9f30a44487387bea01d463549c93725095dc6ac7495e2d5dff7687ce4",
+          "title": "Multiplicativity is the Leibniz rule",
+          "role": "key",
+          "context": {
+            "declaration": "derivationToSquareZeroOfLift",
+            "lines": [
+              48,
+              69
+            ],
+            "sha256": "da5aee3d89dee19d69228b06e216ba2b7c30ef6e162930b9800e1f31db9d3420",
+            "conclusion": "Conversely, the difference of two lifts satisfies the Leibniz rule.",
+            "notation": [
+              {
+                "math": "The second lift",
+                "lean": "f"
+              },
+              {
+                "math": "$D$",
+                "lean": "F"
+              }
+            ],
+            "bookkeeping": "The other direction is in `liftOfDerivationToSquareZero`, linked at the display above."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s01-statement",
+      "item": "5.6",
+      "label": "Step",
+      "title": "Vanishing of differentials and uniqueness of lifts",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.iff_comp_injective",
+          "lines": [
+            115,
+            120
+          ],
+          "sha256": "c32c41d15fca984eaaa92f91739ca27dc74daba35289c2734add9e4659297c78",
+          "title": "Vanishing of differentials and uniqueness of lifts",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.iff_comp_injective",
+            "lines": [
+              115,
+              120
+            ],
+            "sha256": "c32c41d15fca984eaaa92f91739ca27dc74daba35289c2734add9e4659297c78",
+            "conclusion": "An algebra is formally unramified if and only if infinitesimal lifts are unique.",
+            "notation": [
+              {
+                "math": "$\\Omega_{A/k}=0$",
+                "lean": "FormallyUnramified R A"
+              },
+              {
+                "math": "Reduction of maps modulo $I$",
+                "lean": "(Ideal.Quotient.mkₐ R I).comp"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s02-unique",
+      "item": "5.6",
+      "label": "Step",
+      "title": "No differentials, no second lift",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.comp_injective",
+          "lines": [
+            74,
+            80
+          ],
+          "sha256": "1404883a38008ed33628492edfd1aaae591f3679abb8a91e5a595ff11a0cb1d9",
+          "title": "No differentials, no second lift",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.comp_injective",
+            "lines": [
+              72,
+              80
+            ],
+            "sha256": "e9078d166a0c6a5e59e40a55b8e3ca3994d921c305935bb8fd33a28f181eb08d",
+            "conclusion": "The set of lifts is in bijection with $\\operatorname{Hom}_A(\\Omega_{A/k},I)$, which has one element.",
+            "notation": [
+              {
+                "math": "The two lifts",
+                "lean": "f₁, f₂"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s03-two",
+      "item": "5.6",
+      "label": "Step",
+      "title": "Two lifts of the identity",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
+          "lines": [
+            105,
+            112
+          ],
+          "sha256": "f4e8fbdd366de35df890ff8c54c52d84def037593ccfb98a0535104b24a548e8",
+          "title": "Two lifts of the identity",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
+            "lines": [
+              83,
+              112
+            ],
+            "sha256": "ab859669dcf47760772c1cf96db8eae1518c5f6a714b3a2014968245f33a9b6f",
+            "conclusion": "Two lifts of $\\operatorname{id}_A$ to $(A\\otimes_kA)/J^2$ are equal.",
+            "notation": [
+              {
+                "math": "$(A\\otimes_kA)/J^2\\to A$",
+                "lean": "(TensorProduct.lmul' R (S := A)).kerSquareLift"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s04-vanish",
+      "item": "5.6",
+      "label": "Step",
+      "title": "All differentials vanish",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
+          "lines": [
+            101,
+            104
+          ],
+          "sha256": "9837e88f7713d503b027de1966a7b94b765170fe4fe753bfe944dd483df2f75f",
+          "title": "All differentials vanish",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
+            "lines": [
+              83,
+              112
+            ],
+            "sha256": "ab859669dcf47760772c1cf96db8eae1518c5f6a714b3a2014968245f33a9b6f",
+            "conclusion": "If $\\Omega_{A/k}\\ne0$, then $\\operatorname{id}_A$ has two different lifts to $(A\\otimes_kA)/J^2$.",
+            "notation": [
+              {
+                "math": "Endomorphisms of $\\Omega_{A/k}$ as lifts of $\\operatorname{id}_A$",
+                "lean": "KaehlerDifferential.endEquiv R A"
+              }
+            ],
+            "bookkeeping": "Lean argues by contradiction. A nonzero module has two endomorphisms, zero and the identity; they correspond to the two lifts in the text."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.7-s01-bijection",
+      "item": "5.7",
+      "label": "Step",
+      "title": "Retractions correspond to sections",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Kaehler",
+          "declaration": "retractionKerCotangentToTensorEquivSection",
+          "lines": [
+            324,
+            326
+          ],
+          "sha256": "8b8171362c9abd9b83ebe3c0b55481e95b70b9bd1971e780e11a423a792e4cb8",
+          "title": "Retractions correspond to sections",
+          "role": "key",
+          "context": {
+            "declaration": "retractionKerCotangentToTensorEquivSection",
+            "lines": [
+              324,
+              370
+            ],
+            "sha256": "39d473e6b57c4f72d312819fc63b4b2d2bb80a261f03a9e7bf5d09017d38c49a",
+            "conclusion": "Retractions of $\\delta$ correspond bijectively to $k$-algebra sections of $P/\\mathfrak a^2\\to A$.",
+            "notation": [
+              {
+                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
+                "lean": "l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id"
+              },
+              {
+                "math": "$P/\\mathfrak a^2\\to A$",
+                "lean": "(IsScalarTower.toAlgHom R P S).kerSquareLift"
+              }
+            ],
+            "bookkeeping": "Lean first replaces $P$ by $P/\\mathfrak a^2$, so that the kernel has square zero."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.7-s02-lift",
+      "item": "5.7",
+      "label": "Step",
+      "title": "Describe every lift",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Kaehler",
+          "declaration": "sectionOfRetractionKerToTensorAux",
+          "lines": [
+            161,
+            170
+          ],
+          "sha256": "89ea89d6521d5b7752b04e613f3244113e8d94e253260fd97b3339e9abc6ee23",
+          "title": "Describe every lift",
+          "role": "key",
+          "context": {
+            "declaration": "sectionOfRetractionKerToTensorAux",
+            "lines": [
+              161,
+              177
+            ],
+            "sha256": "1f22bb5acfee33b8d5b37d6754ac863991cab02359ec90b5512bf9d9695b8f65",
+            "conclusion": "The formula $x\\mapsto x-\\rho(1\\otimes dx)$ is multiplicative.",
+            "notation": [
+              {
+                "math": "$\\rho$",
+                "lean": "l"
+              },
+              {
+                "math": "$x$",
+                "lean": "σ x"
+              }
+            ],
+            "bookkeeping": "Lean uses this formula only for retractions, and defines the section directly by choosing a preimage $\\sigma(x)$ of each element of $A$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.7-s03-vanish",
+      "item": "5.7",
+      "label": "Step",
+      "title": "The retraction condition",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Kaehler",
+          "declaration": "sectionOfRetractionKerToTensorAux_prop",
+          "lines": [
+            144,
+            148
+          ],
+          "sha256": "2e0171e1ae0d0fff1bc42fcdace5c68293db8305c9b438f5d1437ed630a1d095",
+          "title": "The retraction condition",
+          "role": "key",
+          "context": {
+            "declaration": "sectionOfRetractionKerToTensorAux_prop",
+            "lines": [
+              144,
+              148
+            ],
+            "sha256": "2e0171e1ae0d0fff1bc42fcdace5c68293db8305c9b438f5d1437ed630a1d095",
+            "conclusion": "If $\\rho\\circ\\delta=\\operatorname{id}$, then $x-\\rho(1\\otimes dx)$ depends only on $\\bar x$.",
+            "notation": [
+              {
+                "math": "$\\rho$",
+                "lean": "l"
+              },
+              {
+                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
+                "lean": "hl"
+              }
+            ],
+            "bookkeeping": "The converse is `retractionOfSectionOfKerSqZero_comp_kerToTensor`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s01-statement",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Formal smoothness and infinitesimal lifting",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
+          "lines": [
+            370,
+            373
+          ],
+          "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
+          "title": "Formal smoothness and infinitesimal lifting",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
+            "lines": [
+              370,
+              373
+            ],
+            "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
+            "conclusion": "An algebra is formally smooth if and only if it has the infinitesimal lifting property.",
+            "notation": [
+              {
+                "math": "Reduction of maps modulo $I$",
+                "lean": "(Ideal.Quotient.mkₐ R I).comp"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s02-free",
+      "item": "5.8",
+      "label": "Step",
+      "title": "The middle term is free",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialBasis",
+          "lines": [
+            63,
+            65
+          ],
+          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+          "title": "The middle term is free",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialBasis",
+            "lines": [
+              63,
+              65
+            ],
+            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+            "conclusion": "The module $\\Omega_{P/k}$ has a basis, so its base change to $A$ is free.",
+            "notation": [
+              {
+                "math": "$P$",
+                "lean": "MvPolynomial σ R"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s03-split",
+      "item": "5.8",
+      "label": "Step",
+      "title": "A projective quotient splits the sequence",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.comp_surjective",
+          "lines": [
+            84,
+            89
+          ],
+          "sha256": "5ff9217d80bc869f037572ed821b83da93b5998d5e08755a76f03e1e7f112954",
+          "title": "A projective quotient splits the sequence",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [
+              80,
+              109
+            ],
+            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
+            "conclusion": "If $\\delta$ is injective and $\\Omega_{A/k}$ is projective, then $\\delta$ has a retraction.",
+            "notation": [
+              {
+                "math": "$\\rho$",
+                "lean": "l"
+              },
+              {
+                "math": "$\\delta$",
+                "lean": "P.toExtension.cotangentComplex"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "P.toExtension.toKaehler"
+              }
+            ],
+            "bookkeeping": "`split_tfae'` is the splitting lemma for exact sequences."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s04-summand",
+      "item": "5.8",
+      "label": "Step",
+      "title": "A retraction gives projectivity and injectivity",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.iff_split_injection",
+          "lines": [
+            290,
+            299
+          ],
+          "sha256": "0853b8226ea6edf87291ba100d9a40292fbb70c6a5d2096966c04304d1e2bd86",
+          "title": "A retraction gives projectivity and injectivity",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.iff_split_injection",
+            "lines": [
+              290,
+              302
+            ],
+            "sha256": "ebb4dd2eaa9c59740794e32005036b58b3ef88aa97289db72119350a0e454bd6",
+            "conclusion": "The algebra $A$ is formally smooth if and only if $\\delta$ has a retraction.",
+            "notation": [
+              {
+                "math": "$\\delta$",
+                "lean": "kerCotangentToTensor R P A"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "KaehlerDifferential.mapBaseChange R P A"
+              }
+            ],
+            "bookkeeping": "Lean proves both directions at once, for any formally smooth $P$ that maps onto $A$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s05-section",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Replace the retraction by a section",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+          "lines": [
+            330,
+            335
+          ],
+          "sha256": "959f471612d791e6adb602ed5f1a201aaf80837032d2e6c39456ddeca0540dc5",
+          "title": "Replace the retraction by a section",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+            "lines": [
+              330,
+              335
+            ],
+            "sha256": "959f471612d791e6adb602ed5f1a201aaf80837032d2e6c39456ddeca0540dc5",
+            "conclusion": "The algebra $A$ is formally smooth if and only if $P/\\mathfrak a^2\\to A$ has a $k$-algebra section.",
+            "notation": [
+              {
+                "math": "$P\\to A$",
+                "lean": "f"
+              },
+              {
+                "math": "$P/\\mathfrak a^2\\to A$",
+                "lean": "f.kerSquareLift"
+              },
+              {
+                "math": "$\\sigma$",
+                "lean": "g"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s06-polynomial",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Lift on the polynomial algebra",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.comp_surjective",
+          "lines": [
+            93,
+            97
+          ],
+          "sha256": "da2c27acf762f476a14669afb092f6eb42df43da08dbc1065fe3e63f79d10e54",
+          "title": "Lift on the polynomial algebra",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [
+              80,
+              109
+            ],
+            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
+            "conclusion": "The homomorphism $h$ lifts the composite $P\\to A\\to B/I$.",
+            "notation": [
+              {
+                "math": "The chosen lifts",
+                "lean": "σ ∘ f"
+              },
+              {
+                "math": "$h$",
+                "lean": "aeval (σ ∘ f)"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s07-factor",
+      "item": "5.8",
+      "label": "Step",
+      "title": "The lift kills the square of the kernel",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.comp_surjective",
+          "lines": [
+            98,
+            103
+          ],
+          "sha256": "a2401efd550b4f69dd9ea89880cbd1b950c836cea7cb03a77f257f364480421a",
+          "title": "The lift kills the square of the kernel",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [
+              80,
+              109
+            ],
+            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
+            "conclusion": "Since $h(\\mathfrak a)\\subseteq I$ and $I^2=0$, the homomorphism $h$ factors through $P/\\mathfrak a^2$.",
+            "notation": [
+              {
+                "math": "$\\bar h$",
+                "lean": "l"
+              },
+              {
+                "math": "$\\mathfrak a$",
+                "lean": "RingHom.ker (algebraMap P.Ring A)"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s08-compose",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Compose with the section",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.comp_surjective",
+          "lines": [
+            104,
+            109
+          ],
+          "sha256": "0285b8ad6d673e485dcbe037a7e1f715299c2f14a41ce446bf5e100c8beaad1c",
+          "title": "Compose with the section",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [
+              80,
+              109
+            ],
+            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
+            "conclusion": "The composite $\\bar h\\circ\\sigma$ reduces to $f$ modulo $I$.",
+            "notation": [
+              {
+                "math": "$\\sigma$",
+                "lean": "g"
+              },
+              {
+                "math": "$\\bar h\\circ\\sigma$",
+                "lean": "l.comp g"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s09-converse",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Lift the identity",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.of_comp_surjective",
+          "lines": [
+            351,
+            362
+          ],
+          "sha256": "28505b39aeef5a0a8e36ce252c4929a7e880eb2d30bb6d28f722d558513d1cd6",
+          "title": "Lift the identity",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.of_comp_surjective",
+            "lines": [
+              345,
+              363
+            ],
+            "sha256": "52d8cdee08914120ca4e3634ed5511873a682a15e45d37b13fb4041d71d653c1",
+            "conclusion": "A lift of $\\operatorname{id}_A$ to $P/\\mathfrak a^2$ is a section, so $A$ is formally smooth.",
+            "notation": [
+              {
+                "math": "$P/\\mathfrak a^2\\to A$",
+                "lean": "f.kerSquareLift"
+              },
+              {
+                "math": "The lifting property",
+                "lean": "H"
+              }
+            ],
+            "bookkeeping": "Lean first identifies $A$ with the quotient of $P/\\mathfrak a^2$ by the kernel $\\mathfrak a/\\mathfrak a^2$."
           }
         }
       ],

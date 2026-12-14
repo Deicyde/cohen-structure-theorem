@@ -108,6 +108,39 @@ def read_targets(config, library, packages=None):
     return result
 
 
+def mathlib_results(config, item_ids):
+    """The numbered results that Mathlib proves: `{id: kind}`.
+
+    items.json holds only statements of TauCeti, so these are listed beside the steps
+    that link them. Every step of such a result must point into Mathlib, and every
+    step belongs to exactly one of the two lists.
+    """
+    results = {}
+    for row in config.get('results', []):
+        rid = row.get('id')
+        if not isinstance(rid, str) or not re.fullmatch(r'[1-9][0-9]*\.[1-9][0-9]*', rid) or rid in results:
+            raise ValueError(f'invalid or repeated Mathlib result: {rid}')
+        if rid in item_ids:
+            raise ValueError(f'{rid}: a result cannot also be an item of items.json')
+        if row.get('kind') not in ('lemma', 'proposition') or not row.get('title'):
+            raise ValueError(f'{rid}: a Mathlib result needs a kind and a title')
+        results[rid] = row['kind']
+    used = set()
+    for step in config['steps']:
+        item = step['item']
+        if not step['id'].startswith(item + '-'):
+            raise ValueError(f'{step["id"]}: step belongs to another item')
+        if item in results:
+            used.add(item)
+            if any(target.get('package') != 'mathlib' for target in step['targets']):
+                raise ValueError(f'{step["id"]}: a Mathlib result must link to Mathlib')
+        elif item not in item_ids:
+            raise ValueError(f'{step["id"]}: step refers to an unknown item')
+    if used != set(results):
+        raise ValueError('a Mathlib result has no linked step')
+    return results
+
+
 def validate_context(target, raw, sid):
     """Bind the explanation to a named enclosing declaration at the pinned source."""
     context = target['context']
@@ -168,8 +201,8 @@ def equation_box(geo, start, end, dimensions, pad, sp_per_bp):
 def proof_boxes(build, config, fc, markers):
     aux = fc.read_aux(build.aux)
     raw = build.aux.read_text()
-    actual, dimensions = [], {}
-    for command, count in [('step', 3), ('math', 4)]:
+    actual, dimensions, results = [], {}, []
+    for command, count in [('step', 3), ('math', 4), ('result', 3)]:
         for match in re.finditer(r'\\cst@aux'+command+r'(?![A-Za-z@])', raw):
             groups = fc._groups(raw, match.end(), count)
             if groups is None:
@@ -177,6 +210,8 @@ def proof_boxes(build, config, fc, markers):
             values = groups[0]
             if command == 'step':
                 actual.append(tuple(values))
+            elif command == 'result':
+                results.append(tuple(values))
             else:
                 if values[0] in dimensions:
                     raise ValueError('duplicate equation dimensions')
@@ -184,6 +219,8 @@ def proof_boxes(build, config, fc, markers):
     expected = [(s['id'], s['span'], s['title']) for s in config['steps']]
     if actual != expected:
         raise ValueError('sentence/equation markers do not match proofsteps.json in order and title')
+    if results != [(r['id'], r['kind'], r['title']) for r in config.get('results', [])]:
+        raise ValueError('Mathlib results do not match proofsteps.json in order, kind and title')
     if set(dimensions) != {s['id'] for s in config['steps'] if s['span']=='display'}:
         raise ValueError('equation dimensions do not match the marked equations')
     geo = markers.Geometry(aux.geometry, fc.pdf_pages(build.pdf))
@@ -300,6 +337,8 @@ def check_notions(bundle):
 
 def check_export(root=ROOT):
     config = json.loads((root / CONFIG).read_text())
+    items = json.loads((root / 'informal/items.json').read_text())['items']
+    mathlib_results(config, {item['id'] for item in items})
     bundle = json.loads((root / 'pdf-overlay/annotations.bundle.json').read_text())
     rows = [r['annotation'] for r in bundle['annotations'] if r['annotation'].get('kind') == 'proof_step']
     expected = {}
@@ -379,6 +418,8 @@ def main():
         if (pin['url'].removeprefix('https://'), pin['commit']) not in known:
             raise ValueError('proof-step dependency differs from the pinned source inventory')
     targets = read_targets(config, args.library_src, args.packages_src)
+    item_table = json.loads((ROOT / 'informal/items.json').read_text())['items']
+    results = mathlib_results(config, {item['id'] for item in item_table})
     informal = json.loads((ROOT / 'informal/informalize.json').read_text())
     if config['library']['commit'] != informal['library']['commit']:
         raise ValueError('proof-step library differs from the exposition')
@@ -421,16 +462,13 @@ def main():
     manifest = json.loads((ROOT / 'pdf-overlay/GENERATED.json').read_text())['annotations']
     # Preserve the existing statement records; place steps beside an unambiguous owner.
     owner_items = {step['item'] for step in config['steps']}
-    item_table = json.loads((ROOT / 'informal/items.json').read_text())['items']
-    if owner_items - {item['id'] for item in item_table}:
-        raise ValueError('proof steps refer to an item absent from items.json')
     owner_kinds = {item['id']: item['kind'] for item in item_table
-                   if item['id'] in owner_items and not item['parts']}
+                   if item['id'] in owner_items and not item['parts']} | results
     for item, kind in owner_kinds.items():
         section = item.split('.')[0]
         aid = kind + '-' + item
         directory = ROOT / 'annotations' / section / aid
-        directory.mkdir(exist_ok=True)
+        directory.mkdir(parents=True, exist_ok=True)
         for path in list((ROOT / 'annotations' / section).glob('*.json')):
             if json.loads(path.read_text()).get('id') == aid:
                 path.replace(directory / path.name)

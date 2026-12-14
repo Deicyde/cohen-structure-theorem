@@ -3,7 +3,7 @@
   "schema_version": 1,
   "library": {
     "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
-    "declarations_sha256": "5fd7609bc10e602fbb761a9de065f56c80da237cff622cd78ccd00cc5babc0e4"
+    "declarations_sha256": "450af8b03e8dd9e634cf97d205e599afb2a5f2ec54353da5190b0fdbcfdec919"
   },
   "reference_work": "The Stacks project authors, The Stacks project, https://stacks.math.columbia.edu",
   "sections": [
@@ -26,6 +26,11 @@
       "number": "4",
       "title": "The Cohen structure theorem",
       "slug": "cohen-structure-theorem"
+    },
+    {
+      "number": "5",
+      "title": "Differentials and infinitesimal lifting",
+      "slug": "differentials"
     }
   ],
   "items": [

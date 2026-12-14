@@ -322,6 +322,15 @@
       "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
     },
     {
+      "name": "Algebra.Extension.cotangentComplex",
+      "module": "Mathlib.RingTheory.Extension.Cotangent.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Extension/Cotangent/Basic.html#Algebra.Extension.cotangentComplex",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
       "name": "Algebra.FormallySmooth",
       "module": "Mathlib.RingTheory.Smooth.Basic",
       "kind": "inductive",
@@ -488,6 +497,15 @@
       "module": "Mathlib.Basic.FunLike.Basic",
       "kind": "def",
       "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Basic/FunLike/Basic.html#DFunLike.coe",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "Derivation",
+      "module": "Mathlib.RingTheory.Derivation.Basic",
+      "kind": "inductive",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Derivation/Basic.html#Derivation",
       "package": "mathlib",
       "repo": "github.com/leanprover-community/mathlib4",
       "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
@@ -965,6 +983,24 @@
       "module": "Mathlib.Topology.Algebra.IsUniformGroup.Defs",
       "kind": "inductive",
       "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/Topology/Algebra/IsUniformGroup/Defs.html#IsUniformAddGroup",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "KaehlerDifferential",
+      "module": "Mathlib.RingTheory.Kaehler.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Kaehler/Basic.html#KaehlerDifferential",
+      "package": "mathlib",
+      "repo": "github.com/leanprover-community/mathlib4",
+      "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    {
+      "name": "KaehlerDifferential.D",
+      "module": "Mathlib.RingTheory.Kaehler.Basic",
+      "kind": "def",
+      "doc_url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/RingTheory/Kaehler/Basic.html#KaehlerDifferential.D",
       "package": "mathlib",
       "repo": "github.com/leanprover-community/mathlib4",
       "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
