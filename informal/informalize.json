@@ -1,0 +1,35 @@
+{
+  "schema": "formal-companion/informalize-runtime",
+  "schema_version": 1,
+  "id": "cohen-tauceti",
+  "job": "cohen-tauceti",
+  "main": "main.tex",
+  "library": {
+    "url": "https://github.com/TauCetiProject/TauCeti",
+    "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+    "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+    "theorem": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",
+    "prefix": "TauCeti"
+  },
+  "source_date_epoch": null,
+  "boxes": {
+    "res_dpi": 288,
+    "ink_level": 224,
+    "pad_bp": 3.0,
+    "frame_bp": 4.0
+  },
+  "tex_packages": [
+    "amsmath.sty",
+    "amssymb.sty",
+    "amsthm.sty",
+    "keyval.sty",
+    "xspace.sty",
+    "zref-savepos.sty",
+    "zref-abspage.sty",
+    "lmodern.sty",
+    "t1lmr.fd",
+    "geometry.sty",
+    "xcolor.sty",
+    "hyperref.sty"
+  ]
+}

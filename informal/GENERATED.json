@@ -1,0 +1,54 @@
+{
+  "schema": "formal-companion/informalize-generated",
+  "schema_version": 1,
+  "generator": {
+    "name": "formal-companion",
+    "version": "0.2.0",
+    "commit": "b17b44686b7e6c8479fc5cfc9fda1c93795d99b1"
+  },
+  "instance_files": [
+    "informalize.json"
+  ],
+  "files": [
+    {
+      "path": "LICENSE-runtime",
+      "sha256": "3655403548aed8112ff943e3116d9a7ab2d0cdcb7f61095ee804440646a4cb66"
+    },
+    {
+      "path": "STYLE.md",
+      "sha256": "45145a5beef68729f8a37d3648266036c72812f3892a270dd3d9023666946ebb"
+    },
+    {
+      "path": "fcmarkers.sty",
+      "sha256": "09cad45b9349de1fbb5ccf82c1ddf05e351ffec1e79f5dd25e7a4410b683b963"
+    },
+    {
+      "path": "tools/build_pdf.sh",
+      "sha256": "d8c49c98ea3fa29054912140cffa41f141d8afcc47f3a957c047cfdf7875fb62"
+    },
+    {
+      "path": "tools/canonical_pdf.sh",
+      "sha256": "d6e3fbf49cfd96b4e62b4079f95cc592bf6697b77993538135421d83ba9550e6"
+    },
+    {
+      "path": "tools/check_items.py",
+      "sha256": "6dda8b49ac80fb9a1679d22b8aeef5f18a288edf9b1c83e3369bebfb51fefcdd"
+    },
+    {
+      "path": "tools/extract_markers.py",
+      "sha256": "ed3ebe0940143a60908bb60f7095a0a821816e7934fe435da0eb0528bc618ac5"
+    },
+    {
+      "path": "tools/fccommon.py",
+      "sha256": "b604e6f7c1a262aa63acd7b406ee333b3b2ecb4e02761c9df9bb14f7fe178e35"
+    },
+    {
+      "path": "tools/fcitems.py",
+      "sha256": "7cb887cfc4be6ac705537b9351bb506a973ab7f041be839ea1e8e89a9da75dcc"
+    },
+    {
+      "path": "tools/proof_sheets.py",
+      "sha256": "280c520eaf26f8231d6a21be15ef849abd3ca687111c823b2e0c0b7872b58ad0"
+    }
+  ]
+}
