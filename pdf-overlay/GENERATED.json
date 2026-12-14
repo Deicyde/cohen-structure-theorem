@@ -145,7 +145,7 @@
     "count": 83,
     "directory": "annotations",
     "export": {
-      "commit": "fc173f2c9c24e87eb00c5e66dc11a6f2e5deee44",
+      "commit": "aecf63a625a74e1428468cd52763fc51edc97080",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -177,7 +177,7 @@
       },
       {
         "path": "informal/markers.json",
-        "sha256": "893d80de93fac091293e6f5cab1ea047cbd211d4144f32ab12b27e850b6ceedf"
+        "sha256": "d989a8dcfa1329ffc45102b7e2d3345cba5fe20b80dbb333c1770ae03f52f7bd"
       },
       {
         "path": "informal/notation.sty",
@@ -213,7 +213,7 @@
       },
       {
         "path": "tools/mathlib_hovers.py",
-        "sha256": "271ecc6af1bb090e7c53d748a0719674a6d774afe65542cb0ed5993d8705a4d2"
+        "sha256": "393c1457e369de51157fd8eb58a4f849a498437f97df4e5e3d0cb11e23740fe2"
       },
       {
         "path": "tools/proof_steps.py",
