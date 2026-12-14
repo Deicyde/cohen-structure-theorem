@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.263495, 0.873347, 0.47301, 0.024105]
+        "rect": [0.263495, 0.879959, 0.47301, 0.024105]
       },
       "title": "Correct the lift to a root",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.263495, 0.873347, 0.736505, 0.873347, 0.736505, 0.897452, 0.263495, 0.897452]
+            [0.263495, 0.879959, 0.736505, 0.879959, 0.736505, 0.904064, 0.263495, 0.904064]
           ],
           "region": "proof-1.2-s08-newton@p001"
         }
@@ -48,6 +48,10 @@
             "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
             "lines": [56, 95],
             "notation": [
+              {
+                "lean": "K",
+                "math": "$E$"
+              },
               {
                 "lean": "x + u * aeval x (minpoly K pb.gen)",
                 "math": "$b+uP(b)$"

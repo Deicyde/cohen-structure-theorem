@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.130391, 0.656881, 0.739218, 0.037564]
+        "rect": [0.130391, 0.786932, 0.739218, 0.036616]
       },
       "title": "Extend evaluation to power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.723098, 0.656881, 0.869609, 0.656881, 0.869609, 0.674873, 0.723098, 0.674873],
-            [0.130391, 0.674874, 0.864706, 0.674874, 0.864706, 0.694445, 0.130391, 0.694445]
+            [0.723905, 0.786932, 0.869609, 0.786932, 0.869609, 0.80382, 0.723905, 0.80382],
+            [0.130391, 0.803819, 0.864706, 0.803819, 0.864706, 0.823548, 0.130391, 0.823548]
           ],
           "region": "proof-3.1-s04-extend@p003"
         }
@@ -44,11 +44,15 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring.",
+            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring. The theorem `uniformContinuous_eval₂`, later in the file, shows that the extension is continuous.",
             "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
             "declaration": "MvPowerSeries.eval₂Hom",
             "lines": [226, 231],
             "notation": [
+              {
+                "lean": "R, S",
+                "math": "$A$, $R$"
+              },
               {
                 "lean": "eval₂Hom hφ ha",
                 "math": "$\\varphi$"

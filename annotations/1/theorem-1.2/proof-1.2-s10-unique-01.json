@@ -50,6 +50,14 @@
             "lines": [44, 56],
             "notation": [
               {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
+                "lean": "x",
+                "math": "$\\alpha$"
+              },
+              {
                 "lean": "f₁ x, f₂ x",
                 "math": "$b'+\\varepsilon$ and $b'$"
               },

@@ -1,21 +1,21 @@
 {
-  "id": "proof-3.1-s07-ideal",
+  "id": "proof-3.1-s08-ideal",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.130391, 0.739583, 0.739217, 0.03851]
+        "page": 4,
+        "rect": [0.130391, 0.123422, 0.739218, 0.0363]
       },
       "title": "The ideal of the variables generates the given ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.833537, 0.739583, 0.869608, 0.739583, 0.869608, 0.758838, 0.833537, 0.758838],
-            [0.130391, 0.758838, 0.270927, 0.758838, 0.270927, 0.778093, 0.130391, 0.778093]
+            [0.78999, 0.123422, 0.869609, 0.123422, 0.869609, 0.140467, 0.78999, 0.140467],
+            [0.130391, 0.140467, 0.227861, 0.140467, 0.227861, 0.159722, 0.130391, 0.159722]
           ],
-          "region": "proof-3.1-s07-ideal@p003"
+          "region": "proof-3.1-s08-ideal@p004"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s07-ideal-1",
+            "id": "proof-3.1-s08-ideal-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -72,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

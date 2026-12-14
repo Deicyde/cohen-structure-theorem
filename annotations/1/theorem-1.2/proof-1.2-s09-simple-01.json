@@ -49,6 +49,14 @@
             "lines": [56, 95],
             "notation": [
               {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
+                "lean": "x",
+                "math": "$b$"
+              },
+              {
                 "lean": "pb.liftEquiv.symm",
                 "math": "The homomorphism determined by a root"
               }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.494782, 0.320707, 0.248243, 0.017361]
+        "rect": [0.528731, 0.340593, 0.24844, 0.017361]
       },
       "title": "The lift on $p$-th powers is a partial lift",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.494782, 0.320707, 0.743025, 0.320707, 0.743025, 0.338068, 0.494782, 0.338068]
+            [0.528731, 0.340593, 0.777171, 0.340593, 0.777171, 0.357954, 0.528731, 0.357954]
           ],
           "region": "proof-1.2-s20-base@p002"
         }
@@ -28,7 +28,7 @@
         "lines": [222, 222],
         "module": "TauCeti.RingTheory.Smooth.Field"
       },
-      "title": "The lift on $p$-th powers is a partial lift",
+      "title": "Define the pair on $p$-th powers",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
@@ -42,7 +42,6 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`mk_powFieldLift` supplies the fact that $\\psi$ lifts $f|_{L^p}$.",
             "conclusion": "The pair $(L^p,\\psi)$ is the starting point of the argument.",
             "declaration": "exists_comp_eq_of_charP",
             "lines": [219, 246],
@@ -63,6 +62,54 @@
           }
         }
       }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [231, 231],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Check that the pair belongs to the family",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s20-base-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L231-L231",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The pair is the starting element in `zorn_le_nonempty₀`. The first half of the line finishes the bound for chains.",
+            "conclusion": "It extends itself and lifts $f|_{L^p}$, so it belongs to the family.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "base",
+                "math": "$(L^p,\\psi)$"
+              },
+              {
+                "lean": "le_rfl",
+                "math": "It extends itself"
+              },
+              {
+                "lean": "mk_powFieldLift p hpB hI f",
+                "math": "It lifts $f|_{L^p}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 231,
+            "text": "    exact (hcS hψ).2 _) base ⟨le_rfl, mk_powFieldLift p hpB hI f⟩"
+          }
+        }
+      }
     }
   ],
   "extensions": {
@@ -72,8 +119,8 @@
         "printed": [2]
       },
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "Define the pair, then check that it belongs to the family."
       },
       "provenance": {
         "actor": "agent",

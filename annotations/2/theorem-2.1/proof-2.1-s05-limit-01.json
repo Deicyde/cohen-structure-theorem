@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.132842, 0.140783, 0.693977, 0.020676]
+        "rect": [0.132842, 0.209596, 0.693977, 0.020676]
       },
       "title": "Pass to the limit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.140783, 0.826819, 0.140783, 0.826819, 0.161459, 0.132842, 0.161459]
+            [0.132842, 0.209596, 0.826819, 0.209596, 0.826819, 0.230272, 0.132842, 0.230272]
           ],
           "region": "proof-2.1-s05-limit@p003"
         }
@@ -48,6 +48,10 @@
             "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
             "lines": [82, 88],
             "notation": [
+              {
+                "lean": "S, I",
+                "math": "$R$ and $\\mathfrak m$"
+              },
               {
                 "lean": "liftAdicCompletionAux I f",
                 "math": "The maps $s_n$"
@@ -93,8 +97,12 @@
             "lines": [94, 100],
             "notation": [
               {
-                "lean": "S",
-                "math": "$R$"
+                "lean": "R",
+                "math": "$k$"
+              },
+              {
+                "lean": "S, I",
+                "math": "$R$ and $\\mathfrak m$"
               },
               {
                 "lean": "AdicCompletion.ofAlgEquiv I",
@@ -118,7 +126,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Map to the inverse limit, then identify it with $R$."
       },
       "provenance": {
         "actor": "agent",

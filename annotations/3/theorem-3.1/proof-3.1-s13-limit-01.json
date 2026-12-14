@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s12-limit",
+  "id": "proof-3.1-s13-limit",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 4,
-        "rect": [0.132842, 0.104167, 0.731864, 0.019255]
+        "rect": [0.132842, 0.315341, 0.731864, 0.019255]
       },
       "title": "Pass to the limit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.104167, 0.864706, 0.104167, 0.864706, 0.123422, 0.132842, 0.123422]
+            [0.132842, 0.315341, 0.864706, 0.315341, 0.864706, 0.334596, 0.132842, 0.334596]
           ],
-          "region": "proof-3.1-s12-limit@p004"
+          "region": "proof-3.1-s13-limit@p004"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s12-limit-1",
+            "id": "proof-3.1-s13-limit-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -50,6 +50,10 @@
               {
                 "lean": "x",
                 "math": "The sequence $F_m$"
+              },
+              {
+                "lean": "I, M",
+                "math": "$J$, $A[[X_1,\\dots,X_n]]$"
               }
             ]
           },
@@ -74,7 +78,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s12-limit-2",
+            "id": "proof-3.1-s13-limit-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -113,7 +117,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Form the limit in the completion, then realize it as a power series."
       },
       "provenance": {
         "actor": "agent",

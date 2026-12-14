@@ -5,17 +5,19 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.130391, 0.862374, 0.739218, 0.039457]
+        "page": 3,
+        "rect": [0.130391, 0.104167, 0.739218, 0.069759]
       },
       "title": "Lift along nilpotent ideals",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.336289, 0.862374, 0.869609, 0.862374, 0.869609, 0.883523, 0.336289, 0.883523],
-            [0.130391, 0.883523, 0.468163, 0.883523, 0.468163, 0.901831, 0.130391, 0.901831]
+            [0.340437, 0.104167, 0.869609, 0.104167, 0.869609, 0.122791, 0.340437, 0.122791],
+            [0.130391, 0.12279, 0.869608, 0.12279, 0.869608, 0.14094, 0.130391, 0.14094],
+            [0.130391, 0.140941, 0.869608, 0.140941, 0.869608, 0.157829, 0.130391, 0.157829],
+            [0.130391, 0.157828, 0.347797, 0.157828, 0.347797, 0.173926, 0.130391, 0.173926]
           ],
-          "region": "proof-2.1-s01-nilpotent@p002"
+          "region": "proof-2.1-s01-nilpotent@p003"
         }
       }
     }
@@ -49,6 +51,10 @@
             "declaration": "Algebra.FormallySmooth.exists_lift",
             "lines": [125, 143],
             "notation": [
+              {
+                "lean": "R, A",
+                "math": "$k$, $A$"
+              },
               {
                 "lean": "I",
                 "math": "The smaller ideal, such as $I^2$"
@@ -94,6 +100,10 @@
             "lines": [122, 136],
             "notation": [
               {
+                "lean": "R, A",
+                "math": "$k$, $A$"
+              },
+              {
                 "lean": "I",
                 "math": "The smaller ideal, such as $I^2$"
               },
@@ -114,12 +124,12 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Existence and uniqueness follow by the same induction on the ideal."
       },
       "provenance": {
         "actor": "agent",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.269718, 0.451547, 0.539206, 0.018782]
+        "rect": [0.269718, 0.679451, 0.539206, 0.018782]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.269718, 0.451547, 0.808924, 0.451547, 0.808924, 0.470329, 0.269718, 0.470329]
+            [0.269718, 0.679451, 0.808924, 0.679451, 0.808924, 0.698233, 0.269718, 0.698233]
           ],
           "region": "proof-4.1-s02-present@p004"
         }
@@ -42,7 +42,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "Apply the evaluation theorem to $s$ and the given generators.",
+            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_\\kappa=s$ and $\\varphi(X_i)=x_i$.",
             "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
             "lines": [148, 156],
             "notation": [

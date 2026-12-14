@@ -1,20 +1,21 @@
 {
-  "id": "proof-3.1-s10-constants",
+  "id": "proof-3.1-s11-constants",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.347761, 0.826862, 0.271352, 0.018308]
+        "page": 4,
+        "rect": [0.130391, 0.219066, 0.739218, 0.039772]
       },
       "title": "Approximate the coefficients by constants",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.347761, 0.826862, 0.619113, 0.826862, 0.619113, 0.84517, 0.347761, 0.84517]
+            [0.705268, 0.219066, 0.869609, 0.219066, 0.869609, 0.237848, 0.705268, 0.237848],
+            [0.130391, 0.237847, 0.247057, 0.237847, 0.247057, 0.258838, 0.130391, 0.258838]
           ],
-          "region": "proof-3.1-s10-constants@p003"
+          "region": "proof-3.1-s11-constants@p004"
         }
       }
     }
@@ -33,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s10-constants-1",
+            "id": "proof-3.1-s11-constants-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -72,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

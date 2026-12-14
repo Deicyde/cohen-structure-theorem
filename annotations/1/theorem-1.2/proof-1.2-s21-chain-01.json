@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.130391, 0.320707, 0.739217, 0.033775]
+        "rect": [0.130391, 0.340593, 0.739217, 0.033776]
       },
       "title": "Chains of partial lifts have upper bounds",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.748335, 0.320707, 0.869608, 0.320707, 0.869608, 0.338068, 0.748335, 0.338068],
-            [0.130391, 0.338068, 0.522015, 0.338068, 0.522015, 0.354482, 0.130391, 0.354482]
+            [0.782492, 0.340593, 0.869608, 0.340593, 0.869608, 0.357954, 0.782492, 0.357954],
+            [0.130391, 0.357955, 0.557448, 0.357955, 0.557448, 0.374369, 0.130391, 0.374369]
           ],
           "region": "proof-1.2-s21-chain@p002"
         }
@@ -97,7 +97,11 @@
               },
               {
                 "lean": "y",
-                "math": "A member of the chain"
+                "math": "The given member of the chain"
+              },
+              {
+                "lean": "ψ",
+                "math": "A member whose field contains the element $x$; not the $\\psi$ of the text"
               }
             ]
           },
@@ -117,7 +121,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Glue the homomorphisms, then check that the union is an upper bound."
       },
       "provenance": {
         "actor": "agent",

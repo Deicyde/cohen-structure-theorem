@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s13-value",
+  "id": "proof-3.1-s14-value",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 4,
-        "rect": [0.132842, 0.123422, 0.639281, 0.019571]
+        "rect": [0.132842, 0.334596, 0.647334, 0.017835]
       },
       "title": "The limit has the required value",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.123422, 0.772123, 0.123422, 0.772123, 0.142993, 0.132842, 0.142993]
+            [0.132842, 0.334596, 0.780176, 0.334596, 0.780176, 0.352431, 0.132842, 0.352431]
           ],
-          "region": "proof-3.1-s13-value@p004"
+          "region": "proof-3.1-s14-value@p004"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s13-value-1",
+            "id": "proof-3.1-s14-value-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -51,6 +51,10 @@
               {
                 "lean": "x",
                 "math": "$F$"
+              },
+              {
+                "lean": "I, N",
+                "math": "$J$, $R$"
               },
               {
                 "lean": "of I N",

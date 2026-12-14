@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.270193, 0.696961, 0.459614, 0.040379]
+        "rect": [0.270193, 0.832243, 0.459614, 0.040379]
       },
       "title": "Evaluate a power series as a convergent sum",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.270193, 0.696961, 0.729807, 0.696961, 0.729807, 0.73734, 0.270193, 0.73734]
+            [0.270193, 0.832243, 0.729807, 0.832243, 0.729807, 0.872622, 0.270193, 0.872622]
           ],
           "region": "proof-3.1-s05-series@p003"
         }
@@ -26,7 +26,7 @@
       "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
       "location": {
         "declaration": "MvPowerSeries.hasSum_eval₂",
-        "lines": [264, 267],
+        "lines": [264, 272],
         "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
       },
       "title": "Evaluate a power series as a convergent sum",
@@ -38,7 +38,7 @@
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L264-L267",
+            "fragment": "L264-L272",
             "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Evaluation.lean",
             "resolution": "exact"
           },
@@ -48,6 +48,10 @@
             "declaration": "MvPowerSeries.hasSum_eval₂",
             "lines": [264, 272],
             "notation": [
+              {
+                "lean": "R, S",
+                "math": "$A$, $R$"
+              },
               {
                 "lean": "φ (coeff d f)",
                 "math": "$s(a_d)$"
@@ -60,7 +64,7 @@
           },
           "snippet": {
             "line": 264,
-            "text": "theorem hasSum_eval₂ (hφ : Continuous φ) (ha : HasEval a) (f : MvPowerSeries σ R) :\n    HasSum\n    (fun (d : σ →₀ ℕ) ↦ φ (coeff d f) * (d.prod fun s e => (a s) ^ e))\n    (MvPowerSeries.eval₂ φ a f) := by"
+            "text": "theorem hasSum_eval₂ (hφ : Continuous φ) (ha : HasEval a) (f : MvPowerSeries σ R) :\n    HasSum\n    (fun (d : σ →₀ ℕ) ↦ φ (coeff d f) * (d.prod fun s e => (a s) ^ e))\n    (MvPowerSeries.eval₂ φ a f) := by\n  rw [← coe_eval₂Hom hφ ha, eval₂Hom_eq_extend hφ ha]\n  convert! (hasSum_of_monomials_self f).map (eval₂Hom hφ ha) (?_) with d\n  · simp only [Function.comp_apply, coe_eval₂Hom, ← MvPolynomial.coe_monomial,\n      eval₂_coe, eval₂_monomial]\n  · rw [coe_eval₂Hom]; exact continuous_eval₂ hφ ha"
           }
         }
       }

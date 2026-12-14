@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.132842, 0.587437, 0.341891, 0.020991]
+        "rect": [0.132842, 0.606061, 0.599512, 0.019571]
       },
       "title": "The extension still lifts the given map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.587437, 0.474733, 0.587437, 0.474733, 0.608428, 0.132842, 0.608428]
+            [0.132842, 0.606061, 0.732354, 0.606061, 0.732354, 0.625632, 0.132842, 0.625632]
           ],
           "region": "proof-1.2-s28-lifts@p002"
         }
@@ -42,8 +42,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The two homomorphisms are the reduction of $g'$ modulo $I$ and the restriction of $f$.",
-            "conclusion": "Two homomorphisms on $M(a)$ that agree on $M$ and at $a$ are equal.",
+            "conclusion": "The reduction of $g'$ and the restriction of $f$ agree on $M$ and at $a$, hence on $M(a)$.",
             "declaration": "PartialLift.mk_emb_of_le",
             "lines": [156, 168],
             "notation": [

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.535058, 0.212437, 0.155489, 0.019255]
+        "rect": [0.132842, 0.298453, 0.155489, 0.015625]
       },
       "title": "Conclude that the sections agree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.535058, 0.212437, 0.690547, 0.212437, 0.690547, 0.231692, 0.535058, 0.231692]
+            [0.132842, 0.298453, 0.288331, 0.298453, 0.288331, 0.314078, 0.132842, 0.314078]
           ],
           "region": "proof-2.1-s09-equal@p003"
         }
@@ -54,6 +54,10 @@
               {
                 "lean": "g₁, g₂",
                 "math": "$s$, $t$"
+              },
+              {
+                "lean": "I",
+                "math": "$\\mathfrak m$"
               }
             ]
           },

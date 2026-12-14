@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.130391, 0.587437, 0.739218, 0.03851]
+        "rect": [0.130391, 0.625631, 0.739218, 0.035669]
       },
       "title": "The maximal lift is defined everywhere",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.78739, 0.587437, 0.869609, 0.587437, 0.869609, 0.608428, 0.78739, 0.608428],
-            [0.130391, 0.608428, 0.347965, 0.608428, 0.347965, 0.625947, 0.130391, 0.625947]
+            [0.605183, 0.625631, 0.869609, 0.625631, 0.869609, 0.642992, 0.605183, 0.642992],
+            [0.130391, 0.642992, 0.171191, 0.642992, 0.171191, 0.6613, 0.130391, 0.6613]
           ],
           "region": "proof-1.2-s30-total@p002"
         }
@@ -26,15 +26,59 @@
       "uri": "https://github.com/TauCetiProject/TauCeti",
       "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
       "location": {
-        "lines": [245, 246],
+        "lines": [233, 234],
         "module": "TauCeti.RingTheory.Smooth.Field"
       },
-      "title": "The maximal lift is defined everywhere",
+      "title": "Every element lies in the domain",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
             "id": "proof-1.2-s30-total-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L233-L234",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The contradiction is the argument of the preceding steps.",
+            "conclusion": "Every $a\\in L$ lies in $M$, by contradiction.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ.carrier = ⊤",
+                "math": "$M=L$"
+              },
+              {
+                "lean": "ha",
+                "math": "The assumption $a\\notin M$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 233,
+            "text": "  have htop : φ.carrier = ⊤ := by\n    refine eq_top_iff.mpr fun a _ ↦ by_contra fun ha ↦ ?_"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [245, 246],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The maximal homomorphism is the lift",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s30-total-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -72,8 +116,8 @@
         "printed": [2]
       },
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "Conclude that $M=L$, then identify $g$ with a homomorphism on $L$."
       },
       "provenance": {
         "actor": "agent",

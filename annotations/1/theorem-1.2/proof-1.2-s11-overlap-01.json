@@ -49,6 +49,10 @@
             "lines": [98, 156],
             "notation": [
               {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
                 "lean": "y",
                 "math": "$\\alpha$"
               },

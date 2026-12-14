@@ -50,6 +50,10 @@
             "lines": [98, 156],
             "notation": [
               {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
                 "lean": "K⟮x, y⟯",
                 "math": "$E(x,y)$"
               }

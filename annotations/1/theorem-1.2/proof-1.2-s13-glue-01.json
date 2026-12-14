@@ -50,6 +50,10 @@
             "lines": [98, 156],
             "notation": [
               {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
                 "lean": "g x (IntermediateField.AdjoinSimple.gen K x)",
                 "math": "The value of the common lift at $x$"
               }

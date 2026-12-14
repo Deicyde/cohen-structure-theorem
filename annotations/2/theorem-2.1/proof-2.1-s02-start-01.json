@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.160516, 0.102588, 0.277245, 0.02036]
+        "rect": [0.160516, 0.173927, 0.277245, 0.017677]
       },
       "title": "Start from the identity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.160516, 0.102588, 0.437761, 0.102588, 0.437761, 0.122948, 0.160516, 0.122948]
+            [0.160516, 0.173927, 0.437761, 0.173927, 0.437761, 0.191604, 0.160516, 0.191604]
           ],
           "region": "proof-2.1-s02-start@p003"
         }
@@ -86,14 +86,18 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The equality $I=I^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $S/I^0$.",
-            "conclusion": "The first map $s_1$ is the given map to $S/I$.",
+            "bookkeeping": "The equality $\\mathfrak m=\\mathfrak m^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $R/\\mathfrak m^0$.",
+            "conclusion": "The first map $s_1$ is the given map to $R/\\mathfrak m$.",
             "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
             "lines": [36, 52],
             "notation": [
               {
                 "lean": "f",
                 "math": "$s_1$"
+              },
+              {
+                "lean": "R",
+                "math": "$k$"
               },
               {
                 "lean": "S, I",
@@ -117,7 +121,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "TauCeti lifts the identity of $\\kappa$, and Mathlib starts the sequence from that map."
       },
       "provenance": {
         "actor": "agent",

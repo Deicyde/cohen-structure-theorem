@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s11-correct",
+  "id": "proof-3.1-s12-correct",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.319954, 0.866495, 0.360093, 0.039666]
+        "page": 4,
+        "rect": [0.319954, 0.267348, 0.360093, 0.039666]
       },
       "title": "Improve the approximation by one power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.319954, 0.866495, 0.680047, 0.866495, 0.680047, 0.906161, 0.319954, 0.906161]
+            [0.319954, 0.267348, 0.680047, 0.267348, 0.680047, 0.307014, 0.319954, 0.307014]
           ],
-          "region": "proof-3.1-s11-correct@p003"
+          "region": "proof-3.1-s12-correct@p004"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s11-correct-1",
+            "id": "proof-3.1-s12-correct-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -43,10 +43,19 @@
             "resolution": "exact"
           },
           "proof_context": {
+            "bookkeeping": "Lean's `r` is $G_j$, not $r_j$.",
             "conclusion": "Replacing $r_j$ by the image of a constant changes each product by an element of $I^{m+1}$.",
             "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
             "lines": [373, 389],
             "notation": [
+              {
+                "lean": "r",
+                "math": "$G_j$"
+              },
+              {
+                "lean": "y",
+                "math": "$r_j$"
+              },
               {
                 "lean": "x",
                 "math": "The constant $a_j$"
@@ -78,7 +87,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s11-correct-2",
+            "id": "proof-3.1-s12-correct-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -116,12 +125,12 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Correct one product at a time, then add the correction to $F_m$."
       },
       "provenance": {
         "actor": "agent",

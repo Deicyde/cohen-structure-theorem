@@ -1,20 +1,21 @@
 {
-  "id": "proof-3.1-s08-sequence",
+  "id": "proof-3.1-s10-expand",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.294678, 0.781518, 0.410643, 0.02135]
+        "page": 4,
+        "rect": [0.130391, 0.199811, 0.739217, 0.038037]
       },
-      "title": "Construct successive approximations",
+      "title": "Expand the error",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.294678, 0.781518, 0.705321, 0.781518, 0.705321, 0.802868, 0.294678, 0.802868]
+            [0.254339, 0.199811, 0.869608, 0.199811, 0.869608, 0.219066, 0.254339, 0.219066],
+            [0.130391, 0.219066, 0.698302, 0.219066, 0.698302, 0.237848, 0.130391, 0.237848]
           ],
-          "region": "proof-3.1-s08-sequence@p003"
+          "region": "proof-3.1-s10-expand@p004"
         }
       }
     }
@@ -25,50 +26,46 @@
       "uri": "https://github.com/leanprover-community/mathlib4",
       "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
       "location": {
-        "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
-        "lines": [421, 422],
+        "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+        "lines": [377, 378],
         "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
       },
-      "title": "Construct successive approximations",
+      "title": "Expand the error",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s08-sequence-1",
+            "id": "proof-3.1-s10-expand-1",
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L421-L422",
+            "fragment": "L377-L378",
             "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Mathlib proves a statement about modules over the ring $A[[X_1,\\dots,X_n]]$. Its submodule `I ^ n • ⊤` of $R$ is the ideal $I^n$ of the text.",
-            "conclusion": "The required sequence is Cauchy, and its images approximate the given element.",
-            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
-            "lines": [418, 439],
+            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums. Its `r` is $G_j$, not $r_j$.",
+            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
+            "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
+            "lines": [373, 389],
             "notation": [
-              {
-                "lean": "x n",
-                "math": "$F_m$"
-              },
-              {
-                "lean": "eval I _ n y",
-                "math": "The class of $y$ modulo $I^m$"
-              },
               {
                 "lean": "I",
                 "math": "$J$"
               },
               {
-                "lean": "f",
-                "math": "$\\varphi$"
+                "lean": "r, hr",
+                "math": "$G_j\\in J^m$"
+              },
+              {
+                "lean": "y",
+                "math": "$r_j$"
               }
             ]
           },
           "snippet": {
-            "line": 421,
-            "text": "  suffices h : ∃ x : ℕ → M, ∀ n, x n ≡ x (n + 1) [SMOD (I ^ n • ⊤ : Submodule R M)] ∧\n      Submodule.Quotient.mk (f (x n)) = eval I _ n y by"
+            "line": 377,
+            "text": "  induction hy using smul_induction_on' with\n  | smul r hr y _ =>"
           }
         }
       }
@@ -77,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

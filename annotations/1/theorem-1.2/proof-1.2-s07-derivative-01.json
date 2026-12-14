@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.211939, 0.842014, 0.652767, 0.016572]
+        "rect": [0.211939, 0.848643, 0.652767, 0.016572]
       },
       "title": "Separability makes the derivative a unit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.211939, 0.842014, 0.864706, 0.842014, 0.864706, 0.858586, 0.211939, 0.858586]
+            [0.211939, 0.848643, 0.864706, 0.848643, 0.864706, 0.865215, 0.211939, 0.865215]
           ],
           "region": "proof-1.2-s07-derivative@p001"
         }
@@ -48,6 +48,14 @@
             "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
             "lines": [56, 95],
             "notation": [
+              {
+                "lean": "K",
+                "math": "$E$"
+              },
+              {
+                "lean": "x",
+                "math": "$b$"
+              },
               {
                 "lean": "(aeval x) (derivative (minpoly K pb.gen))",
                 "math": "$P'(b)$"

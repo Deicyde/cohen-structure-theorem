@@ -8,7 +8,7 @@
         "page": 2,
         "rect": [0.527993, 0.193024, 0.138245, 0.016888]
       },
-      "title": "The prime vanishes in the target",
+      "title": "The prime $p$ is zero in $B$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
@@ -28,7 +28,7 @@
         "lines": [265, 265],
         "module": "TauCeti.RingTheory.Smooth.Field"
       },
-      "title": "The prime vanishes in the target",
+      "title": "The prime $p$ is zero in $B$",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {

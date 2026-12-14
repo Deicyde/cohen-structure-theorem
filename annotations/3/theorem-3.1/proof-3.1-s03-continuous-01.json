@@ -6,14 +6,15 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.130391, 0.640152, 0.739218, 0.034721]
+        "rect": [0.130391, 0.751894, 0.739218, 0.051926]
       },
       "title": "Polynomial evaluation is continuous",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.737476, 0.640152, 0.869609, 0.640152, 0.869609, 0.656882, 0.737476, 0.656882],
-            [0.130391, 0.656881, 0.717817, 0.656881, 0.717817, 0.674873, 0.130391, 0.674873]
+            [0.737476, 0.751894, 0.869609, 0.751894, 0.869609, 0.768624, 0.737476, 0.768624],
+            [0.130391, 0.768624, 0.869608, 0.768624, 0.869608, 0.786932, 0.130391, 0.786932],
+            [0.130391, 0.786932, 0.718892, 0.786932, 0.718892, 0.80382, 0.130391, 0.80382]
           ],
           "region": "proof-3.1-s03-continuous@p003"
         }
@@ -27,7 +28,7 @@
       "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
       "location": {
         "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
-        "lines": [172, 191],
+        "lines": [160, 191],
         "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
       },
       "title": "Polynomial evaluation is continuous",
@@ -39,16 +40,20 @@
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L172-L191",
+            "fragment": "L160-L191",
             "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Evaluation.lean",
             "resolution": "exact"
           },
           "proof_context": {
             "bookkeeping": "Mathlib treats any topology defined by ideals. If $X^d$ is not among the finitely many exceptions, one of its variables has a large enough exponent for the corresponding power of $x_i$ to lie in the ideal.",
-            "conclusion": "Outside a finite set of exponents, every monomial is sent into the given open ideal.",
+            "conclusion": "If the coefficients at finitely many exponents are sent into the open ideal, so is the polynomial.",
             "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
             "lines": [155, 191],
             "notation": [
+              {
+                "lean": "R, S",
+                "math": "$A$, $R$"
+              },
               {
                 "lean": "I",
                 "math": "The open ideal, such as $I^m$"
@@ -59,13 +64,13 @@
               },
               {
                 "lean": "φ, a",
-                "math": "The map on coefficients and the values of the variables"
+                "math": "$s$ and the $x_i$"
               }
             ]
           },
           "snippet": {
-            "line": 172,
-            "text": "  let n₀ : σ →₀ ℕ := .ofSupportFinite n hn\n  let D := Iic n₀\n  have hD : Set.Finite D := finite_Iic _\n  have : ∀ d ∈ D, ∀ᶠ (p : MvPolynomial σ R) in 𝓝 0, φ (p.coeff d) ∈ I := fun d hd ↦ by\n    have : Tendsto (φ ∘ coeff d ∘ toMvPowerSeries) (𝓝 0) (𝓝 0) :=\n      hφ.comp (continuous_coeff R d) |>.comp continuous_induced_dom |>.tendsto' 0 0 (map_zero _)\n    filter_upwards [this.eventually_mem hI] with f hf\n    simpa using hf\n  rw [← hD.eventually_all] at this\n  filter_upwards [this] with p hp\n  rw [coe_eval₂Hom, SetLike.mem_coe, eval₂_eq]\n  apply Ideal.sum_mem\n  intro d _\n  by_cases hd : d ∈ D\n  · exact Ideal.mul_mem_right _ _ (hp d hd)\n  · apply Ideal.mul_mem_left\n    simp only [mem_Iic, D, Finsupp.le_iff] at hd\n    push Not at hd\n    rcases hd with ⟨s, hs', hs⟩\n    exact I.prod_mem hs' (I.pow_mem_of_pow_mem (Nat.sInf_mem (hn_ne s)) hs)"
+            "line": 160,
+            "text": "  apply uniformContinuous_of_continuousAt_zero\n  rw [ContinuousAt, map_zero, IsLinearTopology.hasBasis_ideal.tendsto_right_iff]\n  intro I hI\n  let n : σ → ℕ := fun s ↦ sInf {n : ℕ | (a s) ^ n.succ ∈ I}\n  have hn_ne : ∀ s, Set.Nonempty {n : ℕ | (a s) ^ n.succ ∈ I} := fun s ↦ by\n    rcases ha.hpow s |>.eventually_mem hI |>.exists_forall_of_atTop with ⟨n, hn⟩\n    use n\n    simpa using hn n.succ n.le_succ\n  have hn : Set.Finite (n.support) := by\n    change n =ᶠ[cofinite] 0\n    filter_upwards [ha.tendsto_zero.eventually_mem hI] with s has\n    simpa [n, Pi.zero_apply, Nat.sInf_eq_zero, or_iff_left (hn_ne s).ne_empty] using has\n  let n₀ : σ →₀ ℕ := .ofSupportFinite n hn\n  let D := Iic n₀\n  have hD : Set.Finite D := finite_Iic _\n  have : ∀ d ∈ D, ∀ᶠ (p : MvPolynomial σ R) in 𝓝 0, φ (p.coeff d) ∈ I := fun d hd ↦ by\n    have : Tendsto (φ ∘ coeff d ∘ toMvPowerSeries) (𝓝 0) (𝓝 0) :=\n      hφ.comp (continuous_coeff R d) |>.comp continuous_induced_dom |>.tendsto' 0 0 (map_zero _)\n    filter_upwards [this.eventually_mem hI] with f hf\n    simpa using hf\n  rw [← hD.eventually_all] at this\n  filter_upwards [this] with p hp\n  rw [coe_eval₂Hom, SetLike.mem_coe, eval₂_eq]\n  apply Ideal.sum_mem\n  intro d _\n  by_cases hd : d ∈ D\n  · exact Ideal.mul_mem_right _ _ (hp d hd)\n  · apply Ideal.mul_mem_left\n    simp only [mem_Iic, D, Finsupp.le_iff] at hd\n    push Not at hd\n    rcases hd with ⟨s, hs', hs⟩\n    exact I.prod_mem hs' (I.pow_mem_of_pow_mem (Nat.sInf_mem (hn_ne s)) hs)"
           }
         }
       }

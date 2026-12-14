@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.130391, 0.824811, 0.739217, 0.033775]
+        "rect": [0.130391, 0.831282, 0.739217, 0.033933]
       },
       "title": "The chosen lift is a root modulo the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.821654, 0.824811, 0.869608, 0.824811, 0.869608, 0.842014, 0.821654, 0.842014],
-            [0.130391, 0.842014, 0.2067, 0.842014, 0.2067, 0.858586, 0.130391, 0.858586]
+            [0.821654, 0.831282, 0.869608, 0.831282, 0.869608, 0.848643, 0.821654, 0.848643],
+            [0.130391, 0.848643, 0.2067, 0.848643, 0.2067, 0.865215, 0.130391, 0.865215]
           ],
           "region": "proof-1.2-s06-approximate@p001"
         }
@@ -44,11 +44,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "In this lemma the base field is called `K`; here it is $E$.",
             "conclusion": "Since $P(\\alpha)=0$, the image of $P(b)$ in $B/I$ is zero.",
             "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
             "lines": [56, 95],
             "notation": [
+              {
+                "lean": "K",
+                "math": "$E$"
+              },
               {
                 "lean": "x",
                 "math": "$b$"

@@ -1,0 +1,85 @@
+{
+  "id": "proof-3.1-s06-values",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.132842, 0.880997, 0.389196, 0.021465]
+      },
+      "title": "Determine the values on constants and variables",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.132842, 0.880997, 0.522038, 0.880997, 0.522038, 0.902462, 0.132842, 0.902462]
+          ],
+          "region": "proof-3.1-s06-values@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [352, 354],
+        "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Determine the values on constants and variables",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s06-values-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L352-L354",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The lemmas `eval₂_C` and `eval₂_X` compute the two values.",
+            "conclusion": "Evaluating a constant gives its image under $s$, and evaluating $X_i$ gives $x_i$.",
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "lines": [336, 354],
+            "notation": [
+              {
+                "lean": "eval₂Hom hs' ha",
+                "math": "$\\varphi$"
+              },
+              {
+                "lean": "x i",
+                "math": "$x_i$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 352,
+            "text": "  · ext a\n    simp [coe_eval₂Hom, eval₂_C]\n  · simp [coe_eval₂Hom, eval₂_X]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
