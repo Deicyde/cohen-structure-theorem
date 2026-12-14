@@ -1,0 +1,241 @@
+{
+ "schema": "formal-companion/informalize-markers",
+ "schema_version": 1,
+ "job": "cohen-tauceti",
+ "source_commit": "c674649fdc9454f2b8e59cc3b05e7d4ba213f5bd",
+ "pdf_sha256": "ea6441cb2fa2ba8678668e87f2e7b6c3ff0873859cfd3ed0610d3f5a21bda40d",
+ "pages": 4,
+ "page_size_pt": [612.0, 792.0],
+ "boxes_config": {
+  "res_dpi": 288,
+  "ink_level": 224,
+  "pad_bp": 3.0,
+  "frame_bp": 4.0
+ },
+ "box_format": "[page, x, y, w, h]; page 1-based; fractions of the page from the top left",
+ "entries": [
+  {
+   "id": "1.1",
+   "kind": "lemma",
+   "label": "item:1.1",
+   "number": "1.1",
+   "section": "1",
+   "title": "Lifting $p$-th powers",
+   "parts": [],
+   "decls": [
+    "Ideal.Quotient.powLift",
+    "Ideal.Quotient.powLift_mk"
+   ],
+   "boxes": [
+    [1, 0.130391, 0.522096, 0.739217, 0.055871]
+   ]
+  },
+  {
+   "id": "1.2",
+   "kind": "theorem",
+   "label": "item:1.2",
+   "number": "1.2",
+   "section": "1",
+   "title": "Extensions of perfect fields",
+   "parts": [],
+   "decls": [
+    "TauCeti.formallySmooth_of_perfectField"
+   ],
+   "boxes": [
+    [1, 0.130391, 0.65404, 0.739217, 0.037879]
+   ]
+  },
+  {
+   "id": "2.1",
+   "kind": "theorem",
+   "label": "item:2.1",
+   "number": "2.1",
+   "section": "2",
+   "title": "Lifting the residue field",
+   "parts": [],
+   "decls": [
+    "TauCeti.residueFieldSection",
+    "TauCeti.residue_residueFieldSection",
+    "TauCeti.eq_residueFieldSection"
+   ],
+   "boxes": [
+    [2, 0.130391, 0.798927, 0.739217, 0.05524]
+   ]
+  },
+  {
+   "id": "2.2",
+   "kind": "theorem",
+   "label": "item:2.2",
+   "number": "2.2",
+   "section": "2",
+   "title": "Existence of a coefficient field",
+   "parts": [],
+   "decls": [
+    "TauCeti.exists_residueFieldSection"
+   ],
+   "boxes": [
+    [3, 0.130391, 0.233902, 0.739217, 0.037879]
+   ]
+  },
+  {
+   "id": "3.1",
+   "kind": "theorem",
+   "label": "item:3.1",
+   "number": "3.1",
+   "section": "3",
+   "title": "Power series onto a complete ring",
+   "parts": [],
+   "decls": [
+    "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
+   ],
+   "boxes": [
+    [3, 0.130391, 0.470644, 0.739217, 0.105429]
+   ]
+  },
+  {
+   "id": "4.1",
+   "kind": "theorem",
+   "label": "item:4.1",
+   "number": "4.1",
+   "section": "4",
+   "title": "Presentation from generators",
+   "parts": [],
+   "decls": [
+    "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
+   ],
+   "boxes": [
+    [4, 0.130391, 0.244634, 0.739217, 0.177399]
+   ]
+  },
+  {
+   "id": "4.2",
+   "kind": "theorem",
+   "label": "item:4.2",
+   "number": "4.2",
+   "section": "4",
+   "title": "The Cohen structure theorem",
+   "parts": [],
+   "decls": [
+    "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
+   ],
+   "boxes": [
+    [4, 0.130391, 0.481376, 0.739217, 0.100379]
+   ]
+  },
+  {
+   "id": "notion:Algebra.FormallySmooth",
+   "notion": "Algebra.FormallySmooth",
+   "words": "formally smooth",
+   "label": "notion:1",
+   "number": "n1",
+   "boxes": [
+    [1, 0.699431, 0.366477, 0.12854, 0.017835]
+   ]
+  },
+  {
+   "id": "notion:PerfectField",
+   "notion": "PerfectField",
+   "words": "perfect field",
+   "label": "notion:2",
+   "number": "n2",
+   "boxes": [
+    [1, 0.726662, 0.65404, 0.093956, 0.019571]
+   ]
+  },
+  {
+   "id": "notion:Algebra.FormallyUnramified",
+   "notion": "Algebra.FormallyUnramified",
+   "words": "formally unramified",
+   "label": "notion:3",
+   "number": "n3",
+   "boxes": [
+    [2, 0.270706, 0.684975, 0.156818, 0.017992]
+   ]
+  },
+  {
+   "id": "notion:IsAdicComplete",
+   "notion": "IsAdicComplete",
+   "words": "complete",
+   "label": "notion:4",
+   "number": "n4",
+   "title": "$I$-adically complete ring",
+   "boxes": [
+    [2, 0.254264, 0.721117, 0.071771, 0.019729]
+   ]
+  },
+  {
+   "id": "notion:IsLocalRing",
+   "notion": "IsLocalRing",
+   "words": "local ring",
+   "label": "notion:5",
+   "number": "n5",
+   "boxes": [
+    [2, 0.219305, 0.740846, 0.074463, 0.014836]
+   ]
+  },
+  {
+   "id": "notion:IsLocalRing.maximalIdeal",
+   "notion": "IsLocalRing.maximalIdeal",
+   "words": "maximal ideal",
+   "label": "notion:6",
+   "number": "n6",
+   "boxes": [
+    [2, 0.335758, 0.740846, 0.110915, 0.014836]
+   ]
+  },
+  {
+   "id": "notion:IsLocalRing.residue",
+   "notion": "IsLocalRing.residue",
+   "words": "$\\pi:R\\longrightarrow\\kappa$",
+   "label": "notion:7",
+   "number": "n7",
+   "title": "Reduction map",
+   "boxes": [
+    [2, 0.550993, 0.740846, 0.09067, 0.014836]
+   ]
+  },
+  {
+   "id": "notion:IsLocalRing.ResidueField",
+   "notion": "IsLocalRing.ResidueField",
+   "words": "residue field",
+   "label": "notion:8",
+   "number": "n8",
+   "boxes": [
+    [2, 0.132842, 0.755682, 0.095382, 0.017677]
+   ]
+  },
+  {
+   "id": "notion:MvPowerSeries",
+   "notion": "MvPowerSeries",
+   "words": "power series ring",
+   "label": "notion:9",
+   "number": "n9",
+   "title": "Power series ring",
+   "boxes": [
+    [3, 0.268531, 0.430398, 0.134582, 0.016572]
+   ]
+  },
+  {
+   "id": "notion:Submodule.FG",
+   "notion": "Submodule.FG",
+   "words": "finitely generated",
+   "label": "notion:10",
+   "number": "n10",
+   "boxes": [
+    [4, 0.770049, 0.481376, 0.099559, 0.019571],
+    [4, 0.130391, 0.500947, 0.052505, 0.018308]
+   ]
+  },
+  {
+   "id": "notion:Submodule.spanFinrank",
+   "notion": "Submodule.spanFinrank",
+   "words": "minimal number of generators",
+   "label": "notion:11",
+   "number": "n11",
+   "title": "Minimal number of generators",
+   "boxes": [
+    [4, 0.315961, 0.500947, 0.237955, 0.018308]
+   ]
+  }
+ ]
+}
