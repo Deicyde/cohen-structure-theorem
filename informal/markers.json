@@ -2,9 +2,9 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "35dc40fa0727e4d29c6d685c28b6e0da4e1cfa7f",
- "pdf_sha256": "fd34121b0427c5a657792560f952fce522a97bf678c0468447fd0065808afbe3",
- "pages": 5,
+ "source_commit": "e00e7e38723578e894e689a01628c5552b163be5",
+ "pdf_sha256": "e81f369c7b7c91fbfe8e82aa332f50f942ef473afcbf5bf761fcc2994f5ad1b0",
+ "pages": 8,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
   "res_dpi": 288,
@@ -27,7 +27,7 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [1, 0.130391, 0.667614, 0.739217, 0.055871]
+    [1, 0.130391, 0.734533, 0.739217, 0.055871]
    ]
   },
   {
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [1, 0.130391, 0.798611, 0.739217, 0.037879]
+    [1, 0.130391, 0.863952, 0.739217, 0.037879]
    ]
   },
   {
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.130391, 0.304293, 0.739217, 0.05524]
+    [3, 0.130391, 0.402778, 0.739217, 0.05524]
    ]
   },
   {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.130391, 0.611111, 0.739217, 0.037879]
+    [3, 0.130391, 0.709596, 0.739217, 0.037879]
    ]
   },
   {
@@ -89,7 +89,7 @@
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [4, 0.130391, 0.104167, 0.739217, 0.117424]
+    [4, 0.130391, 0.201389, 0.739217, 0.11774]
    ]
   },
   {
@@ -104,7 +104,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [5, 0.130391, 0.104167, 0.739217, 0.177399]
+    [5, 0.130391, 0.177083, 0.739217, 0.17077]
    ]
   },
   {
@@ -119,167 +119,208 @@
     "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
    ],
    "boxes": [
-    [5, 0.130391, 0.340593, 0.739217, 0.100694]
+    [5, 0.130391, 0.403409, 0.739217, 0.092487]
+   ]
+  },
+  {
+   "id": "notion:KaehlerDifferential",
+   "notion": "KaehlerDifferential",
+   "words": "module of differentials",
+   "label": "notion:1",
+   "number": "n1",
+   "boxes": [
+    [1, 0.578133, 0.38226, 0.175665, 0.016256]
+   ]
+  },
+  {
+   "id": "notion:KaehlerDifferential.D",
+   "notion": "KaehlerDifferential.D",
+   "words": "universal derivation",
+   "label": "notion:2",
+   "number": "n2",
+   "boxes": [
+    [1, 0.426154, 0.398516, 0.156131, 0.019571]
+   ]
+  },
+  {
+   "id": "notion:Algebra.Extension.cotangentComplex",
+   "notion": "Algebra.Extension.cotangentComplex",
+   "words": "naive cotangent complex",
+   "label": "notion:3",
+   "number": "n3",
+   "boxes": [
+    [1, 0.510736, 0.45202, 0.19339, 0.018466]
    ]
   },
   {
    "id": "notion:Algebra.H1Cotangent",
    "notion": "Algebra.H1Cotangent",
    "words": "first homology $H_1(\\NL_{A/k})$",
-   "label": "notion:1",
-   "number": "n1",
+   "label": "notion:4",
+   "number": "n4",
    "title": "First homology of the cotangent complex",
    "boxes": [
-    [1, 0.41102, 0.401199, 0.205849, 0.018624]
+    [1, 0.831408, 0.528725, 0.038201, 0.020833],
+    [1, 0.130391, 0.549558, 0.172102, 0.01815]
    ]
   },
   {
    "id": "notion:Algebra.FormallySmooth",
    "notion": "Algebra.FormallySmooth",
    "words": "formally smooth",
-   "label": "notion:2",
-   "number": "n2",
+   "label": "notion:5",
+   "number": "n5",
    "boxes": [
-    [1, 0.27558, 0.477588, 0.131586, 0.02036]
+    [1, 0.586464, 0.549558, 0.130083, 0.01815]
    ]
   },
   {
    "id": "notion:Algebra.FormallySmooth.iff_comp_surjective",
    "notion": "Algebra.FormallySmooth.iff_comp_surjective",
    "words": "infinitesimal lifting property",
-   "label": "notion:3",
-   "number": "n3",
+   "label": "notion:6",
+   "number": "n6",
    "title": "Infinitesimal lifting property",
    "boxes": [
-    [1, 0.459743, 0.516098, 0.223335, 0.016098]
+    [1, 0.485386, 0.585859, 0.221374, 0.016098]
    ]
   },
   {
    "id": "notion:PerfectField",
    "notion": "PerfectField",
    "words": "perfect field",
-   "label": "notion:4",
-   "number": "n4",
+   "label": "notion:7",
+   "number": "n7",
    "boxes": [
-    [1, 0.726662, 0.798611, 0.093956, 0.019571]
+    [1, 0.726662, 0.863952, 0.093956, 0.019571]
    ]
   },
   {
    "id": "notion:Algebra.FormallyUnramified",
    "notion": "Algebra.FormallyUnramified",
    "words": "formally unramified",
-   "label": "notion:5",
-   "number": "n5",
+   "label": "notion:8",
+   "number": "n8",
    "boxes": [
-    [3, 0.411373, 0.134785, 0.157254, 0.020676]
+    [3, 0.424162, 0.21654, 0.158417, 0.02036]
    ]
   },
   {
    "id": "notion:Algebra.FormallyUnramified.iff_comp_injective",
    "notion": "Algebra.FormallyUnramified.iff_comp_injective",
    "words": "infinitesimal lifts are unique",
-   "label": "notion:6",
-   "number": "n6",
+   "label": "notion:9",
+   "number": "n9",
    "title": "Uniqueness of infinitesimal lifts",
    "boxes": [
-    [3, 0.230763, 0.155461, 0.223356, 0.016098]
+    [3, 0.277646, 0.2369, 0.222309, 0.016098]
    ]
   },
   {
    "id": "notion:IsAdicComplete",
    "notion": "IsAdicComplete",
    "words": "complete",
-   "label": "notion:7",
-   "number": "n7",
+   "label": "notion:10",
+   "number": "n10",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.258247, 0.18971, 0.071771, 0.017203]
+    [3, 0.258247, 0.271149, 0.071771, 0.017203]
    ]
   },
   {
    "id": "notion:AdicCompletion.of_bijective_iff",
    "notion": "AdicCompletion.of_bijective_iff",
    "words": "natural map $R\\longrightarrow\\invlim R/I^n$",
-   "label": "notion:8",
-   "number": "n8",
+   "label": "notion:11",
+   "number": "n11",
    "title": "Completeness and the inverse limit",
    "boxes": [
-    [3, 0.270247, 0.223801, 0.225683, 0.020991]
+    [3, 0.370267, 0.30524, 0.226159, 0.020991]
    ]
   },
   {
    "id": "notion:IsLocalRing",
    "notion": "IsLocalRing",
    "words": "local ring",
-   "label": "notion:9",
-   "number": "n9",
+   "label": "notion:12",
+   "number": "n12",
    "boxes": [
-    [3, 0.247449, 0.244792, 0.074581, 0.015941]
+    [3, 0.247449, 0.342487, 0.074581, 0.01673]
    ]
   },
   {
    "id": "notion:IsLocalRing.maximalIdeal",
    "notion": "IsLocalRing.maximalIdeal",
    "words": "maximal ideal",
-   "label": "notion:10",
-   "number": "n10",
+   "label": "notion:13",
+   "number": "n13",
    "boxes": [
-    [3, 0.364255, 0.244792, 0.111033, 0.015941]
+    [3, 0.364255, 0.342487, 0.111033, 0.01673]
    ]
   },
   {
    "id": "notion:IsLocalRing.residue",
    "notion": "IsLocalRing.residue",
    "words": "$\\pi:R\\longrightarrow\\kappa$",
-   "label": "notion:11",
-   "number": "n11",
+   "label": "notion:14",
+   "number": "n14",
    "title": "Reduction map",
    "boxes": [
-    [3, 0.580054, 0.244792, 0.09067, 0.015941]
+    [3, 0.580054, 0.342487, 0.09067, 0.01673]
    ]
   },
   {
    "id": "notion:IsLocalRing.ResidueField",
    "notion": "IsLocalRing.ResidueField",
    "words": "residue field",
-   "label": "notion:12",
-   "number": "n12",
+   "label": "notion:15",
+   "number": "n15",
    "boxes": [
-    [3, 0.162463, 0.260732, 0.094608, 0.017677]
+    [3, 0.162463, 0.359217, 0.094608, 0.017677]
    ]
   },
   {
    "id": "notion:MvPowerSeries",
    "notion": "MvPowerSeries",
    "words": "power series ring",
-   "label": "notion:13",
-   "number": "n13",
+   "label": "notion:16",
+   "number": "n16",
    "title": "Power series ring",
    "boxes": [
-    [3, 0.348312, 0.809817, 0.136212, 0.016572]
+    [4, 0.348312, 0.15625, 0.136212, 0.01673]
    ]
   },
   {
    "id": "notion:Submodule.FG",
    "notion": "Submodule.FG",
    "words": "finitely generated",
-   "label": "notion:14",
-   "number": "n14",
+   "label": "notion:17",
+   "number": "n17",
    "title": "Finitely generated ideal",
    "boxes": [
-    [5, 0.770049, 0.340593, 0.099559, 0.019729],
-    [5, 0.130391, 0.360322, 0.052505, 0.018466]
+    [5, 0.770049, 0.403409, 0.099559, 0.019571],
+    [5, 0.130391, 0.42298, 0.052505, 0.018308]
    ]
   },
   {
    "id": "notion:Submodule.spanFinrank",
    "notion": "Submodule.spanFinrank",
    "words": "minimal number of generators",
-   "label": "notion:15",
-   "number": "n15",
+   "label": "notion:18",
+   "number": "n18",
    "title": "Minimal number of generators",
    "boxes": [
-    [5, 0.315961, 0.360322, 0.237955, 0.018466]
+    [5, 0.315961, 0.42298, 0.237955, 0.018308]
+   ]
+  },
+  {
+   "id": "notion:Derivation",
+   "notion": "Derivation",
+   "words": "$k$-derivation",
+   "label": "notion:19",
+   "number": "n19",
+   "boxes": [
+    [5, 0.180579, 0.688131, 0.09615, 0.01673]
    ]
   }
  ]
