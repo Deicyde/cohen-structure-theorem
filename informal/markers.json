@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "121bad255a875d70d2d86dda6b121e93d7564962",
- "pdf_sha256": "038e9d7c748433dc3cae823b9ac7e6d9213fd308ec5afb265dcb6aba392cbec0",
+ "source_commit": "35dc40fa0727e4d29c6d685c28b6e0da4e1cfa7f",
+ "pdf_sha256": "fd34121b0427c5a657792560f952fce522a97bf678c0468447fd0065808afbe3",
  "pages": 5,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -27,7 +27,7 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [1, 0.130391, 0.522096, 0.739217, 0.055871]
+    [1, 0.130391, 0.667614, 0.739217, 0.055871]
    ]
   },
   {
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [1, 0.130391, 0.65404, 0.739217, 0.037879]
+    [1, 0.130391, 0.798611, 0.739217, 0.037879]
    ]
   },
   {
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.130391, 0.186553, 0.739217, 0.05524]
+    [3, 0.130391, 0.304293, 0.739217, 0.05524]
    ]
   },
   {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.130391, 0.493371, 0.739217, 0.037879]
+    [3, 0.130391, 0.611111, 0.739217, 0.037879]
    ]
   },
   {
@@ -89,7 +89,7 @@
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [3, 0.130391, 0.737058, 0.739217, 0.11774]
+    [4, 0.130391, 0.104167, 0.739217, 0.117424]
    ]
   },
   {
@@ -104,7 +104,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [4, 0.130391, 0.674242, 0.739217, 0.173611]
+    [5, 0.130391, 0.104167, 0.739217, 0.177399]
    ]
   },
   {
@@ -119,123 +119,167 @@
     "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
    ],
    "boxes": [
-    [5, 0.130391, 0.104167, 0.739217, 0.100379]
+    [5, 0.130391, 0.340593, 0.739217, 0.100694]
+   ]
+  },
+  {
+   "id": "notion:Algebra.H1Cotangent",
+   "notion": "Algebra.H1Cotangent",
+   "words": "first homology $H_1(\\NL_{A/k})$",
+   "label": "notion:1",
+   "number": "n1",
+   "title": "First homology of the cotangent complex",
+   "boxes": [
+    [1, 0.41102, 0.401199, 0.205849, 0.018624]
    ]
   },
   {
    "id": "notion:Algebra.FormallySmooth",
    "notion": "Algebra.FormallySmooth",
    "words": "formally smooth",
-   "label": "notion:1",
-   "number": "n1",
+   "label": "notion:2",
+   "number": "n2",
    "boxes": [
-    [1, 0.699431, 0.366477, 0.12854, 0.017835]
+    [1, 0.27558, 0.477588, 0.131586, 0.02036]
+   ]
+  },
+  {
+   "id": "notion:Algebra.FormallySmooth.iff_comp_surjective",
+   "notion": "Algebra.FormallySmooth.iff_comp_surjective",
+   "words": "infinitesimal lifting property",
+   "label": "notion:3",
+   "number": "n3",
+   "title": "Infinitesimal lifting property",
+   "boxes": [
+    [1, 0.459743, 0.516098, 0.223335, 0.016098]
    ]
   },
   {
    "id": "notion:PerfectField",
    "notion": "PerfectField",
    "words": "perfect field",
-   "label": "notion:2",
-   "number": "n2",
+   "label": "notion:4",
+   "number": "n4",
    "boxes": [
-    [1, 0.726662, 0.65404, 0.093956, 0.019571]
+    [1, 0.726662, 0.798611, 0.093956, 0.019571]
    ]
   },
   {
    "id": "notion:Algebra.FormallyUnramified",
    "notion": "Algebra.FormallyUnramified",
    "words": "formally unramified",
-   "label": "notion:3",
-   "number": "n3",
+   "label": "notion:5",
+   "number": "n5",
    "boxes": [
-    [2, 0.413133, 0.847222, 0.157414, 0.017835]
+    [3, 0.411373, 0.134785, 0.157254, 0.020676]
+   ]
+  },
+  {
+   "id": "notion:Algebra.FormallyUnramified.iff_comp_injective",
+   "notion": "Algebra.FormallyUnramified.iff_comp_injective",
+   "words": "infinitesimal lifts are unique",
+   "label": "notion:6",
+   "number": "n6",
+   "title": "Uniqueness of infinitesimal lifts",
+   "boxes": [
+    [3, 0.230763, 0.155461, 0.223356, 0.016098]
    ]
   },
   {
    "id": "notion:IsAdicComplete",
    "notion": "IsAdicComplete",
    "words": "complete",
-   "label": "notion:4",
-   "number": "n4",
+   "label": "notion:7",
+   "number": "n7",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.254264, 0.104167, 0.071771, 0.022885]
+    [3, 0.258247, 0.18971, 0.071771, 0.017203]
+   ]
+  },
+  {
+   "id": "notion:AdicCompletion.of_bijective_iff",
+   "notion": "AdicCompletion.of_bijective_iff",
+   "words": "natural map $R\\longrightarrow\\invlim R/I^n$",
+   "label": "notion:8",
+   "number": "n8",
+   "title": "Completeness and the inverse limit",
+   "boxes": [
+    [3, 0.270247, 0.223801, 0.225683, 0.020991]
    ]
   },
   {
    "id": "notion:IsLocalRing",
    "notion": "IsLocalRing",
    "words": "local ring",
-   "label": "notion:5",
-   "number": "n5",
+   "label": "notion:9",
+   "number": "n9",
    "boxes": [
-    [3, 0.219305, 0.127052, 0.074463, 0.015941]
+    [3, 0.247449, 0.244792, 0.074581, 0.015941]
    ]
   },
   {
    "id": "notion:IsLocalRing.maximalIdeal",
    "notion": "IsLocalRing.maximalIdeal",
    "words": "maximal ideal",
-   "label": "notion:6",
-   "number": "n6",
+   "label": "notion:10",
+   "number": "n10",
    "boxes": [
-    [3, 0.335758, 0.127052, 0.110915, 0.015941]
+    [3, 0.364255, 0.244792, 0.111033, 0.015941]
    ]
   },
   {
    "id": "notion:IsLocalRing.residue",
    "notion": "IsLocalRing.residue",
    "words": "$\\pi:R\\longrightarrow\\kappa$",
-   "label": "notion:7",
-   "number": "n7",
+   "label": "notion:11",
+   "number": "n11",
    "title": "Reduction map",
    "boxes": [
-    [3, 0.550993, 0.127052, 0.09067, 0.015941]
+    [3, 0.580054, 0.244792, 0.09067, 0.015941]
    ]
   },
   {
    "id": "notion:IsLocalRing.ResidueField",
    "notion": "IsLocalRing.ResidueField",
    "words": "residue field",
-   "label": "notion:8",
-   "number": "n8",
+   "label": "notion:12",
+   "number": "n12",
    "boxes": [
-    [3, 0.132842, 0.142992, 0.095382, 0.017677]
+    [3, 0.162463, 0.260732, 0.094608, 0.017677]
    ]
   },
   {
    "id": "notion:MvPowerSeries",
    "notion": "MvPowerSeries",
    "words": "power series ring",
-   "label": "notion:9",
-   "number": "n9",
+   "label": "notion:13",
+   "number": "n13",
    "title": "Power series ring",
    "boxes": [
-    [3, 0.348312, 0.692077, 0.136212, 0.016572]
+    [3, 0.348312, 0.809817, 0.136212, 0.016572]
    ]
   },
   {
    "id": "notion:Submodule.FG",
    "notion": "Submodule.FG",
    "words": "finitely generated",
-   "label": "notion:10",
-   "number": "n10",
+   "label": "notion:14",
+   "number": "n14",
    "title": "Finitely generated ideal",
    "boxes": [
-    [5, 0.770049, 0.104167, 0.099559, 0.019571],
-    [5, 0.130391, 0.123737, 0.052505, 0.018308]
+    [5, 0.770049, 0.340593, 0.099559, 0.019729],
+    [5, 0.130391, 0.360322, 0.052505, 0.018466]
    ]
   },
   {
    "id": "notion:Submodule.spanFinrank",
    "notion": "Submodule.spanFinrank",
    "words": "minimal number of generators",
-   "label": "notion:11",
-   "number": "n11",
+   "label": "notion:15",
+   "number": "n15",
    "title": "Minimal number of generators",
    "boxes": [
-    [5, 0.315961, 0.123737, 0.237955, 0.018308]
+    [5, 0.315961, 0.360322, 0.237955, 0.018466]
    ]
   }
  ]
