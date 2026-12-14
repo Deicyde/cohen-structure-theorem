@@ -11,6 +11,16 @@ transcendental field extensions, local rings, and adic topologies. Define
 formal smoothness, formal unramifiedness, complete local rings, and
 coefficient fields where they are first used.
 
+Define each of these as the library does, since the card beside the printed
+definition shows the library's. When the proofs use an equivalent form, state
+it next, as an equivalence, and mark it with the Lean theorem that proves it:
+
+| Notion | Definition | Equivalent form, with its theorem |
+| --- | --- | --- |
+| Formally smooth | $\Omega_{A/k}$ projective and $H_1(\mathit{NL}_{A/k})=0$ | Infinitesimal lifting, `Algebra.FormallySmooth.iff_comp_surjective` |
+| Formally unramified | $\Omega_{A/k}=0$ | Uniqueness of infinitesimal lifts, `Algebra.FormallyUnramified.iff_comp_injective` |
+| Complete for $I$ | $\bigcap_nI^n=0$, and compatible sequences have limits | $R\cong\varprojlim R/I^n$, `AdicCompletion.of_bijective_iff` |
+
 The argument is TauCeti's. Where TauCeti uses a Mathlib theorem that carries
 part of the proof, give Mathlib's argument too. Do not substitute a textbook
 proof for either one.
@@ -33,6 +43,8 @@ Keep shared notation in [notation.sty](notation.sty).
 | Macro | Meaning |
 | --- | --- |
 | `\N`, `\Fp` | Natural numbers, the field with $p$ elements |
+| `\fa` | Kernel of $k[A]\to A$ |
+| `\NL` | Naive cotangent complex |
 | `\fm` | Maximal ideal of $R$ |
 | `\id` | Identity homomorphism |
 | `\invlim` | Inverse limit |
@@ -99,6 +111,15 @@ Mark a notion only where its definition helps the reader, at its first use.
 The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
 argument in 1.2, 2.1, and 3.1.
 
-Cite the Stacks project by tag through `\fcref`. The only such citation is
-[Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorem 4.2; it also
-covers mixed characteristic. Do not add a tag without reading it.
+Cite the Stacks project by tag: through `\fcref` for a numbered statement, and
+with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
+
+- [Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorem 4.2; it
+  also covers mixed characteristic.
+- [Tag 031J](https://stacks.math.columbia.edu/tag/031J), (1) and (6), for the
+  two forms of formal smoothness.
+- [Tag 00UO](https://stacks.math.columbia.edu/tag/00UO), for the two forms of
+  formal unramifiedness.
+
+The Stacks project takes the lifting forms as its definitions; the library takes
+the differential ones.

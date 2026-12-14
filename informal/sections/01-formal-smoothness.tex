@@ -1,7 +1,19 @@
-All rings are commutative with identity. Let $k$ be a ring. A $k$-algebra $A$ is
-\fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if, for every $k$-algebra $B$
-and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra homomorphism
-$f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism $g:A\longrightarrow B$.
+All rings are commutative with identity. Let $k$ be a ring and let $A$ be a $k$-algebra.
+Let $k[A]$ be the polynomial algebra with one variable for each element of $A$, and let $\fa$ be
+the kernel of the natural surjection $k[A]\longrightarrow A$. The
+\fcnotion[First homology of the cotangent complex]{Algebra.H1Cotangent}{first homology
+$H_1(\NL_{A/k})$} of the naive cotangent complex is the kernel of the $A$-linear map
+\[
+  \fa/\fa^2\longrightarrow A\otimes_{k[A]}\Omega_{k[A]/k},\qquad x+\fa^2\longmapsto 1\otimes dx.
+\]
+The algebra $A$ is \fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if the module of
+differentials $\Omega_{A/k}$ is a projective $A$-module and $H_1(\NL_{A/k})=0$.
+
+Equivalently~\cite[Tag~031J]{reference}, $A$ has the
+\fcnotion[Infinitesimal lifting property]{Algebra.FormallySmooth.iff_comp_surjective}{infinitesimal
+lifting property}: for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
+$k$-algebra homomorphism $f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism
+$g:A\longrightarrow B$.
 \begin{center}
 \begin{tikzpicture}[x=2.6cm,y=1.35cm,>=stealth]
   \node (A) at (0,0) {$A$};
@@ -36,9 +48,9 @@ smooth over $K$.
 \end{theorem}
 
 \begin{proofpassage}{1.2-lift}{Proof}{Separability and Frobenius}
-Let $B$ be a $K$-algebra, let $I\subseteq B$ be an ideal with $I^2=0$, and let
-$f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a lift
-$L\longrightarrow B$ of $f$.
+We verify the infinitesimal lifting property. Let $B$ be a $K$-algebra, let $I\subseteq B$ be an
+ideal with $I^2=0$, and let $f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a
+lift $L\longrightarrow B$ of $f$.
 
 Suppose first that $K$ has characteristic zero.
 \proofstep{1.2-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$

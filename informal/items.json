@@ -3,7 +3,7 @@
   "schema_version": 1,
   "library": {
     "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
-    "declarations_sha256": "0a38da0c057a97c2378d22f232c6896cf4ea9e0a33739e79062e7ccf51111eaa"
+    "declarations_sha256": "5fd7609bc10e602fbb761a9de065f56c80da237cff622cd78ccd00cc5babc0e4"
   },
   "reference_work": "The Stacks project authors, The Stacks project, https://stacks.math.columbia.edu",
   "sections": [
@@ -81,7 +81,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "Mathlib defines formal smoothness by differentials and the cotangent complex, and proves it equivalent to the lifting property that the text uses as the definition.",
+      "departures": "The text verifies the infinitesimal lifting property in both characteristics. In characteristic zero the library instead combines Mathlib's theorems on formally smooth algebras, whose proofs use that property.",
       "declarations": [
         {
           "name": "TauCeti.formallySmooth_of_perfectField",
@@ -107,7 +107,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library names one section and proves separately that it is a section and that it is the only one. Mathlib defines formal unramifiedness by the vanishing of the module of differentials, and proves it equivalent to the uniqueness of lifts that the text uses as the definition. It defines completeness as being Hausdorff and precomplete, which is equivalent to the natural map to the inverse limit being an isomorphism.",
+      "departures": "The library names one section and proves separately that it is a section and that it is the only one.",
       "declarations": [
         {
           "name": "TauCeti.residueFieldSection",

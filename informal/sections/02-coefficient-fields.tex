@@ -1,9 +1,16 @@
-Let $k$ be a ring. A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if, for every
-$k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each $k$-algebra homomorphism
-$A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
+Let $k$ be a ring. A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if
+$\Omega_{A/k}=0$. Equivalently~\cite[Tag~00UO]{reference},
+\fcnotion[Uniqueness of infinitesimal lifts]{Algebra.FormallyUnramified.iff_comp_injective}{infinitesimal
+lifts are unique}: for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
+$k$-algebra homomorphism $A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
 
 A ring $R$ is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for an ideal $I$ if
-the natural map $R\longrightarrow\invlim R/I^n$ is an isomorphism. Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
+$\bigcap_nI^n=0$ and, for every sequence $(a_n)$ in $R$ with $a_m\equiv a_n\pmod{I^m}$ whenever
+$m\le n$, there is an $a\in R$ with $a_n\equiv a\pmod{I^n}$ for every $n$. Equivalently, the
+\fcnotion[Completeness and the inverse limit]{AdicCompletion.of_bijective_iff}{natural map
+$R\longrightarrow\invlim R/I^n$} is an isomorphism.
+
+Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$, and write
 \fcnotion[Reduction map]{IsLocalRing.residue}{$\pi:R\longrightarrow\kappa$} for the reduction map
 to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
