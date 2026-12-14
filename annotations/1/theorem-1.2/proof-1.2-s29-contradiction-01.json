@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.130391, 0.840909, 0.739217, 0.036932]
+        "page": 3,
+        "rect": [0.130391, 0.103851, 0.739217, 0.036932]
       },
       "title": "Contradict maximality",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.738766, 0.840909, 0.869608, 0.840909, 0.869608, 0.86048, 0.738766, 0.86048],
-            [0.130391, 0.86048, 0.59801, 0.86048, 0.59801, 0.877841, 0.130391, 0.877841]
+            [0.738766, 0.103851, 0.869608, 0.103851, 0.869608, 0.123422, 0.738766, 0.123422],
+            [0.130391, 0.123422, 0.59801, 0.123422, 0.59801, 0.140783, 0.130391, 0.140783]
           ],
-          "region": "proof-1.2-s29-contradiction@p002"
+          "region": "proof-1.2-s29-contradiction@p003"
         }
       }
     }
@@ -72,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "helper",

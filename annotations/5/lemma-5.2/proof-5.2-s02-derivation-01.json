@@ -1,0 +1,86 @@
+{
+  "id": "proof-5.2-s02-derivation",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.130391, 0.404987, 0.739217, 0.035669]
+      },
+      "title": "The quotient receives a derivation",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.649882, 0.404987, 0.869608, 0.404987, 0.869608, 0.423611, 0.649882, 0.423611],
+            [0.130391, 0.423611, 0.501843, 0.423611, 0.501843, 0.440656, 0.130391, 0.440656]
+          ],
+          "region": "proof-5.2-s02-derivation@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.derivationQuotKerTotal",
+        "lines": [542, 550],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "The quotient receives a derivation",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s02-derivation-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L542-L550",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Sending $a$ to the class of $[a]$ is a $k$-derivation.",
+            "declaration": "KaehlerDifferential.derivationQuotKerTotal",
+            "lines": [542, 550],
+            "notation": [
+              {
+                "lean": "(S →₀ S) ⧸ KaehlerDifferential.kerTotal R S",
+                "math": "$Q$"
+              },
+              {
+                "lean": "1𝖣a",
+                "math": "The class of $[a]$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 542,
+            "text": "noncomputable def KaehlerDifferential.derivationQuotKerTotal :\n    Derivation R S ((S →₀ S) ⧸ KaehlerDifferential.kerTotal R S) where\n  toFun x := 1𝖣x\n  map_add' _ _ := KaehlerDifferential.kerTotal_mkQ_single_add _ _ _ _ _\n  map_smul' _ _ := KaehlerDifferential.kerTotal_mkQ_single_smul _ _ _ _ _\n  map_one_eq_zero' := KaehlerDifferential.kerTotal_mkQ_single_algebraMap_one _ _ _\n  leibniz' a b :=\n    (KaehlerDifferential.kerTotal_mkQ_single_mul _ _ _ _ _).trans\n      (by simp_rw [← Finsupp.smul_single_one _ (1 * _ : S)]; dsimp; simp)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "proof-5.8-s07-factor",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.130391, 0.245581, 0.739217, 0.03851]
+      },
+      "title": "The lift kills the square of the kernel",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.593974, 0.245581, 0.869608, 0.245581, 0.869608, 0.263258, 0.593974, 0.263258],
+            [0.130391, 0.263258, 0.512019, 0.263258, 0.512019, 0.284091, 0.130391, 0.284091]
+          ],
+          "region": "proof-5.8-s07-factor@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.comp_surjective",
+        "lines": [98, 103],
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "title": "The lift kills the square of the kernel",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.8-s07-factor-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L98-L103",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Since $h(\\mathfrak a)\\subseteq I$ and $I^2=0$, the homomorphism $h$ factors through $P/\\mathfrak a^2$.",
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [80, 109],
+            "notation": [
+              {
+                "lean": "l",
+                "math": "$\\bar h$"
+              },
+              {
+                "lean": "RingHom.ker (algebraMap P.Ring A)",
+                "math": "$\\mathfrak a$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 98,
+            "text": "  let l : P.Ring ⧸ (RingHom.ker (algebraMap P.Ring A)) ^ 2 →ₐ[R] B :=\n    Ideal.Quotient.liftₐ _ (aeval (σ ∘ f)) <|\n      have : RingHom.ker (algebraMap P.Ring A) ≤ I.comap (aeval (σ ∘ f)).toRingHom := fun x hx ↦ by\n        simp_all [← Ideal.Quotient.eq_zero_iff_mem (I := I), -map_aeval]\n      show RingHom.ker _ ^ 2 ≤ RingHom.ker _ from\n        (Ideal.pow_right_mono this 2).trans ((Ideal.le_comap_pow _ _).trans_eq (hI ▸ rfl))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "id": "notion:KaehlerDifferential",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.578133, 0.38226, 0.175665, 0.016256]
+      },
+      "title": "module of differentials",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:KaehlerDifferential@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "KaehlerDifferential",
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "KaehlerDifferential",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L148",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean"
+          },
+          "snippet": {
+            "line": 148,
+            "text": "def KaehlerDifferential : Type v :=\n  (KaehlerDifferential.ideal R S).Cotangent\nderiving Inhabited"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

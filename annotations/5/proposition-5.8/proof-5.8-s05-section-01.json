@@ -1,0 +1,90 @@
+{
+  "id": "proof-5.8-s05-section",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.130391, 0.193655, 0.739217, 0.034565]
+      },
+      "title": "Replace the retraction by a section",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.160516, 0.193655, 0.869608, 0.193655, 0.869608, 0.211647, 0.160516, 0.211647],
+            [0.130391, 0.211648, 0.357516, 0.211648, 0.357516, 0.22822, 0.130391, 0.22822]
+          ],
+          "region": "proof-5.8-s05-section@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+        "lines": [330, 335],
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "title": "Replace the retraction by a section",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.8-s05-section-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L330-L335",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The algebra $A$ is formally smooth if and only if $P/\\mathfrak a^2\\to A$ has a $k$-algebra section.",
+            "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+            "lines": [330, 335],
+            "notation": [
+              {
+                "lean": "f",
+                "math": "$P\\to A$"
+              },
+              {
+                "lean": "f.kerSquareLift",
+                "math": "$P/\\mathfrak a^2\\to A$"
+              },
+              {
+                "lean": "g",
+                "math": "$\\sigma$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 330,
+            "text": "theorem iff_split_surjection (f : P →ₐ[R] A) (hf : Function.Surjective f) :\n    FormallySmooth R A ↔ ∃ g, f.kerSquareLift.comp g = AlgHom.id R A := by\n  let := f.toAlgebra\n  rw [iff_split_injection hf, ← nonempty_subtype, ← nonempty_subtype,\n    (retractionKerCotangentToTensorEquivSection hf).nonempty_congr]\n  rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

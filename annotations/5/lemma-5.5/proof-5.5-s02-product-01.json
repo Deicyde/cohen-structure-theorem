@@ -1,0 +1,89 @@
+{
+  "id": "proof-5.5-s02-product",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.253958, 0.357567, 0.492083, 0.02135]
+      },
+      "title": "Multiply two values of the sum",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.253958, 0.357567, 0.746041, 0.357567, 0.746041, 0.378917, 0.253958, 0.378917]
+          ],
+          "region": "proof-5.5-s02-product@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "liftOfDerivationToSquareZero",
+        "lines": [88, 94],
+        "module": "Mathlib.RingTheory.Derivation.ToSquareZero"
+      },
+      "title": "Multiply two values of the sum",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.5-s02-product-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L88-L94",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Derivation/ToSquareZero.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $D$ is a derivation, then $g+D$ is multiplicative.",
+            "declaration": "liftOfDerivationToSquareZero",
+            "lines": [81, 99],
+            "notation": [
+              {
+                "lean": "f",
+                "math": "$D$"
+              },
+              {
+                "lean": "algebraMap A B",
+                "math": "$g$"
+              },
+              {
+                "lean": "this",
+                "math": "$D(a)D(b)=0$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 88,
+            "text": "    map_mul' := fun x y => by\n      have : (f x : B) * f y = 0 := by\n        rw [← Ideal.mem_bot, ← hI, pow_two]\n        convert Ideal.mul_mem_mul (f x).2 (f y).2 using 1\n      simp only [map_mul, f.leibniz, add_mul, mul_add, Submodule.coe_add,\n        Submodule.coe_smul_of_tower, Algebra.smul_def, this]\n      ring"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

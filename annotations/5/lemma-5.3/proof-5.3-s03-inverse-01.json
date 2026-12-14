@@ -1,0 +1,81 @@
+{
+  "id": "proof-5.3-s03-inverse",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.388287, 0.593277, 0.47642, 0.018308]
+      },
+      "title": "Define the inverse on the basis",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.388287, 0.593277, 0.864707, 0.593277, 0.864707, 0.611585, 0.388287, 0.611585]
+          ],
+          "region": "proof-5.3-s03-inverse@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+        "lines": [37, 37],
+        "module": "Mathlib.RingTheory.Kaehler.Polynomial"
+      },
+      "title": "Define the inverse on the basis",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s03-inverse-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L37-L37",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Polynomial.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The map $\\eta$ sends $e_s$ to $dX_s$.",
+            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
+            "lines": [34, 59],
+            "notation": [
+              {
+                "lean": "D _ _ (MvPolynomial.X s)",
+                "math": "$dX_s$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 37,
+            "text": "  invFun := Finsupp.linearCombination (α := σ) _ (fun x ↦ D _ _ (MvPolynomial.X x))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

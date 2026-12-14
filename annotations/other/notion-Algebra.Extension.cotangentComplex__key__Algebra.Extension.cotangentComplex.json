@@ -1,0 +1,50 @@
+{
+  "id": "notion:Algebra.Extension.cotangentComplex",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.510736, 0.45202, 0.19339, 0.018466]
+      },
+      "title": "naive cotangent complex",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.Extension.cotangentComplex@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "Algebra.Extension.cotangentComplex",
+        "module": "Mathlib.RingTheory.Extension.Cotangent.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "Algebra.Extension.cotangentComplex",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L61",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Extension/Cotangent/Basic.lean"
+          },
+          "snippet": {
+            "line": 61,
+            "text": "def cotangentComplex : P.Cotangent →ₗ[S] P.CotangentSpace :=\n  letI f : P.Cotangent ≃ₗ[P.Ring] P.ker.Cotangent :=\n    { __ := AddEquiv.refl _, map_smul' := Cotangent.val_smul' }\n  (kerCotangentToTensor R P.Ring S ∘ₗ f).extendScalarsOfSurjective P.algebraMap_surjective"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

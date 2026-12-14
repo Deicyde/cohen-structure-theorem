@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.362503, 0.284407, 0.369795, 0.01673]
+        "rect": [0.362503, 0.381944, 0.369795, 0.01673]
       },
       "title": "The generators are topologically nilpotent",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.362503, 0.284407, 0.732298, 0.284407, 0.732298, 0.301137, 0.362503, 0.301137]
+            [0.362503, 0.381944, 0.732298, 0.381944, 0.732298, 0.398674, 0.362503, 0.398674]
           ],
           "region": "proof-3.1-s02-nilpotent@p004"
         }

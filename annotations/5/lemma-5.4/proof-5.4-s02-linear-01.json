@@ -1,0 +1,85 @@
+{
+  "id": "proof-5.4-s02-linear",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.360687, 0.742424, 0.504019, 0.019571]
+      },
+      "title": "Differentials of a multiple",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.360687, 0.742424, 0.864706, 0.742424, 0.864706, 0.761995, 0.360687, 0.761995]
+          ],
+          "region": "proof-5.4-s02-linear@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.kerToTensor",
+        "lines": [794, 797],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "Differentials of a multiple",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.4-s02-linear-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L794-L797",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The map $x\\mapsto1\\otimes dx$ on $\\mathfrak a$ is $P$-linear.",
+            "declaration": "KaehlerDifferential.kerToTensor",
+            "lines": [790, 797],
+            "notation": [
+              {
+                "lean": "r, x",
+                "math": "$p$, $x$"
+              },
+              {
+                "lean": "RingHom.mem_ker.mp x.prop",
+                "math": "$\\bar x=0$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 794,
+            "text": "  map_smul' r x := by simp only [SetLike.val_smul, smul_eq_mul, Derivation.leibniz,\n    TensorProduct.tmul_add, TensorProduct.tmul_smul, TensorProduct.smul_tmul', ←\n    algebraMap_eq_smul_one, RingHom.mem_ker.mp x.prop, TensorProduct.zero_tmul, add_zero,\n    RingHom.id_apply]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

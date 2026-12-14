@@ -1,0 +1,81 @@
+{
+  "id": "proof-5.4-s03-defined",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.132842, 0.761995, 0.440214, 0.016888]
+      },
+      "title": "The first map is well defined",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.132842, 0.761995, 0.573056, 0.761995, 0.573056, 0.778883, 0.132842, 0.778883]
+          ],
+          "region": "proof-5.4-s03-defined@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.kerCotangentToTensor",
+        "lines": [801, 810],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "The first map is well defined",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.4-s03-defined-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L801-L810",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The map $x\\mapsto1\\otimes dx$ vanishes on $\\mathfrak a^2$.",
+            "declaration": "KaehlerDifferential.kerCotangentToTensor",
+            "lines": [801, 810],
+            "notation": [
+              {
+                "lean": "RingHom.ker (algebraMap A B)",
+                "math": "$\\mathfrak a$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 801,
+            "text": "def KaehlerDifferential.kerCotangentToTensor :\n    (RingHom.ker (algebraMap A B)).Cotangent →ₗ[A] B ⊗[A] Ω[A⁄R] :=\n  Submodule.liftQ _ (kerToTensor R A B) <| by\n    rw [Submodule.smul_eq_map₂]\n    apply iSup_le_iff.mpr\n    simp only [Submodule.map_le_iff_le_comap, Subtype.forall]\n    rintro x hx y -\n    simp only [Submodule.mem_comap, LinearMap.lsmul_apply, LinearMap.mem_ker, map_smul,\n      kerToTensor_apply, TensorProduct.smul_tmul', ← algebraMap_eq_smul_one,\n      RingHom.mem_ker.mp hx, TensorProduct.zero_tmul]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

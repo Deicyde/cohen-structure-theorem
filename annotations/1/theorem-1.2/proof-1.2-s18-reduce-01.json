@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.343975, 0.540088, 0.48761, 0.017361]
+        "rect": [0.343975, 0.599116, 0.48761, 0.017519]
       },
       "title": "The map on $p$-th powers lifts the given map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.343975, 0.540088, 0.831585, 0.540088, 0.831585, 0.557449, 0.343975, 0.557449]
+            [0.343975, 0.599116, 0.831585, 0.599116, 0.831585, 0.616635, 0.343975, 0.616635]
           ],
           "region": "proof-1.2-s18-reduce@p002"
         }

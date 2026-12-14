@@ -1,0 +1,86 @@
+{
+  "id": "proof-5.2-s03-composite",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.130391, 0.440657, 0.739218, 0.037563]
+      },
+      "title": "The composite is the quotient map",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.485177, 0.440657, 0.869609, 0.440657, 0.869609, 0.460701, 0.485177, 0.460701],
+            [0.130391, 0.460701, 0.274924, 0.460701, 0.274924, 0.47822, 0.130391, 0.47822]
+          ],
+          "region": "proof-5.2-s03-composite@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
+        "lines": [556, 563],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "The composite is the quotient map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s03-composite-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L556-L563",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The composite $A^{(A)}\\to\\Omega_{A/k}\\to Q$ is the quotient map.",
+            "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
+            "lines": [556, 563],
+            "notation": [
+              {
+                "lean": "(KaehlerDifferential.derivationQuotKerTotal R S).liftKaehlerDifferential",
+                "math": "$\\Omega_{A/k}\\to Q$"
+              },
+              {
+                "lean": "Submodule.mkQ _",
+                "math": "The quotient map"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 556,
+            "text": "theorem KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination :\n    (KaehlerDifferential.derivationQuotKerTotal R S).liftKaehlerDifferential.comp\n        (Finsupp.linearCombination S (KaehlerDifferential.D R S)) =\n      Submodule.mkQ _ := by\n  apply Finsupp.lhom_ext\n  intro a b\n  conv_rhs => rw [← Finsupp.smul_single_one a b, map_smul]\n  simp [KaehlerDifferential.derivationQuotKerTotal_apply]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

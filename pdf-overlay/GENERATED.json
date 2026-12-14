@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "0a32da1270a51fb0ed83b905b36395078a7eb2eb24e6416af2e2d935f150c5b3"
+      "sha256": "5b06521cca36b65e42ff946a9d42eac6ec8e2411b0c381c584e94c5758281bd6"
     },
-    "count": 88,
+    "count": 136,
     "directory": "annotations",
     "export": {
-      "commit": "3097581040bb836c4899a5c2056748edd525ff12",
+      "commit": "e29d42261cd0d063597a2cf3b684b4476eff1d58",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -157,7 +157,7 @@
     "inputs": [
       {
         "path": "informal/declarations.json",
-        "sha256": "5fd7609bc10e602fbb761a9de065f56c80da237cff622cd78ccd00cc5babc0e4"
+        "sha256": "450af8b03e8dd9e634cf97d205e599afb2a5f2ec54353da5190b0fdbcfdec919"
       },
       {
         "path": "informal/fcmarkers.sty",
@@ -169,7 +169,7 @@
       },
       {
         "path": "informal/items.json",
-        "sha256": "b9e629b880ed975352b9a8d51d773f8f9b9346098660c3dfafd980b77e2e51d2"
+        "sha256": "11ac11008b5e63c7cab56895254da051964364335f389d2c2573154fb5b1b7a3"
       },
       {
         "path": "informal/main.tex",
@@ -177,31 +177,31 @@
       },
       {
         "path": "informal/markers.json",
-        "sha256": "b6a7a44fd3f87e1a5b400d958ae8473db202911afae800698b92c2c6e70c30fc"
+        "sha256": "6e5618b2d4b00f066d28b9aa65084cbca744b081ae9ec881e11df101a0eeda2c"
       },
       {
         "path": "informal/notation.sty",
-        "sha256": "d3c0657a3bce91dd6a15d4af5bfe9a40fd71ea2d1c658441cb5bfd7282e6f281"
+        "sha256": "e856de569a229b3ce96b24e3f00e5a2f13278bddfe3d739ee1fe20215bd8ae8b"
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "08647ec25b3ebbda47fd7e1cd448fafe0f86038d130f78e16cf61ab87e3eb2fc"
+        "sha256": "e1ab8d6ef54cd058cac76d2c8f0293fcd2a04016b702faf56ae866b1deccac96"
       },
       {
         "path": "informal/proofsteps.sty",
-        "sha256": "7ba2ca13814145d588490093ca4ec7cafd6b36698e8e631eb94442c4a6efbbfa"
+        "sha256": "2e44e9290793bb2d941e593c3334ea1fb21ca698741e0047fedc7cbc57e18136"
       },
       {
         "path": "informal/sections.tex",
-        "sha256": "922d0c61a9a3764eb9664dadd74b48e7ec3df48cfe4e9cb923e73a73728ace3f"
+        "sha256": "81f9f6fbe86137bd2d8ecd9f6fbb94e450bfdefb6eb1606918e806b74bd9ac90"
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "32bd48795d31e29668237c268236749860004b54e761e16200ee4578f9ebaf4d"
+        "sha256": "e6e348269d9f7ec197850ea0e9e67059c6c295a60ef1bfa8f68d3a3d2c3a41c5"
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "78585c61237d28344e4e296aa1a7d865d6db87bcb0b189d906dec32af99ee176"
+        "sha256": "d867ce0f773f507df54fdceb83430985b1d1cc019f024b6d82d9b94e63e71f8b"
       },
       {
         "path": "informal/sections/03-power-series.tex",
@@ -212,14 +212,18 @@
         "sha256": "1431fa139881997be0c891c1011bc72da4753eb502c4f91942f1915222a5c478"
       },
       {
+        "path": "informal/sections/05-differentials.tex",
+        "sha256": "9752c48a3b98451fd3ca52e5f231d6a784f21bc5c0f09d9696a6dfb9a9cd14d0"
+      },
+      {
         "path": "tools/mathlib_hovers.py",
         "sha256": "393c1457e369de51157fd8eb58a4f849a498437f97df4e5e3d0cb11e23740fe2"
       },
       {
         "path": "tools/proof_steps.py",
-        "sha256": "8922f8c31ee3acb26e94a2f09bb254fb51944ad6a6557df506fb74985800deb8"
+        "sha256": "ee75e45258e2bd76f453f0cc6f4aedeb0351b0f7daff4524ec8b56856970667e"
       }
     ],
-    "manifest_sha256": "08a46ce55c7c6e23b50d7e2e37f70a93d6da61bc10237fe6322a52bdc4304593"
+    "manifest_sha256": "7e5619a4a49bcb38f186d7df8672570ad143899771ff51a5a28d83f3fffc36e8"
   }
 }

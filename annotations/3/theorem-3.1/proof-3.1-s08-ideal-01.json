@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.42991, 0.500631, 0.342633, 0.017045]
+        "rect": [0.42991, 0.598169, 0.342633, 0.017045]
       },
       "title": "The ideal of the variables generates the given ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.42991, 0.500631, 0.772543, 0.500631, 0.772543, 0.517676, 0.42991, 0.517676]
+            [0.42991, 0.598169, 0.772543, 0.598169, 0.772543, 0.615214, 0.42991, 0.615214]
           ],
           "region": "proof-3.1-s08-ideal@p004"
         }

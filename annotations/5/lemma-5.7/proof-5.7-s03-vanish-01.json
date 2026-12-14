@@ -1,0 +1,87 @@
+{
+  "id": "proof-5.7-s03-vanish",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.130391, 0.81471, 0.739218, 0.040404]
+      },
+      "title": "The retraction condition",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.693739, 0.81471, 0.869609, 0.81471, 0.869609, 0.834912, 0.693739, 0.834912],
+            [0.130391, 0.834912, 0.714212, 0.834912, 0.714212, 0.855114, 0.130391, 0.855114]
+          ],
+          "region": "proof-5.7-s03-vanish@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "sectionOfRetractionKerToTensorAux_prop",
+        "lines": [144, 148],
+        "module": "Mathlib.RingTheory.Smooth.Kaehler"
+      },
+      "title": "The retraction condition",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.7-s03-vanish-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L144-L148",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Kaehler.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The converse is `retractionOfSectionOfKerSqZero_comp_kerToTensor`.",
+            "conclusion": "If $\\rho\\circ\\delta=\\operatorname{id}$, then $x-\\rho(1\\otimes dx)$ depends only on $\\bar x$.",
+            "declaration": "sectionOfRetractionKerToTensorAux_prop",
+            "lines": [144, 148],
+            "notation": [
+              {
+                "lean": "l",
+                "math": "$\\rho$"
+              },
+              {
+                "lean": "hl",
+                "math": "$\\rho\\circ\\delta=\\operatorname{id}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 144,
+            "text": "lemma sectionOfRetractionKerToTensorAux_prop (x y) (h : algebraMap P S x = algebraMap P S y) :\n    x - l (1 ⊗ₜ .D _ _ x) = y - l (1 ⊗ₜ .D _ _ y) := by\n  rw [sub_eq_iff_eq_add, sub_add_comm, ← sub_eq_iff_eq_add, ← Submodule.coe_sub,\n    ← map_sub, ← tmul_sub, ← map_sub]\n  congrm ($hl.symm ⟨x - y, by simp [RingHom.mem_ker, h]⟩).val"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

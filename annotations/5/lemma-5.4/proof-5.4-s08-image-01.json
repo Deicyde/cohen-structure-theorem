@@ -1,0 +1,86 @@
+{
+  "id": "proof-5.4-s08-image",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.200346, 0.14883, 0.599307, 0.041516]
+      },
+      "title": "Write the element as an image",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.200346, 0.14883, 0.799653, 0.14883, 0.799653, 0.190346, 0.200346, 0.190346]
+          ],
+          "region": "proof-5.4-s08-image@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+        "lines": [848, 862],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "Write the element as an image",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.4-s08-image-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L848-L862",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean treats one $a$ at a time; `sum_mem` adds the results.",
+            "conclusion": "For each $a$, the terms with $\\bar p_i=a$ add up to an element of the image of $\\delta$.",
+            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
+            "lines": [818, 862],
+            "notation": [
+              {
+                "lean": "c, a",
+                "math": "$a$, $q_a$"
+              },
+              {
+                "lean": "Ideal.toCotangent _ ⟨i - a, _⟩",
+                "math": "$p_i-q_a+\\mathfrak a^2$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 848,
+            "text": "    obtain ⟨a, ha⟩ := h c\n    use ∑ i ∈ {i ∈ x.support | algebraMap A B i = c}.attach, x i • Ideal.toCotangent _ ⟨i - a, ?_⟩\n    · simp only [map_sum, LinearMapClass.map_smul, kerCotangentToTensor_toCotangent, map_sub]\n      simp_rw [← TensorProduct.tmul_smul]\n      -- TODO: was `simp [kerCotangentToTensor_toCotangent, RingHom.mem_ker.mp x.2]` and very slow\n      -- (https://github.com/leanprover-community/mathlib4/issues/19751)\n      simp only [smul_sub, TensorProduct.tmul_sub, Finset.sum_sub_distrib, ← TensorProduct.tmul_sum,\n        ← Finset.sum_smul, Finset.sum_attach, sub_eq_self,\n        Finset.sum_attach (f := fun i ↦ x i • KaehlerDifferential.D R A i)]\n      rw [← TensorProduct.smul_tmul, ← Algebra.algebraMap_eq_smul_one, RingHom.mem_ker.mp this,\n        TensorProduct.zero_tmul]\n    · have : x i ≠ 0 ∧ algebraMap A B i = c := by\n        convert i.prop\n        simp_rw [Finset.mem_filter, Finsupp.mem_support_iff]\n      simp [RingHom.mem_ker, ha, this.2]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.288061, 0.123106, 0.576645, 0.017361]
+        "rect": [0.288061, 0.174558, 0.576645, 0.017519]
       },
       "title": "The remaining algebraic extension is separable",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.288061, 0.123106, 0.864706, 0.123106, 0.864706, 0.140467, 0.288061, 0.140467]
+            [0.288061, 0.174558, 0.864706, 0.174558, 0.864706, 0.192077, 0.288061, 0.192077]
           ],
           "region": "proof-1.2-s02-separable@p002"
         }

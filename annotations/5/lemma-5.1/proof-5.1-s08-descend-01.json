@@ -1,0 +1,86 @@
+{
+  "id": "proof-5.1-s08-descend",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.130391, 0.231061, 0.739217, 0.039457]
+      },
+      "title": "The extension vanishes on $J^2$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.465215, 0.231061, 0.869608, 0.231061, 0.869608, 0.251737, 0.465215, 0.251737],
+            [0.130391, 0.251736, 0.465956, 0.251736, 0.465956, 0.270518, 0.130391, 0.270518]
+          ],
+          "region": "proof-5.1-s08-descend@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Derivation.liftKaehlerDifferential",
+        "lines": [285, 297],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "The extension vanishes on $J^2$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.1-s08-descend-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L285-L297",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The map $\\theta$ restricted to $J$ factors through $J/J^2=\\Omega_{A/k}$.",
+            "declaration": "Derivation.liftKaehlerDifferential",
+            "lines": [285, 297],
+            "notation": [
+              {
+                "lean": "D.liftKaehlerDifferential",
+                "math": "$\\varphi$"
+              },
+              {
+                "lean": "KaehlerDifferential.ideal R S • ⊤",
+                "math": "$J^2$ as a submodule of $J$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 285,
+            "text": "def Derivation.liftKaehlerDifferential (D : Derivation R S M) : Ω[S⁄R] →ₗ[S] M := by\n  refine LinearMap.comp ((((KaehlerDifferential.ideal R S) •\n    (⊤ : Submodule (S ⊗[R] S) (KaehlerDifferential.ideal R S))).restrictScalars S).liftQ ?_ ?_)\n    (Submodule.Quotient.restrictScalarsEquiv S _).symm.toLinearMap\n  · exact D.tensorProductTo.comp ((KaehlerDifferential.ideal R S).subtype.restrictScalars S)\n  · intro x hx\n    rw [LinearMap.mem_ker]\n    refine Submodule.smul_induction_on ((Submodule.restrictScalars_mem _ _ _).mp hx) ?_ ?_\n    · rintro x hx y -\n      rw [RingHom.mem_ker] at hx\n      dsimp\n      rw [Derivation.tensorProductTo_mul, hx, y.prop, zero_smul, zero_smul, zero_add]\n    · intro x y ex ey; rw [map_add, ex, ey, zero_add]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

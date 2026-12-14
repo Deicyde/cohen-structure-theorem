@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.348312, 0.809817, 0.136212, 0.016572]
+        "page": 4,
+        "rect": [0.348312, 0.15625, 0.136212, 0.01673]
       },
       "title": "Power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:MvPowerSeries@p003"
+          "region": "notion:MvPowerSeries@p004"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       }
     }
   }

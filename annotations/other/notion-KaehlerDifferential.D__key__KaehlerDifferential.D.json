@@ -1,0 +1,50 @@
+{
+  "id": "notion:KaehlerDifferential.D",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.426154, 0.398516, 0.156131, 0.019571]
+      },
+      "title": "universal derivation",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:KaehlerDifferential.D@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "KaehlerDifferential.D",
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "KaehlerDifferential.D",
+            "kind": "def"
+          },
+          "destination": {
+            "fragment": "L226",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean"
+          },
+          "snippet": {
+            "line": 226,
+            "text": "def KaehlerDifferential.D : Derivation R S Ω[S⁄R] :=\n  { toLinearMap := KaehlerDifferential.DLinearMap R S\n    map_one_eq_zero' := by\n      dsimp [KaehlerDifferential.DLinearMap_apply, Ideal.toCotangent_apply]\n      congr\n      rw [sub_self]\n    leibniz' := fun a b => by\n      have : LinearMap.CompatibleSMul { x // x ∈ ideal R S } Ω[S⁄R] S (S ⊗[R] S) := inferInstance\n      dsimp [KaehlerDifferential.DLinearMap_apply]\n      rw [← LinearMap.map_smul_of_tower (ideal R S).toCotangent,\n        ← LinearMap.map_smul_of_tower (ideal R S).toCotangent,\n        ← map_add (ideal R S).toCotangent, Ideal.toCotangent_eq, pow_two]\n      convert\n        Submodule.mul_mem_mul (KaehlerDifferential.one_smul_sub_smul_one_mem_ideal R a :)\n          (KaehlerDifferential.one_smul_sub_smul_one_mem_ideal R b :) using 1\n      simp only [Submodule.coe_add,\n        TensorProduct.tmul_mul_tmul, mul_sub, sub_mul, mul_comm b, Submodule.coe_smul_of_tower,\n        smul_sub, TensorProduct.smul_tmul', smul_eq_mul, mul_one]\n      ring_nf }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      }
+    }
+  }
+}

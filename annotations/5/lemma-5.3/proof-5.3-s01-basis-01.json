@@ -1,0 +1,83 @@
+{
+  "id": "proof-5.3-s01-basis",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.130391, 0.507891, 0.739217, 0.040404]
+      },
+      "title": "Differentials of a polynomial algebra",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.822169, 0.507891, 0.869608, 0.507891, 0.869608, 0.527146, 0.822169, 0.527146],
+            [0.130391, 0.527146, 0.486906, 0.527146, 0.486906, 0.548295, 0.130391, 0.548295]
+          ],
+          "region": "proof-5.3-s01-basis@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.mvPolynomialBasis",
+        "lines": [63, 65],
+        "module": "Mathlib.RingTheory.Kaehler.Polynomial"
+      },
+      "title": "Differentials of a polynomial algebra",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s01-basis-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L63-L65",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Polynomial.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The lemma `mvPolynomialBasis_apply` says that the basis vector at $s$ is $dX_s$.",
+            "conclusion": "The module $\\Omega_{P/k}$ has a basis indexed by the variables.",
+            "declaration": "KaehlerDifferential.mvPolynomialBasis",
+            "lines": [63, 65],
+            "notation": [
+              {
+                "lean": "MvPolynomial σ R",
+                "math": "$P=k[X_s:s\\in S]$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 63,
+            "text": "def KaehlerDifferential.mvPolynomialBasis (σ) :\n    Basis σ (MvPolynomial σ R) Ω[MvPolynomial σ R⁄R] :=\n  ⟨mvPolynomialEquiv R σ⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

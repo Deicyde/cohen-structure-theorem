@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.132842, 0.840909, 0.599512, 0.019571]
+        "page": 3,
+        "rect": [0.132842, 0.103851, 0.599512, 0.019571]
       },
       "title": "The extension still lifts the given map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.840909, 0.732354, 0.840909, 0.732354, 0.86048, 0.132842, 0.86048]
+            [0.132842, 0.103851, 0.732354, 0.103851, 0.732354, 0.123422, 0.132842, 0.123422]
           ],
-          "region": "proof-1.2-s28-lifts@p002"
+          "region": "proof-1.2-s28-lifts@p003"
         }
       }
     }
@@ -67,8 +67,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "helper",
