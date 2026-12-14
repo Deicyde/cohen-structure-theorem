@@ -215,7 +215,7 @@
                 "lean": "hb.aevalEquiv"
               }
             ],
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The lift itself is determined by choosing images of the variables."
+            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathematically, a lift is given by choosing a lift of $f(x)$ for each $x\\in S$."
           }
         }
       ],
@@ -251,6 +251,10 @@
             "sha256": "03e30cc1c66531d90f8a46e7f4772d15782d924ae6e50adef6989fdbe30409da",
             "conclusion": "Every element that must be inverted has a unit as its image in $B$, so the lift extends to the localization.",
             "notation": [
+              {
+                "math": "$K[S]$",
+                "lean": "R"
+              },
               {
                 "math": "The ring $B$",
                 "lean": "Q"
@@ -354,6 +358,10 @@
             "conclusion": "Since $P(\\alpha)=0$, the image of $P(b)$ in $B/I$ is zero.",
             "notation": [
               {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
                 "math": "$b$",
                 "lean": "x"
               },
@@ -365,8 +373,7 @@
                 "math": "$P$",
                 "lean": "minpoly K pb.gen"
               }
-            ],
-            "bookkeeping": "In this lemma the base field is called `K`; here it is $E$."
+            ]
           }
         }
       ],
@@ -402,6 +409,14 @@
             "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
             "conclusion": "The value $P'(b)$ is invertible modulo $I$, so some $u$ satisfies $1+P'(b)u\\in I$.",
             "notation": [
+              {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
+                "math": "$b$",
+                "lean": "x"
+              },
               {
                 "math": "$P'(b)$",
                 "lean": "(aeval x) (derivative (minpoly K pb.gen))"
@@ -448,6 +463,10 @@
             "conclusion": "The element $b+uP(b)$ is a root of $P$.",
             "notation": [
               {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
                 "math": "$b+uP(b)$",
                 "lean": "x + u * aeval x (minpoly K pb.gen)"
               },
@@ -493,6 +512,14 @@
             "conclusion": "Sending $\\alpha$ to the root $b+uP(b)$ defines an algebra homomorphism that lifts $f$.",
             "notation": [
               {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
+                "math": "$b$",
+                "lean": "x"
+              },
+              {
                 "math": "The homomorphism determined by a root",
                 "lean": "pb.liftEquiv.symm"
               }
@@ -533,6 +560,14 @@
             "sha256": "d255c8ff28017b546d11afb9f1408d1dd41f0700d71628814c0f80b866be0d98",
             "conclusion": "Two lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
             "notation": [
+              {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
+                "math": "$\\alpha$",
+                "lean": "x"
+              },
               {
                 "math": "$b'+\\varepsilon$ and $b'$",
                 "lean": "f₁ x, f₂ x"
@@ -582,6 +617,10 @@
             "sha256": "27f570a7d4a5a668d596c100fd037f080fa75968329848bb5accae945471b386",
             "conclusion": "The lift on $E(\\alpha)$ agrees with the lift on $E(\\beta)$ when $\\beta\\in E(\\alpha)$.",
             "notation": [
+              {
+                "math": "$E$",
+                "lean": "K"
+              },
               {
                 "math": "$\\alpha$",
                 "lean": "y"
@@ -635,6 +674,10 @@
             "conclusion": "Any two elements $x,y\\in L$ lie in a common simple extension $E(\\alpha)$.",
             "notation": [
               {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
                 "math": "$E(x,y)$",
                 "lean": "K⟮x, y⟯"
               }
@@ -676,6 +719,10 @@
             "conclusion": "The common lift is a homomorphism because any two elements can be compared in one $E(\\alpha)$.",
             "notation": [
               {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
                 "math": "The value of the common lift at $x$",
                 "lean": "g x (IntermediateField.AdjoinSimple.gen K x)"
               }
@@ -693,7 +740,7 @@
       "id": "1.2-s14-charp",
       "item": "1.2",
       "label": "Step",
-      "title": "The prime vanishes in the target",
+      "title": "The prime $p$ is zero in $B$",
       "span": "inline",
       "targets": [
         {
@@ -703,7 +750,7 @@
             265
           ],
           "sha256": "ed1451c5ebddd22d406e99bdcc608d397581440a519414dec94aa49e497d0afd",
-          "title": "The prime vanishes in the target",
+          "title": "The prime $p$ is zero in $B$",
           "role": "key",
           "context": {
             "declaration": "formallySmooth_of_perfectField",
@@ -784,7 +831,7 @@
             185
           ],
           "sha256": "f48fce003b520d8f7f0918f312163e1834c71220801f986213744389e9bc75ac",
-          "title": "Define the lift on $p$-th powers",
+          "title": "Compose with the inverse of the Frobenius isomorphism",
           "role": "key",
           "context": {
             "declaration": "powFieldRingHom",
@@ -793,7 +840,7 @@
               185
             ],
             "sha256": "f48fce003b520d8f7f0918f312163e1834c71220801f986213744389e9bc75ac",
-            "conclusion": "Compose the inverse of $L\\cong L^p$ with $f$ and then with $\\Phi$.",
+            "conclusion": "The composite $L^p\\cong L\\to B/I\\to B$ is a ring homomorphism $\\psi$.",
             "notation": [
               {
                 "math": "$L^p$",
@@ -807,14 +854,42 @@
                 "math": "The isomorphism $L\\cong L^p$",
                 "lean": "iterateFrobeniusEquivPowers K L p 1"
               }
+            ]
+          }
+        },
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            187,
+            190
+          ],
+          "sha256": "007e39a4db892b34d02d6691464d9abe73afe2316350e27605ea29b3b8b11cdf",
+          "title": "Evaluate the composite at a $p$-th power",
+          "role": "key",
+          "context": {
+            "declaration": "powFieldRingHom_apply",
+            "lines": [
+              187,
+              190
             ],
-            "bookkeeping": "`powFieldRingHom_apply`, stated next in the source, is the formula $\\psi(a^p)=\\Phi(f(a))$."
+            "sha256": "007e39a4db892b34d02d6691464d9abe73afe2316350e27605ea29b3b8b11cdf",
+            "conclusion": "The value of $\\psi$ at $a^p$ is $\\Phi(f(a))$.",
+            "notation": [
+              {
+                "math": "$a$",
+                "lean": "x"
+              },
+              {
+                "math": "$a^p$ as an element of $L^p$",
+                "lean": "iterateFrobeniusEquivPowers K L p 1 x"
+              }
+            ]
           }
         }
       ],
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "Compose three homomorphisms, then compute the value at $a^p$."
       }
     },
     {
@@ -964,7 +1039,7 @@
             222
           ],
           "sha256": "16ab2da92829897586b9f1cead4f3b41d91dce37e7f584b1d1c88b70d51e9986",
-          "title": "The lift on $p$-th powers is a partial lift",
+          "title": "Define the pair on $p$-th powers",
           "role": "key",
           "context": {
             "declaration": "exists_comp_eq_of_charP",
@@ -983,14 +1058,47 @@
                 "math": "$\\psi$",
                 "lean": "powFieldLift p hpB hI f"
               }
+            ]
+          }
+        },
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            231,
+            231
+          ],
+          "sha256": "84c28b1ea717124858ceb3bd8a0fb017c1cc90822493e88493f6934b829694c1",
+          "title": "Check that the pair belongs to the family",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
             ],
-            "bookkeeping": "`mk_powFieldLift` supplies the fact that $\\psi$ lifts $f|_{L^p}$."
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "It extends itself and lifts $f|_{L^p}$, so it belongs to the family.",
+            "notation": [
+              {
+                "math": "$(L^p,\\psi)$",
+                "lean": "base"
+              },
+              {
+                "math": "It extends itself",
+                "lean": "le_rfl"
+              },
+              {
+                "math": "It lifts $f|_{L^p}$",
+                "lean": "mk_powFieldLift p hpB hI f"
+              }
+            ],
+            "bookkeeping": "The pair is the starting element in `zorn_le_nonempty₀`. The first half of the line finishes the bound for chains."
           }
         }
       ],
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "Define the pair, then check that it belongs to the family."
       }
     },
     {
@@ -1052,8 +1160,12 @@
                 "lean": "c"
               },
               {
-                "math": "A member of the chain",
+                "math": "The given member of the chain",
                 "lean": "y"
+              },
+              {
+                "math": "A member whose field contains the element $x$; not the $\\psi$ of the text",
+                "lean": "ψ"
               }
             ],
             "bookkeeping": "Each element of the union lies in some member of the chain, where the lifting property is known."
@@ -1062,7 +1174,7 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Glue the homomorphisms, then check that the union is an upper bound."
       }
     },
     {
@@ -1288,10 +1400,10 @@
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
           "lines": [
-            143,
+            140,
             152
           ],
-          "sha256": "2692ddb5b2db3ff714a50574a537724c65383e52ef292017816713a748181d8d",
+          "sha256": "eb6b39d2228e17e6e0726d42b0d76f80fa4c63ba46e600a6e1a06b3e781df526",
           "title": "Extend to the simple extension",
           "role": "key",
           "context": {
@@ -1304,6 +1416,10 @@
             "conclusion": "The element $b$ is a root of $X^p-g(a^p)$, so $a\\mapsto b$ defines an extension of $g$ to $M(a)$.",
             "notation": [
               {
+                "math": "$M(a)$",
+                "lean": "carrier"
+              },
+              {
                 "math": "$g'$ on $M(a)$",
                 "lean": "σ"
               },
@@ -1312,7 +1428,7 @@
                 "lean": "hb'"
               }
             ],
-            "bookkeeping": "The powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial."
+            "bookkeeping": "The map $g$ makes $B$ an $M$-algebra, and the powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial."
           }
         }
       ],
@@ -1344,7 +1460,7 @@
               168
             ],
             "sha256": "fe5191e1f368c566d491f63b6dd3f7d67650489ce4873aead0a7391a62417958",
-            "conclusion": "Two homomorphisms on $M(a)$ that agree on $M$ and at $a$ are equal.",
+            "conclusion": "The reduction of $g'$ and the restriction of $f$ agree on $M$ and at $a$, hence on $M(a)$.",
             "notation": [
               {
                 "math": "$g$, $g'$",
@@ -1354,8 +1470,7 @@
                 "math": "$M(a)$ is generated by $M$ and $a$",
                 "lean": "hS"
               }
-            ],
-            "bookkeeping": "The two homomorphisms are the reduction of $g'$ modulo $I$ and the restriction of $f$."
+            ]
           }
         }
       ],
@@ -1420,11 +1535,41 @@
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
           "lines": [
+            233,
+            234
+          ],
+          "sha256": "d20f1ec5ed5f77fdf9cd0fcdc5d8afa7df83f42a1679dc27cad0e6bc9bfd3633",
+          "title": "Every element lies in the domain",
+          "role": "key",
+          "context": {
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [
+              219,
+              246
+            ],
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "Every $a\\in L$ lies in $M$, by contradiction.",
+            "notation": [
+              {
+                "math": "$M=L$",
+                "lean": "φ.carrier = ⊤"
+              },
+              {
+                "math": "The assumption $a\\notin M$",
+                "lean": "ha"
+              }
+            ],
+            "bookkeeping": "The contradiction is the argument of the preceding steps."
+          }
+        },
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
             245,
             246
           ],
           "sha256": "3fe93e6f80fcb05b3e6e269f6d8e73a67e144629851b3967affa7bf111e8b66b",
-          "title": "The maximal lift is defined everywhere",
+          "title": "The maximal homomorphism is the lift",
           "role": "key",
           "context": {
             "declaration": "exists_comp_eq_of_charP",
@@ -1448,8 +1593,8 @@
         }
       ],
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "Conclude that $M=L$, then identify $g$ with a homomorphism on $L$."
       }
     },
     {
@@ -1479,6 +1624,10 @@
             "sha256": "bcfbfdbd7d6983746edc155c6e70e4cece1072aaf04e1eea25f3e0d6048a0279",
             "conclusion": "Lifts along square-zero ideals compose to lifts along a nilpotent ideal.",
             "notation": [
+              {
+                "math": "$k$, $A$",
+                "lean": "R, A"
+              },
               {
                 "math": "The smaller ideal, such as $I^2$",
                 "lean": "I"
@@ -1512,6 +1661,10 @@
             "conclusion": "Uniqueness along square-zero ideals gives uniqueness along a nilpotent ideal.",
             "notation": [
               {
+                "math": "$k$, $A$",
+                "lean": "R, A"
+              },
+              {
                 "math": "The smaller ideal, such as $I^2$",
                 "lean": "I"
               },
@@ -1525,7 +1678,7 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Existence and uniqueness follow by the same induction on the ideal."
       }
     },
     {
@@ -1582,24 +1735,28 @@
               52
             ],
             "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
-            "conclusion": "The first map $s_1$ is the given map to $S/I$.",
+            "conclusion": "The first map $s_1$ is the given map to $R/\\mathfrak m$.",
             "notation": [
               {
                 "math": "$s_1$",
                 "lean": "f"
               },
               {
+                "math": "$k$",
+                "lean": "R"
+              },
+              {
                 "math": "$R$ and $\\mathfrak m$",
                 "lean": "S, I"
               }
             ],
-            "bookkeeping": "The equality $I=I^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $S/I^0$."
+            "bookkeeping": "The equality $\\mathfrak m=\\mathfrak m^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $R/\\mathfrak m^0$."
           }
         }
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "TauCeti lifts the identity of $\\kappa$, and Mathlib starts the sequence from that map."
       }
     },
     {
@@ -1724,6 +1881,10 @@
             "conclusion": "The compatible maps $s_n$ define a map to the completion.",
             "notation": [
               {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
+              },
+              {
                 "math": "The maps $s_n$",
                 "lean": "liftAdicCompletionAux I f"
               },
@@ -1756,8 +1917,12 @@
             "conclusion": "Since $R$ is complete, it is isomorphic to its completion.",
             "notation": [
               {
-                "math": "$R$",
-                "lean": "S"
+                "math": "$k$",
+                "lean": "R"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
               },
               {
                 "math": "The isomorphism with the completion",
@@ -1769,7 +1934,7 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Map to the inverse limit, then identify it with $R$."
       }
     },
     {
@@ -1937,6 +2102,10 @@
               {
                 "math": "$s$, $t$",
                 "lean": "g₁, g₂"
+              },
+              {
+                "math": "$\\mathfrak m$",
+                "lean": "I"
               }
             ]
           }
@@ -2155,10 +2324,10 @@
           "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
           "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
           "lines": [
-            172,
+            160,
             191
           ],
-          "sha256": "71a7da619636cb8b07e7ec38f8091e762f023ef9ca8547519ded38846f66b172",
+          "sha256": "9041f27622a052bca3bccdf31bf4398dffa548120078ec829df057355fe302ba",
           "title": "Polynomial evaluation is continuous",
           "role": "key",
           "context": {
@@ -2168,8 +2337,12 @@
               191
             ],
             "sha256": "ebe3736cfa3956321d77af8b4026f6361a43c12ff82d3155c93a0aebb9316a3e",
-            "conclusion": "Outside a finite set of exponents, every monomial is sent into the given open ideal.",
+            "conclusion": "If the coefficients at finitely many exponents are sent into the open ideal, so is the polynomial.",
             "notation": [
+              {
+                "math": "$A$, $R$",
+                "lean": "R, S"
+              },
               {
                 "math": "The open ideal, such as $I^m$",
                 "lean": "I"
@@ -2179,7 +2352,7 @@
                 "lean": "D"
               },
               {
-                "math": "The map on coefficients and the values of the variables",
+                "math": "$s$ and the $x_i$",
                 "lean": "φ, a"
               }
             ],
@@ -2220,6 +2393,10 @@
             "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
             "notation": [
               {
+                "math": "$A$, $R$",
+                "lean": "R, S"
+              },
+              {
                 "math": "$\\varphi$",
                 "lean": "eval₂Hom hφ ha"
               },
@@ -2228,7 +2405,7 @@
                 "lean": "φ, a"
               }
             ],
-            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring."
+            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring. The theorem `uniformContinuous_eval₂`, later in the file, shows that the extension is continuous."
           }
         }
       ],
@@ -2250,9 +2427,9 @@
           "declaration": "MvPowerSeries.hasSum_eval₂",
           "lines": [
             264,
-            267
+            272
           ],
-          "sha256": "98e1f914773dbe7f62b04a943ef5f6cff4cc1b50c1f77a37529614c3d09a1960",
+          "sha256": "d61c3358623940023c0313f141baafa9ba06c993c6809fe92b392685edea5529",
           "title": "Evaluate a power series as a convergent sum",
           "role": "key",
           "context": {
@@ -2264,6 +2441,10 @@
             "sha256": "d61c3358623940023c0313f141baafa9ba06c993c6809fe92b392685edea5529",
             "conclusion": "The value of $\\varphi$ is the sum of the values of the terms.",
             "notation": [
+              {
+                "math": "$A$, $R$",
+                "lean": "R, S"
+              },
               {
                 "math": "$s(a_d)$",
                 "lean": "φ (coeff d f)"
@@ -2283,7 +2464,50 @@
       }
     },
     {
-      "id": "3.1-s06-complete",
+      "id": "3.1-s06-values",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Determine the values on constants and variables",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "lines": [
+            352,
+            354
+          ],
+          "sha256": "a7eecff59548bad81878375e627d975e08b907afcd563af1f71db7e564b04878",
+          "title": "Determine the values on constants and variables",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "lines": [
+              336,
+              354
+            ],
+            "sha256": "8678dff66e3efc84e01d5976b2b7e88fdb070a5964ffa6a91b2d1297545de5ff",
+            "conclusion": "Evaluating a constant gives its image under $s$, and evaluating $X_i$ gives $x_i$.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "eval₂Hom hs' ha"
+              },
+              {
+                "math": "$x_i$",
+                "lean": "x i"
+              }
+            ],
+            "bookkeeping": "The lemmas `eval₂_C` and `eval₂_X` compute the two values."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s07-complete",
       "item": "3.1",
       "label": "Step",
       "title": "The power series ring is complete",
@@ -2294,9 +2518,9 @@
           "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
           "lines": [
             210,
-            211
+            219
           ],
-          "sha256": "c433a17213e9d73790648c76b8e0d1b8dcafb43826cf66d5f49b658c457fe1fe",
+          "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
           "title": "The power series ring is complete",
           "role": "key",
           "context": {
@@ -2309,14 +2533,23 @@
             "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
             "notation": [
               {
-                "math": "$J$",
-                "lean": ".span (.range X)"
+                "math": "$A$",
+                "lean": "R"
               },
               {
-                "math": "The coefficient ring $A$",
-                "lean": "R"
+                "math": "$J$",
+                "lean": "Ideal.span (Set.range X)"
+              },
+              {
+                "math": "The ideal of the variables in the polynomial ring",
+                "lean": "MvPolynomial.idealOfVars σ R"
+              },
+              {
+                "math": "The isomorphism with the completion",
+                "lean": "toAdicCompletionAlgEquiv σ R"
               }
-            ]
+            ],
+            "bookkeeping": "`AdicCompletion.isAdicComplete` shows that the completion for a finitely generated ideal is complete."
           }
         }
       ],
@@ -2326,7 +2559,7 @@
       }
     },
     {
-      "id": "3.1-s07-ideal",
+      "id": "3.1-s08-ideal",
       "item": "3.1",
       "label": "Step",
       "title": "The ideal of the variables generates the given ideal",
@@ -2372,7 +2605,7 @@
       }
     },
     {
-      "id": "3.1-s08-sequence",
+      "id": "3.1-s09-sequence",
       "item": "3.1",
       "label": "Step",
       "title": "Construct successive approximations",
@@ -2387,7 +2620,7 @@
             422
           ],
           "sha256": "8db16c83422804801b48aaeedb44a638906d6dbee07a90fb5bf8300d84a3d80c",
-          "title": "Construct successive approximations",
+          "title": "State what the sequence must satisfy",
           "role": "key",
           "context": {
             "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
@@ -2411,21 +2644,65 @@
                 "lean": "I"
               },
               {
+                "math": "$A[[X_1,\\dots,X_n]]$",
+                "lean": "R, M"
+              },
+              {
+                "math": "$R$",
+                "lean": "N"
+              },
+              {
                 "math": "$\\varphi$",
                 "lean": "f"
               }
             ],
-            "bookkeeping": "Mathlib proves a statement about modules over the ring $A[[X_1,\\dots,X_n]]$. Its submodule `I ^ n • ⊤` of $R$ is the ideal $I^n$ of the text."
+            "bookkeeping": "Mathlib treats $R$ as a module over $A[[X_1,\\dots,X_n]]$. The submodule `I ^ n • ⊤` is $J^n$ in `M` and $I^n$ in `N`."
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Functoriality",
+          "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+          "lines": [
+            428,
+            439
+          ],
+          "sha256": "a209f7ae13eac89fa61110169804538c5e8ee00c1c5291afba2aeda69517e964",
+          "title": "Start from zero and improve one step at a time",
+          "role": "key",
+          "context": {
+            "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
+            "lines": [
+              418,
+              439
+            ],
+            "sha256": "1041f670faea25dd25754e30e5215ceb8b2ca21a1dcd756004b75b04be7fdce6",
+            "conclusion": "The sequence starts at zero, and each term is obtained from the previous one.",
+            "notation": [
+              {
+                "math": "$F_0=0$",
+                "lean": "use 0"
+              },
+              {
+                "math": "$F_m$",
+                "lean": "xn"
+              },
+              {
+                "math": "$F_{m+1}$",
+                "lean": "z"
+              }
+            ],
+            "bookkeeping": "The improvement of one term is `exists_smodEq_pow_smul_top_and_mkQ_eq`."
           }
         }
       ],
       "proof": {
-        "kind": "helper",
-        "summary": ""
+        "kind": "chain",
+        "summary": "State the two congruences, then construct the sequence recursively."
       }
     },
     {
-      "id": "3.1-s09-expand",
+      "id": "3.1-s10-expand",
       "item": "3.1",
       "label": "Step",
       "title": "Expand the error",
@@ -2452,6 +2729,10 @@
             "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
             "notation": [
               {
+                "math": "$J$",
+                "lean": "I"
+              },
+              {
                 "math": "$G_j\\in J^m$",
                 "lean": "r, hr"
               },
@@ -2460,7 +2741,7 @@
                 "lean": "y"
               }
             ],
-            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums."
+            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums. Its `r` is $G_j$, not $r_j$."
           }
         }
       ],
@@ -2470,7 +2751,7 @@
       }
     },
     {
-      "id": "3.1-s10-constants",
+      "id": "3.1-s11-constants",
       "item": "3.1",
       "label": "Step",
       "title": "Approximate the coefficients by constants",
@@ -2517,7 +2798,7 @@
       }
     },
     {
-      "id": "3.1-s11-correct",
+      "id": "3.1-s12-correct",
       "item": "3.1",
       "label": "Step",
       "title": "Improve the approximation by one power",
@@ -2544,6 +2825,14 @@
             "conclusion": "Replacing $r_j$ by the image of a constant changes each product by an element of $I^{m+1}$.",
             "notation": [
               {
+                "math": "$G_j$",
+                "lean": "r"
+              },
+              {
+                "math": "$r_j$",
+                "lean": "y"
+              },
+              {
                 "math": "The constant $a_j$",
                 "lean": "x"
               },
@@ -2551,7 +2840,8 @@
                 "math": "$a_jG_j$",
                 "lean": "r • x"
               }
-            ]
+            ],
+            "bookkeeping": "Lean's `r` is $G_j$, not $r_j$."
           }
         },
         {
@@ -2592,11 +2882,11 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Correct one product at a time, then add the correction to $F_m$."
       }
     },
     {
-      "id": "3.1-s12-limit",
+      "id": "3.1-s13-limit",
       "item": "3.1",
       "label": "Step",
       "title": "Pass to the limit",
@@ -2625,6 +2915,10 @@
               {
                 "math": "The sequence $F_m$",
                 "lean": "x"
+              },
+              {
+                "math": "$J$, $A[[X_1,\\dots,X_n]]$",
+                "lean": "I, M"
               }
             ]
           }
@@ -2663,11 +2957,11 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": ""
+        "summary": "Form the limit in the completion, then realize it as a power series."
       }
     },
     {
-      "id": "3.1-s13-value",
+      "id": "3.1-s14-value",
       "item": "3.1",
       "label": "Step",
       "title": "The limit has the required value",
@@ -2696,6 +2990,10 @@
               {
                 "math": "$F$",
                 "lean": "x"
+              },
+              {
+                "math": "$J$, $R$",
+                "lean": "I, N"
               },
               {
                 "math": "The map to the completion",
@@ -2772,7 +3070,7 @@
               156
             ],
             "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
-            "conclusion": "Apply the evaluation theorem to $s$ and the given generators.",
+            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_\\kappa=s$ and $\\varphi(X_i)=x_i$.",
             "notation": [
               {
                 "math": "Every class is reached by $s$",

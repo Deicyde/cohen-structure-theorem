@@ -107,7 +107,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library names one section and proves separately that it is a section and that it is the only one.",
+      "departures": "The library names one section and proves separately that it is a section and that it is the only one. Mathlib defines formal unramifiedness by the vanishing of the module of differentials, and proves it equivalent to the uniqueness of lifts that the text uses as the definition. It defines completeness as being Hausdorff and precomplete, which is equivalent to the natural map to the inverse limit being an isomorphism.",
       "declarations": [
         {
           "name": "TauCeti.residueFieldSection",
@@ -258,7 +258,7 @@
         "source": "module docstring",
         "declaration": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
       },
-      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a Cohen ring in place of the field when the characteristics differ. The library's theorem is the case of a ring containing a field.",
+      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a Cohen ring in place of the field when the characteristics differ. The library's theorem is the case of a ring containing a field. It also says that the number of variables is the minimal number of generators, which the tag does not state.",
       "declarations": [
         {
           "name": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",

@@ -47,9 +47,9 @@ over $K$,} and let $E=K(S)$.
 characteristic zero, the algebraic extension $L/E$ is separable.}
 \proofstep{1.2-s03-polynomial}{Lift on the polynomial algebra}{The $K$-algebra $K[S]$ is a
 polynomial algebra, so $f|_{K[S]}$ lifts to a homomorphism $K[S]\longrightarrow B$.}
-\proofstep{1.2-s04-fractions}{Extend the lift to the fraction field}{The image in $B$ of a nonzero
-element of $K[S]$ is a unit modulo $I$, hence a unit since $I$ is nilpotent, so this lift extends
-to $E$.}
+\proofstep{1.2-s04-fractions}{Extend the lift to the fraction field}{A nonzero element of $K[S]$
+is a unit in $L$, so its image in $B$ is a unit modulo $I$, hence a unit since $I$ is nilpotent.
+The lift therefore extends to a lift $E\longrightarrow B$ of $f|_E$.}
 \proofstep{1.2-s05-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
 $E$-algebra through the extended lift.}
 
@@ -75,8 +75,9 @@ lie in some $E(\alpha)$ by the primitive element theorem,}
 $L\longrightarrow B$ of $f$.}
 
 Now suppose that $K$ has characteristic $p>0$.
-\proofstep{1.2-s14-charp}{The prime vanishes in the target}{Then $p=0$ in $B$,} and
+\proofstep{1.2-s14-charp}{The prime $p$ is zero in $B$}{Then $p=0$ in $B$,} and
 \itemref{1.1} provides $\Phi:B/I\longrightarrow B$.
+Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.2-s15-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
 $K=K^p\subseteq L^p$.}
 The Frobenius map $L\longrightarrow L^p$ is an isomorphism, so
@@ -89,9 +90,9 @@ element of $K$ has the form $c^p$ with $c\in K$, and $\psi(c^p)=\Phi(f(c))=c^p$.
 \proofstep{1.2-s18-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 
-\proofstep{1.2-s19-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$ in
-which $M$ is a field with $L^p\subseteq M\subseteq L$ and $g:M\longrightarrow B$ is a lift of
-$f|_M$ extending $\psi$, ordered by extension.}
+\proofstep{1.2-s19-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$,
+where $M$ is a field with $L^p\subseteq M\subseteq L$ and $g:M\longrightarrow B$ is a lift of
+$f|_M$ extending $\psi$, and order them by extension.}
 \proofstep{1.2-s20-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one
 of them.}
 \proofstep{1.2-s21-chain}{Chains of partial lifts have upper bounds}{The union of a nonempty chain of
@@ -118,17 +119,18 @@ $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
   \node (L) at (2,1) {$L$};
   \node (B) at (1,0) {$B$};
   \node (Q) at (2,0) {$B/I$};
-  \draw[->] (M) -- node[above] {$\scriptstyle\subset$} (N);
-  \draw[->] (N) -- node[above] {$\scriptstyle\subset$} (L);
+  \draw[{Hooks[right]}->] (M) -- (N);
+  \draw[{Hooks[right]}->] (N) -- (L);
   \draw[->] (M) -- node[below left] {$\scriptstyle g$} (B);
   \draw[->] (N) -- node[right] {$\scriptstyle g'$} (B);
   \draw[->] (L) -- node[right] {$\scriptstyle f$} (Q);
   \draw[->] (B) -- (Q);
 \end{tikzpicture}
 \end{center}
-\proofstep{1.2-s28-lifts}{The extension still lifts the given map}{Since $g'$ lifts $f$ on $M$ and at
-$a$, it lifts $f|_{M(a)}$,}
-\proofstep{1.2-s29-contradiction}{Contradict maximality}{contradicting the maximality of $(M,g)$.}
+\proofstep{1.2-s28-lifts}{The extension still lifts the given map}{The two composites
+$M(a)\longrightarrow B/I$ agree on $M$ and at $a$, so they are equal.}
+\proofstep{1.2-s29-contradiction}{Contradict maximality}{Thus $(M(a),g')$ is one
+of the pairs, contradicting the maximality of $(M,g)$.}
 \proofstep{1.2-s30-total}{The maximal lift is defined everywhere}{Therefore $M=L$, and $g$ is a lift
 of $f$.}
 \end{proofpassage}
