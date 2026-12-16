@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.591986, 0.090593, 0.176749, 0.017992]
+        "page": 8,
+        "rect": [0.591986, 0.862689, 0.176749, 0.015941]
       },
       "title": "module of differentials",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:KaehlerDifferential@p009"
+          "region": "notion:KaehlerDifferential@p008"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [8],
+        "printed": [8]
       }
     }
   }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.717099, 0.570707, 0.165254, 0.020833]
+        "rect": [0.717099, 0.512153, 0.165254, 0.020833]
       },
       "title": "The limit is a section of the reduction map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.717099, 0.570707, 0.882353, 0.570707, 0.882353, 0.59154, 0.717099, 0.59154]
+            [0.717099, 0.512153, 0.882353, 0.512153, 0.882353, 0.532986, 0.717099, 0.532986]
           ],
           "region": "proof-2.2-s06-section@p003"
         }

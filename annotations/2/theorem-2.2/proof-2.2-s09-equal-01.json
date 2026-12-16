@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.692598, 0.625, 0.155489, 0.019571]
+        "rect": [0.692598, 0.566446, 0.155489, 0.019729]
       },
       "title": "Conclude that the sections agree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.692598, 0.625, 0.848087, 0.625, 0.848087, 0.644571, 0.692598, 0.644571]
+            [0.692598, 0.566446, 0.848087, 0.566446, 0.848087, 0.586175, 0.692598, 0.586175]
           ],
           "region": "proof-2.2-s09-equal@p003"
         }

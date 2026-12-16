@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.413912, 0.108586, 0.156761, 0.019729]
+        "page": 8,
+        "rect": [0.413912, 0.87863, 0.156761, 0.019886]
       },
       "title": "universal derivation",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:KaehlerDifferential.D@p009"
+          "region": "notion:KaehlerDifferential.D@p008"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [8],
+        "printed": [8]
       }
     }
   }
