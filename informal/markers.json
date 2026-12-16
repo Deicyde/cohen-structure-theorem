@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "13e9a93492dc769cc03418ef8a1d8f5046f1d407",
- "pdf_sha256": "d607ed2aa340d6e586ba3a9df4df128b48cf8e28f48a8a742bd0229081bcdb8e",
+ "source_commit": "1263c38181c39cae1ad1859ff84437489b60e7e3",
+ "pdf_sha256": "39faa14dc64b1f663fd1dfe2ebb94ba941864b960500a4a33cc85aa3eaf2d250",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -89,7 +89,7 @@
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [4, 0.112745, 0.601957, 0.77451, 0.072285]
+    [4, 0.112745, 0.604482, 0.77451, 0.07197]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "number": "n9",
    "title": "Power series ring",
    "boxes": [
-    [4, 0.572362, 0.553977, 0.134164, 0.02178]
+    [4, 0.572362, 0.557134, 0.134164, 0.022096]
    ]
   },
   {
