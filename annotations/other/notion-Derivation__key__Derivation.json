@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.164511, 0.81108, 0.09615, 0.017361]
+        "page": 9,
+        "rect": [0.164511, 0.174242, 0.09615, 0.017361]
       },
       "title": "k-derivation",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Derivation@p008"
+          "region": "notion:Derivation@p009"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       }
     }
   }

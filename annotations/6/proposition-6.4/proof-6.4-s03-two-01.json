@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.112745, 0.757734, 0.77451, 0.035038]
+        "page": 10,
+        "rect": [0.112745, 0.128472, 0.77451, 0.03488]
       },
       "title": "Two lifts of the identity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.431623, 0.757734, 0.887255, 0.757734, 0.887255, 0.776042, 0.431623, 0.776042],
-            [0.112745, 0.776042, 0.513832, 0.776042, 0.513832, 0.792772, 0.112745, 0.792772]
+            [0.431623, 0.128472, 0.887255, 0.128472, 0.887255, 0.14678, 0.431623, 0.14678],
+            [0.112745, 0.14678, 0.513832, 0.14678, 0.513832, 0.163352, 0.112745, 0.163352]
           ],
-          "region": "proof-6.4-s03-two@p009"
+          "region": "proof-6.4-s03-two@p010"
         }
       }
     }
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [10],
+        "printed": [10]
       },
       "proof": {
         "kind": "direct",

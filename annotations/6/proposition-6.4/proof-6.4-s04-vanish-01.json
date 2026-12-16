@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.112745, 0.776042, 0.77451, 0.037247]
+        "page": 10,
+        "rect": [0.112745, 0.14678, 0.77451, 0.03709]
       },
       "title": "All differentials vanish",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.520522, 0.776042, 0.887255, 0.776042, 0.887255, 0.792772, 0.520522, 0.792772],
-            [0.112745, 0.792771, 0.401032, 0.792771, 0.401032, 0.813289, 0.112745, 0.813289]
+            [0.520522, 0.14678, 0.887255, 0.14678, 0.887255, 0.163352, 0.520522, 0.163352],
+            [0.112745, 0.163352, 0.401032, 0.163352, 0.401032, 0.18387, 0.112745, 0.18387]
           ],
-          "region": "proof-6.4-s04-vanish@p009"
+          "region": "proof-6.4-s04-vanish@p010"
         }
       }
     }
@@ -66,8 +66,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [10],
+        "printed": [10]
       },
       "proof": {
         "kind": "direct",

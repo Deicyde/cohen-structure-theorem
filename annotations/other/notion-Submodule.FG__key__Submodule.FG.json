@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.702447, 0.74053, 0.137527, 0.019729]
+        "page": 6,
+        "rect": [0.702447, 0.090278, 0.137527, 0.019729]
       },
       "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.FG@p005"
+          "region": "notion:Submodule.FG@p006"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       }
     }
   }

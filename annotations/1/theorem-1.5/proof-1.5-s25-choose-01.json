@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.377005, 0.802083, 0.201984, 0.016888]
+        "page": 3,
+        "rect": [0.377005, 0.090278, 0.201984, 0.019255]
       },
       "title": "Lift the value at the new element",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.377005, 0.802083, 0.578989, 0.802083, 0.578989, 0.818971, 0.377005, 0.818971]
+            [0.377005, 0.090278, 0.578989, 0.090278, 0.578989, 0.109533, 0.377005, 0.109533]
           ],
-          "region": "proof-1.5-s25-choose@p002"
+          "region": "proof-1.5-s25-choose@p003"
         }
       }
     }
@@ -63,8 +63,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "helper",

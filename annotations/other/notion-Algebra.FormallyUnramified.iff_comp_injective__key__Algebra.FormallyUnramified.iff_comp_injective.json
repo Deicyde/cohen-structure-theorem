@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.13391, 0.203441, 0.157603, 0.017677]
+        "page": 1,
+        "rect": [0.398851, 0.621212, 0.15707, 0.016888]
       },
       "title": "Formal unramifiedness and uniqueness of lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.FormallyUnramified.iff_comp_injective@p003"
+          "region": "notion:Algebra.FormallyUnramified.iff_comp_injective@p001"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [1],
+        "printed": [1]
       }
     }
   }

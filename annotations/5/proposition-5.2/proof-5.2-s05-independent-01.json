@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.775568, 0.77451, 0.038668]
+        "page": 7,
+        "rect": [0.112745, 0.154987, 0.77451, 0.038826]
       },
       "title": "Any lift may be used",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.549604, 0.775568, 0.887255, 0.775568, 0.887255, 0.796086, 0.549604, 0.796086],
-            [0.112745, 0.796086, 0.619655, 0.796086, 0.619655, 0.814236, 0.112745, 0.814236]
+            [0.549604, 0.154987, 0.887255, 0.154987, 0.887255, 0.175505, 0.549604, 0.175505],
+            [0.112745, 0.175505, 0.619655, 0.175505, 0.619655, 0.193813, 0.112745, 0.193813]
           ],
-          "region": "proof-5.2-s05-independent@p006"
+          "region": "proof-5.2-s05-independent@p007"
         }
       }
     }
@@ -70,8 +70,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

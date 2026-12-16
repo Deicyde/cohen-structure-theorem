@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.51345, 0.22238, 0.368903, 0.016572]
+        "rect": [0.51345, 0.318497, 0.368903, 0.016414]
       },
       "title": "Choose a transcendence basis",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.51345, 0.22238, 0.882353, 0.22238, 0.882353, 0.238952, 0.51345, 0.238952]
+            [0.51345, 0.318497, 0.882353, 0.318497, 0.882353, 0.334911, 0.51345, 0.334911]
           ],
           "region": "proof-1.5-s01-basis@p002"
         }
