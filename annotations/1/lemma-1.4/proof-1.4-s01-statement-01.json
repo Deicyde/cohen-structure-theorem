@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.112745, 0.877525, 0.77451, 0.038826]
+        "page": 2,
+        "rect": [0.112745, 0.090278, 0.77451, 0.038826]
       },
       "title": "Separably generated extensions are formally smooth",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.227155, 0.877525, 0.887255, 0.877525, 0.887255, 0.896938, 0.227155, 0.896938],
-            [0.112745, 0.896938, 0.751289, 0.896938, 0.751289, 0.916351, 0.112745, 0.916351]
+            [0.227155, 0.090278, 0.887255, 0.090278, 0.887255, 0.109691, 0.227155, 0.109691],
+            [0.112745, 0.109691, 0.751289, 0.109691, 0.751289, 0.129104, 0.112745, 0.129104]
           ],
-          "region": "proof-1.4-s01-statement@p001"
+          "region": "proof-1.4-s01-statement@p002"
         }
       }
     }
@@ -82,8 +82,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

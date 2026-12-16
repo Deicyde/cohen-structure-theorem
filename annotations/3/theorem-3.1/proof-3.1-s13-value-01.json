@@ -1,21 +1,21 @@
 {
-  "id": "proof-3.1-s10-expand",
+  "id": "proof-3.1-s13-value",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.220644, 0.77451, 0.038037]
+        "rect": [0.112745, 0.349747, 0.77451, 0.040404]
       },
-      "title": "Expand the error",
+      "title": "The limit has the required value",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.232557, 0.220644, 0.887255, 0.220644, 0.887255, 0.239899, 0.232557, 0.239899],
-            [0.112745, 0.239899, 0.611657, 0.239899, 0.611657, 0.258681, 0.112745, 0.258681]
+            [0.285938, 0.349747, 0.887255, 0.349747, 0.887255, 0.371054, 0.285938, 0.371054],
+            [0.112745, 0.371054, 0.207156, 0.371054, 0.207156, 0.390151, 0.112745, 0.390151]
           ],
-          "region": "proof-3.1-s10-expand@p005"
+          "region": "proof-3.1-s13-value@p005"
         }
       }
     }
@@ -26,46 +26,46 @@
       "uri": "https://github.com/leanprover-community/mathlib4",
       "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
       "location": {
-        "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
-        "lines": [377, 378],
+        "declaration": "surjective_of_mkQ_comp_surjective",
+        "lines": [452, 453],
         "module": "Mathlib.RingTheory.AdicCompletion.Functoriality"
       },
-      "title": "Expand the error",
+      "title": "The limit has the required value",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s10-expand-1",
+            "id": "proof-3.1-s13-value-1",
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L377-L378",
+            "fragment": "L452-L453",
             "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Functoriality.lean",
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums. Its `r` is $G_j$, not $r_j$.",
-            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
-            "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
-            "lines": [373, 389],
+            "bookkeeping": "`of_inj` says that $R$ embeds in its completion, which is the statement $\\bigcap_m I^m=0$.",
+            "conclusion": "The elements $\\varphi(F)$ and $y$ have the same image modulo every $I^m$, so they are equal.",
+            "declaration": "surjective_of_mkQ_comp_surjective",
+            "lines": [447, 453],
             "notation": [
               {
-                "lean": "I",
-                "math": "$J$"
+                "lean": "x",
+                "math": "$F$"
               },
               {
-                "lean": "r, hr",
-                "math": "$G_j\\in J^m$"
+                "lean": "I, N",
+                "math": "The ideal of the variables, $R$"
               },
               {
-                "lean": "y",
-                "math": "$r_j$"
+                "lean": "of I N",
+                "math": "The map to the completion"
               }
             ]
           },
           "snippet": {
-            "line": 377,
-            "text": "  induction hy using smul_induction_on' with\n  | smul r hr y _ =>"
+            "line": 452,
+            "text": "  use x\n  rwa [← of_inj (I := I), ← map_of, hx]"
           }
         }
       }

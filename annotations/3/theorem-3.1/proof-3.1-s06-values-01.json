@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.877525, 0.77451, 0.038195]
+        "page": 5,
+        "rect": [0.112745, 0.126894, 0.77451, 0.033775]
       },
       "title": "Determine the values on constants and variables",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.587813, 0.877525, 0.887255, 0.877525, 0.887255, 0.897254, 0.587813, 0.897254],
-            [0.112745, 0.897254, 0.203111, 0.897254, 0.203111, 0.91572, 0.112745, 0.91572]
+            [0.528664, 0.126894, 0.887255, 0.126894, 0.887255, 0.144571, 0.528664, 0.144571],
+            [0.112745, 0.144571, 0.175829, 0.144571, 0.175829, 0.160669, 0.112745, 0.160669]
           ],
-          "region": "proof-3.1-s06-values@p004"
+          "region": "proof-3.1-s06-values@p005"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

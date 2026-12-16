@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s09-sequence",
+  "id": "proof-3.1-s07-sequence",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.294678, 0.190003, 0.410643, 0.02135]
+        "rect": [0.410613, 0.207783, 0.178775, 0.02135]
       },
       "title": "Construct successive approximations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.294678, 0.190003, 0.705321, 0.190003, 0.705321, 0.211353, 0.294678, 0.211353]
+            [0.410613, 0.207783, 0.589388, 0.207783, 0.589388, 0.229133, 0.410613, 0.229133]
           ],
-          "region": "proof-3.1-s09-sequence@p005"
+          "region": "proof-3.1-s07-sequence@p005"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s09-sequence-1",
+            "id": "proof-3.1-s07-sequence-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Mathlib treats $R$ as a module over $A[[X_1,\\dots,X_n]]$. The submodule `I ^ n • ⊤` is $J^n$ in `M` and $I^n$ in `N`.",
+            "bookkeeping": "Mathlib treats $R$ as a module over $A[[X_1,\\dots,X_n]]$. Write $J$ for the ideal of the variables. The submodule `I ^ n • ⊤` is $J^n$ in `M` and $I^n$ in `N`. Mathlib's approximations are arbitrary power series with $F_{m+1}\\equiv F_m$ modulo $J^m$. In the text, $F_m$ consists of the terms of degree less than $m$ of one power series, so this congruence holds by construction, and only the condition on the values is displayed.",
             "conclusion": "The required sequence is Cauchy, and its images approximate the given element.",
             "declaration": "AdicCompletion.map_surjective_of_mkQ_comp_surjective",
             "lines": [418, 439],
@@ -58,7 +58,7 @@
               },
               {
                 "lean": "I",
-                "math": "$J$"
+                "math": "The ideal of the variables"
               },
               {
                 "lean": "R, M",
@@ -95,7 +95,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s09-sequence-2",
+            "id": "proof-3.1-s07-sequence-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -139,7 +139,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": "State the two congruences, then construct the sequence recursively."
+        "summary": "State what the approximations must satisfy, then construct them one at a time."
       },
       "provenance": {
         "actor": "agent",

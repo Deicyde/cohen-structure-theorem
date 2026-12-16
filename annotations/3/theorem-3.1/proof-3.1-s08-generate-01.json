@@ -1,21 +1,21 @@
 {
-  "id": "proof-3.1-s08-ideal",
+  "id": "proof-3.1-s08-generate",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.126578, 0.77451, 0.034406]
+        "rect": [0.112745, 0.236742, 0.77451, 0.039142]
       },
-      "title": "The ideal of the variables generates the given ideal",
+      "title": "The values of the monomials generate the powers of the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.8393, 0.126578, 0.887255, 0.126578, 0.887255, 0.143939, 0.8393, 0.143939],
-            [0.112745, 0.143939, 0.42455, 0.143939, 0.42455, 0.160984, 0.112745, 0.160984]
+            [0.849203, 0.236742, 0.887255, 0.236742, 0.887255, 0.255681, 0.849203, 0.255681],
+            [0.112745, 0.255682, 0.430579, 0.255682, 0.430579, 0.275884, 0.112745, 0.275884]
           ],
-          "region": "proof-3.1-s08-ideal@p005"
+          "region": "proof-3.1-s08-generate@p005"
         }
       }
     }
@@ -29,12 +29,12 @@
         "lines": [315, 319],
         "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
       },
-      "title": "The ideal of the variables generates the given ideal",
+      "title": "The values of the monomials generate the powers of the ideal",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s08-ideal-1",
+            "id": "proof-3.1-s08-generate-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -43,6 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
+            "bookkeeping": "Lean states the case $m=1$: the ideal of the variables is mapped onto $I$. Its $m$-th power, which the monomials of degree $m$ generate, is therefore mapped onto $I^m$.",
             "conclusion": "The images $x_i$ of the variables generate $I$.",
             "declaration": "MvPowerSeries.eval₂_surjective",
             "lines": [309, 328],
@@ -53,7 +54,7 @@
               },
               {
                 "lean": "Ideal.span (Set.range X)",
-                "math": "$J$"
+                "math": "The ideal of the variables"
               },
               {
                 "lean": "hspan",

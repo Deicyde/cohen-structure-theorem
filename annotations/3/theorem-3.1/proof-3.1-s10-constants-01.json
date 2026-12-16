@@ -1,20 +1,21 @@
 {
-  "id": "proof-3.1-s11-constants",
+  "id": "proof-3.1-s10-constants",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.616707, 0.239899, 0.265646, 0.018782]
+        "rect": [0.112745, 0.255682, 0.77451, 0.039141]
       },
       "title": "Approximate the coefficients by constants",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.616707, 0.239899, 0.882353, 0.239899, 0.882353, 0.258681, 0.616707, 0.258681]
+            [0.785182, 0.255682, 0.887255, 0.255682, 0.887255, 0.275884, 0.785182, 0.275884],
+            [0.112745, 0.275884, 0.386558, 0.275884, 0.386558, 0.294823, 0.112745, 0.294823]
           ],
-          "region": "proof-3.1-s11-constants@p005"
+          "region": "proof-3.1-s10-constants@p005"
         }
       }
     }
@@ -33,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s11-constants-1",
+            "id": "proof-3.1-s10-constants-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -49,15 +50,15 @@
             "notation": [
               {
                 "lean": "y",
-                "math": "$r_j$"
+                "math": "$r_d$"
               },
               {
                 "lean": "r",
-                "math": "$a_j$"
+                "math": "$a_d$"
               },
               {
                 "lean": "C r",
-                "math": "The constant power series $a_j$"
+                "math": "The constant power series $a_d$"
               }
             ]
           },

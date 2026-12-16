@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.253905, 0.815025, 0.207567, 0.017835]
+        "rect": [0.253905, 0.8619, 0.207567, 0.017992]
       },
       "title": "The limit lifts the first term",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.253905, 0.815025, 0.461472, 0.815025, 0.461472, 0.83286, 0.253905, 0.83286]
+            [0.253905, 0.8619, 0.461472, 0.8619, 0.461472, 0.879892, 0.253905, 0.879892]
           ],
           "region": "proof-5.2-s02-reduce@p006"
         }

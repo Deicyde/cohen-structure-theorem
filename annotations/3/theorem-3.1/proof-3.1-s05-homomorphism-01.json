@@ -1,21 +1,22 @@
 {
-  "id": "proof-3.1-s04-extend",
+  "id": "proof-3.1-s05-homomorphism",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.791982, 0.77451, 0.035985]
+        "page": 5,
+        "rect": [0.112745, 0.089015, 0.77451, 0.055556]
       },
-      "title": "Extend evaluation to power series",
+      "title": "Evaluation is a ring homomorphism",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.515299, 0.791982, 0.887255, 0.791982, 0.887255, 0.809659, 0.515299, 0.809659],
-            [0.112745, 0.809659, 0.631805, 0.809659, 0.631805, 0.827967, 0.112745, 0.827967]
+            [0.807597, 0.089015, 0.887254, 0.089015, 0.887254, 0.109848, 0.807597, 0.109848],
+            [0.112745, 0.109848, 0.887255, 0.109848, 0.887255, 0.126893, 0.112745, 0.126893],
+            [0.112745, 0.126894, 0.520438, 0.126894, 0.520438, 0.144571, 0.112745, 0.144571]
           ],
-          "region": "proof-3.1-s04-extend@p004"
+          "region": "proof-3.1-s05-homomorphism@p005"
         }
       }
     }
@@ -30,12 +31,12 @@
         "lines": [226, 231],
         "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
       },
-      "title": "Extend evaluation to power series",
+      "title": "Evaluation is a ring homomorphism",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s04-extend-1",
+            "id": "proof-3.1-s05-homomorphism-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -44,8 +45,8 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring. The theorem `uniformContinuous_eval₂`, later in the file, shows that the extension is continuous.",
-            "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
+            "bookkeeping": "Mathlib extends evaluation from polynomials by uniform continuity. `denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring, and `IsDenseInducing.extendRingHom` that the extension of a ring homomorphism is a ring homomorphism. In the text, density is the fact that a power series $F$ is the limit of its truncations $F_m$, and the extension is a ring homomorphism because truncation commutes with sums and, up to terms of degree at least $m$, with products.",
+            "conclusion": "Evaluation of polynomials extends to a ring homomorphism on power series.",
             "declaration": "MvPowerSeries.eval₂Hom",
             "lines": [226, 231],
             "notation": [
@@ -74,8 +75,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

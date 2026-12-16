@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.112745, 0.871843, 0.77451, 0.036301]
+        "page": 3,
+        "rect": [0.112745, 0.109691, 0.77451, 0.033933]
       },
       "title": "Chains of partial lifts have upper bounds",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.762716, 0.871843, 0.887255, 0.871843, 0.887255, 0.888888, 0.762716, 0.888888],
-            [0.112745, 0.888889, 0.508317, 0.888889, 0.508317, 0.908144, 0.112745, 0.908144]
+            [0.849203, 0.109691, 0.887255, 0.109691, 0.887255, 0.12721, 0.849203, 0.12721],
+            [0.112745, 0.12721, 0.584962, 0.12721, 0.584962, 0.143624, 0.112745, 0.143624]
           ],
-          "region": "proof-1.7-s11-chain@p002"
+          "region": "proof-1.7-s11-chain@p003"
         }
       }
     }
@@ -116,8 +116,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "chain",

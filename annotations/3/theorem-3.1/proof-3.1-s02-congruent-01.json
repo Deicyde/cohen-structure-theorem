@@ -1,22 +1,21 @@
 {
-  "id": "proof-3.1-s03-continuous",
+  "id": "proof-3.1-s02-congruent",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.756944, 0.77451, 0.052715]
+        "rect": [0.112745, 0.853851, 0.77451, 0.036142]
       },
-      "title": "Polynomial evaluation is uniformly continuous",
+      "title": "Values depend only on the terms of low degree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.368393, 0.756944, 0.887255, 0.756944, 0.887255, 0.774936, 0.368393, 0.774936],
-            [0.112745, 0.774937, 0.887255, 0.774937, 0.887255, 0.791982, 0.112745, 0.791982],
-            [0.112745, 0.791982, 0.507264, 0.791982, 0.507264, 0.809659, 0.112745, 0.809659]
+            [0.566787, 0.853851, 0.887255, 0.853851, 0.887255, 0.871843, 0.566787, 0.871843],
+            [0.112745, 0.871843, 0.618494, 0.871843, 0.618494, 0.889993, 0.112745, 0.889993]
           ],
-          "region": "proof-3.1-s03-continuous@p004"
+          "region": "proof-3.1-s02-congruent@p004"
         }
       }
     }
@@ -31,12 +30,12 @@
         "lines": [160, 191],
         "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
       },
-      "title": "Polynomial evaluation is uniformly continuous",
+      "title": "Values depend only on the terms of low degree",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s03-continuous-1",
+            "id": "proof-3.1-s02-congruent-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -45,8 +44,8 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Mathlib treats any topology defined by ideals. If $X^d$ is not among the finitely many exceptions, one of its variables has a large enough exponent for the corresponding power of $x_i$ to lie in the ideal.",
-            "conclusion": "If the coefficients at finitely many exponents are sent into the open ideal, so is the polynomial.",
+            "bookkeeping": "Mathlib states this as the uniform continuity of polynomial evaluation, for any topology defined by ideals on the target and the topology of coefficientwise convergence on polynomials. Its finite set consists of the exponents $d$ in which no variable has an exponent large enough for the corresponding power of $x_i$ to lie in the ideal. For the ideal $I^m$ the text takes the exponents with $|d|<m$ instead, which gives the same conclusion: the difference of two polynomials with the same terms of degree less than $m$ is sent into $I^m$.",
+            "conclusion": "If the coefficients of a polynomial at finitely many exponents are sent into the open ideal, so is the value of the polynomial.",
             "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
             "lines": [155, 191],
             "notation": [

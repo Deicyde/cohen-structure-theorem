@@ -1,22 +1,35 @@
 {
-  "id": "proof-3.1-s01-topology",
+  "id": "proof-3.1-s03-complete",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.686869, 0.77451, 0.053188]
+        "rect": [0.583755, 0.889994, 0.3035, 0.022885]
       },
-      "title": "Choose the topologies",
+      "title": "Completeness defines the value of a power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.171048, 0.686869, 0.887255, 0.686869, 0.887255, 0.705651, 0.171048, 0.705651],
-            [0.112745, 0.70565, 0.887255, 0.70565, 0.887255, 0.722538, 0.112745, 0.722538],
-            [0.112745, 0.722538, 0.188453, 0.722538, 0.188453, 0.740057, 0.112745, 0.740057]
+            [0.583755, 0.889994, 0.887255, 0.889994, 0.887255, 0.912879, 0.583755, 0.912879]
           ],
-          "region": "proof-3.1-s01-topology@p004"
+          "region": "proof-3.1-s03-complete@p004"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.089015, 0.44466, 0.020833]
+      },
+      "title": "Completeness defines the value of a power series",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.089015, 0.557405, 0.089015, 0.557405, 0.109848, 0.112745, 0.109848]
+          ],
+          "region": "proof-3.1-s03-complete@p005"
         }
       }
     }
@@ -30,12 +43,12 @@
         "lines": [342, 346],
         "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
       },
-      "title": "Choose the topologies",
+      "title": "Completeness defines the value of a power series",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s01-topology-1",
+            "id": "proof-3.1-s03-complete-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -44,6 +57,7 @@
             "resolution": "exact"
           },
           "proof_context": {
+            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\varepsilon(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences.",
             "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
             "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
             "lines": [336, 354],
@@ -69,8 +83,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [4, 5],
+        "printed": [4, 5]
       },
       "proof": {
         "kind": "direct",

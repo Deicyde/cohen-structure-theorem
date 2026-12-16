@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s12-correct",
+  "id": "proof-3.1-s11-correct",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.319954, 0.288448, 0.360093, 0.039666]
+        "rect": [0.327997, 0.301846, 0.344006, 0.04112]
       },
       "title": "Improve the approximation by one power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.319954, 0.288448, 0.680047, 0.288448, 0.680047, 0.328114, 0.319954, 0.328114]
+            [0.327997, 0.301846, 0.672003, 0.301846, 0.672003, 0.342966, 0.327997, 0.342966]
           ],
-          "region": "proof-3.1-s12-correct@p005"
+          "region": "proof-3.1-s11-correct@p005"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s12-correct-1",
+            "id": "proof-3.1-s11-correct-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -43,26 +43,26 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Lean's `r` is $G_j$, not $r_j$.",
-            "conclusion": "Replacing $r_j$ by the image of a constant changes each product by an element of $I^{m+1}$.",
+            "bookkeeping": "Lean's `r` is the power series $X^d$, not $r_d$.",
+            "conclusion": "Replacing $r_d$ by the image of a constant changes each product by an element of $I^{m+1}$.",
             "declaration": "AdicCompletion.exists_smodEq_pow_add_one_smul",
             "lines": [373, 389],
             "notation": [
               {
                 "lean": "r",
-                "math": "$G_j$"
+                "math": "$X^d$"
               },
               {
                 "lean": "y",
-                "math": "$r_j$"
+                "math": "$r_d$"
               },
               {
                 "lean": "x",
-                "math": "The constant $a_j$"
+                "math": "The constant $a_d$"
               },
               {
                 "lean": "r • x",
-                "math": "$a_jG_j$"
+                "math": "$a_dX^d$"
               }
             ]
           },
@@ -87,7 +87,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s12-correct-2",
+            "id": "proof-3.1-s11-correct-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -106,7 +106,7 @@
               },
               {
                 "lean": "z",
-                "math": "$\\sum_j a_jG_j$"
+                "math": "$\\sum_{|d|=m}a_dX^d$"
               },
               {
                 "lean": "x + z",
@@ -130,7 +130,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": "Correct one product at a time, then add the correction to $F_m$."
+        "summary": "Correct one product at a time, then add the corrections to $F_m$."
       },
       "provenance": {
         "actor": "agent",

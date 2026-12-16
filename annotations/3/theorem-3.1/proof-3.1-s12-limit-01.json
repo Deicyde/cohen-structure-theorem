@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s13-limit",
+  "id": "proof-3.1-s12-limit",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 5,
-        "rect": [0.115196, 0.336806, 0.712184, 0.019255]
+        "rect": [0.115196, 0.349747, 0.157628, 0.021307]
       },
       "title": "Pass to the limit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.336806, 0.82738, 0.336806, 0.82738, 0.356061, 0.115196, 0.356061]
+            [0.115196, 0.349747, 0.272824, 0.349747, 0.272824, 0.371054, 0.115196, 0.371054]
           ],
-          "region": "proof-3.1-s13-limit@p005"
+          "region": "proof-3.1-s12-limit@p005"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s13-limit-1",
+            "id": "proof-3.1-s12-limit-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -53,7 +53,7 @@
               },
               {
                 "lean": "I, M",
-                "math": "$J$, $A[[X_1,\\dots,X_n]]$"
+                "math": "The ideal of the variables, $A[[X_1,\\dots,X_n]]$"
               }
             ]
           },
@@ -78,7 +78,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s13-limit-2",
+            "id": "proof-3.1-s12-limit-2",
             "kind": "proof_step"
           },
           "destination": {
@@ -107,6 +107,58 @@
           }
         }
       }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "lines": [210, 219],
+        "module": "Mathlib.RingTheory.AdicCompletion.Completeness"
+      },
+      "title": "The power series ring is complete",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s12-limit-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L210-L219",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/AdicCompletion/Completeness.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The power series ring is the completion of the polynomial ring for the ideal of its variables, and `AdicCompletion.isAdicComplete` shows that the completion for a finitely generated ideal is complete. Lean needs this because its approximations are arbitrary power series. In the text they are the truncations of the power series $F$ with coefficients $a_d$, so $F$ is their limit by construction.",
+            "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
+            "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+            "lines": [210, 219],
+            "notation": [
+              {
+                "lean": "R",
+                "math": "$A$"
+              },
+              {
+                "lean": "Ideal.span (Set.range X)",
+                "math": "The ideal of the variables in the power series ring"
+              },
+              {
+                "lean": "MvPolynomial.idealOfVars σ R",
+                "math": "The ideal of the variables in the polynomial ring"
+              },
+              {
+                "lean": "toAdicCompletionAlgEquiv σ R",
+                "math": "The isomorphism with the completion"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 210,
+            "text": "instance {σ : Type*} [Finite σ] :\n    IsAdicComplete (.span (.range X) : Ideal (MvPowerSeries σ R)) (MvPowerSeries σ R) := by\n  have : Ideal.map (toAdicCompletionAlgEquiv σ R).toRingEquiv (Ideal.span (Set.range X)) =\n    (MvPolynomial.idealOfVars σ R).map (algebraMap ..) := by\n    simp_rw [Ideal.map_span, ← Set.range_comp]\n    congr 2; ext1\n    simp [AdicCompletion.algebraMap_apply, ← MvPolynomial.coe_X, toAdicCompletion_coe]\n  rw [← IsAdicComplete.congr_ringEquiv _ (toAdicCompletionAlgEquiv σ R).toRingEquiv, this,\n    IsAdicComplete.map_algebraMap_iff]\n  exact AdicCompletion.isAdicComplete (MvPolynomial.fg_idealOfVars σ R)"
+          }
+        }
+      }
     }
   ],
   "extensions": {
@@ -117,7 +169,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": "Form the limit in the completion, then realize it as a power series."
+        "summary": "Form the limit in the completion, then realize it as a power series, because the power series ring is complete."
       },
       "provenance": {
         "actor": "agent",

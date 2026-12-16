@@ -5,16 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.511808, 0.888889, 0.358516, 0.019255]
+        "page": 3,
+        "rect": [0.112745, 0.12721, 0.774509, 0.033775]
       },
       "title": "Choose a maximal partial lift",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.511808, 0.888889, 0.870324, 0.888889, 0.870324, 0.908144, 0.511808, 0.908144]
+            [0.587917, 0.12721, 0.887254, 0.12721, 0.887254, 0.143624, 0.587917, 0.143624],
+            [0.112745, 0.143624, 0.171773, 0.143624, 0.171773, 0.160985, 0.112745, 0.160985]
           ],
-          "region": "proof-1.7-s12-zorn@p002"
+          "region": "proof-1.7-s12-zorn@p003"
         }
       }
     }
@@ -68,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "helper",

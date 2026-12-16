@@ -1,20 +1,20 @@
 {
-  "id": "proof-3.1-s05-series",
+  "id": "proof-3.1-s04-series",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.270193, 0.832727, 0.459614, 0.040379]
+        "page": 5,
+        "rect": [0.563888, 0.089015, 0.232254, 0.020833]
       },
       "title": "Evaluate a power series as a convergent sum",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.270193, 0.832727, 0.729807, 0.832727, 0.729807, 0.873106, 0.270193, 0.873106]
+            [0.563888, 0.089015, 0.796142, 0.089015, 0.796142, 0.109848, 0.563888, 0.109848]
           ],
-          "region": "proof-3.1-s05-series@p004"
+          "region": "proof-3.1-s04-series@p005"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-3.1-s05-series-1",
+            "id": "proof-3.1-s04-series-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`HasSum` says that the series converges to the given value.",
+            "bookkeeping": "`HasSum` says that the series converges to the given value: every sum over a large enough finite set of exponents is congruent to it modulo $I^m$. The text takes this as the meaning of the sum.",
             "conclusion": "The value of $\\varphi$ is the sum of the values of the terms.",
             "declaration": "MvPowerSeries.hasSum_eval₂",
             "lines": [264, 272],
@@ -73,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",
