@@ -928,6 +928,7 @@
       "targets": [
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
+          "declaration": "TauCeti.PartialLift.exists_le_of_pow_mem",
           "lines": [
             122,
             126
@@ -979,6 +980,7 @@
       "targets": [
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
+          "declaration": "TauCeti.PartialLift.exists_le_of_pow_mem",
           "lines": [
             129,
             139
@@ -1009,7 +1011,7 @@
         }
       ],
       "proof": {
-        "kind": "helper",
+        "kind": "direct",
         "summary": ""
       }
     },
@@ -1022,6 +1024,7 @@
       "targets": [
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
+          "declaration": "TauCeti.PartialLift.exists_le_of_pow_mem",
           "lines": [
             140,
             152
@@ -1056,7 +1059,7 @@
         }
       ],
       "proof": {
-        "kind": "helper",
+        "kind": "direct",
         "summary": ""
       }
     },
