@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "99f2b60e80d65bda22a6d71ee684eb459d1df0cf",
- "pdf_sha256": "99fcf4611ed69f440b5e3012e8af8bf9a7590497738eacd21cc8f3bce624eee5",
+ "source_commit": "2291df731677091b2c5268c071bab12d52e36aaf",
+ "pdf_sha256": "1d8888a4cb35910eb8eabde6d1352dae7d02dd32416c84d5cdf7d27044789328",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -46,10 +46,10 @@
    ]
   },
   {
-   "id": "2.1",
+   "id": "2.2",
    "kind": "theorem",
-   "label": "item:2.1",
-   "number": "2.1",
+   "label": "item:2.2",
+   "number": "2.2",
    "section": "2",
    "title": "Lifting the residue field",
    "parts": [],
@@ -59,14 +59,14 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.387942, 0.77451, 0.054924]
+    [3, 0.112745, 0.399621, 0.77451, 0.054924]
    ]
   },
   {
-   "id": "2.2",
+   "id": "2.3",
    "kind": "theorem",
-   "label": "item:2.2",
-   "number": "2.2",
+   "label": "item:2.3",
+   "number": "2.3",
    "section": "2",
    "title": "Existence of a coefficient field",
    "parts": [],
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.643308, 0.77451, 0.037879]
+    [3, 0.112745, 0.654987, 0.77451, 0.037879]
    ]
   },
   {
@@ -146,12 +146,12 @@
   {
    "id": "notion:Algebra.FormallyUnramified.iff_comp_injective",
    "notion": "Algebra.FormallyUnramified.iff_comp_injective",
-   "words": "formally unramified",
+   "words": "\\emph{formally unramified}",
    "label": "notion:3",
    "number": "n3",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [3, 0.388672, 0.185606, 0.156794, 0.017992]
+    [3, 0.13391, 0.204072, 0.157603, 0.017835]
    ]
   },
   {
@@ -162,7 +162,7 @@
    "number": "n4",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.233663, 0.238952, 0.071771, 0.017203]
+    [3, 0.233663, 0.267677, 0.071771, 0.017203]
    ]
   },
   {
@@ -173,7 +173,7 @@
    "number": "n5",
    "title": "Completeness and the inverse limit",
    "boxes": [
-    [3, 0.216593, 0.273043, 0.227955, 0.020991]
+    [3, 0.215316, 0.301768, 0.225683, 0.020991]
    ]
   },
   {
@@ -183,7 +183,7 @@
    "label": "notion:6",
    "number": "n6",
    "boxes": [
-    [3, 0.236817, 0.31029, 0.076334, 0.01673]
+    [3, 0.236817, 0.322759, 0.076334, 0.015941]
    ]
   },
   {
@@ -193,7 +193,7 @@
    "label": "notion:7",
    "number": "n7",
    "boxes": [
-    [3, 0.358883, 0.31029, 0.112786, 0.01673]
+    [3, 0.358883, 0.322759, 0.112786, 0.015941]
    ]
   },
   {
@@ -204,7 +204,7 @@
    "number": "n8",
    "title": "Reduction map",
    "boxes": [
-    [3, 0.583468, 0.31029, 0.096134, 0.01673]
+    [3, 0.583468, 0.322759, 0.096134, 0.015941]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "label": "notion:9",
    "number": "n9",
    "boxes": [
-    [3, 0.14587, 0.32702, 0.095662, 0.017677]
+    [3, 0.14587, 0.338699, 0.095662, 0.017677]
    ]
   },
   {
