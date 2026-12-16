@@ -1,4 +1,4 @@
-# The Cohen structure theorem, after TauCeti
+# The Cohen Structure Theorem
 
 An informal account of how [TauCeti](https://github.com/TauCetiProject/TauCeti)
 proves Cohen's structure theorem for complete local rings containing a field.

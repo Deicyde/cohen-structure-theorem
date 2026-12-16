@@ -2,7 +2,7 @@
   "schema": "formal-companion/overlay-config",
   "schema_version": 1,
   "source_id": "cohen-tauceti",
-  "title": "The Cohen structure theorem, after TauCeti",
+  "title": "The Cohen Structure Theorem",
   "lede": "Statements, proofs and constructions, with their corresponding Lean arguments.",
   "display": {
     "strip_prefix": "TauCeti.",
