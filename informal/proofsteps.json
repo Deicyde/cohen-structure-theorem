@@ -31,19 +31,25 @@
       "links": "none"
     },
     {
-      "id": "2.3",
-      "kind": "example",
-      "title": "Two coefficient fields",
+      "id": "2.1",
+      "kind": "definition",
+      "title": "Formally unramified algebras",
       "links": "none"
     },
     {
       "id": "2.4",
       "kind": "example",
-      "title": "Completeness is needed",
+      "title": "Two coefficient fields",
       "links": "none"
     },
     {
       "id": "2.5",
+      "kind": "example",
+      "title": "Completeness is needed",
+      "links": "none"
+    },
+    {
+      "id": "2.6",
       "kind": "example",
       "title": "A coefficient field that is not a subalgebra",
       "links": "none"
@@ -135,7 +141,7 @@
     {
       "id": "6.4",
       "kind": "proposition",
-      "title": "Formally unramified algebras",
+      "title": "Vanishing of differentials",
       "links": "mathlib"
     }
   ],
@@ -1779,8 +1785,8 @@
       }
     },
     {
-      "id": "2.1-s01-nilpotent",
-      "item": "2.1",
+      "id": "2.2-s01-nilpotent",
+      "item": "2.2",
       "label": "Step",
       "title": "Lift along nilpotent ideals",
       "span": "inline",
@@ -1863,8 +1869,8 @@
       }
     },
     {
-      "id": "2.1-s02-start",
-      "item": "2.1",
+      "id": "2.2-s02-start",
+      "item": "2.2",
       "label": "Step",
       "title": "Start from the identity",
       "span": "inline",
@@ -1941,8 +1947,8 @@
       }
     },
     {
-      "id": "2.1-s03-kernel",
-      "item": "2.1",
+      "id": "2.2-s03-kernel",
+      "item": "2.2",
       "label": "Step",
       "title": "The kernel at each stage is nilpotent",
       "span": "inline",
@@ -1990,8 +1996,8 @@
       }
     },
     {
-      "id": "2.1-s04-lift",
-      "item": "2.1",
+      "id": "2.2-s04-lift",
+      "item": "2.2",
       "label": "Step",
       "title": "Lift to the next quotient",
       "span": "inline",
@@ -2035,8 +2041,8 @@
       }
     },
     {
-      "id": "2.1-s05-limit",
-      "item": "2.1",
+      "id": "2.2-s05-limit",
+      "item": "2.2",
       "label": "Step",
       "title": "Pass to the limit",
       "span": "inline",
@@ -2119,8 +2125,8 @@
       }
     },
     {
-      "id": "2.1-s06-section",
-      "item": "2.1",
+      "id": "2.2-s06-section",
+      "item": "2.2",
       "label": "Step",
       "title": "The limit is a section of the reduction map",
       "span": "inline",
@@ -2162,8 +2168,8 @@
       }
     },
     {
-      "id": "2.1-s07-agree",
-      "item": "2.1",
+      "id": "2.2-s07-agree",
+      "item": "2.2",
       "label": "Step",
       "title": "Two sections agree modulo every power",
       "span": "inline",
@@ -2211,8 +2217,8 @@
       }
     },
     {
-      "id": "2.1-s08-intersection",
-      "item": "2.1",
+      "id": "2.2-s08-intersection",
+      "item": "2.2",
       "label": "Step",
       "title": "The powers of the maximal ideal intersect in zero",
       "span": "inline",
@@ -2250,8 +2256,8 @@
       }
     },
     {
-      "id": "2.1-s09-equal",
-      "item": "2.1",
+      "id": "2.2-s09-equal",
+      "item": "2.2",
       "label": "Step",
       "title": "Conclude that the sections agree",
       "span": "inline",
@@ -2298,8 +2304,8 @@
       }
     },
     {
-      "id": "2.2-s01-charzero",
-      "item": "2.2",
+      "id": "2.3-s01-charzero",
+      "item": "2.3",
       "label": "Step",
       "title": "A field of characteristic zero is perfect",
       "span": "inline",
@@ -2337,8 +2343,8 @@
       }
     },
     {
-      "id": "2.2-s02-prime",
-      "item": "2.2",
+      "id": "2.3-s02-prime",
+      "item": "2.3",
       "label": "Step",
       "title": "Replace the field by its prime field",
       "span": "inline",
@@ -2375,8 +2381,8 @@
       }
     },
     {
-      "id": "2.2-s03-charp",
-      "item": "2.2",
+      "id": "2.3-s03-charp",
+      "item": "2.3",
       "label": "Step",
       "title": "Apply the argument over the prime field",
       "span": "inline",

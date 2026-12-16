@@ -33,7 +33,7 @@ forms equivalent, and the card beside it shows that theorem:
 | Notion | Where the text defines it | Lean theorem on the card |
 | --- | --- | --- |
 | Formally smooth | Definition 1.1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
-| Formally unramified | Section 2, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
+| Formally unramified | Definition 2.1, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
 | Complete for $I$ | Section 2: $\bigcap_nI^n=0$, and compatible sequences have limits | the same; $R\cong\varprojlim R/I^n$ is `AdicCompletion.of_bijective_iff` |
 | Differentials | Section 6: $\Omega_{A/k}=J/J^2$, with $J$ the kernel of $A\otimes_kA\to A$ | the same |
 
@@ -52,10 +52,12 @@ differentials. In 1.5 the text proves the irreducibility of $X^p-a^p$ directly.
    class of $X$ must square to zero. Lift $p$-th powers along a square-zero
    ideal (1.4), then prove that every extension of a perfect field is formally
    smooth (1.5).
-2. Lift the residue field of a complete local ring, and obtain a coefficient
-   field from the prime field or from a subfield of characteristic zero.
-   Examples: two coefficient fields; a ring that is not complete; a
-   coefficient field that cannot be linear over a given field.
+2. State formal unramifiedness as a numbered definition (2.1). It has no
+   diagram of its own: it says that a lift as in 1.1 is unique. Lift the
+   residue field of a complete local ring (2.2), and obtain a coefficient
+   field from the prime field or from a subfield of characteristic zero
+   (2.3). Examples: two coefficient fields (2.4); a ring that is not complete
+   (2.5); a coefficient field that cannot be linear over a given field (2.6).
 3. Evaluate power series at generators of an ideal, and prove surjectivity by
    successive approximation. Example: the approximation carried out by hand.
 4. Combine the two constructions. Example: the cusp.
@@ -69,13 +71,16 @@ differentials. In 1.5 the text proves the irreducibility of $X^p-a^p$ directly.
    coefficient field is unique. The section ends with one sentence and a
    citation for the corresponding description of formal smoothness.
 
-TauCeti states no result of Sections 5 and 6, and neither the definition nor
-the examples of Section 1, so they are not in `items.json`. A result that
-Mathlib proves uses the `mathlibresult` environment, and each of its linked
-steps points into Mathlib. A definition (1.1), an example, or a result that
-neither library states (1.3, 5.4, 5.7, 5.9) uses the `textresult` environment
-and has no linked step. Both kinds are listed under `results` in
-`proofsteps.json`, with `"links": "mathlib"` or `"links": "none"`.
+TauCeti states no result of Sections 5 and 6, neither of the numbered
+definitions (1.1, 2.1) and none of the examples, so they are not in
+`items.json`. A result that Mathlib proves uses the `mathlibresult`
+environment, and each of its linked steps points into Mathlib. A definition,
+an example, or a result that neither library states (1.3, 5.4, 5.7, 5.9) uses
+the `textresult` environment and has no linked step. No two numbered results
+have the same title: 6.4 is titled for what it states, the vanishing of
+differentials, because 2.1 has the title "Formally unramified algebras". Both
+kinds are listed under `results` in `proofsteps.json`, with
+`"links": "mathlib"` or `"links": "none"`.
 
 The introduction has two paragraphs: what the theorem says and where the proof
 comes from, then the plan of the sections. Introduce each letter where it is
@@ -98,7 +103,7 @@ Keep shared notation in [notation.sty](notation.sty).
 
 | Letter | Meaning |
 | --- | --- |
-| $k$ | Base ring, as in TauCeti; in 2.2, a field contained in $R$ |
+| $k$ | Base ring, as in TauCeti; in 2.3, a field contained in $R$ |
 | $A$ | A $k$-algebra; in 3.1, the ring of coefficients |
 | $B$, $I$ | The ring and the ideal in a lifting problem; in Section 5, a ring complete for $I$ |
 | $f$, $g$ | A homomorphism to $B/I$ and a lift of it |
@@ -128,9 +133,9 @@ It stands for Lean's field $k$ with an algebra structure on $R$.
   assumption. Completeness includes $\bigcap_n\fm^n=0$.
 - Theorem 4.2 assumes only that $\fm$ is finitely generated. The Noetherian
   case is stated after its proof as a special case.
-- The section $s$ need not be a $k$-algebra homomorphism, so 2.2 and Section 4
+- The section $s$ need not be a $k$-algebra homomorphism, so 2.3 and Section 4
   say only that it is a ring homomorphism. In characteristic $p$ TauCeti lifts
-  over the prime field. Example 2.5 shows that this is necessary.
+  over the prime field. Example 2.6 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
 - In the characteristic zero half of 1.5, the lifts over $E$ are $E$-algebra
@@ -184,7 +189,7 @@ Mark a notion only where its definition helps the reader, at its first use.
 ## References
 
 The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
-argument in 1.5, 2.1, and 3.1, and Hochster's notes, which prove the theorem in
+argument in 1.5, 2.2, and 3.1, and Hochster's notes, which prove the theorem in
 all characteristics by other means.
 
 Cite Hochster's notes by page wherever the text overlaps them. The pages cited

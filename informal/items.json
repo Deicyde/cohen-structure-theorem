@@ -109,7 +109,7 @@
       ]
     },
     {
-      "id": "2.1",
+      "id": "2.2",
       "section": "2",
       "kind": "theorem",
       "title": "Lifting the residue field",
@@ -170,7 +170,7 @@
       ]
     },
     {
-      "id": "2.2",
+      "id": "2.3",
       "section": "2",
       "kind": "theorem",
       "title": "Existence of a coefficient field",
