@@ -145,7 +145,7 @@
     "count": 119,
     "directory": "annotations",
     "export": {
-      "commit": "a2bcba1a16ca604f7e407c4a103fb61bc11fd490",
+      "commit": "e86fe05960e7c2e3d34bddaf316c91b8f43a6283",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -229,7 +229,7 @@
       },
       {
         "path": "tools/stacks_hovers.py",
-        "sha256": "9af52a7e7417697195fe8d0cf9bba0e49f51980f9ed92954a935ce81045cfe72"
+        "sha256": "62495258a46179abfcd3245234f38254cfb01a606f7f9743564f8a1f1f05a223"
       }
     ],
     "manifest_sha256": "033b4dfbaefb3bbdde376dfc030bb49df0a870c3831b5e88f1bdc09a28b73aa7"

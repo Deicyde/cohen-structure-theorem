@@ -97,5 +97,55 @@ class HoverTools(unittest.TestCase):
         self.assertEqual(resolved(value), resolved(self.committed))
 
 
+class NewerHoverEntries(unittest.TestCase):
+    """The hover table of the Verso release that the Stacks formalization uses."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.stacks = load("cohen_stacks_hovers_entries", "tools/stacks_hovers.py")
+
+    def test_docstring_is_kept_apart_from_the_signature(self):
+        entry = self.stacks.hover_entry(
+            '<code>Fin (n : ℕ) : Type</code><span class="sep"></span><div class="docstring">'
+            '<p>Natural numbers less than some upper bound.</p><p>A <code>Fin n</code> is a number '
+            '<code>i</code> with <code>i &lt; n</code>.</p></div>')
+        self.assertEqual(entry, {
+            "signature": "Fin (n : ℕ) : Type",
+            "doc": "Natural numbers less than some upper bound.\n\nA `Fin n` is a number `i` with `i < n`."})
+
+    def test_entry_without_docstring_has_only_a_signature(self):
+        self.assertEqual(self.stacks.hover_entry("<code>Ideal.span (Set.range y) = I</code>"),
+                         {"signature": "Ideal.span (Set.range y) = I"})
+        self.assertIsNone(self.stacks.hover_entry(None))
+        self.assertIsNone(self.stacks.hover_entry('<span class="sep"></span>'))
+
+    def test_lists_code_blocks_and_emphasis_become_markdown(self):
+        entry = self.stacks.hover_entry(
+            '<code>X.thm :\n  A ∧ B</code><span class="sep"></span><div class="docstring">'
+            '<p>Runs <em>tactics</em>, <strong>twice</strong>:</p><pre>example : True := by\n  trivial\n</pre>'
+            '<ol><li>If <code>R</code> is a field,\nthen so is it.</li><li><p>With <code>a`b</code></p>'
+            '<ul><li>nested</li></ul></li></ol><h1>Head</h1><p>See <a href="x">the docs</a>.</p></div>')
+        self.assertEqual(entry["signature"], "X.thm :\n  A ∧ B")
+        self.assertEqual(entry["doc"], "\n".join([
+            "Runs *tactics*, **twice**:", "", "```", "example : True := by", "  trivial", "```", "",
+            "1. If `R` is a field,", "then so is it.", "2. With ``a`b``", "  - nested", "",
+            "Head", "", "See the docs."]))
+
+    def test_committed_stacks_hovers_keep_docstrings_out_of_signatures(self):
+        value = json.loads((ROOT / "pdf-overlay/verso.json").read_text(encoding="utf-8"))
+        pin = json.loads((ROOT / "informal/proofsteps.json").read_text(encoding="utf-8"))["dependencies"]["stacks"]
+        used = {str(run[2]) for target, alternatives in value["statements"].items()
+                if target.startswith(pin["url"] + "/blob/") for runs in alternatives for run in runs
+                if len(run) > 2 and run[2] is not None}
+        self.assertTrue(used)
+        entries = [value["hovers"][key] for key in used]
+        self.assertTrue(any("doc" in entry for entry in entries))
+        theorem = [entry for entry in entries
+                   if entry.get("signature", "").startswith("IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv")]
+        self.assertEqual(len(theorem), 1)
+        self.assertTrue(theorem[0]["signature"].endswith("Nonempty (R ≃ₐ[k] MvPowerSeries (Fin d) k)"))
+        self.assertIn("(Stacks 0C0S)", theorem[0]["doc"])
+
+
 if __name__ == "__main__":
     unittest.main()

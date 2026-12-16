@@ -10,12 +10,19 @@ an excerpt of TauCeti or Mathlib has changed.
 
 Nothing is built here. The workspace must already hold the literate pages of the linked
 modules (`lake build :literateHtml`, with those modules listed in its literate.toml).
+
+The Verso release of that library's toolchain writes a hover's docstring as rendered HTML,
+where the release that TauCeti uses writes the docstring's own text. The viewer expects the
+text, so this tool reads those hover entries itself and turns the HTML back into the plain
+Markdown that the viewer shows.
 """
 from __future__ import annotations
 
 import argparse
+from html.parser import HTMLParser
 import json
 from pathlib import Path
+import re
 import shutil
 import subprocess
 import sys
@@ -24,6 +31,110 @@ import tempfile
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[1]
 PACKAGE = "stacks"
+VOID_TAGS = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
+                       "source", "track", "wbr"})
+HEADINGS = frozenset({"h1", "h2", "h3", "h4", "h5", "h6"})
+
+
+class Hover(HTMLParser):
+    """One hover entry: `code` elements for the signature, then a `div.docstring` of rendered HTML."""
+
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.signature = []
+        self.doc = []
+        self.code = 0          # open `code` elements outside the docstring
+        self.depth = 0         # open elements inside the docstring, the `div` included
+        self.pre = 0
+        self.inline = None     # the text of an inline `code` element being read
+        self.lists = []        # for each open list, the number of its next item, or None for a bullet
+
+    def handle_starttag(self, tag, attrs):
+        if tag in VOID_TAGS:
+            if tag == "br" and self.depth:
+                self.doc.append("\n")
+            return
+        if not self.depth:
+            if tag == "div" and "docstring" in (dict(attrs).get("class") or "").split():
+                self.depth = 1
+            elif tag == "code":
+                self.code += 1
+            return
+        self.depth += 1
+        if tag == "pre":
+            self.pre += 1
+            self.doc.append("\n\n```\n")
+        elif tag == "code" and not self.pre:
+            self.inline = []
+        elif tag == "strong":
+            self.doc.append("**")
+        elif tag == "em":
+            self.doc.append("*")
+        elif tag in ("ul", "ol"):
+            if not self.lists:
+                self.doc.append("\n\n")
+            self.lists.append(1 if tag == "ol" else None)
+        elif tag == "li" and self.lists:
+            number = self.lists[-1]
+            self.doc.append("\n" + "  " * (len(self.lists) - 1) + ("- " if number is None else f"{number}. "))
+            if number is not None:
+                self.lists[-1] = number + 1
+        elif tag in HEADINGS or tag == "p" and not self.lists:
+            self.doc.append("\n\n")
+
+    def handle_endtag(self, tag):
+        if tag in VOID_TAGS:
+            return
+        if not self.depth:
+            if tag == "code" and self.code:
+                self.code -= 1
+            return
+        self.depth -= 1
+        if tag == "pre" and self.pre:
+            self.pre -= 1
+            self.doc.append(("" if self.doc and self.doc[-1].endswith("\n") else "\n") + "```\n\n")
+        elif tag == "code" and self.inline is not None:
+            text, self.inline = "".join(self.inline), None
+            fence = "`" * (max(map(len, re.findall("`+", text)), default=0) + 1)
+            pad = " " if text.startswith("`") or text.endswith("`") else ""
+            self.doc.append(fence + pad + text + pad + fence if text.strip() else text)
+        elif tag == "strong":
+            self.doc.append("**")
+        elif tag == "em":
+            self.doc.append("*")
+        elif tag in ("ul", "ol") and self.lists:
+            self.lists.pop()
+            self.doc.append("\n\n" if not self.lists else "")
+        elif tag in HEADINGS or tag == "p" and not self.lists:
+            self.doc.append("\n\n")
+
+    def handle_data(self, data):
+        if self.inline is not None:
+            self.inline.append(data)
+        elif self.depth:
+            self.doc.append(data)
+        elif self.code:
+            self.signature.append(data)
+
+
+def hover_entry(html):
+    """`{signature, doc}` of one entry of the build's hover table, the docstring as Markdown text."""
+    if not isinstance(html, str):
+        return None
+    parser = Hover()
+    parser.feed(html)
+    parser.close()
+    lines = [line.rstrip() for line in "".join(parser.doc).split("\n")]
+    doc = re.sub(r"\n{3,}", "\n\n", "\n".join(lines)).strip()
+    out = {"signature": "".join(parser.signature).strip(), "doc": doc}
+    return {key: text for key, text in out.items() if text} or None
+
+
+def reread_hovers(verso, value, pages):
+    """Replace the hover entries of one extraction by this module's reading of the build's table."""
+    table = json.loads((pages / verso.DOCS_NAME).read_text(encoding="utf-8"))
+    value["hovers"] = {key: hover_entry(table.get(key)) or entry for key, entry in value["hovers"].items()}
+    return value
 
 
 def uncovered(verso, value, entries):
@@ -88,14 +199,15 @@ def main():
     if absent:
         raise ValueError("no literate page for " + ", ".join(absent))
 
-    extra, _ = verso.extract_pages(pages, selected)
+    extra = reread_hovers(verso, verso.extract_pages(pages, selected)[0], pages)
     # Without the build's line metadata the extractor matches an excerpt by its text, which
     # must then be unique on the page. It is the fallback for a range that the metadata
     # gives to no single declaration.
     with tempfile.TemporaryDirectory(prefix="cohen-stacks-hovers-") as scratch:
         plain = Path(scratch) / "pages"
         shutil.copytree(pages, plain)
-        verso.merge_statements(extra, verso.extract_pages(plain, uncovered(verso, extra, selected))[0])
+        fallback = verso.extract_pages(plain, uncovered(verso, extra, selected))[0]
+        verso.merge_statements(extra, reread_hovers(verso, fallback, pages))
     value = merged(verso, json.loads((ROOT / "pdf-overlay/verso.json").read_text()), extra, pin)
 
     problems = verso.committed_problems(value)
