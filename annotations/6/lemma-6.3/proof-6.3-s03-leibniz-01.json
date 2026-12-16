@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.115196, 0.666982, 0.494548, 0.019571]
+        "rect": [0.115196, 0.684028, 0.494548, 0.019571]
       },
       "title": "Multiplicativity is the Leibniz rule",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.666982, 0.609744, 0.666982, 0.609744, 0.686553, 0.115196, 0.686553]
+            [0.115196, 0.684028, 0.609744, 0.684028, 0.609744, 0.703599, 0.115196, 0.703599]
           ],
           "region": "proof-6.3-s03-leibniz@p009"
         }

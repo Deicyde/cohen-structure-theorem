@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.202006, 0.559028, 0.552292, 0.019255]
+        "rect": [0.202006, 0.576073, 0.552292, 0.019255]
       },
       "title": "Lifts correspond to derivations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.202006, 0.559028, 0.754298, 0.559028, 0.754298, 0.578283, 0.202006, 0.578283]
+            [0.202006, 0.576073, 0.754298, 0.576073, 0.754298, 0.595328, 0.202006, 0.595328]
           ],
           "region": "proof-6.3-s01-bijection@p009"
         }

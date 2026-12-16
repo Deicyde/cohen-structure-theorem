@@ -1,0 +1,89 @@
+{
+  "id": "proof-1.4-s27-extend",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.115196, 0.818971, 0.542064, 0.019413]
+      },
+      "title": "Extend to the simple extension",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.818971, 0.65726, 0.818971, 0.65726, 0.838384, 0.115196, 0.838384]
+          ],
+          "region": "proof-1.4-s27-extend@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [140, 152],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Extend to the simple extension",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s27-extend-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L140-L152",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The map $g$ makes $B$ an $M$-algebra, and the powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial.",
+            "conclusion": "The element $b$ is a root of $X^p-g(a^p)$, so $a\\mapsto b$ defines an extension of $g$ to $M(a)$.",
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [122, 152],
+            "notation": [
+              {
+                "lean": "carrier",
+                "math": "$M(a)$"
+              },
+              {
+                "lean": "σ",
+                "math": "$g'$ on $M(a)$"
+              },
+              {
+                "lean": "hb'",
+                "math": "$b$ is a root of the minimal polynomial"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 140,
+            "text": "  let : Algebra M B := φ.emb.toRingHom.toAlgebra\n  let carrier := M⟮a⟯.restrictScalars K\n  let : Algebra M carrier := M⟮a⟯.toSubalgebra.algebra\n  have hb' : aeval b (minpoly M (adjoin.powerBasis hint).gen) = 0 := by\n    rw [adjoin.powerBasis_gen, minpoly_gen, hmin, map_sub, map_pow, aeval_X, aeval_C]\n    simp [RingHom.algebraMap_toAlgebra, ← hb]\n  let σ : carrier →ₐ[M] B := (adjoin.powerBasis hint).lift b hb'\n  have : IsScalarTower K M carrier := IsScalarTower.of_algebraMap_eq fun c ↦\n    Subtype.ext (IsScalarTower.algebraMap_apply K M L c)\n  refine ⟨⟨carrier, (algHomEquivSigma (A := K) (B := M) (C := carrier) (D := B)).symm ⟨φ.emb, σ⟩⟩,\n    ⟨fun z hz ↦ IntermediateField.algebraMap_mem M⟮a⟯ ⟨z, hz⟩, σ.commutes⟩, rfl,\n    mem_adjoin_simple_self M a, ?_⟩\n  exact (adjoin.powerBasis hint).lift_gen b hb'"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,128 @@
+{
+  "id": "proof-1.4-s30-total",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.529987, 0.109691, 0.29593, 0.019413]
+      },
+      "title": "The maximal lift is defined everywhere",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.529987, 0.109691, 0.825917, 0.109691, 0.825917, 0.129104, 0.529987, 0.129104]
+          ],
+          "region": "proof-1.4-s30-total@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [233, 234],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Every element lies in the domain",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s30-total-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L233-L234",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The contradiction is the argument of the preceding steps.",
+            "conclusion": "Every $a\\in L$ lies in $M$, by contradiction.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ.carrier = ⊤",
+                "math": "$M=L$"
+              },
+              {
+                "lean": "ha",
+                "math": "The assumption $a\\notin M$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 233,
+            "text": "  have htop : φ.carrier = ⊤ := by\n    refine eq_top_iff.mpr fun a _ ↦ by_contra fun ha ↦ ?_"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [245, 246],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The maximal homomorphism is the lift",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s30-total-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L245-L246",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Under the identification $M=L$, the maximal homomorphism is a lift of $f$.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "htop",
+                "math": "$M=L$"
+              },
+              {
+                "lean": "φ.emb",
+                "math": "$g$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 245,
+            "text": "  refine ⟨φ.emb.comp ((equivOfEq htop).trans topEquiv).symm.toAlgHom, AlgHom.ext fun x ↦ ?_⟩\n  simpa using hφ.prop.2 (((equivOfEq htop).trans topEquiv).symm x)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Conclude that $M=L$, then identify $g$ with a homomorphism on $L$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

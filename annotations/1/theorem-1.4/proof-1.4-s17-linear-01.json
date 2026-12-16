@@ -1,0 +1,86 @@
+{
+  "id": "proof-1.4-s17-linear",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.646149, 0.77451, 0.035669]
+      },
+      "title": "The lift is linear over the perfect field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.322334, 0.646149, 0.887255, 0.646149, 0.887255, 0.664457, 0.322334, 0.664457],
+            [0.112745, 0.664457, 0.286197, 0.664457, 0.286197, 0.681818, 0.112745, 0.681818]
+          ],
+          "region": "proof-1.4-s17-linear@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [195, 202],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The lift is linear over the perfect field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s17-linear-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L195-L202",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The letters are exchanged: Lean starts with the element of $K$, called `c`, and writes it as the $p$-th power of `d`.",
+            "conclusion": "For $c\\in K$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
+            "declaration": "powFieldLift",
+            "lines": [193, 202],
+            "notation": [
+              {
+                "lean": "d",
+                "math": "$c$"
+              },
+              {
+                "lean": "c",
+                "math": "$c^p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 195,
+            "text": "    commutes' c := by\n      obtain ⟨d, rfl⟩ := (iterateFrobeniusEquiv K p 1).surjective c\n      -- the underlying function of `powFieldLift` is `powFieldRingHom`\n      change powFieldRingHom p hpB hI f _ = _\n      -- write the constant as a `p`-th power of a constant of `L`, then compute\n      rw [← iterateFrobeniusEquivPowers_algebraMap]\n      simp [-iterateFrobeniusEquivPowers_algebraMap, powFieldRingHom_apply,\n        ← Ideal.Quotient.mk_algebraMap, frobenius_def] }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

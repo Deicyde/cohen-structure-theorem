@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.641414, 0.77451, 0.036617]
+        "rect": [0.112745, 0.691288, 0.77451, 0.036301]
       },
       "title": "A field of characteristic zero is perfect",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.599748, 0.641414, 0.887255, 0.641414, 0.887255, 0.661143, 0.599748, 0.661143],
-            [0.112745, 0.661143, 0.805149, 0.661143, 0.805149, 0.678031, 0.112745, 0.678031]
+            [0.599748, 0.691288, 0.887255, 0.691288, 0.887255, 0.710859, 0.599748, 0.710859],
+            [0.112745, 0.710859, 0.805149, 0.710859, 0.805149, 0.727589, 0.112745, 0.727589]
           ],
           "region": "proof-2.2-s01-charzero@p003"
         }
@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Theorem 1.2 is a typeclass instance, so Lean uses it without naming it.",
+            "bookkeeping": "Theorem 1.4 is a typeclass instance, so Lean uses it without naming it.",
             "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
             "declaration": "exists_residueFieldSection",
             "lines": [131, 138],

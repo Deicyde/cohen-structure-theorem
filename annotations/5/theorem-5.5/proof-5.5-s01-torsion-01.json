@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.413205, 0.473169, 0.261045, 0.016888]
+        "rect": [0.413205, 0.500631, 0.261045, 0.017045]
       },
       "title": "The prime is not a zero divisor",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.413205, 0.473169, 0.67425, 0.473169, 0.67425, 0.490057, 0.413205, 0.490057]
+            [0.413205, 0.500631, 0.67425, 0.500631, 0.67425, 0.517676, 0.413205, 0.517676]
           ],
           "region": "proof-5.5-s01-torsion@p007"
         }

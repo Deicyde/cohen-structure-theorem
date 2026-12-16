@@ -1,0 +1,90 @@
+{
+  "id": "proof-1.4-s19-family",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.681818, 0.77451, 0.034565]
+      },
+      "title": "Order the partial lifts by extension",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.14287, 0.681818, 0.887255, 0.681818, 0.887255, 0.698863, 0.14287, 0.698863],
+            [0.112745, 0.698864, 0.498638, 0.698864, 0.498638, 0.716383, 0.112745, 0.716383]
+          ],
+          "region": "proof-1.4-s19-family@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [223, 224],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Order the partial lifts by extension",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s19-family-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L223-L224",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "A `PartialLift` is an intermediate field with a $K$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`.",
+            "conclusion": "The family consists of the partial lifts of $f$ that extend $\\psi$.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ",
+                "math": "A pair $(M,g)$"
+              },
+              {
+                "lean": "φ.carrier, φ.emb",
+                "math": "$M$ and $g$"
+              },
+              {
+                "lean": "base",
+                "math": "$(L^p,\\psi)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 223,
+            "text": "  let S : Set (PartialLift K L B) :=\n    {φ | base ≤ φ ∧ ∀ x, Ideal.Quotient.mk I (φ.emb x) = f x}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
