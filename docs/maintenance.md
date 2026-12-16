@@ -30,8 +30,8 @@ of TauCeti. It has its own Lean toolchain and its own Mathlib, and its pin is
 recorded only in `informal/proofsteps.json`, under `dependencies.stacks`. All
 of its files linked here are in `StacksFrontier`, the part of that library
 written by AI agents and not yet reviewed by people. If a link moves to
-another part of that library, or the files are reviewed, update the sentence
-about this in the README. The text of the paper does not carry it.
+another part of that library, or the files are reviewed, update this note.
+Neither the paper nor the README says this, by the author's choice.
 
 The root documents, Makefile, tools, and tests are project-owned. Files listed
 in a `GENERATED.json` are producer-owned. The overlay command also manages

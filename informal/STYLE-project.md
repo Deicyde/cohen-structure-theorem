@@ -141,8 +141,9 @@ of the sketch of 6.3 and of the proof of 6.4 are linked to the proof of Tag
 
 All the linked files of that library are in `StacksFrontier`, the part which
 was written by AI agents and which people have not yet reviewed. Lean has
-checked the proofs. The text does not say this: the author had that sentence
-cut from the opening in version 14. The README says it.
+checked the proofs. Neither the text nor the README says this: the author had
+that sentence cut from the opening in version 14 and then from the README.
+Do not put it back.
 
 TauCeti exports no statement for the results of Sections 5 and 6, for the
 numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and

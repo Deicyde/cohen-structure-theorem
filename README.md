@@ -9,8 +9,7 @@ counterparts through [Literature Links](https://mathlib-initiative.github.io/lit
 TauCeti does not cover rings that contain no field, so most statements of
 the last section link to
 [the formalization of the Stacks project](https://github.com/AxiomMath/Stacks)
-by Axiom Math. The files linked there were written by AI agents and have not
-yet been reviewed by people; Lean has checked their proofs.
+by Axiom Math.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
 [Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v14/cohen-tauceti.pdf) ·
