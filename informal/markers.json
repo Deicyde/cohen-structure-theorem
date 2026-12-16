@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "bcb618753fd4926962fa48eabfb6f27993edf4c5",
- "pdf_sha256": "465533662c48a4d08a10384ebff3980a0b06b6815915018fd991d842db4e5b71",
+ "source_commit": "99f2b60e80d65bda22a6d71ee684eb459d1df0cf",
+ "pdf_sha256": "99fcf4611ed69f440b5e3012e8af8bf9a7590497738eacd21cc8f3bce624eee5",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -15,10 +15,10 @@
  "box_format": "[page, x, y, w, h]; page 1-based; fractions of the page from the top left",
  "entries": [
   {
-   "id": "1.3",
+   "id": "1.4",
    "kind": "lemma",
-   "label": "item:1.3",
-   "number": "1.3",
+   "label": "item:1.4",
+   "number": "1.4",
    "section": "1",
    "title": "Lifting $p$-th powers",
    "parts": [],
@@ -27,14 +27,14 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [1, 0.112745, 0.87721, 0.77451, 0.039141]
+    [1, 0.112745, 0.869634, 0.77451, 0.038826]
    ]
   },
   {
-   "id": "1.4",
+   "id": "1.5",
    "kind": "theorem",
-   "label": "item:1.4",
-   "number": "1.4",
+   "label": "item:1.5",
+   "number": "1.5",
    "section": "1",
    "title": "Extensions of perfect fields",
    "parts": [],
@@ -125,12 +125,12 @@
   {
    "id": "notion:Algebra.FormallySmooth.iff_comp_surjective",
    "notion": "Algebra.FormallySmooth.iff_comp_surjective",
-   "words": "formally smooth",
+   "words": "\\emph{formally smooth}",
    "label": "notion:1",
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.25151, 0.63447, 0.12998, 0.023043]
+    [1, 0.115196, 0.524306, 0.128041, 0.017677]
    ]
   },
   {
@@ -140,7 +140,7 @@
    "label": "notion:2",
    "number": "n2",
    "boxes": [
-    [1, 0.242326, 0.817866, 0.055977, 0.018939]
+    [1, 0.242789, 0.824179, 0.055977, 0.019097]
    ]
   },
   {
