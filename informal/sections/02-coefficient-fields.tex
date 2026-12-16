@@ -11,7 +11,7 @@ A \emph{coefficient field} of $R$ is a subfield of $R$ that the residue map send
 onto $K$. Equivalently, it is the image of a section of the residue map.
 \end{textresult}
 
-\begin{theorem}[id=2.2]{Lifting the residue field}
+\begin{theorem}[id=2.2]{A section of the residue map for a formally smooth residue field}
 Let $(R,\fm,K)$ be a complete local ring that is an algebra over a field $k$, and regard $K$ as a
 $k$-algebra through the residue map. If $K$ is formally smooth over $k$, then the residue map has a
 section $s:K\longrightarrow R$ that is a $k$-algebra homomorphism. If $K$ is also formally unramified
@@ -70,7 +70,7 @@ complete, $\bigcap_n\fm^n=0$,}
 \proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=t$.}
 \end{proofpassage}
 
-\begin{theorem}[id=2.3]{Existence of a coefficient field}
+\begin{theorem}[id=2.3]{The residue map of a complete local ring containing a field has a section}
 Suppose that \hypCompleteLocal. Then the residue map $R\longrightarrow K$ has a section
 $s:K\longrightarrow R$.
 \leanref{TauCeti.exists_residueFieldSection}
@@ -101,7 +101,7 @@ than one coefficient field whenever its residue field is not perfect~\cite[p.~13
 exactly one when it is perfect (\itemref{5.4}).
 \end{textresult}
 
-\begin{textresult}{example}{2.5}{Completeness is needed}
+\named\begin{textresult}{example}{2.5}{Completeness is needed}
 Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
 from~\cite[pp.~2--3]{hochster}. It is a local ring containing the field $\mathbb R$, and its residue
 field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$. A ring homomorphism $s:\mathbb C\longrightarrow R$

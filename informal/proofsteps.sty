@@ -1,7 +1,7 @@
 % Project-authored markers for individual proof sentences and equations.
 % Adapted from the Seifert--van Kampen companion (Apache License, Version 2.0).
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{proofsteps}[2026/12/16 Sentence and equation proof links]
+\ProvidesPackage{proofsteps}[2026/12/16 Sentence and equation proof links, optional names]
 \RequirePackage{fcmarkers}
 \makeatletter
 \def\cst@auxstep#1#2#3{}
@@ -10,11 +10,21 @@
   \@ifundefined{cst@seen@#1}{}{\PackageError{proofsteps}{Duplicate proof step #1}{Use each id once.}}%
   \expandafter\global\expandafter\let\csname cst@seen@#1\endcsname\@empty
   \fc@auxwrite{\string\cst@auxstep{#1}{#2}{\detokenize{#3}}}}
+% The name of a numbered result or of a proof is a label for the source and the viewer.
+% The PDF prints it only where \named comes right before the environment:
+%   \named\begin{theorem}[id=4.2]{The Cohen structure theorem}
+% The heads of fcmarkers print a name whenever there is one, so its head hook drops the
+% note unless \named has been given.
+\newif\ifcst@named
+\newcommand\named{\global\cst@namedtrue}
+\let\cst@starthead\fc@starthead
+\def\fc@starthead{\cst@starthead
+  \ifcst@named\global\cst@namedfalse\else\let\thmnote\@gobble\fi}
 % Proof headings and the QED have no annotation: only explicitly marked steps link.
 \newenvironment{proofpassage}[3]{%
   \par\addvspace{.8\baselineskip}\begingroup
   \clubpenalty\@M\widowpenalty\@M
-  \noindent\textit{#2 (#3).}\enspace\ignorespaces
+  \noindent\textit{#2\ifcst@named\ (#3)\fi.}\global\cst@namedfalse\enspace\ignorespaces
 }{%
   \leavevmode\unskip\penalty9999 \hbox{}\nobreak\hfill\quad\hbox{\ensuremath{\square}}\par\endgroup\smallskip}
 % A numbered result that is not an exported statement of TauCeti.  The item environments

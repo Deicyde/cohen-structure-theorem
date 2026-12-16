@@ -1,7 +1,7 @@
 \begin{fcassumptions}
 Suppose that \hypCompleteLocal.
 
-\begin{theorem}[id=4.1]{Presentation from generators}
+\begin{theorem}[id=4.1]{A section and a surjective ring homomorphism}
 Let $x_1,\dots,x_n$ generate $\fm$. Then there are a section $s:K\longrightarrow R$ of the residue
 map and a surjective ring homomorphism $\varphi:\pow K\longrightarrow R$ with $\varphi|_K=s$ and
 $\varphi(X_i)=x_i$ for every $i$.
@@ -9,13 +9,26 @@ $\varphi(X_i)=x_i$ for every $i$.
 \end{theorem}
 
 \begin{proofpassage}{4.1-present}{Proof}{From a coefficient field}
+The two parts of the proof are the two arrows into $R$ in the diagram
+\begin{diagram}
+\begin{tikzpicture}[x=3.3cm,y=1cm,>=stealth]
+  \node (K) at (0,0) {$K$};
+  \node (P) at (1,0) {$\pow K$};
+  \node (R) at (2.15,0) {$R$};
+  \node (Q) at (2.95,0) {$K.$};
+  \draw[{Hooks[right,scale=1.7]}->] (K) -- (P);
+  \draw[->>] (P) -- node[above] {$\scriptstyle\varphi$} (R);
+  \draw[->] (R) -- (Q);
+  \draw[->] (K.south east) to[out=-14,in=194] node[below] {$\scriptstyle s$} (R.south west);
+\end{tikzpicture}
+\end{diagram}
 \proofstep{4.1-s01-section}{Choose a coefficient field}{By \itemref{2.3}, the residue map has a
-section $s:K\longrightarrow R$.}
+section $s$.}
 \proofstep{4.1-s02-present}{Evaluate power series at the generators}{Since the composite of $s$ with
 the residue map is surjective, \itemref{3.1} with $A=K$ and $I=\fm$ gives $\varphi$.}
 \end{proofpassage}
 
-\begin{theorem}[id=4.2]{The Cohen structure theorem}
+\named\begin{theorem}[id=4.2]{The Cohen structure theorem}
 \fcref{Tag 032A}
 Let $\fm$ be \fcnotion[Finitely generated ideal]{Submodule.FG}{finitely generated}, and let $n$ be its
 \fcnotion[Minimal number of generators]{Submodule.spanFinrank}{minimal number of generators}.
@@ -41,7 +54,7 @@ $\fm/\fm^2$.
 
 \end{fcassumptions}
 
-\begin{textresult}{example}{4.3}{A cusp}
+\named\begin{textresult}{example}{4.3}{A cusp}
 Let $K$ be a field, and let $R\subseteq\ps Kt$ be the ring of power series with no term of degree
 $1$. It is a local ring with residue field $K$ and maximal ideal $\fm=(t^2,t^3)$, the set of series
 of order at least $2$. For $j\ge1$, the power $\fm^j$ is the set of series of order at least $2j$.

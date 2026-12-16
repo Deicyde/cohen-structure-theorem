@@ -63,10 +63,11 @@ Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and let $b\in B$ lift $f
 \proofstep{1.4-s05-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$,}
 \proofstep{1.4-s06-derivative}{Separability makes the derivative a unit}{and $P'(b)$ is a unit
 because $P'(\alpha)\ne0$.}
-\proofstep{1.4-s07-newton}{Correct the lift to a root}{Since $I^2=0$, the element $b-P(b)/P'(b)$
-is a root of $P$, by one step of Newton's method,}
-\proofstep{1.4-s08-unique}{The root is unique}{and it is the only root of $P$ that lifts
-$f(\alpha)$.}
+\proofstep{1.4-s07-newton}{Correct the lift to a root}{For $h\in I$, the binomial theorem gives
+$P(b+h)=P(b)+P'(b)h$, because $h^2=0$. So $b+h$ is a root of $P$ for $h=-P(b)/P'(b)$, one step of
+Newton's method,}
+\proofstep{1.4-s08-unique}{The root is unique}{and for no other $h\in I$: it is the only root of
+$P$ that lifts $f(\alpha)$.}
 \proofstep{1.4-s09-simple}{Define the lift on a simple extension}{So $f|_{E(\alpha)}$ has exactly
 one lift that is an $E$-algebra homomorphism.}
 \proofstep{1.4-s10-overlap}{The lifts are compatible}{These lifts are compatible by uniqueness,}
@@ -75,7 +76,7 @@ $L$ lie in some $E(\alpha)$ by the primitive element theorem,}
 \proofstep{1.4-s12-glue}{Glue the lifts}{so they glue to a lift of $f$.}
 \end{proofpassage}
 
-\begin{lemma}[id=1.5]{Lifting $p$-th powers}
+\begin{lemma}[id=1.5]{$b^p$ defines a ring homomorphism}
 Let $p$ be a prime, let $B$ be a ring in which $p=0$, and let $I\subseteq B$ be an
 ideal with $I^2=0$. Then $\Phi(b+I)=b^p$ defines a ring homomorphism
 $\Phi:B/I\longrightarrow B$.
@@ -107,7 +108,7 @@ and it is the minimal polynomial of $a$.}
 $X\mapsto b$ defines $g'$, because $b^p=g(a^p)$.}
 \end{proofpassage}
 
-\begin{theorem}[id=1.7]{Extensions of perfect fields}
+\begin{theorem}[id=1.7]{Every extension of a perfect field is formally smooth}
 Every field extension $L$ of a perfect field $k$ is formally smooth over $k$.
 \leanref{TauCeti.formallySmooth_of_perfectField}
 \end{theorem}

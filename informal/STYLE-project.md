@@ -159,23 +159,45 @@ first linked step, and that step points into TauCeti. A definition, an
 example, or a result that no linked library states (1.1, 1.3, 2.1, 5.3, 5.4,
 5.7, 5.9, 6.2 and the other examples) uses the `textresult` environment and
 has no linked step. No two
-numbered results have the same title. All four kinds are listed under
+numbered results have the same title. A title is a label for the source and
+the viewer; whether the PDF prints it is a separate choice (see "Names of
+results and proofs"). All four kinds are listed under
 `results` in `proofsteps.json`, with `"links": "mathlib"`, `"links": "stacks"`,
 `"links": "library"` or `"links": "none"`.
 
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
 
-The paper opens with a few sentences under the title, with no heading. Keep
-them short. They state the theorem in general: a complete Noetherian local
-ring is a quotient of a power series ring, over its residue field if it
-contains a field and over a complete discrete valuation ring otherwise. Then
-come the diagram of the proof for rings that contain a field, one sentence on
-its two arrows with the sections that prove them, the source of the proof,
-the sentence that Sections 5 and 6 sketch the general case, and the viewer.
+The paper opens with one paragraph under the title, with no heading and no
+diagram. Keep it short. It states the theorem in general: a complete
+Noetherian local ring is a quotient of a power series ring, over its residue
+field if it contains a field and over a complete discrete valuation ring
+otherwise. Then come the two parts of the proof for rings that contain a
+field, with the sections that prove them, the source of the proof, the
+sentence that Sections 5 and 6 sketch the general case, and the viewer.
 Do not present the paper as an account of the equal characteristic case only.
 Introduce each letter where it is needed, without a section that only
 collects notation.
+
+### Names of results and proofs
+
+The heading of a result or of a proof carries a name in parentheses only
+where the name helps the reader: where it is the name by which the result is
+known, or where it says what the first sentence does not. Six results have
+one: Theorems 4.2, 5.7, 5.9 and 6.4, and Examples 2.5 and 4.3. No proof has
+one. Do not name a result whose statement says the same thing.
+
+Every result still has a title in the source, and so does every proof: it is
+the label the viewer shows. The PDF prints it only where `\named` comes right
+before the environment, as in
+`\named\begin{theorem}[id=4.2]{The Cohen structure theorem}`.
+
+For the results of `items.json`, `check_items.py` looks for each word of the
+title, of four letters or more, in the item's box on the page. A title that
+the PDF does not print must therefore use words of the statement: "Every
+extension of a perfect field is formally smooth", not "Extensions of perfect
+fields". The titles of the other results, in `proofsteps.json`, are not
+checked in this way.
 
 ## Diagrams
 
@@ -185,10 +207,10 @@ it makes unnecessary, and keep the paper within ten pages.
 
 | Where | Diagram |
 | --- | --- |
-| Opening | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$: the two parts of the proof are its two arrows into $R$ |
 | Definition 1.1 | The lifting triangle |
 | Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
 | Proof of 2.2 | The tower $R\to\dots\to R/\fm^2\to R/\fm$ with the lifts $s_n$ of the identity of $K$ |
+| Proof of 4.1 | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$ and the surjection $\varphi$: the two parts of the proof are its two arrows into $R$ |
 | Theorem 5.7 | The square that states the universal property of $W(S)$ |
 | Sketch of 6.3 | One step of the same tower with $C/p^nC$ in place of $K$ |
 
@@ -196,7 +218,10 @@ Draw a diagram with TikZ inside the `diagram` environment of `notation.sty`,
 with the options `>=stealth` and plain nodes. A dashed arrow is one whose
 existence the sentence asserts; a hooked arrow is an inclusion and a
 two-headed arrow a surjection. Label an arrow with `\scriptstyle`. The remark
-after 6.4 refers back to the opening diagram and draws no new one.
+after 6.4 refers back to the diagram in the proof of 4.1 and draws no new one.
+The environment keeps a diagram on the page of the line that leads to it, and
+inside a statement it also keeps the lines after it there. The opening has no
+diagram: the author had it moved into the text.
 
 ## Notation
 
@@ -269,6 +294,9 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   over the prime field. Example 2.6 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
+- In 1.4, the step of Newton's method is exact, and the sketch shows why:
+  $P(b+h)=P(b)+P'(b)h$ for $h\in I$, by the binomial theorem, because
+  $h^2=0$. Mathlib uses this identity for the root and for its uniqueness.
 - In 1.4, the lifts over $E$ are $E$-algebra homomorphisms. Uniqueness fails
   for lifts that are only $k$-linear.
 - In 1.6, Lean's statement is about an intermediate field of an extension

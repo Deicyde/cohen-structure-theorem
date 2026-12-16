@@ -59,25 +59,13 @@
 Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ with residue
 field $K$ is a quotient of a ring of formal power series: over $K$ if $R$ contains a field, and
 over a complete discrete valuation ring otherwise. When $R$ contains a field, the proof has two
-parts, the two arrows into $R$ in the diagram
-\begin{diagram}
-\begin{tikzpicture}[x=3.3cm,y=1cm,>=stealth]
-  \node (K) at (0,0) {$K$};
-  \node (P) at (1,0) {$\pow K$};
-  \node (R) at (2.15,0) {$R$};
-  \node (Q) at (2.95,0) {$K.$};
-  \draw[{Hooks[right,scale=1.7]}->] (K) -- (P);
-  \draw[->>] (P) -- node[above] {$\scriptstyle X_i\,\mapsto\,x_i$} (R);
-  \draw[->] (R) -- (Q);
-  \draw[->] (K.south east) to[out=-14,in=194] node[below] {$\scriptstyle s$} (R.south west);
-\end{tikzpicture}
-\end{diagram}
-The residue map $R\longrightarrow K$ has a section $s$ (Sections~\ref{sec:1} and~\ref{sec:2}),
-and every element of $R$ is the value of a power series over $K$ at generators $x_1,\dots,x_n$ of
-the maximal ideal (Sections~\ref{sec:3} and~\ref{sec:4}). We follow the proof formalized in the Lean library
-TauCeti~\cite{library}, and sketch the general case in Sections~\ref{sec:5} and~\ref{sec:6}. In the
-\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, the statements and proof
-steps are linked to Lean code~\cite{axiom,mathlib,library}.
+parts: $R$ contains a field that maps isomorphically onto $K$ (Sections~\ref{sec:1}
+and~\ref{sec:2}), and every element of $R$ is the value of a power series over that field at
+generators $x_1,\dots,x_n$ of the maximal ideal (Sections~\ref{sec:3} and~\ref{sec:4}). We follow
+the proof formalized in the Lean library TauCeti~\cite{library}, and sketch the general case in
+Sections~\ref{sec:5} and~\ref{sec:6}. The
+\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer} links statements and proof
+steps to Lean code~\cite{axiom,mathlib,library}.
 
 \input{sections}
 

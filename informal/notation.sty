@@ -7,7 +7,7 @@
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
 % the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/12/16 v1.6 notation]
+\ProvidesPackage{notation}[2026/12/16 v1.7 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
@@ -23,8 +23,11 @@
 
 % A centred commutative diagram, set closer to the text than a center environment.
 % Diagrams are drawn with TikZ, with the options [>=stealth]; a dashed arrow is one
-% whose existence the surrounding sentence asserts.
+% whose existence the surrounding sentence asserts.  A page never breaks between a
+% diagram and the line that leads to it, and inside the statement of a result, where
+% lines are kept together, it does not break after the diagram either.
 \newenvironment{diagram}{\setlength\topsep{4pt plus 2pt minus 1pt}\setlength\partopsep{0pt}%
+  \@beginparpenalty\@M \@endparpenalty\interlinepenalty
   \trivlist\centering\item\relax}{\endtrivlist}
 
 % Sets of algebra homomorphisms.

@@ -42,7 +42,7 @@ discrete valuation ring $C$ with maximal ideal $(p)$ and residue field $K$,}
 smooth over $\Z/p^n\Z$ for every $n\ge1$~\cite[Tags~0328, 0329]{reference}.}
 We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now climb
 the tower of \itemref{2.2} again, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
-with $C/p^nC$ in place of $K$ at the $n$-th step:
+with $C/p^nC$ in place of $K$ at step $n$:
 \begin{diagram}
 \begin{tikzpicture}[x=4.4cm,y=0.95cm,>=stealth]
   \node (A1) at (0,1) {$C/p^{n+1}C$};
@@ -68,7 +68,7 @@ injective, and it is surjective because $R=s(C)+pR$ and $C$ is complete. A coeff
 need not be unique (\itemref{6.2}). It is unique if $K$ is perfect and $p>0$: by the same argument
 it is the image of the homomorphism $s$ of \itemref{5.9}, which is unique.
 
-\begin{stacksresult}{theorem}{6.4}{The structure theorem for complete local rings}
+\named\begin{stacksresult}{theorem}{6.4}{The structure theorem for complete local rings}
 \proofstep{6.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
 complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a
 field, then there is a surjective ring homomorphism $\pow K\longrightarrow R$ with $X_i\mapsto x_i$
@@ -90,7 +90,7 @@ residue map is the reduction $C\longrightarrow K$, which is surjective, so \item
 and $I=\fm$ gives the surjection.}
 \end{proofpassage}
 
-In \itemref{6.4}, the opening diagram has $C\subseteq\pow C$ in place of
+In \itemref{6.4}, the diagram in the proof of \itemref{4.1} has $C\subseteq\pow C$ in place of
 $K\subseteq\pow K$, and $s$ need not be injective. For $R=\Z/p^2\Z$, the theorem gives
 $\ps\Zp X\longrightarrow\Z/p^2\Z$ with $X\mapsto p$ and kernel $(X-p,p^2)$. If $p$ is one of the
 $x_i$, its variable can be omitted.
