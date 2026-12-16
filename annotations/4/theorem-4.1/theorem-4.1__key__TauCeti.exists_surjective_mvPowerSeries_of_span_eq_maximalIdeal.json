@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.763573, 0.77451, 0.055556]
+        "rect": [0.112745, 0.633523, 0.77451, 0.054293]
       },
-      "title": "Theorem 4.1 (Presentation from generators)",
+      "title": "Theorem 4.1 (A section and a surjective ring homomorphism)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "theorem-4.1@p005"

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.090909, 0.77451, 0.038195]
+        "page": 4,
+        "rect": [0.112745, 0.789457, 0.77451, 0.035985]
       },
       "title": "Extend evaluation to power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.739406, 0.090909, 0.887255, 0.090909, 0.887255, 0.109375, 0.739406, 0.109375],
-            [0.112745, 0.109375, 0.852406, 0.109375, 0.852406, 0.129104, 0.112745, 0.129104]
+            [0.515299, 0.789457, 0.887255, 0.789457, 0.887255, 0.807134, 0.515299, 0.807134],
+            [0.112745, 0.807134, 0.631805, 0.807134, 0.631805, 0.825442, 0.112745, 0.825442]
           ],
-          "region": "proof-3.1-s04-extend@p005"
+          "region": "proof-3.1-s04-extend@p004"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

@@ -4,9 +4,9 @@
   "subject": {
     "location": {
       "page": 3,
-      "rect": [0.112745, 0.430556, 0.77451, 0.07197]
+      "rect": [0.112745, 0.339646, 0.77451, 0.072285]
     },
-    "title": "Theorem 2.2 (Lifting the residue field)",
+    "title": "Theorem 2.2 (A section of the residue map for a formally smooth residue field)",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "region": "theorem-2.2@p003"

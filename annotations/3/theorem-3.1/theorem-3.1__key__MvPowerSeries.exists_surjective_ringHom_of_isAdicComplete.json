@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.712121, 0.77451, 0.072917]
+        "rect": [0.112745, 0.601957, 0.77451, 0.072285]
       },
-      "title": "Theorem 3.1 (Power series onto a complete ring)",
+      "title": "Theorem 3.1 (A surjective ring homomorphism to a complete ring)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "theorem-3.1@p004"

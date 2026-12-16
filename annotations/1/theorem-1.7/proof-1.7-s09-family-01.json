@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.126894, 0.77451, 0.03409]
+        "page": 2,
+        "rect": [0.112745, 0.853851, 0.77451, 0.03409]
       },
       "title": "Order the partial lifts by extension",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.14287, 0.126894, 0.887255, 0.126894, 0.887255, 0.143939, 0.14287, 0.143939],
-            [0.112745, 0.143939, 0.493363, 0.143939, 0.493363, 0.160984, 0.112745, 0.160984]
+            [0.14287, 0.853851, 0.887255, 0.853851, 0.887255, 0.870896, 0.14287, 0.870896],
+            [0.112745, 0.870896, 0.493363, 0.870896, 0.493363, 0.887941, 0.112745, 0.887941]
           ],
-          "region": "proof-1.7-s09-family@p003"
+          "region": "proof-1.7-s09-family@p002"
         }
       }
     }
@@ -73,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "helper",

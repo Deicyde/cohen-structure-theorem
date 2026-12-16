@@ -4,9 +4,9 @@
   "subject": {
     "location": {
       "page": 2,
-      "rect": [0.112745, 0.353535, 0.77451, 0.039141]
+      "rect": [0.112745, 0.261679, 0.77451, 0.037879]
     },
-    "title": "Lemma 1.5 (Lifting p-th powers)",
+    "title": "Lemma 1.5 (b p defines a ring homomorphism)",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
         "region": "lemma-1.5@p002"

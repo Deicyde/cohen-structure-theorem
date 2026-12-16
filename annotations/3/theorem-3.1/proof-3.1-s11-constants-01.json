@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.616707, 0.370581, 0.265646, 0.018782]
+        "rect": [0.616707, 0.239899, 0.265646, 0.018782]
       },
       "title": "Approximate the coefficients by constants",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.616707, 0.370581, 0.882353, 0.370581, 0.882353, 0.389363, 0.616707, 0.389363]
+            [0.616707, 0.239899, 0.882353, 0.239899, 0.882353, 0.258681, 0.616707, 0.258681]
           ],
           "region": "proof-3.1-s11-constants@p005"
         }

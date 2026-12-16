@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.319954, 0.419053, 0.360093, 0.039666]
+        "rect": [0.319954, 0.288448, 0.360093, 0.039666]
       },
       "title": "Improve the approximation by one power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.319954, 0.419053, 0.680047, 0.419053, 0.680047, 0.458719, 0.319954, 0.458719]
+            [0.319954, 0.288448, 0.680047, 0.288448, 0.680047, 0.328114, 0.319954, 0.328114]
           ],
           "region": "proof-3.1-s12-correct@p005"
         }

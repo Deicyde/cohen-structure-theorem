@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.500653, 0.143939, 0.254774, 0.017045]
+        "page": 2,
+        "rect": [0.500653, 0.870896, 0.254774, 0.017045]
       },
       "title": "The lift on $p$-th powers is a partial lift",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.500653, 0.143939, 0.755427, 0.143939, 0.755427, 0.160984, 0.500653, 0.160984]
+            [0.500653, 0.870896, 0.755427, 0.870896, 0.755427, 0.887941, 0.500653, 0.887941]
           ],
-          "region": "proof-1.7-s10-base@p003"
+          "region": "proof-1.7-s10-base@p002"
         }
       }
     }
@@ -115,8 +115,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "chain",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.679044, 0.254261, 0.121918, 0.016888]
+        "rect": [0.467429, 0.143624, 0.11914, 0.017045]
       },
       "title": "The chosen lift is a root modulo the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.679044, 0.254261, 0.800962, 0.254261, 0.800962, 0.271149, 0.679044, 0.271149]
+            [0.467429, 0.143624, 0.586569, 0.143624, 0.586569, 0.160669, 0.467429, 0.160669]
           ],
           "region": "proof-1.4-s05-approximate@p002"
         }

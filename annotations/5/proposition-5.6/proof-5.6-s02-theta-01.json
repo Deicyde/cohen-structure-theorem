@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.507679, 0.127841, 0.374674, 0.018308]
+        "page": 7,
+        "rect": [0.375466, 0.748895, 0.379518, 0.018466]
       },
       "title": "Fontaine's map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.507679, 0.127841, 0.882353, 0.127841, 0.882353, 0.146149, 0.507679, 0.146149]
+            [0.375466, 0.748895, 0.754984, 0.748895, 0.754984, 0.767361, 0.375466, 0.767361]
           ],
-          "region": "proof-5.6-s02-theta@p008"
+          "region": "proof-5.6-s02-theta@p007"
         }
       }
     }
@@ -77,8 +77,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

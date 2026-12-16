@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.181315, 0.110006, 0.240077, 0.016572]
+        "page": 5,
+        "rect": [0.181315, 0.854798, 0.240077, 0.016414]
       },
       "title": "Minimal number of generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.spanFinrank@p006"
+          "region": "notion:Submodule.spanFinrank@p005"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }
