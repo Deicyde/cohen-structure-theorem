@@ -1,10 +1,17 @@
-\begin{textresult}{definition}{1.1}{Formally smooth algebras}
-\textup{\cite[Tag~00TI]{reference}}
-Let $k$ be a ring. A $k$-algebra $A$ is
+\begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
+\textup{\cite[Tags~00TI, 00UN]{reference}}
+Let $k$ be a ring and $A$ a $k$-algebra. For a $k$-algebra $B$ and an ideal $I\subseteq B$ with
+$I^2=0$, composition with the quotient map $B\longrightarrow B/I$ is a map
+\[
+  \Hom_k(A,B)\longrightarrow\Hom_k(A,B/I)
+\]
+between sets of $k$-algebra homomorphisms. The algebra $A$ is
 \fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{\emph{formally
-smooth}} over $k$ if, for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, every
-$k$-algebra homomorphism $f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism
-$g:A\longrightarrow B$:
+smooth}} over $k$ if this map is surjective for all such $B$ and $I$, and
+\fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
+unramified}} over $k$ if it is injective for all such $B$ and $I$. Thus every
+$f:A\longrightarrow B/I$ has a lift $g:A\longrightarrow B$ in the first case, and at most one in the
+second:
 \begin{center}
 \begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};

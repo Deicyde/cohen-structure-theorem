@@ -1,27 +1,22 @@
-\begin{textresult}{definition}{2.1}{Formally unramified algebras}
-\textup{\cite[Tag~00UN]{reference}}
-Let $k$ be a ring. A $k$-algebra $A$ is
-\fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
-unramified}} over $k$ if, for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, every
-$k$-algebra homomorphism $f:A\longrightarrow B/I$ has at most one lift $g:A\longrightarrow B$ as in
-\itemref{1.1}.
-\end{textresult}
-
-Section~\ref{sec:6} gives an equivalent condition in terms of differentials (\itemref{6.4}).
-
 Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$, and write
 \fcnotion[Reduction map]{IsLocalRing.residue}{$\pi:R\longrightarrow\kappa$} for the reduction map
 to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
-We call $R$ a \emph{complete local ring} if it is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for $\fm$. If
-$s:\kappa\longrightarrow R$ is a ring homomorphism with $\pi\circ s=\id_\kappa$, its image is
-called a \emph{coefficient field} of $R$: it is a subfield of $R$ that $\pi$ maps isomorphically onto
-$\kappa$~\cite[p.~1]{hochster}.
+We call $R$ a \emph{complete local ring} if it is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for $\fm$.
+
+\begin{textresult}{definition}{2.1}{Coefficient fields}
+\textup{\cite[p.~1]{hochster}}
+A \emph{coefficient field} of $R$ is a subfield of $R$ that $\pi$ maps isomorphically onto
+$\kappa$. Equivalently, it is the image of a ring homomorphism $s:\kappa\longrightarrow R$ with
+$\pi\circ s=\id_\kappa$.
+\end{textresult}
 
 \begin{theorem}[id=2.2]{Lifting the residue field}
-Let $R$ be a complete local ring that is an algebra over a ring $k$. If $\kappa$ is formally smooth
-over $k$, then there is a $k$-algebra homomorphism $s:\kappa\longrightarrow R$ with
-$\pi\circ s=\id_\kappa$. If $\kappa$ is also formally unramified over $k$, then $s$ is unique.
+Let $R$ be a complete local ring with maximal ideal $\fm$, residue field $\kappa=R/\fm$, and
+reduction map $\pi:R\longrightarrow\kappa$. Suppose that $R$ is an algebra over a ring $k$, and
+regard $\kappa$ as a $k$-algebra through $\pi$. If $\kappa$ is formally smooth over $k$, then there
+is a $k$-algebra homomorphism $s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$. If $\kappa$
+is also formally unramified over $k$, then $s$ is unique.
 \leanref{TauCeti.residueFieldSection}
 \leanref{TauCeti.residue_residueFieldSection}
 \leanref{TauCeti.eq_residueFieldSection}
@@ -55,7 +50,8 @@ complete, $\bigcap_n\fm^n=0$,}
 \end{proofpassage}
 
 \begin{theorem}[id=2.3]{Existence of a coefficient field}
-Suppose that \hypCompleteLocal. Then there is a ring homomorphism
+Suppose that \hypCompleteLocal, with maximal ideal $\fm$, residue field $\kappa=R/\fm$, and
+reduction map $\pi:R\longrightarrow\kappa$. Then there is a ring homomorphism
 $s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$.
 \leanref{TauCeti.exists_residueFieldSection}
 \end{theorem}

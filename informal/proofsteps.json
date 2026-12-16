@@ -15,7 +15,7 @@
     {
       "id": "1.1",
       "kind": "definition",
-      "title": "Formally smooth algebras",
+      "title": "Formally smooth and formally unramified algebras",
       "links": "none"
     },
     {
@@ -33,7 +33,7 @@
     {
       "id": "2.1",
       "kind": "definition",
-      "title": "Formally unramified algebras",
+      "title": "Coefficient fields",
       "links": "none"
     },
     {

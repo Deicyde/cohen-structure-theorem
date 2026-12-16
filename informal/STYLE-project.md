@@ -27,15 +27,19 @@ text. In particular the text does not give Mathlib's definition of a formally
 smooth algebra, by differentials and the naive cotangent complex. The lifting
 definition is the standard one and is all the proofs use.
 
-Sections 1 and 2 define formal smoothness and formal unramifiedness by lifting
-along an ideal of square zero. Mathlib defines them by differentials, so each
-definition in the text is marked with the Lean theorem that proves the two
-forms equivalent, and the card beside it shows that theorem:
+Definition 1.1 introduces formal smoothness and formal unramifiedness
+together. For a $k$-algebra $B$ and an ideal $I\subseteq B$ with $I^2=0$,
+composition with $B\to B/I$ is a map $\Hom_k(A,B)\to\Hom_k(A,B/I)$, which the
+definition displays. The algebra $A$ is formally smooth if this map is always
+surjective, and formally unramified if it is always injective. Mathlib defines
+both notions by differentials, so each term in the definition is marked with
+the Lean theorem that proves the two forms equivalent, and the card beside it
+shows that theorem:
 
 | Notion | Where the text defines it | Lean theorem on the card |
 | --- | --- | --- |
-| Formally smooth | Definition 1.1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
-| Formally unramified | Definition 2.1, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
+| Formally smooth | Definition 1.1: the map on homomorphisms is surjective, so lifts exist | `Algebra.FormallySmooth.iff_comp_surjective` |
+| Formally unramified | Definition 1.1: the same map is injective, so lifts are unique; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
 | Complete for $I$ | Not defined: course material. First used in Section 2, for the maximal ideal of a local ring | Mathlib's definition `IsAdicComplete`, on that first use |
 | Differentials | Section 6: $\Omega_{A/k}=J/J^2$, with $J$ the kernel of $A\otimes_kA\to A$ | the same |
 
@@ -47,15 +51,18 @@ reason: give the reason, and say in the reading note what the library does. In
 1.2 the text lifts the variables, where Mathlib checks its definition by
 differentials. In 1.5 the text proves the irreducibility of $X^p-a^p$ directly.
 
-1. State formal smoothness as a numbered definition (1.1) that ends with the
-   lifting diagram. The diagram shows what a lift is, so the text does not
-   define the word in a sentence of its own. Polynomial algebras (1.2) and
+1. Define formal smoothness and formal unramifiedness in one numbered
+   definition (1.1), as above, and end it with the lifting diagram. The
+   diagram shows what a lift is, so the text does not define the word in a
+   sentence of its own. Polynomial algebras (1.2) and
    $k[X]/(X^2)$ (1.3) are the examples; in 1.3, say why the image of the
    class of $X$ must square to zero. Lift $p$-th powers along a square-zero
    ideal (1.4), then prove that every extension of a perfect field is formally
    smooth (1.5).
-2. State formal unramifiedness as a numbered definition (2.1). It has no
-   diagram of its own: it says that a lift as in 1.1 is unique. Lift the
+2. Define a coefficient field in a numbered definition (2.1): first as the
+   cited notes do, as a subfield that the reduction map sends isomorphically
+   onto the residue field, then in the equivalent form that the theorems use,
+   as the image of a section of the reduction map. Lift the
    residue field of a complete local ring (2.2), and obtain a coefficient
    field from the prime field or from a subfield of characteristic zero
    (2.3). Examples: two coefficient fields (2.4); a ring that is not complete
@@ -79,10 +86,12 @@ definitions (1.1, 2.1) and none of the examples, so they are not in
 environment, and each of its linked steps points into Mathlib. A definition,
 an example, or a result that neither library states (1.3, 5.4, 5.7, 5.9) uses
 the `textresult` environment and has no linked step. No two numbered results
-have the same title: 6.4 is titled for what it states, the vanishing of
-differentials, because 2.1 has the title "Formally unramified algebras". Both
-kinds are listed under `results` in `proofsteps.json`, with
-`"links": "mathlib"` or `"links": "none"`.
+have the same title. 6.4 is titled for what it states, the vanishing of
+differentials. Both kinds are listed under `results` in `proofsteps.json`,
+with `"links": "mathlib"` or `"links": "none"`.
+
+`main.tex` keeps the statement of a numbered result on one page. Examples are
+longer and may break across pages.
 
 The introduction has two paragraphs: what the theorem says and where the proof
 comes from, then the plan of the sections. Introduce each letter where it is
@@ -96,7 +105,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | --- | --- |
 | `\N`, `\Z`, `\Q` | Natural numbers, integers, rational numbers |
 | `\Fp`, `\Zp` | The field with $p$ elements, the ring of $p$-adic integers |
-| `\Hom`, `\Der` | Linear maps, derivations |
+| `\Hom`, `\Der` | In 1.1, `\Hom_k` is the set of $k$-algebra homomorphisms, and the text says so; in Section 6, `\Hom_A` is linear maps. Derivations |
 | `\fm` | Maximal ideal of $R$ |
 | `\id` | Identity homomorphism |
 | `\invlim` | Inverse limit |
@@ -114,7 +123,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
 | $S$, $E$ | In 1.5, a transcendence basis of $L$ over $K$ and the field $K(S)$ |
 | $(M,g)$ | A partial lift |
-| $R$, $\kappa$, $\pi$ | Complete local ring, residue field, reduction map |
+| $R$, $\fm$, $\kappa$, $\pi$ | Local ring, its maximal ideal, the residue field $R/\fm$, the reduction map $R\to\kappa$ |
 | $s$ | Section of $\pi$; in 3.1, the map $A\to R$; in 5.9, the map $W(\kappa)\to R$ |
 | $\varphi$ | Evaluation homomorphism on power series; in 6.1, a linear map on differentials |
 | $I$, $J$ | In 3.1, the ideals generated by the $x_i$ and by the $X_i$ |
@@ -131,6 +140,13 @@ Keep shared notation in [notation.sty](notation.sty).
 `\hypCompleteLocal` prints “$R$ is a complete local ring containing a field”.
 It stands for Lean's field $k$ with an algebra structure on $R$.
 
+- A statement about a local ring names what it uses. The maximal ideal
+  $\fm$, the residue field $\kappa=R/\fm$ and the reduction map
+  $\pi:R\to\kappa$ are introduced in the statement itself (2.2, 2.3, 5.9) or
+  in the standing assumptions of the section (Section 4), not only in the
+  running text before it. Statement 2.2 also says that $\kappa$ is a
+  $k$-algebra through $\pi$; this is the structure that Lean gives the
+  residue field of a $k$-algebra.
 - A complete local ring is complete for its maximal ideal, with no Noetherian
   assumption. Completeness includes $\bigcap_n\fm^n=0$: the proof of 2.2 uses
   both $R=\varprojlim R/\fm^n$ and $\bigcap_n\fm^n=0$, and Mathlib's
@@ -230,4 +246,6 @@ with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
 - [Tag 05GG](https://stacks.math.columbia.edu/tag/05GG), in 3.1: the completion
   of a ring for a finitely generated ideal is complete for the extended ideal.
 
-The Stacks project takes the lifting forms as its definitions, as the text does.
+The Stacks project states both definitions with the lifting diagram.
+Definition 1.1 says the same through the map on homomorphisms, and then shows
+the diagram.
