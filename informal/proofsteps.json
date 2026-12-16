@@ -67,6 +67,12 @@
     {
       "id": "2.6",
       "kind": "example",
+      "title": "A coefficient field of the completion",
+      "links": "none"
+    },
+    {
+      "id": "2.7",
+      "kind": "example",
       "title": "No coefficient field contains the given field",
       "links": "none"
     },

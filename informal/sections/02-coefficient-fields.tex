@@ -90,17 +90,20 @@ field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$. A ring homomorphism $s:\mathbb C\
 would give an element $s(i)$ of $R\subseteq\mathbb R(x)$ with square $-1$. There is none, since the
 square of a rational function is nonnegative at every real number where it is defined. So $R$ has no
 coefficient field.
+\end{textresult}
 
-Its completion $\widehat R=\invlim R/\fm^n$ has one by \itemref{2.3}, and we can write it down. Let
+\begin{textresult}{example}{2.6}{A coefficient field of the completion}
+By \itemref{2.3}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{2.5} has
+a coefficient field. To find one, let
 $u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
-$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and the element
+$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
 satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
 $\widehat R$. The partial sums $x$, $x+\tfrac12xu$, $\dots$ represent the values at the class of $x$
-of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2}, taken with $k=\mathbb R$.
+of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2} with $k=\mathbb R$.
 \end{textresult}
 
-\begin{textresult}{example}{2.6}{No coefficient field contains the given field}
+\begin{textresult}{example}{2.7}{No coefficient field contains the given field}
 In \itemref{2.3}, the coefficient field cannot always be chosen to contain a given subfield of $R$.
 Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. A nonzero polynomial in $t$ over $\Fp$ has a
 nonzero constant term, so it is a unit of $R$, and $R$ contains the field $k=\Fp(t)$. The residue

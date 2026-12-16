@@ -95,7 +95,11 @@ could be a fourth lemma, at the cost of about four lines.
    $\fm^n/\fm^{n+1}$ at a time, and obtain a coefficient
    field from the prime field or from a subfield of characteristic zero
    (2.3). Examples: two coefficient fields (2.4); a ring that is not complete
-   (2.5); a subfield that no coefficient field contains (2.6).
+   and has no coefficient field (2.5); a coefficient field of its completion,
+   written down (2.6); a subfield that no coefficient field contains (2.7).
+   Examples 2.5 and 2.6 were one example until version 19, when the author
+   asked for it to be split in two. Do not merge them. Each example makes
+   one point.
 3. Evaluate power series at generators of an ideal, and prove surjectivity by
    successive approximation. Example: the approximation carried out by hand.
 4. Combine the two constructions. Example: the cusp.
@@ -328,7 +332,7 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
 - The coefficient field of 2.3 need not contain the field that $R$ is given
   with: in characteristic $p$ TauCeti lifts over the prime field, so its
   section is only a ring homomorphism, and Section 4 says only that.
-  Example 2.6 shows that this is necessary.
+  Example 2.7 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
 - In 1.4, the step of Newton's method is exact, and the sketch shows why:
