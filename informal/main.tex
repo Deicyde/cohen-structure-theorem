@@ -56,14 +56,10 @@
 
 \maketitle
 
-A complete Noetherian local ring that contains a field is a quotient of a ring of formal power
-series over its residue field. This is the equal characteristic case of Cohen's structure
-theorem~\cite{cohen}, and the subject of this paper. We follow the proof that has been formalized in
-the Lean library TauCeti~\cite{library}, which builds on Mathlib~\cite{mathlib}. In the
-\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, the statements and the
-steps of the proofs are linked to the Lean code.
-
-The proof has two parts, one for each of the arrows into $R$ in the diagram
+Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ with residue
+field $K$ is a quotient of a ring of formal power series: over $K$ if $R$ contains a field, and
+over a complete discrete valuation ring otherwise. When $R$ contains a field, the proof has two
+parts, the two arrows into $R$ in the diagram
 \begin{diagram}
 \begin{tikzpicture}[x=3.3cm,y=1cm,>=stealth]
   \node (K) at (0,0) {$K$};
@@ -76,17 +72,12 @@ The proof has two parts, one for each of the arrows into $R$ in the diagram
   \draw[->] (K.south east) to[out=-14,in=194] node[below] {$\scriptstyle s$} (R.south west);
 \end{tikzpicture}
 \end{diagram}
-A complete local ring $R$ containing a field contains a copy of its residue field $K$, called a
-coefficient field: there is a ring homomorphism $s$ whose composite with the residue map
-$R\longrightarrow K$ is the identity (Sections~\ref{sec:1} and~\ref{sec:2}). Power series over $K$
-can then be evaluated at generators $x_1,\dots,x_n$ of the maximal ideal, and every element of $R$
-is a value (Sections~\ref{sec:3} and~\ref{sec:4}). Sections~\ref{sec:5} and~\ref{sec:6} turn to
-rings such as the $p$-adic integers, which contain no field. There a discrete valuation ring takes
-the place of $K$, the ring of Witt vectors when $K$ is perfect, and Section~\ref{sec:6} states the
-structure theorem for all complete local rings, following Hochster's notes~\cite{hochster}. TauCeti
-treats only rings that contain a field, so most of Section~\ref{sec:6} is linked instead to a Lean
-formalization of the Stacks project~\cite{axiom}. The files concerned were written by AI agents;
-Lean has checked their proofs, but they have not yet been reviewed by people.
+The residue map $R\longrightarrow K$ has a section $s$ (Sections~\ref{sec:1} and~\ref{sec:2}),
+and every element of $R$ is the value of a power series over $K$ at generators $x_1,\dots,x_n$ of
+the maximal ideal (Sections~\ref{sec:3} and~\ref{sec:4}). We follow the proof formalized in the Lean library
+TauCeti~\cite{library}, and sketch the general case in Sections~\ref{sec:5} and~\ref{sec:6}. In the
+\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, the statements and proof
+steps are linked to Lean code~\cite{axiom,mathlib,library}.
 
 \input{sections}
 

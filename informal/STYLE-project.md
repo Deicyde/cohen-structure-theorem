@@ -24,9 +24,9 @@ definition it illustrates, as a numbered example, and compute something in it.
 
 The title is "The Cohen Structure Theorem", with no mention of a library.
 
-The paper is about the mathematics. It names Mathlib once, in the introduction,
-as the library that TauCeti builds on, and it says there that most links of
-Section 6 lead to another library. Elsewhere,
+The paper is about the mathematics. The opening names TauCeti as the source
+of the proof and cites, by number only, the three libraries that the links
+lead to. Elsewhere,
 do not say which library has a statement or how a library defines a notion:
 the viewer shows that beside the text. In particular the text does not give Mathlib's definition of a formally
 smooth algebra, by differentials and the naive cotangent complex. The lifting
@@ -141,8 +141,8 @@ of the sketch of 6.3 and of the proof of 6.4 are linked to the proof of Tag
 
 All the linked files of that library are in `StacksFrontier`, the part which
 was written by AI agents and which people have not yet reviewed. Lean has
-checked the proofs. The introduction says so; keep that sentence when the
-links change.
+checked the proofs. The text does not say this: the author had that sentence
+cut from the opening in version 14. The README says it.
 
 TauCeti exports no statement for the results of Sections 5 and 6, for the
 numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and
@@ -165,10 +165,16 @@ numbered results have the same title. All four kinds are listed under
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
 
-The introduction has two paragraphs: what the theorem says and where the proof
-comes from, then the plan of the sections, which opens with the diagram of
-the whole proof. Introduce each letter where it is needed, without a section
-that only collects notation.
+The paper opens with a few sentences under the title, with no heading. Keep
+them short. They state the theorem in general: a complete Noetherian local
+ring is a quotient of a power series ring, over its residue field if it
+contains a field and over a complete discrete valuation ring otherwise. Then
+come the diagram of the proof for rings that contain a field, one sentence on
+its two arrows with the sections that prove them, the source of the proof,
+the sentence that Sections 5 and 6 sketch the general case, and the viewer.
+Do not present the paper as an account of the equal characteristic case only.
+Introduce each letter where it is needed, without a section that only
+collects notation.
 
 ## Diagrams
 
@@ -178,7 +184,7 @@ it makes unnecessary, and keep the paper within ten pages.
 
 | Where | Diagram |
 | --- | --- |
-| Introduction | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$: the two parts of the proof are its two arrows into $R$ |
+| Opening | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$: the two parts of the proof are its two arrows into $R$ |
 | Definition 1.1 | The lifting triangle |
 | Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
 | Proof of 2.2 | The tower $R\to\dots\to R/\fm^2\to R/\fm$ with the lifts $s_n$ of the identity of $K$ |
@@ -189,7 +195,7 @@ Draw a diagram with TikZ inside the `diagram` environment of `notation.sty`,
 with the options `>=stealth` and plain nodes. A dashed arrow is one whose
 existence the sentence asserts; a hooked arrow is an inclusion and a
 two-headed arrow a surjection. Label an arrow with `\scriptstyle`. The remark
-after 6.4 refers back to the diagram of the introduction and draws no new one.
+after 6.4 refers back to the opening diagram and draws no new one.
 
 ## Notation
 
@@ -268,7 +274,8 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   $L/k$ and $k$-algebra homomorphisms. The text leaves $k$ out: a ring
   homomorphism that extends a $k$-linear one is $k$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
-  introduction says that TauCeti treats only rings that contain a field.
+  opening says that the paper follows TauCeti's proof for rings that contain
+  a field and sketches the general case.
   Section 5 links to Mathlib, and Section 6 to the formalization of the
   Stacks project.
 - In Section 6, $p$ is the characteristic of $K$, a prime or zero, so that
@@ -332,7 +339,8 @@ the text uses and does not prove, for an example taken from a source, and
 once for a source that a section follows. A statement that the text proves,
 or that the viewer links to Lean, carries no citation. The citations are:
 
-- The introduction: Cohen, TauCeti, Mathlib, Hochster's notes, and the
+- The opening: Cohen for the theorem, TauCeti for the proof, and one citation
+  of the three libraries that the links lead to: TauCeti, Mathlib, and the
   formalization of the Stacks project, to which most of Section 6 is linked.
 - Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
   of the title.

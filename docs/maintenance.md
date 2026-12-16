@@ -31,7 +31,7 @@ recorded only in `informal/proofsteps.json`, under `dependencies.stacks`. All
 of its files linked here are in `StacksFrontier`, the part of that library
 written by AI agents and not yet reviewed by people. If a link moves to
 another part of that library, or the files are reviewed, update the sentence
-about this in the introduction of the text and in the README.
+about this in the README. The text of the paper does not carry it.
 
 The root documents, Makefile, tools, and tests are project-owned. Files listed
 in a `GENERATED.json` are producer-owned. The overlay command also manages

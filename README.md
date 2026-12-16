@@ -1,19 +1,19 @@
 # The Cohen Structure Theorem
 
-An informal account of how [TauCeti](https://github.com/TauCetiProject/TauCeti)
-proves Cohen's structure theorem for complete local rings containing a field.
-Statements and selected proof steps link directly to their Lean counterparts
-through [Literature Links](https://mathlib-initiative.github.io/literature-links/).
+An expository paper on Cohen's structure theorem for complete local rings.
+For rings that contain a field, it follows the proof formalized in
+[TauCeti](https://github.com/TauCetiProject/TauCeti); the general case is
+sketched. Statements and selected proof steps link directly to their Lean
+counterparts through [Literature Links](https://mathlib-initiative.github.io/literature-links/).
 
-The last section states the theorem for all complete local rings, in the
-language of coefficient rings. TauCeti does not cover that case, so most
-statements of that section link to
+TauCeti does not cover rings that contain no field, so most statements of
+the last section link to
 [the formalization of the Stacks project](https://github.com/AxiomMath/Stacks)
 by Axiom Math. The files linked there were written by AI agents and have not
 yet been reviewed by people; Lean has checked their proofs.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v13/cohen-tauceti.pdf) ·
+[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v14/cohen-tauceti.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |
