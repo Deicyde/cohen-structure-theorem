@@ -5,17 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.694129, 0.739218, 0.039772]
+        "page": 5,
+        "rect": [0.616707, 0.23327, 0.265646, 0.018782]
       },
       "title": "Approximate the coefficients by constants",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.705268, 0.694129, 0.869609, 0.694129, 0.869609, 0.712911, 0.705268, 0.712911],
-            [0.130391, 0.71291, 0.247057, 0.71291, 0.247057, 0.733901, 0.130391, 0.733901]
+            [0.616707, 0.23327, 0.882353, 0.23327, 0.882353, 0.252052, 0.616707, 0.252052]
           ],
-          "region": "proof-3.1-s11-constants@p004"
+          "region": "proof-3.1-s11-constants@p005"
         }
       }
     }
@@ -73,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

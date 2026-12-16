@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.130391, 0.674874, 0.739217, 0.038037]
+        "page": 5,
+        "rect": [0.112745, 0.214015, 0.77451, 0.038037]
       },
       "title": "Expand the error",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.254339, 0.674874, 0.869608, 0.674874, 0.869608, 0.694129, 0.254339, 0.694129],
-            [0.130391, 0.694129, 0.698302, 0.694129, 0.698302, 0.712911, 0.130391, 0.712911]
+            [0.232557, 0.214015, 0.887255, 0.214015, 0.887255, 0.23327, 0.232557, 0.23327],
+            [0.112745, 0.23327, 0.611657, 0.23327, 0.611657, 0.252052, 0.112745, 0.252052]
           ],
-          "region": "proof-3.1-s10-expand@p004"
+          "region": "proof-3.1-s10-expand@p005"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

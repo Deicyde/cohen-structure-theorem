@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.510736, 0.45202, 0.19339, 0.018466]
+        "page": 10,
+        "rect": [0.603289, 0.160669, 0.196622, 0.018939]
       },
       "title": "naive cotangent complex",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.Extension.cotangentComplex@p001"
+          "region": "notion:Algebra.Extension.cotangentComplex@p010"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [10],
+        "printed": [10]
       }
     }
   }

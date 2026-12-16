@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.586464, 0.549558, 0.130083, 0.01815]
+        "page": 10,
+        "rect": [0.642433, 0.237058, 0.129016, 0.020833]
       },
-      "title": "formally smooth",
+      "title": "Formally smooth algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.FormallySmooth@p001"
+          "region": "notion:Algebra.FormallySmooth@p010"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [10],
+        "printed": [10]
       }
     }
   }

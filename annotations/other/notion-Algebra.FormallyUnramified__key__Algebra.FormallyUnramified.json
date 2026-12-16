@@ -4,13 +4,25 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.424162, 0.21654, 0.158417, 0.02036]
+        "page": 9,
+        "rect": [0.698988, 0.735795, 0.188267, 0.01815]
       },
-      "title": "formally unramified",
+      "title": "Formally unramified algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.FormallyUnramified@p003"
+          "region": "notion:Algebra.FormallyUnramified@p009"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.753946, 0.147769, 0.017519]
+      },
+      "title": "Formally unramified algebra",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Algebra.FormallyUnramified@p009#2"
         }
       }
     }
@@ -42,8 +54,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [9],
+        "printed": [9]
       }
     }
   }

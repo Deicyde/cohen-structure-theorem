@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.294678, 0.644187, 0.410643, 0.02135]
+        "page": 5,
+        "rect": [0.294678, 0.186612, 0.410643, 0.02135]
       },
       "title": "Construct successive approximations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.294678, 0.644187, 0.705321, 0.644187, 0.705321, 0.665537, 0.294678, 0.665537]
+            [0.294678, 0.186612, 0.705321, 0.186612, 0.705321, 0.207962, 0.294678, 0.207962]
           ],
-          "region": "proof-3.1-s09-sequence@p004"
+          "region": "proof-3.1-s09-sequence@p005"
         }
       }
     }
@@ -134,8 +134,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "chain",

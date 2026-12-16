@@ -1,0 +1,50 @@
+{
+  "id": "notion:WittVector",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.800837, 0.453914, 0.045896, 0.019255]
+      },
+      "title": "Ring of Witt vectors",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:WittVector@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "WittVector",
+        "module": "Mathlib.RingTheory.WittVector.Defs"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "WittVector",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L52",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/WittVector/Defs.lean"
+          },
+          "snippet": {
+            "line": 52,
+            "text": "structure WittVector (p : ℕ) (R : Type*) where\n  /-- Construct a Witt vector `mk p x : 𝕎 R` from a sequence `x` of elements of `R`. -/\n  mk (p) ::\n  /-- `x.coeff n` is the `n`th coefficient of the Witt vector `x`.\n\n  This concept does not have a standard name in the literature.\n  -/\n  coeff : ℕ → R"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      }
+    }
+  }
+}

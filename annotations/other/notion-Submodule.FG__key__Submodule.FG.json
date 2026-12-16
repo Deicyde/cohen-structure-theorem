@@ -5,24 +5,12 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.770049, 0.403409, 0.099559, 0.019571]
+        "rect": [0.702447, 0.74053, 0.137527, 0.019729]
       },
       "title": "Finitely generated ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Submodule.FG@p005"
-        }
-      }
-    },
-    {
-      "location": {
-        "page": 5,
-        "rect": [0.130391, 0.42298, 0.052505, 0.018308]
-      },
-      "title": "Finitely generated ideal",
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.FG@p005#2"
         }
       }
     }

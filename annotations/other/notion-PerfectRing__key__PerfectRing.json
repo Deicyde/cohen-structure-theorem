@@ -1,0 +1,50 @@
+{
+  "id": "notion:PerfectRing",
+  "kind": "passage",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.479451, 0.458176, 0.055977, 0.017519]
+      },
+      "title": "perfect",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:PerfectRing@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "location": {
+        "declaration": "PerfectRing",
+        "module": "Mathlib.FieldTheory.Perfect"
+      },
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "PerfectRing",
+            "kind": "inductive"
+          },
+          "destination": {
+            "fragment": "L44",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/FieldTheory/Perfect.lean"
+          },
+          "snippet": {
+            "line": 44,
+            "text": "class PerfectRing (R : Type*) (p : ℕ) [Pow R ℕ] : Prop where\n  /-- A ring is perfect if the Frobenius map is bijective. -/\n  bijective_frobenius : Bijective fun x : R ↦ x ^ p"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      }
+    }
+  }
+}

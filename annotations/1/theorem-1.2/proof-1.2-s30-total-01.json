@@ -5,17 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.130391, 0.123422, 0.739218, 0.035669]
+        "page": 2,
+        "rect": [0.529987, 0.896938, 0.29593, 0.019413]
       },
       "title": "The maximal lift is defined everywhere",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.605183, 0.123422, 0.869609, 0.123422, 0.869609, 0.140783, 0.605183, 0.140783],
-            [0.130391, 0.140783, 0.171191, 0.140783, 0.171191, 0.159091, 0.130391, 0.159091]
+            [0.529987, 0.896938, 0.825917, 0.896938, 0.825917, 0.916351, 0.529987, 0.916351]
           ],
-          "region": "proof-1.2-s30-total@p003"
+          "region": "proof-1.2-s30-total@p002"
         }
       }
     }
@@ -112,8 +111,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "chain",

@@ -1,0 +1,87 @@
+{
+  "id": "proof-6.5-s04-summand",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.112745, 0.393308, 0.77451, 0.035196]
+      },
+      "title": "Projectivity and injectivity amount to a retraction",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.630568, 0.393308, 0.887255, 0.393308, 0.887255, 0.41351, 0.630568, 0.41351],
+            [0.112745, 0.41351, 0.5417, 0.41351, 0.5417, 0.428504, 0.112745, 0.428504]
+          ],
+          "region": "proof-6.5-s04-summand@p010"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.iff_split_injection",
+        "lines": [290, 299],
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "title": "Projectivity and injectivity amount to a retraction",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.5-s04-summand-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L290-L299",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean proves both directions at once, for any formally smooth $P$ that maps onto $A$. If $\\Omega_{A/k}$ is projective and $\\delta$ is injective, the conormal sequence splits; conversely, a retraction $\\rho$ makes $\\Omega_{A/k}\\cong\\ker\\rho$ a direct summand of a free module.",
+            "conclusion": "Mathlib's condition holds if and only if $\\delta$ has a retraction.",
+            "declaration": "Algebra.FormallySmooth.iff_split_injection",
+            "lines": [290, 302],
+            "notation": [
+              {
+                "lean": "kerCotangentToTensor R P A",
+                "math": "$\\delta$"
+              },
+              {
+                "lean": "KaehlerDifferential.mapBaseChange R P A",
+                "math": "$\\beta$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 290,
+            "text": "theorem iff_split_injection\n    [Algebra P A] [IsScalarTower R P A] (hf : Function.Surjective (algebraMap P A)) :\n    Algebra.FormallySmooth R A ↔ ∃ l, l ∘ₗ (kerCotangentToTensor R P A) = LinearMap.id := by\n  rw [formallySmooth_iff, and_comm,\n    Module.Projective.iff_split_of_projective (KaehlerDifferential.mapBaseChange R P A)\n      (mapBaseChange_surjective R P A hf), ← kerCotangentToTensor_injective_iff hf]\n  convert\n    (((exact_kerCotangentToTensor_mapBaseChange R _ _ hf).split_tfae' (g :=\n          (KaehlerDifferential.mapBaseChange R P A).restrictScalars P)).out\n      1 2) using 2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10],
+        "printed": [10]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

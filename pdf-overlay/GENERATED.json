@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "5b06521cca36b65e42ff946a9d42eac6ec8e2411b0c381c584e94c5758281bd6"
+      "sha256": "e88fc174a6e5c72dfe8f67ec9e57f8a0da73c40a6ba59e3baf53fe32dd022763"
     },
-    "count": 136,
+    "count": 140,
     "directory": "annotations",
     "export": {
-      "commit": "e29d42261cd0d063597a2cf3b684b4476eff1d58",
+      "commit": "85213c4d478f4e450415b370058c108fc81e0b62",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -157,7 +157,7 @@
     "inputs": [
       {
         "path": "informal/declarations.json",
-        "sha256": "450af8b03e8dd9e634cf97d205e599afb2a5f2ec54353da5190b0fdbcfdec919"
+        "sha256": "8a6cf8f9d042e5ff8ae51d3c347bfb92f59377506e7f91cf43ac59adb10763f6"
       },
       {
         "path": "informal/fcmarkers.sty",
@@ -169,51 +169,55 @@
       },
       {
         "path": "informal/items.json",
-        "sha256": "11ac11008b5e63c7cab56895254da051964364335f389d2c2573154fb5b1b7a3"
+        "sha256": "d0e7b561ee9d6608e0256270f3fa1dd0021b26cdcc2d61f324e76c905c13e985"
       },
       {
         "path": "informal/main.tex",
-        "sha256": "28740635f06eceeb793a7bf8fc1de0383d5c4887f65ee09f5eaa13b407302cb7"
+        "sha256": "5227e1ddc22b0a8f1d788f76203e9478c7d6c42086f84b904d79a03bb51add8e"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "6e5618b2d4b00f066d28b9aa65084cbca744b081ae9ec881e11df101a0eeda2c"
+        "sha256": "9473126679e8bde826074a037a85fc54d1d0087253bb7c4a7d8412a3208922bb"
       },
       {
         "path": "informal/notation.sty",
-        "sha256": "e856de569a229b3ce96b24e3f00e5a2f13278bddfe3d739ee1fe20215bd8ae8b"
+        "sha256": "628aca24ed3dd770e1838473a3a891ef29ea6d4c95243c67ef1ce0f778a6539e"
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "e1ab8d6ef54cd058cac76d2c8f0293fcd2a04016b702faf56ae866b1deccac96"
+        "sha256": "4155d004b67c877ab46fb6169da885cbeef192687fe18896079aa468539606eb"
       },
       {
         "path": "informal/proofsteps.sty",
-        "sha256": "2e44e9290793bb2d941e593c3334ea1fb21ca698741e0047fedc7cbc57e18136"
+        "sha256": "da22ec4cf0c1be4b097cf30d2e14bf4911b63a9e672032d08a43dedc96ca6dee"
       },
       {
         "path": "informal/sections.tex",
-        "sha256": "81f9f6fbe86137bd2d8ecd9f6fbb94e450bfdefb6eb1606918e806b74bd9ac90"
+        "sha256": "06aa2375172b8f2c2a5473eeceb04c812a378d1b5261de6ca53862cd1a88fbb3"
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "e6e348269d9f7ec197850ea0e9e67059c6c295a60ef1bfa8f68d3a3d2c3a41c5"
+        "sha256": "454a533c493c510728bb0234ec1dc715a0e663dbd37a3f8ef62b11798ea35d08"
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "d867ce0f773f507df54fdceb83430985b1d1cc019f024b6d82d9b94e63e71f8b"
+        "sha256": "e034667af3e3a11c0b243215693731c077cb2fa791aecea46078520bc56145ff"
       },
       {
         "path": "informal/sections/03-power-series.tex",
-        "sha256": "6f9b89c9cadde070ed99d8c75d3ff801fe1708f0fc8b182eed590910b3eedba5"
+        "sha256": "369c59304bb89fcc19e22a7f32c2dddd7f267f5584ce4a26f9632fd5bb3f7cb4"
       },
       {
         "path": "informal/sections/04-cohen-structure-theorem.tex",
-        "sha256": "1431fa139881997be0c891c1011bc72da4753eb502c4f91942f1915222a5c478"
+        "sha256": "a24dbfd1ad54807ec66e506be66b2001ff188fe81056ea14d573706346b73610"
       },
       {
-        "path": "informal/sections/05-differentials.tex",
-        "sha256": "9752c48a3b98451fd3ca52e5f231d6a784f21bc5c0f09d9696a6dfb9a9cd14d0"
+        "path": "informal/sections/05-witt-vectors.tex",
+        "sha256": "f47fcf4b8079e2973c746fb7d9ff6cee7d9e1cb8946810ce10de720f7e9af906"
+      },
+      {
+        "path": "informal/sections/06-differentials.tex",
+        "sha256": "35360a5184374608e4cee36c31cb9ef260e7123fdf83e3d23fbd44d4cc7dbb1c"
       },
       {
         "path": "tools/mathlib_hovers.py",
@@ -221,9 +225,9 @@
       },
       {
         "path": "tools/proof_steps.py",
-        "sha256": "ee75e45258e2bd76f453f0cc6f4aedeb0351b0f7daff4524ec8b56856970667e"
+        "sha256": "23629be57751d46f35743d90ee18189755b14e4d98fc9b4f0dcd08e9f360fd23"
       }
     ],
-    "manifest_sha256": "7e5619a4a49bcb38f186d7df8672570ad143899771ff51a5a28d83f3fffc36e8"
+    "manifest_sha256": "7779dd2005300fbadb594eb82089a27b7a0adbe1cf28f5ddf23a22982ec988a9"
   }
 }

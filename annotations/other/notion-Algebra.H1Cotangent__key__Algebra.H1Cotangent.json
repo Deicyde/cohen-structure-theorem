@@ -4,25 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.831408, 0.528725, 0.038201, 0.020833]
+        "page": 10,
+        "rect": [0.172784, 0.237058, 0.204408, 0.020833]
       },
       "title": "First homology of the cotangent complex",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.H1Cotangent@p001"
-        }
-      }
-    },
-    {
-      "location": {
-        "page": 1,
-        "rect": [0.130391, 0.549558, 0.172102, 0.01815]
-      },
-      "title": "First homology of the cotangent complex",
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.H1Cotangent@p001#2"
+          "region": "notion:Algebra.H1Cotangent@p010"
         }
       }
     }
@@ -54,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [10],
+        "printed": [10]
       }
     }
   }

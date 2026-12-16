@@ -5,16 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.42991, 0.598169, 0.342633, 0.017045]
+        "page": 5,
+        "rect": [0.112745, 0.126578, 0.77451, 0.034406]
       },
       "title": "The ideal of the variables generates the given ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.42991, 0.598169, 0.772543, 0.598169, 0.772543, 0.615214, 0.42991, 0.615214]
+            [0.8393, 0.126578, 0.887255, 0.126578, 0.887255, 0.143939, 0.8393, 0.143939],
+            [0.112745, 0.143939, 0.42455, 0.143939, 0.42455, 0.160984, 0.112745, 0.160984]
           ],
-          "region": "proof-3.1-s08-ideal@p004"
+          "region": "proof-3.1-s08-ideal@p005"
         }
       }
     }
@@ -71,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

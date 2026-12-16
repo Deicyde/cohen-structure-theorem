@@ -1,0 +1,85 @@
+{
+  "id": "proof-5.2-s02-reduce",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.410155, 0.677083, 0.211882, 0.017835]
+      },
+      "title": "The limit lifts the first term",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.410155, 0.677083, 0.622037, 0.677083, 0.622037, 0.694918, 0.410155, 0.694918]
+          ],
+          "region": "proof-5.2-s02-reduce@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Perfection.mk_teichmuller",
+        "lines": [165, 169],
+        "module": "Mathlib.RingTheory.Teichmuller"
+      },
+      "title": "The limit lifts the first term",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s02-reduce-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L165-L169",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Teichmuller.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The class of $x^\\sharp$ in $R/I$ is $x_0$.",
+            "declaration": "Perfection.mk_teichmuller",
+            "lines": [165, 169],
+            "notation": [
+              {
+                "lean": "coeff _ p 0 x",
+                "math": "$x_0$"
+              },
+              {
+                "lean": "Ideal.Quotient.mk I",
+                "math": "Reduction modulo $I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 165,
+            "text": "theorem mk_teichmuller (x : Perfection (R ⧸ I) p) :\n    Ideal.Quotient.mk I (teichmuller p I x) = coeff _ p 0 x := by\n  have := teichmuller_sModEq <| Ideal.Quotient.mk_out <| coeff _ p 0 x\n  simp_rw [zero_add, pow_one] at this\n  simpa [SModEq.idealQuotientMk] using this"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

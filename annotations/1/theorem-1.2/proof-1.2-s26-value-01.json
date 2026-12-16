@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.377159, 0.762894, 0.245682, 0.02135]
+        "rect": [0.584112, 0.757576, 0.298241, 0.017045]
       },
       "title": "The chosen lift has the required $p$-th power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.377159, 0.762894, 0.622841, 0.762894, 0.622841, 0.784244, 0.377159, 0.784244]
+            [0.584112, 0.757576, 0.882353, 0.757576, 0.882353, 0.774621, 0.584112, 0.774621]
           ],
           "region": "proof-1.2-s26-value@p002"
         }
@@ -42,7 +42,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The rewriting follows the three equalities in the display from left to right.",
+            "bookkeeping": "The rewriting follows the three equalities from left to right.",
             "conclusion": "The value of $g$ at $a^p$ is $b^p$.",
             "declaration": "exists_comp_eq_of_charP",
             "lines": [219, 246],

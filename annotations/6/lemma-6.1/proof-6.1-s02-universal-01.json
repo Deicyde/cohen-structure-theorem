@@ -1,0 +1,90 @@
+{
+  "id": "proof-6.1-s02-universal",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.155461, 0.77451, 0.038984]
+      },
+      "title": "Derivations are linear maps on differentials",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.58863, 0.155461, 0.887255, 0.155461, 0.887255, 0.173769, 0.58863, 0.173769],
+            [0.112745, 0.173769, 0.370173, 0.173769, 0.370173, 0.194445, 0.112745, 0.194445]
+          ],
+          "region": "proof-6.1-s02-universal@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.linearMapEquivDerivation",
+        "lines": [355, 360],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "Derivations are linear maps on differentials",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.1-s02-universal-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L355-L360",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Composition with $d$ is an $A$-linear equivalence $\\operatorname{Hom}_A(\\Omega_{A/k},M)\\cong\\operatorname{Der}_k(A,M)$.",
+            "declaration": "KaehlerDifferential.linearMapEquivDerivation",
+            "lines": [355, 360],
+            "notation": [
+              {
+                "lean": "R, S",
+                "math": "$k$, $A$"
+              },
+              {
+                "lean": "Derivation.llcomp.flip (KaehlerDifferential.D R S)",
+                "math": "$\\varphi\\mapsto\\varphi\\circ d$"
+              },
+              {
+                "lean": "Derivation.liftKaehlerDifferential",
+                "math": "Its inverse"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 355,
+            "text": "def KaehlerDifferential.linearMapEquivDerivation : (Ω[S⁄R] →ₗ[S] M) ≃ₗ[S] Derivation R S M :=\n  { Derivation.llcomp.flip <| KaehlerDifferential.D R S with\n    invFun := Derivation.liftKaehlerDifferential\n    left_inv := fun _ =>\n      Derivation.liftKaehlerDifferential_unique _ _ (Derivation.liftKaehlerDifferential_comp _)\n    right_inv := Derivation.liftKaehlerDifferential_comp }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

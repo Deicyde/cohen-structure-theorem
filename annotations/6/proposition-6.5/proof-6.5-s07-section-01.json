@@ -1,0 +1,87 @@
+{
+  "id": "proof-6.5-s07-section",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.112745, 0.465436, 0.77451, 0.03488]
+      },
+      "title": "Replace the retraction by a section",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.19988, 0.465436, 0.887255, 0.465436, 0.887255, 0.482955, 0.19988, 0.482955],
+            [0.112745, 0.482955, 0.737805, 0.482955, 0.737805, 0.500316, 0.112745, 0.500316]
+          ],
+          "region": "proof-6.5-s07-section@p010"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "retractionKerCotangentToTensorEquivSection",
+        "lines": [324, 326],
+        "module": "Mathlib.RingTheory.Smooth.Kaehler"
+      },
+      "title": "Replace the retraction by a section",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.5-s07-section-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L324-L326",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Kaehler.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean first replaces $P$ by $P/\\mathfrak a^2$, so that the kernel has square zero.",
+            "conclusion": "Retractions of $\\delta$ correspond bijectively to $k$-algebra sections of $P/\\mathfrak a^2\\to A$.",
+            "declaration": "retractionKerCotangentToTensorEquivSection",
+            "lines": [324, 370],
+            "notation": [
+              {
+                "lean": "l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id",
+                "math": "$\\rho\\circ\\delta=\\operatorname{id}$"
+              },
+              {
+                "lean": "(IsScalarTower.toAlgHom R P S).kerSquareLift",
+                "math": "$P/\\mathfrak a^2\\to A$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 324,
+            "text": "def retractionKerCotangentToTensorEquivSection :\n    { l // l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id } ≃\n      { g // (IsScalarTower.toAlgHom R P S).kerSquareLift.comp g = AlgHom.id R S } := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10],
+        "printed": [10]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

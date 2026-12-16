@@ -5,16 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.132842, 0.810133, 0.647334, 0.017835]
+        "page": 5,
+        "rect": [0.112745, 0.323232, 0.77451, 0.038826]
       },
       "title": "The limit has the required value",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.132842, 0.810133, 0.780176, 0.810133, 0.780176, 0.827968, 0.132842, 0.827968]
+            [0.832863, 0.323232, 0.887255, 0.323232, 0.887255, 0.342487, 0.832863, 0.342487],
+            [0.112745, 0.342487, 0.701496, 0.342487, 0.701496, 0.362058, 0.112745, 0.362058]
           ],
-          "region": "proof-3.1-s14-value@p004"
+          "region": "proof-3.1-s14-value@p005"
         }
       }
     }
@@ -73,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

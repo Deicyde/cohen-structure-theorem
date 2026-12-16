@@ -1,0 +1,86 @@
+{
+  "id": "proof-6.5-s08-polynomial",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.112745, 0.500316, 0.77451, 0.03488]
+      },
+      "title": "Lift on the polynomial algebra",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.14287, 0.500316, 0.887255, 0.500316, 0.887255, 0.518308, 0.14287, 0.518308],
+            [0.112745, 0.518308, 0.833704, 0.518308, 0.833704, 0.535196, 0.112745, 0.535196]
+          ],
+          "region": "proof-6.5-s08-polynomial@p010"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.comp_surjective",
+        "lines": [93, 97],
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "title": "Lift on the polynomial algebra",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.5-s08-polynomial-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L93-L97",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The homomorphism $h$ lifts the composite $P\\to A\\to B/I$.",
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [80, 109],
+            "notation": [
+              {
+                "lean": "σ ∘ f",
+                "math": "The chosen lifts"
+              },
+              {
+                "lean": "aeval (σ ∘ f)",
+                "math": "$h$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 93,
+            "text": "  let σ := Function.surjInv (f := algebraMap B (B ⧸ I)) Ideal.Quotient.mk_surjective\n  have H (x : P.Ring) : ↑(aeval (σ ∘ f) x) = f (algebraMap _ A x) := by\n    rw [← Ideal.Quotient.algebraMap_eq, ← aeval_algebraMap_apply, P.algebraMap_eq,\n      AlgHom.coe_toRingHom, comp_aeval_apply, ← Function.comp_assoc, Function.comp_surjInv]\n    simp [P]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10],
+        "printed": [10]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

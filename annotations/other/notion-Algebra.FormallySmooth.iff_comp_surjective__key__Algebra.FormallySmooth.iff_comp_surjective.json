@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 1,
-        "rect": [0.485386, 0.585859, 0.221374, 0.016098]
+        "rect": [0.252404, 0.630997, 0.130204, 0.020991]
       },
-      "title": "Infinitesimal lifting property",
+      "title": "Formal smoothness and infinitesimal lifting",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Algebra.FormallySmooth.iff_comp_surjective@p001"

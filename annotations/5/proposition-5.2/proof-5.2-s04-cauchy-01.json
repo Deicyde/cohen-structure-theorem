@@ -1,0 +1,82 @@
+{
+  "id": "proof-5.2-s04-cauchy",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.354003, 0.756688, 0.291994, 0.027492]
+      },
+      "title": "Consecutive terms agree to higher order",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.354003, 0.756688, 0.645997, 0.756688, 0.645997, 0.78418, 0.354003, 0.78418]
+          ],
+          "region": "proof-5.2-s04-cauchy@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Perfection.teichmullerAux_sModEq",
+        "lines": [35, 42],
+        "module": "Mathlib.RingTheory.Teichmuller"
+      },
+      "title": "Consecutive terms agree to higher order",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s04-cauchy-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L35-L42",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Teichmuller.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean puts the term $1$ at index $0$, so its sequence is the one in the text moved by one place. Its lifts $y_n$ are the ones chosen by `.out`.",
+            "conclusion": "The terms of index $m$ and $m+1$ of the sequence are congruent modulo $I^m$.",
+            "declaration": "Perfection.teichmullerAux_sModEq",
+            "lines": [35, 42],
+            "notation": [
+              {
+                "lean": "teichmullerAux x (n + 1)",
+                "math": "$y_n^{p^n}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 35,
+            "text": "theorem teichmullerAux_sModEq (x : Perfection (R ⧸ I) p) (m : ℕ) :\n    teichmullerAux x m ≡ teichmullerAux x (m + 1) [SMOD I ^ m] := by\n  obtain _ | m := m\n  · simp\n  symm\n  rw [teichmullerAux, pow_succ' p, pow_mul]\n  exact .pow_pow_add_one (I.natCast_mem_of_charP_quotient p) (m := m) <| by\n    simp [SModEq.idealQuotientMk, coeff_pow_p']"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

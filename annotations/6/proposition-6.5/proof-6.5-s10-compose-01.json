@@ -1,0 +1,86 @@
+{
+  "id": "proof-6.5-s10-compose",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.112745, 0.535196, 0.77451, 0.0363]
+      },
+      "title": "Compose with the section",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.723695, 0.535196, 0.887255, 0.535196, 0.887255, 0.553188, 0.723695, 0.553188],
+            [0.112745, 0.553188, 0.168983, 0.553188, 0.168983, 0.571496, 0.112745, 0.571496]
+          ],
+          "region": "proof-6.5-s10-compose@p010"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.comp_surjective",
+        "lines": [104, 109],
+        "module": "Mathlib.RingTheory.Smooth.Basic"
+      },
+      "title": "Compose with the section",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.5-s10-compose-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L104-L109",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The composite $\\bar h\\circ\\sigma$ reduces to $f$ modulo $I$.",
+            "declaration": "Algebra.FormallySmooth.comp_surjective",
+            "lines": [80, 109],
+            "notation": [
+              {
+                "lean": "g",
+                "math": "$\\sigma$"
+              },
+              {
+                "lean": "l.comp g",
+                "math": "$\\bar h\\circ\\sigma$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 104,
+            "text": "  have : f.comp (IsScalarTower.toAlgHom R P.Ring A).kerSquareLift =\n      (Ideal.Quotient.mkₐ R _).comp l := by\n    refine Ideal.Quotient.algHom_ext _ (MvPolynomial.algHom_ext fun i ↦ ?_)\n    change f (algebraMap P.Ring A (.X i)) = algebraMap _ _ (MvPolynomial.aeval (σ ∘ f) (.X i))\n    simpa using! (Function.surjInv_eq _ _).symm\n  exact ⟨l.comp g, by rw [← AlgHom.comp_assoc, ← this, AlgHom.comp_assoc, hg, AlgHom.comp_id]⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10],
+        "printed": [10]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "id": "proof-5.1-s01-step",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.37588, 0.522569, 0.506473, 0.017361]
+      },
+      "title": "Raising to the $p$-th power improves a congruence",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.37588, 0.522569, 0.882353, 0.522569, 0.882353, 0.53993, 0.37588, 0.53993]
+          ],
+          "region": "proof-5.1-s01-step@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "SModEq.pow_add_one",
+        "lines": [34, 35],
+        "module": "Mathlib.LinearAlgebra.SModEq.Pow"
+      },
+      "title": "Raising to the $p$-th power improves a congruence",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.1-s01-step-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L34-L35",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/LinearAlgebra/SModEq/Pow.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The hypothesis `hpI` is a variable of the section, and Lean does not need $p$ to be prime here. The notation `[SMOD N]` is congruence modulo a submodule $N$.",
+            "conclusion": "If $x\\equiv y$ modulo $I^m$ with $m\\ne0$, then $x^p\\equiv y^p$ modulo $I^{m+1}$.",
+            "declaration": "SModEq.pow_add_one",
+            "lines": [34, 35],
+            "notation": [
+              {
+                "lean": "R, x, y",
+                "math": "$B$, $a$, $b$"
+              },
+              {
+                "lean": "hpI",
+                "math": "$p\\in I$"
+              },
+              {
+                "lean": "x ≡ y [SMOD I ^ m]",
+                "math": "$a\\equiv b\\pmod{I^m}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 34,
+            "text": "theorem pow_add_one {x y : R} {m : ℕ} (hm : m ≠ 0) (h : x ≡ y [SMOD I ^ m]) :\n    x ^ p ≡ y ^ p [SMOD I ^ (m + 1)] := h.pow_mul_of_le hpI <| I.pow_le_self hm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

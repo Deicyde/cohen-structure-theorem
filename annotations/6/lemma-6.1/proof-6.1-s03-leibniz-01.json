@@ -1,0 +1,86 @@
+{
+  "id": "proof-6.1-s03-leibniz",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.156577, 0.25134, 0.686846, 0.02135]
+      },
+      "title": "The Leibniz rule holds modulo $J^2$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.156577, 0.25134, 0.843423, 0.25134, 0.843423, 0.27269, 0.156577, 0.27269]
+          ],
+          "region": "proof-6.1-s03-leibniz@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "KaehlerDifferential.D",
+        "lines": [232, 244],
+        "module": "Mathlib.RingTheory.Kaehler.Basic"
+      },
+      "title": "The Leibniz rule holds modulo $J^2$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.1-s03-leibniz-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L232-L244",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Kaehler/Basic.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The first lines move scalars inside the quotient map `toCotangent`; `ring_nf` then checks the displayed identity.",
+            "conclusion": "The two sides of the Leibniz rule differ by a product of two elements of $J$.",
+            "declaration": "KaehlerDifferential.D",
+            "lines": [226, 244],
+            "notation": [
+              {
+                "lean": "ideal R S",
+                "math": "$J$"
+              },
+              {
+                "lean": "one_smul_sub_smul_one_mem_ideal R a",
+                "math": "$1\\otimes a-a\\otimes1\\in J$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 232,
+            "text": "    leibniz' := fun a b => by\n      have : LinearMap.CompatibleSMul { x // x ∈ ideal R S } Ω[S⁄R] S (S ⊗[R] S) := inferInstance\n      dsimp [KaehlerDifferential.DLinearMap_apply]\n      rw [← LinearMap.map_smul_of_tower (ideal R S).toCotangent,\n        ← LinearMap.map_smul_of_tower (ideal R S).toCotangent,\n        ← map_add (ideal R S).toCotangent, Ideal.toCotangent_eq, pow_two]\n      convert\n        Submodule.mul_mem_mul (KaehlerDifferential.one_smul_sub_smul_one_mem_ideal R a :)\n          (KaehlerDifferential.one_smul_sub_smul_one_mem_ideal R b :) using 1\n      simp only [Submodule.coe_add,\n        TensorProduct.tmul_mul_tmul, mul_sub, sub_mul, mul_comm b, Submodule.coe_smul_of_tower,\n        smul_sub, TensorProduct.smul_tmul', smul_eq_mul, mul_one]\n      ring_nf }"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

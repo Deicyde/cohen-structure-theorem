@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.277646, 0.2369, 0.222309, 0.016098]
+        "rect": [0.368816, 0.121528, 0.154652, 0.017835]
       },
-      "title": "Uniqueness of infinitesimal lifts",
+      "title": "Formal unramifiedness and uniqueness of lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Algebra.FormallyUnramified.iff_comp_injective@p003"
