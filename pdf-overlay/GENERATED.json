@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "a5f4cef6158e549f7702c5e974ec9195d4ff783058fa4d6768e4b67364d07ebe"
+      "sha256": "2ffcc2921a0387efdba7279a5390ad0ea9700cb2d0687d5f531d0119b583b4d1"
     },
     "count": 125,
     "directory": "annotations",
     "export": {
-      "commit": "68a7ec051cd01ca31c344276e0ee61d89b31b105",
+      "commit": "cfe4ef00d357c6102099adb467a4003e1b2815d5",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -177,7 +177,7 @@
       },
       {
         "path": "informal/markers.json",
-        "sha256": "a6223ceb8f3ad6e1003874fe4f4a7f8e0b48d795cf3227df0e5ae9cf4435b029"
+        "sha256": "20751aba4bf4798b6a7bcc6d5e29abdc522421ebf80f570de7d5fd78bf2be92e"
       },
       {
         "path": "informal/notation.sty",
@@ -213,7 +213,7 @@
       },
       {
         "path": "informal/sections/05-witt-vectors.tex",
-        "sha256": "887f89c54682b6d51d810620559edbdc194b988889817c88b9b6cb44533dfa36"
+        "sha256": "1747de3f6cc9e3e8b48ca424400a95215516773a3c1d87f1a737cd77c011d298"
       },
       {
         "path": "informal/sections/06-differentials.tex",
@@ -228,6 +228,6 @@
         "sha256": "854203a246eb67beeb4072491484a34993212cae9a70de08712ec0d8d41aca04"
       }
     ],
-    "manifest_sha256": "b876a9a06a119871f09f275676dc4f228511b5687aff070049e21e85cc81ae18"
+    "manifest_sha256": "2212081a7e6f4ab804d72d81fb7a58083bb5b56687bcff6b6c87e0965d56362d"
   }
 }

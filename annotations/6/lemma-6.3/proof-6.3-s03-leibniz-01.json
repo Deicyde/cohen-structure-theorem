@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.115196, 0.817551, 0.494548, 0.019571]
+        "page": 10,
+        "rect": [0.115196, 0.090278, 0.494548, 0.019729]
       },
       "title": "Multiplicativity is the Leibniz rule",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.817551, 0.609744, 0.817551, 0.609744, 0.837122, 0.115196, 0.837122]
+            [0.115196, 0.090278, 0.609744, 0.090278, 0.609744, 0.110007, 0.115196, 0.110007]
           ],
-          "region": "proof-6.3-s03-leibniz@p009"
+          "region": "proof-6.3-s03-leibniz@p010"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [10],
+        "printed": [10]
       },
       "proof": {
         "kind": "direct",

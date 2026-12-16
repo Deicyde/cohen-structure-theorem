@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.354003, 0.12057, 0.291994, 0.027492]
+        "rect": [0.354003, 0.223921, 0.291994, 0.027492]
       },
       "title": "Consecutive terms agree to higher order",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.354003, 0.12057, 0.645997, 0.12057, 0.645997, 0.148062, 0.354003, 0.148062]
+            [0.354003, 0.223921, 0.645997, 0.223921, 0.645997, 0.251413, 0.354003, 0.251413]
           ],
           "region": "proof-5.2-s04-cauchy@p007"
         }

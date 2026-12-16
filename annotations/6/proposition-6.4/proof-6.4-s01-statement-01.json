@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.112745, 0.866793, 0.77451, 0.040404]
+        "page": 10,
+        "rect": [0.112745, 0.139836, 0.77451, 0.040404]
       },
       "title": "Vanishing of differentials and uniqueness of lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.592918, 0.866793, 0.887255, 0.866793, 0.887255, 0.886364, 0.592918, 0.886364],
-            [0.112745, 0.886364, 0.357898, 0.886364, 0.357898, 0.907197, 0.112745, 0.907197]
+            [0.592918, 0.139836, 0.887255, 0.139836, 0.887255, 0.159407, 0.592918, 0.159407],
+            [0.112745, 0.159407, 0.357898, 0.159407, 0.357898, 0.18024, 0.112745, 0.18024]
           ],
-          "region": "proof-6.4-s01-statement@p009"
+          "region": "proof-6.4-s01-statement@p010"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [10],
+        "printed": [10]
       },
       "proof": {
         "kind": "direct",

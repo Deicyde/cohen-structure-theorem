@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.115196, 0.859533, 0.266371, 0.018939]
+        "page": 8,
+        "rect": [0.115196, 0.146149, 0.266371, 0.018939]
       },
       "title": "The value on a Teichmüller representative",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.859533, 0.381567, 0.859533, 0.381567, 0.878472, 0.115196, 0.878472]
+            [0.115196, 0.146149, 0.381567, 0.146149, 0.381567, 0.165088, 0.115196, 0.165088]
           ],
-          "region": "proof-5.6-s03-value@p007"
+          "region": "proof-5.6-s03-value@p008"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [8],
+        "printed": [8]
       },
       "proof": {
         "kind": "direct",

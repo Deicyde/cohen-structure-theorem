@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.824968, 0.77451, 0.035986]
+        "page": 7,
+        "rect": [0.112745, 0.127525, 0.77451, 0.036143]
       },
       "title": "The powers of the lifts converge",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.234248, 0.824968, 0.887255, 0.824968, 0.887255, 0.843118, 0.234248, 0.843118],
-            [0.112745, 0.843119, 0.400428, 0.843119, 0.400428, 0.860954, 0.112745, 0.860954]
+            [0.234248, 0.127525, 0.887255, 0.127525, 0.887255, 0.145675, 0.234248, 0.145675],
+            [0.112745, 0.145676, 0.400428, 0.145676, 0.400428, 0.163668, 0.112745, 0.163668]
           ],
-          "region": "proof-5.2-s01-limit@p006"
+          "region": "proof-5.2-s01-limit@p007"
         }
       }
     }
@@ -78,8 +78,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

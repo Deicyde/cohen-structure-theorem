@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.37588, 0.688605, 0.506473, 0.017361]
+        "rect": [0.37588, 0.756944, 0.506473, 0.017519]
       },
       "title": "Raising to the $p$-th power improves a congruence",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.37588, 0.688605, 0.882353, 0.688605, 0.882353, 0.705966, 0.37588, 0.705966]
+            [0.37588, 0.756944, 0.882353, 0.756944, 0.882353, 0.774463, 0.37588, 0.774463]
           ],
           "region": "proof-5.1-s01-step@p006"
         }
