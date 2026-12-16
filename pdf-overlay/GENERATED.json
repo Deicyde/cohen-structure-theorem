@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "2b1a72f78f9d510a1eaf0b7df491c56e1a096042f821ec2f4bb4a68eef44dd0d"
+      "sha256": "450f11865e668bc1fa88757222aab0257d99c5d70536366f9f10a03dab3ff1d8"
     },
     "count": 122,
     "directory": "annotations",
     "export": {
-      "commit": "8b2dcd615abe45cd73c3edeb493160a783aadc10",
+      "commit": "1d7212d14f18a43e6a4c0052bec20ad593aa4f25",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "32799e03bc3cf4687ecdd06db054370541a108d0fd2e84d9ee5ac29deefe2f57"
+        "sha256": "1d9624e6dd5934330de4fde911191db11e8e396877ca1172cf9567b6b4f37aa1"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "db61149fdd70c4f792af2586f448586735a18f08d3c4f40604f15595ae490163"
+        "sha256": "5b86a8c9dc902f08921bdf23c26eff298baf0f44586f9b07d7341c6f8a6e71ac"
       },
       {
         "path": "informal/notation.sty",
@@ -232,6 +232,6 @@
         "sha256": "62495258a46179abfcd3245234f38254cfb01a606f7f9743564f8a1f1f05a223"
       }
     ],
-    "manifest_sha256": "6dce6ff9a7f0f849598fd1df6362fe11cd63c7f6bf5da3d661ed32bb84b8181c"
+    "manifest_sha256": "bbca3a4e7cdb180b98e6cda42f648aa8d9592c9da8078832a6a2fa77d1d5426a"
   }
 }
