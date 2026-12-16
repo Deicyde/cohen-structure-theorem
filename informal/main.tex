@@ -22,6 +22,12 @@
 \makeatletter
 \AtBeginDocument{\@secpenalty=0 \@beginparpenalty=0 \@endparpenalty=0 \@itempenalty=0 }
 \makeatother
+% Keep the statement of a numbered result on one page.  Examples are longer and may break.
+\AddToHook{env/fc@theorem/begin}{\interlinepenalty=10000 }
+\AddToHook{env/fc@lemma/begin}{\interlinepenalty=10000 }
+\AddToHook{env/fc@proposition/begin}{\interlinepenalty=10000 }
+\AddToHook{env/fc@corollary/begin}{\interlinepenalty=10000 }
+\AddToHook{env/fc@definition/begin}{\interlinepenalty=10000 }
 
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
