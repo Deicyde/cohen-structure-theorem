@@ -17,11 +17,14 @@
   \noindent\textit{#2 (#3).}\enspace\ignorespaces
 }{%
   \leavevmode\unskip\penalty9999 \hbox{}\nobreak\hfill\quad\hbox{\ensuremath{\square}}\par\endgroup\smallskip}
-% A numbered result that is not a statement of TauCeti.  The item environments of
-% fcmarkers accept only declarations of TauCeti, so these have their own record;
-% \itemref{<id>} refers to them.
+% A numbered result that is not an exported statement of TauCeti.  The item environments
+% of fcmarkers accept only declarations that TauCeti exports, so these have their own
+% record; \itemref{<id>} refers to them.
 %   \begin{mathlibresult}{lemma}{5.1}{Title} ... \end{mathlibresult}
 %     A result that Mathlib proves.  Its statement and proof are linked by \proofstep.
+%   \begin{libraryresult}{lemma}{1.6}{Title} ... \end{libraryresult}
+%     A lemma that TauCeti proves in a private declaration.  Its statement is its first
+%     \proofstep, which links to that declaration.
 %   \begin{textresult}{example}{2.3}{Title} ... \end{textresult}
 %     A definition, an example, or a result that neither library states.  It has no linked step.
 \def\cst@auxresult#1#2#3#4{}
@@ -45,6 +48,7 @@
   \ignorespaces}
 \newcommand\cst@endresult{\expandafter\end\expandafter{\cst@env}\gdef\fc@curid{}}
 \newenvironment{mathlibresult}[3]{\cst@beginresult{#1}{#2}{#3}{mathlib}}{\cst@endresult}
+\newenvironment{libraryresult}[3]{\cst@beginresult{#1}{#2}{#3}{library}}{\cst@endresult}
 \newenvironment{textresult}[3]{\cst@beginresult{#1}{#2}{#3}{none}}{\cst@endresult}
 % Save horizontal positions without adding text, spacing, or paragraph breaks.
 \newcommand{\proofstep}[3]{%

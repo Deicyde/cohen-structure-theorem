@@ -112,16 +112,18 @@ RESULT_KINDS = ('definition', 'lemma', 'proposition', 'theorem', 'corollary', 'e
 
 
 def mathlib_results(config, item_ids):
-    """The numbered results that are not statements of TauCeti: `{id: kind}`.
+    """The numbered results that are not exported statements of TauCeti: `{id: kind}`.
 
-    items.json holds only statements of TauCeti, so these are listed beside the steps
-    that link them. A result with `"links": "mathlib"` is one that Mathlib proves: it
-    has a linked step, and all its steps point into Mathlib. A result with
+    items.json holds only declarations that TauCeti exports, so these are listed beside
+    the steps that link them. A result with `"links": "mathlib"` is one that Mathlib
+    proves: it has a linked step, and all its steps point into Mathlib. A result with
+    `"links": "library"` is a lemma that TauCeti proves in a private declaration: it has
+    a linked step, and its first step, its statement, points into TauCeti. A result with
     `"links": "none"` is the text's own, a definition, an example or a result that
     neither library states, and it owns no step. Every step belongs to an item or to a
     result.
     """
-    results, linked = {}, set()
+    results, linked = {}, {}
     for row in config.get('results', []):
         rid = row.get('id')
         if not isinstance(rid, str) or not re.fullmatch(r'[1-9][0-9]*\.[1-9][0-9]*', rid) or rid in results:
@@ -130,26 +132,29 @@ def mathlib_results(config, item_ids):
             raise ValueError(f'{rid}: a result cannot also be an item of items.json')
         if row.get('kind') not in RESULT_KINDS or not row.get('title'):
             raise ValueError(f'{rid}: a result needs a kind and a title')
-        if row.get('links') not in ('mathlib', 'none'):
-            raise ValueError(f'{rid}: a result links to mathlib or to none')
+        if row.get('links') not in ('mathlib', 'library', 'none'):
+            raise ValueError(f'{rid}: a result links to mathlib, to library or to none')
         results[rid] = row['kind']
-        if row['links'] == 'mathlib':
-            linked.add(rid)
+        if row['links'] != 'none':
+            linked[rid] = row['links']
     used = set()
     for step in config['steps']:
         item = step['item']
         if not step['id'].startswith(item + '-'):
             raise ValueError(f'{step["id"]}: step belongs to another item')
         if item in linked:
-            used.add(item)
-            if any(target.get('package') != 'mathlib' for target in step['targets']):
+            packages = {target.get('package') for target in step['targets']}
+            if linked[item] == 'mathlib' and packages != {'mathlib'}:
                 raise ValueError(f'{step["id"]}: a Mathlib result must link to Mathlib')
+            if linked[item] == 'library' and item not in used and packages != {None}:
+                raise ValueError(f'{step["id"]}: the statement of a library result must link to the library')
+            used.add(item)
         elif item in results:
             raise ValueError(f'{step["id"]}: a result that links to none cannot own a step')
         elif item not in item_ids:
             raise ValueError(f'{step["id"]}: step refers to an unknown item')
-    if used != linked:
-        raise ValueError('a Mathlib result has no linked step')
+    if used != set(linked):
+        raise ValueError('a result that links to Lean has no linked step')
     return results
 
 

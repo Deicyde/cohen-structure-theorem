@@ -240,7 +240,28 @@ class MathlibResults(unittest.TestCase):
 
     def test_result_must_say_what_it_links_to(self):
         del self.config['results'][0]['links']
-        with self.assertRaisesRegex(ValueError, 'links to mathlib or to none'):
+        with self.assertRaisesRegex(ValueError, 'links to mathlib, to library or to none'):
+            self.check()
+
+    def library_lemma(self):
+        self.config['results'].append({'id': '5.3', 'kind': 'lemma', 'title': 'Example', 'links': 'library'})
+        self.config['steps'] += [{'id': '5.3-statement', 'item': '5.3', 'targets': [{}]},
+                                 {'id': '5.3-proof', 'item': '5.3', 'targets': [{'package': 'mathlib'}]}]
+
+    def test_library_result_states_a_private_lemma(self):
+        self.library_lemma()
+        self.assertEqual(self.check(), {'5.1': 'lemma', '5.2': 'example', '5.3': 'lemma'})
+
+    def test_library_result_must_state_a_lemma_of_the_library(self):
+        self.library_lemma()
+        self.config['steps'][2]['targets'] = [{'package': 'mathlib'}]
+        with self.assertRaisesRegex(ValueError, 'statement of a library result'):
+            self.check()
+
+    def test_library_result_without_a_step_is_rejected(self):
+        self.library_lemma()
+        del self.config['steps'][2:]
+        with self.assertRaisesRegex(ValueError, 'no linked step'):
             self.check()
 
     def test_definition_is_a_result_kind(self):
