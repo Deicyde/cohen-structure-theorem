@@ -3,7 +3,7 @@
   "schema_version": 1,
   "library": {
     "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
-    "declarations_sha256": "450af8b03e8dd9e634cf97d205e599afb2a5f2ec54353da5190b0fdbcfdec919"
+    "declarations_sha256": "8a6cf8f9d042e5ff8ae51d3c347bfb92f59377506e7f91cf43ac59adb10763f6"
   },
   "reference_work": "The Stacks project authors, The Stacks project, https://stacks.math.columbia.edu",
   "sections": [
@@ -29,7 +29,12 @@
     },
     {
       "number": "5",
-      "title": "Differentials and infinitesimal lifting",
+      "title": "Witt vectors and mixed characteristic",
+      "slug": "witt-vectors"
+    },
+    {
+      "number": "6",
+      "title": "Differentials and the definitions in Mathlib",
       "slug": "differentials"
     }
   ],

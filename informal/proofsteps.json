@@ -13,44 +13,118 @@
   },
   "results": [
     {
+      "id": "2.3",
+      "kind": "example",
+      "title": "Two coefficient fields",
+      "links": "none"
+    },
+    {
+      "id": "2.4",
+      "kind": "example",
+      "title": "Completeness is needed",
+      "links": "none"
+    },
+    {
+      "id": "2.5",
+      "kind": "example",
+      "title": "A coefficient field that is not a subalgebra",
+      "links": "none"
+    },
+    {
+      "id": "3.2",
+      "kind": "example",
+      "title": "Successive approximation by hand",
+      "links": "none"
+    },
+    {
+      "id": "4.3",
+      "kind": "example",
+      "title": "A cusp",
+      "links": "none"
+    },
+    {
       "id": "5.1",
       "kind": "lemma",
-      "title": "The universal derivation"
+      "title": "Congruences between $p$-th powers",
+      "links": "mathlib"
     },
     {
       "id": "5.2",
-      "kind": "lemma",
-      "title": "Generators and relations"
+      "kind": "proposition",
+      "title": "Limits of $p$-power lifts",
+      "links": "mathlib"
     },
     {
       "id": "5.3",
-      "kind": "lemma",
-      "title": "Polynomial algebras"
+      "kind": "example",
+      "title": "Teichmüller representatives of the $5$-adic integers",
+      "links": "none"
     },
     {
       "id": "5.4",
-      "kind": "lemma",
-      "title": "The conormal sequence"
+      "kind": "corollary",
+      "title": "The coefficient field when the residue field is perfect",
+      "links": "none"
     },
     {
       "id": "5.5",
-      "kind": "lemma",
-      "title": "Lifts and derivations"
+      "kind": "theorem",
+      "title": "Witt vectors",
+      "links": "mathlib"
     },
     {
       "id": "5.6",
       "kind": "proposition",
-      "title": "Formally unramified algebras"
+      "title": "Tilting",
+      "links": "mathlib"
     },
     {
       "id": "5.7",
-      "kind": "lemma",
-      "title": "Retractions and sections"
+      "kind": "theorem",
+      "title": "The universal property of Witt vectors",
+      "links": "none"
     },
     {
       "id": "5.8",
+      "kind": "example",
+      "title": "The $p$-adic integers",
+      "links": "mathlib"
+    },
+    {
+      "id": "5.9",
+      "kind": "theorem",
+      "title": "The structure theorem for a perfect residue field",
+      "links": "none"
+    },
+    {
+      "id": "6.1",
+      "kind": "lemma",
+      "title": "The universal derivation",
+      "links": "mathlib"
+    },
+    {
+      "id": "6.2",
+      "kind": "example",
+      "title": "Polynomial algebras and fields",
+      "links": "mathlib"
+    },
+    {
+      "id": "6.3",
+      "kind": "lemma",
+      "title": "Lifts and derivations",
+      "links": "mathlib"
+    },
+    {
+      "id": "6.4",
       "kind": "proposition",
-      "title": "Formally smooth algebras"
+      "title": "Formally unramified algebras",
+      "links": "mathlib"
+    },
+    {
+      "id": "6.5",
+      "kind": "proposition",
+      "title": "Formally smooth algebras",
+      "links": "mathlib"
     }
   ],
   "steps": [
@@ -1342,7 +1416,7 @@
                 "lean": "c"
               }
             ],
-            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` needs only that $a^p$ has no $p$-th root in $M$. By `frobenius_inj` such a root would equal $a$."
+            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text argues directly, because in characteristic $p$ the polynomial is $(X-a)^p$."
           }
         }
       ],
@@ -1394,7 +1468,7 @@
       "item": "1.2",
       "label": "Step",
       "title": "The chosen lift has the required $p$-th power",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
@@ -1427,7 +1501,7 @@
                 "lean": "Ideal.Quotient.powLift_mk"
               }
             ],
-            "bookkeeping": "The rewriting follows the three equalities in the display from left to right."
+            "bookkeeping": "The rewriting follows the three equalities from left to right."
           }
         }
       ],
@@ -3259,8 +3333,890 @@
       }
     },
     {
-      "id": "5.1-s01-generate",
+      "id": "5.1-s01-step",
       "item": "5.1",
+      "label": "Step",
+      "title": "Raising to the $p$-th power improves a congruence",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.LinearAlgebra.SModEq.Pow",
+          "declaration": "SModEq.pow_add_one",
+          "lines": [
+            34,
+            35
+          ],
+          "sha256": "16df4d929ff129a0dfacd8bf01bf5e6d2853b6e123ba7e31e46a86de85aab3f7",
+          "title": "Raising to the $p$-th power improves a congruence",
+          "role": "key",
+          "context": {
+            "declaration": "SModEq.pow_add_one",
+            "lines": [
+              34,
+              35
+            ],
+            "sha256": "16df4d929ff129a0dfacd8bf01bf5e6d2853b6e123ba7e31e46a86de85aab3f7",
+            "conclusion": "If $x\\equiv y$ modulo $I^m$ with $m\\ne0$, then $x^p\\equiv y^p$ modulo $I^{m+1}$.",
+            "notation": [
+              {
+                "math": "$B$, $a$, $b$",
+                "lean": "R, x, y"
+              },
+              {
+                "math": "$p\\in I$",
+                "lean": "hpI"
+              },
+              {
+                "math": "$a\\equiv b\\pmod{I^m}$",
+                "lean": "x ≡ y [SMOD I ^ m]"
+              }
+            ],
+            "bookkeeping": "The hypothesis `hpI` is a variable of the section, and Lean does not need $p$ to be prime here. The notation `[SMOD N]` is congruence modulo a submodule $N$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s02-iterate",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Iterate the improvement",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.LinearAlgebra.SModEq.Pow",
+          "declaration": "SModEq.pow_pow_add_one",
+          "lines": [
+            37,
+            43
+          ],
+          "sha256": "11585f67d27ccbf4a05a3a206236de4aebc5b5263ccc1c750062fa1799d72d13",
+          "title": "Iterate the improvement",
+          "role": "key",
+          "context": {
+            "declaration": "SModEq.pow_pow_add_one",
+            "lines": [
+              37,
+              43
+            ],
+            "sha256": "11585f67d27ccbf4a05a3a206236de4aebc5b5263ccc1c750062fa1799d72d13",
+            "conclusion": "If $x\\equiv y$ modulo $I$, then $x^{p^m}\\equiv y^{p^m}$ modulo $I^{m+1}$.",
+            "notation": [
+              {
+                "math": "$a$, $b$, $n$",
+                "lean": "x, y, m"
+              }
+            ],
+            "bookkeeping": "Lean argues by induction on $m$, with `pow_add_one` at each step."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.1-s03-factor",
+      "item": "5.1",
+      "label": "Step",
+      "title": "Factor the difference of the powers",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.LinearAlgebra.SModEq.Pow",
+          "declaration": "SModEq.pow_mul_of_le",
+          "lines": [
+            22,
+            32
+          ],
+          "sha256": "b3bf23285ef8f5e325086f02a9ddf4cc62a70bdee0f767e7a13b379ac6a6a6af",
+          "title": "Factor the difference of the powers",
+          "role": "key",
+          "context": {
+            "declaration": "SModEq.pow_mul_of_le",
+            "lines": [
+              22,
+              32
+            ],
+            "sha256": "b3bf23285ef8f5e325086f02a9ddf4cc62a70bdee0f767e7a13b379ac6a6a6af",
+            "conclusion": "If $x\\equiv y$ modulo an ideal $J\\subseteq I$, then $x^p\\equiv y^p$ modulo $JI$.",
+            "notation": [
+              {
+                "math": "$I^m$",
+                "lean": "J"
+              },
+              {
+                "math": "$a^p-b^p=(a-b)\\sum_ia^ib^{p-1-i}$",
+                "lean": "Commute.mul_neg_geom_sum₂"
+              },
+              {
+                "math": "$p=0$ in $B/I$",
+                "lean": "h₂"
+              }
+            ],
+            "bookkeeping": "Lean proves the statement for every ideal $J\\subseteq I$; `pow_add_one` is the case $J=I^m$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s01-limit",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The powers of the lifts converge",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Teichmuller",
+          "declaration": "Perfection.teichmuller_sModEq",
+          "lines": [
+            110,
+            113
+          ],
+          "sha256": "4ddb6641a9bfd851be20c520d55b8a587155c0e03b019de7987254f39745401f",
+          "title": "The powers of the lifts converge",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.teichmuller_sModEq",
+            "lines": [
+              110,
+              113
+            ],
+            "sha256": "4ddb6641a9bfd851be20c520d55b8a587155c0e03b019de7987254f39745401f",
+            "conclusion": "For every $n$ and every $y$ that reduces to $x_n$, the element $x^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
+            "notation": [
+              {
+                "math": "$B$",
+                "lean": "R"
+              },
+              {
+                "math": "The sequence $x$",
+                "lean": "x : Perfection (R ⧸ I) p"
+              },
+              {
+                "math": "$x_n$",
+                "lean": "coeff _ p n x"
+              },
+              {
+                "math": "$x^\\sharp$",
+                "lean": "teichmuller p I x"
+              }
+            ],
+            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(x_n)$ in $R/I$ with $x_{n+1}^p=x_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s02-reduce",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The limit lifts the first term",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Teichmuller",
+          "declaration": "Perfection.mk_teichmuller",
+          "lines": [
+            165,
+            169
+          ],
+          "sha256": "e580df5d2133acb3523aab367d944f4117debcdff7b4363e55431e52803c1a5e",
+          "title": "The limit lifts the first term",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.mk_teichmuller",
+            "lines": [
+              165,
+              169
+            ],
+            "sha256": "e580df5d2133acb3523aab367d944f4117debcdff7b4363e55431e52803c1a5e",
+            "conclusion": "The class of $x^\\sharp$ in $R/I$ is $x_0$.",
+            "notation": [
+              {
+                "math": "$x_0$",
+                "lean": "coeff _ p 0 x"
+              },
+              {
+                "math": "Reduction modulo $I$",
+                "lean": "Ideal.Quotient.mk I"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s03-multiplicative",
+      "item": "5.2",
+      "label": "Step",
+      "title": "The limit is multiplicative",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Teichmuller",
+          "declaration": "Perfection.teichmuller",
+          "lines": [
+            104,
+            108
+          ],
+          "sha256": "62deee19a6070b2122aa9a7cfe1a77d881f6dd49a06afc1213efffd2edd15c47",
+          "title": "The limit is multiplicative",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.teichmuller",
+            "lines": [
+              101,
+              108
+            ],
+            "sha256": "8f23f1c2b02ba64166203a2959278fc394aea0aeb4055422329265e63acfd326",
+            "conclusion": "The map $x\\mapsto x^\\sharp$ sends the product of two sequences to the product of their images.",
+            "notation": [
+              {
+                "math": "$x'$",
+                "lean": "y"
+              },
+              {
+                "math": "$y_ny'_n$",
+                "lean": "(coeff _ p n x).out * (coeff _ p n y).out"
+              }
+            ],
+            "bookkeeping": "Here `.out` chooses a lift to $R$ of a class in $R/I$, and `teichmullerFun_spec` says that an element congruent to the $p^n$-th powers of such lifts is the limit."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s04-cauchy",
+      "item": "5.2",
+      "label": "Step",
+      "title": "Consecutive terms agree to higher order",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Teichmuller",
+          "declaration": "Perfection.teichmullerAux_sModEq",
+          "lines": [
+            35,
+            42
+          ],
+          "sha256": "ec45f026d4e25713fdf714272edcbd19f09b7dabb3036f33086a3746abf4a87b",
+          "title": "Consecutive terms agree to higher order",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.teichmullerAux_sModEq",
+            "lines": [
+              35,
+              42
+            ],
+            "sha256": "ec45f026d4e25713fdf714272edcbd19f09b7dabb3036f33086a3746abf4a87b",
+            "conclusion": "The terms of index $m$ and $m+1$ of the sequence are congruent modulo $I^m$.",
+            "notation": [
+              {
+                "math": "$y_n^{p^n}$",
+                "lean": "teichmullerAux x (n + 1)"
+              }
+            ],
+            "bookkeeping": "Lean puts the term $1$ at index $0$, so its sequence is the one in the text moved by one place. Its lifts $y_n$ are the ones chosen by `.out`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.2-s05-independent",
+      "item": "5.2",
+      "label": "Step",
+      "title": "Any lift may be used",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Teichmuller",
+          "declaration": "Perfection.teichmullerFun_sModEq",
+          "lines": [
+            64,
+            70
+          ],
+          "sha256": "d10d9dc5a127263eda817b7390a7d6de9d417f91673972d1d8b5dfc6a1d045e6",
+          "title": "Any lift may be used",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.teichmullerFun_sModEq",
+            "lines": [
+              64,
+              70
+            ],
+            "sha256": "d10d9dc5a127263eda817b7390a7d6de9d417f91673972d1d8b5dfc6a1d045e6",
+            "conclusion": "The limit is congruent to $y^{p^n}$ modulo $I^{n+1}$ for every $y$ that reduces to $x_n$, not only for the chosen lift.",
+            "notation": [
+              {
+                "math": "$z_n$",
+                "lean": "y"
+              },
+              {
+                "math": "$x^\\sharp$",
+                "lean": "teichmullerFun x"
+              }
+            ],
+            "bookkeeping": "This lemma assumes only that such sequences have limits (`IsPrecomplete`). That limits are unique is used from `teichmullerFun_spec` on."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s01-torsion",
+      "item": "5.5",
+      "label": "Step",
+      "title": "The prime is not a zero divisor",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Complete",
+          "declaration": "WittVector.eq_zero_of_p_mul_eq_zero",
+          "lines": [
+            55,
+            57
+          ],
+          "sha256": "e2811147cb9c683483fe9ccfa3290b04e8885ee527a1c1b2111dba8d4894344f",
+          "title": "The prime is not a zero divisor",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.eq_zero_of_p_mul_eq_zero",
+            "lines": [
+              55,
+              57
+            ],
+            "sha256": "e2811147cb9c683483fe9ccfa3290b04e8885ee527a1c1b2111dba8d4894344f",
+            "conclusion": "If $xp=0$ in $W(k)$, then $x=0$.",
+            "notation": [
+              {
+                "math": "$\\kappa$",
+                "lean": "k"
+              },
+              {
+                "math": "$W(\\kappa)$",
+                "lean": "𝕎 k"
+              },
+              {
+                "math": "$\\kappa$ is perfect, and $p=0$ in it",
+                "lean": "[CharP k p] [PerfectRing k p]"
+              }
+            ],
+            "bookkeeping": "The proof writes multiplication by $p$ as the Frobenius map after the Verschiebung map. Both are injective."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s02-complete",
+      "item": "5.5",
+      "label": "Step",
+      "title": "The ring of Witt vectors is complete",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Complete",
+          "declaration": "WittVector.isAdicCompleteIdealSpanP",
+          "lines": [
+            116,
+            116
+          ],
+          "sha256": "508e199ace312d46a1720d9031a5faec3dcdcdf2dda5a133bdf8eba9accf510f",
+          "title": "The ring of Witt vectors is complete",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.isAdicCompleteIdealSpanP",
+            "lines": [
+              116,
+              133
+            ],
+            "sha256": "5a4d55e7c0b058a49c772960f7e560c58d8277c1f62c89151338a2fb3b3b05ba",
+            "conclusion": "The ring $W(k)$ is complete for the ideal generated by $p$.",
+            "notation": [
+              {
+                "math": "The ideal $(p)$",
+                "lean": "Ideal.span {(p : 𝕎 k)}"
+              }
+            ],
+            "bookkeeping": "The fields `haus'` and `prec'` below this line prove that the ideals $(p^n)$ intersect in zero and that compatible sequences have limits."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s03-quotient",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Reduction modulo the prime",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Complete",
+          "declaration": "WittVector.quotientPEquiv",
+          "lines": [
+            105,
+            107
+          ],
+          "sha256": "a3b17020d535c499094f69bd0dc8d1421b7dcb60ac0ba4ca03bcf4556e977332",
+          "title": "Reduction modulo the prime",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.quotientPEquiv",
+            "lines": [
+              105,
+              107
+            ],
+            "sha256": "a3b17020d535c499094f69bd0dc8d1421b7dcb60ac0ba4ca03bcf4556e977332",
+            "conclusion": "The quotient of $W(k)$ by the ideal $(p)$ is isomorphic to $k$.",
+            "notation": [
+              {
+                "math": "The map $W(\\kappa)\\to\\kappa$",
+                "lean": "constantCoeff"
+              }
+            ],
+            "bookkeeping": "The map `constantCoeff` takes the first entry of a Witt vector. It is surjective, and `ker_constantCoeff` says that its kernel is $(p)$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s04-functorial",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Witt vectors are functorial",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Teichmuller",
+          "declaration": "WittVector.map_teichmuller",
+          "lines": [
+            119,
+            120
+          ],
+          "sha256": "5a7ee681acc32fe4ff4491ada052e9ea0ab9805972d4e66c9ac0b997129fd19c",
+          "title": "Witt vectors are functorial",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.map_teichmuller",
+            "lines": [
+              119,
+              120
+            ],
+            "sha256": "5a7ee681acc32fe4ff4491ada052e9ea0ab9805972d4e66c9ac0b997129fd19c",
+            "conclusion": "The map induced by $f$ sends the Teichmüller representative of $r$ to that of $f(r)$.",
+            "notation": [
+              {
+                "math": "$W(f)$",
+                "lean": "map f"
+              },
+              {
+                "math": "$[a]$",
+                "lean": "teichmuller p r"
+              }
+            ],
+            "bookkeeping": "Mathlib defines `map f` for every ring homomorphism $f$, by applying $f$ to each entry of a Witt vector. Here `teichmuller p r` is the Witt vector $(r,0,0,\\dots)$. For a perfect ring it is the representative $[r]$ of the text: it reduces to $r$, and it is the $p^n$-th power of $(r^{1/p^n},0,0,\\dots)$ for every $n$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.5-s05-series",
+      "item": "5.5",
+      "label": "Step",
+      "title": "Teichmüller expansions",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.TeichmullerSeries",
+          "declaration": "WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff",
+          "lines": [
+            92,
+            94
+          ],
+          "sha256": "739b22e5f4e83de66e9545cfde4a40297b13b4fcb4c5707a7601659323ca086b",
+          "title": "Teichmüller expansions",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff",
+            "lines": [
+              92,
+              110
+            ],
+            "sha256": "e03f47c9462bb6211fef638926c0d5dd6455b474ccdb5d625ca364b8a4a690ba",
+            "conclusion": "The element $x$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $x$.",
+            "notation": [
+              {
+                "math": "$[a]$",
+                "lean": "teichmuller p a"
+              },
+              {
+                "math": "$a^{1/p^i}$",
+                "lean": "((frobeniusEquiv R p).symm ^ i) a"
+              },
+              {
+                "math": "The $i$-th entry of $x$",
+                "lean": "x.coeff i"
+              }
+            ],
+            "bookkeeping": "This is the existence of the expansion. The entries of a Witt vector are the powers $a_i^{p^i}$ of the coefficients of its expansion."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s01-tilt",
+      "item": "5.6",
+      "label": "Step",
+      "title": "The tilt of a ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Perfection",
+          "declaration": "PreTilt",
+          "lines": [
+            623,
+            624
+          ],
+          "sha256": "f54ad26f2919e6ea9ca70285ed06909497cc0b2e6eaf7491ce25d52f59ecafce",
+          "title": "The tilt of a ring",
+          "role": "key",
+          "context": {
+            "declaration": "PreTilt",
+            "lines": [
+              623,
+              624
+            ],
+            "sha256": "f54ad26f2919e6ea9ca70285ed06909497cc0b2e6eaf7491ce25d52f59ecafce",
+            "conclusion": "The tilt of $O$ is the set of sequences $(x_n)$ in $O/pO$ with $x_{n+1}^p=x_n$.",
+            "notation": [
+              {
+                "math": "$B$",
+                "lean": "O"
+              },
+              {
+                "math": "$B/pB$",
+                "lean": "ModP O p"
+              },
+              {
+                "math": "$B^\\flat$",
+                "lean": "PreTilt O p"
+              }
+            ],
+            "bookkeeping": "The instances after this definition make it a perfect ring in which $p=0$. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s02-theta",
+      "item": "5.6",
+      "label": "Step",
+      "title": "Fontaine's map",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Perfectoid.FontaineTheta",
+          "declaration": "WittVector.fontaineTheta",
+          "lines": [
+            166,
+            167
+          ],
+          "sha256": "22c3d9a9bfce9ebdd78920912bd8a5165fbfec7edf12d40ad20f89e6fc32cf4a",
+          "title": "Fontaine's map",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.fontaineTheta",
+            "lines": [
+              166,
+              167
+            ],
+            "sha256": "22c3d9a9bfce9ebdd78920912bd8a5165fbfec7edf12d40ad20f89e6fc32cf4a",
+            "conclusion": "The compatible homomorphisms $W(R^\\flat)\\to R/p^{n+1}R$ define a ring homomorphism $W(R^\\flat)\\to R$.",
+            "notation": [
+              {
+                "math": "$B$",
+                "lean": "R"
+              },
+              {
+                "math": "$W(B^\\flat)$",
+                "lean": "𝕎 R♭"
+              },
+              {
+                "math": "$\\theta$",
+                "lean": "fontaineTheta R p"
+              },
+              {
+                "math": "The homomorphism modulo $p^{n+1}$",
+                "lean": "fontaineThetaModPPow R p n"
+              }
+            ],
+            "bookkeeping": "Each homomorphism modulo $p^{n+1}$ is defined through a ghost component of the Witt vectors. The ring $R$ is complete for $(p)$, and $p$ is not a unit in it."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s03-value",
+      "item": "5.6",
+      "label": "Step",
+      "title": "The value on a Teichmüller representative",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Perfectoid.FontaineTheta",
+          "declaration": "WittVector.fontaineTheta_teichmuller",
+          "lines": [
+            183,
+            189
+          ],
+          "sha256": "74972a967d51722183e833d76dc0d6796282c9511fb778a1a13ceeeb1aa3e68d",
+          "title": "The value on a Teichmüller representative",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.fontaineTheta_teichmuller",
+            "lines": [
+              183,
+              189
+            ],
+            "sha256": "74972a967d51722183e833d76dc0d6796282c9511fb778a1a13ceeeb1aa3e68d",
+            "conclusion": "Fontaine's map sends the Teichmüller representative of $x$ to $x^\\sharp$.",
+            "notation": [
+              {
+                "math": "$[x]$",
+                "lean": "teichmuller p x"
+              },
+              {
+                "math": "$x^\\sharp$",
+                "lean": "x.untilt"
+              }
+            ],
+            "bookkeeping": "`PreTilt.untilt` is the limit of $p$-power lifts for the ideal $(p)$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.6-s04-perfection",
+      "item": "5.6",
+      "label": "Step",
+      "title": "Maps from a perfect ring into the tilt",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Perfection",
+          "declaration": "Perfection.lift",
+          "lines": [
+            319,
+            320
+          ],
+          "sha256": "c4b5462c33a44aea487c4d045403e5c8cbf839c609962df8ba1f6136e8d33059",
+          "title": "Maps from a perfect ring into the tilt",
+          "role": "key",
+          "context": {
+            "declaration": "Perfection.lift",
+            "lines": [
+              319,
+              335
+            ],
+            "sha256": "02b0b1df2c9cccbf5c15fbf6a7850993bb0af606017f0f88f560feefbe321fc4",
+            "conclusion": "For a perfect ring $R$, the homomorphisms $R\\to S$ correspond bijectively to the homomorphisms from $R$ to the perfection of $S$.",
+            "notation": [
+              {
+                "math": "$\\kappa$",
+                "lean": "R"
+              },
+              {
+                "math": "$B/pB$",
+                "lean": "S"
+              },
+              {
+                "math": "$B^\\flat$",
+                "lean": "Perfection S p"
+              },
+              {
+                "math": "$f\\mapsto f^\\flat$",
+                "lean": "toFun"
+              },
+              {
+                "math": "Composition with $x\\mapsto x_0$",
+                "lean": "invFun"
+              }
+            ],
+            "bookkeeping": "Both rings have characteristic $p$. The tilt of $B$ is the perfection of $B/pB$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s01-padic",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Witt vectors of the prime field",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Compare",
+          "declaration": "WittVector.equiv",
+          "lines": [
+            200,
+            206
+          ],
+          "sha256": "7da1ead072aa4e45bce553de71928ee0d99064c9e3bda41912d74421e0844219",
+          "title": "Witt vectors of the prime field",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.equiv",
+            "lines": [
+              200,
+              206
+            ],
+            "sha256": "7da1ead072aa4e45bce553de71928ee0d99064c9e3bda41912d74421e0844219",
+            "conclusion": "The ring of Witt vectors of $\\mathbb Z/p\\mathbb Z$ is isomorphic to the ring of $p$-adic integers.",
+            "notation": [
+              {
+                "math": "$W(\\mathbb F_p)$",
+                "lean": "𝕎 (ZMod p)"
+              },
+              {
+                "math": "$\\mathbb Z_p$",
+                "lean": "ℤ_[p]"
+              }
+            ],
+            "bookkeeping": "Mathlib builds the isomorphism from the truncated Witt vectors, which form the rings $\\mathbb Z/p^n\\mathbb Z$. The text deduces it from the uniqueness of $W(\\mathbb F_p)$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "5.8-s02-frobenius",
+      "item": "5.8",
+      "label": "Step",
+      "title": "Frobenius on the $p$-adic integers",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.WittVector.Frobenius",
+          "declaration": "WittVector.frobenius_zmodp",
+          "lines": [
+            275,
+            277
+          ],
+          "sha256": "7866d9c5108b01323bac6761b60bdab86f46b090ffab575e73e0959f1fad91e6",
+          "title": "Frobenius on the $p$-adic integers",
+          "role": "key",
+          "context": {
+            "declaration": "WittVector.frobenius_zmodp",
+            "lines": [
+              275,
+              277
+            ],
+            "sha256": "7866d9c5108b01323bac6761b60bdab86f46b090ffab575e73e0959f1fad91e6",
+            "conclusion": "The Frobenius map of $W(\\mathbb Z/p\\mathbb Z)$ is the identity.",
+            "notation": [
+              {
+                "math": "$F$",
+                "lean": "frobenius"
+              }
+            ],
+            "bookkeeping": "Mathlib defines the Frobenius map of $W(R)$ for every ring $R$ by polynomials. In characteristic $p$ it is the map induced by $x\\mapsto x^p$, by `frobenius_eq_map_frobenius`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.1-s01-generate",
+      "item": "6.1",
       "label": "Step",
       "title": "The differentials generate the module",
       "span": "inline",
@@ -3303,8 +4259,8 @@
       }
     },
     {
-      "id": "5.1-s02-universal",
-      "item": "5.1",
+      "id": "6.1-s02-universal",
+      "item": "6.1",
       "label": "Step",
       "title": "Derivations are linear maps on differentials",
       "span": "inline",
@@ -3351,8 +4307,8 @@
       }
     },
     {
-      "id": "5.1-s03-leibniz",
-      "item": "5.1",
+      "id": "6.1-s03-leibniz",
+      "item": "6.1",
       "label": "Step",
       "title": "The Leibniz rule holds modulo $J^2$",
       "span": "display",
@@ -3396,8 +4352,8 @@
       }
     },
     {
-      "id": "5.1-s04-span",
-      "item": "5.1",
+      "id": "6.1-s04-span",
+      "item": "6.1",
       "label": "Step",
       "title": "The kernel of multiplication is generated by differences",
       "span": "inline",
@@ -3441,8 +4397,8 @@
       }
     },
     {
-      "id": "5.1-s05-injective",
-      "item": "5.1",
+      "id": "6.1-s05-injective",
+      "item": "6.1",
       "label": "Step",
       "title": "A linear map is determined on differentials",
       "span": "inline",
@@ -3481,8 +4437,8 @@
       }
     },
     {
-      "id": "5.1-s06-extend",
-      "item": "5.1",
+      "id": "6.1-s06-extend",
+      "item": "6.1",
       "label": "Step",
       "title": "Extend the derivation to the tensor square",
       "span": "inline",
@@ -3505,10 +4461,10 @@
               75
             ],
             "sha256": "9e7d82ce6ee47a0d9c4b3823ebe07d95309c6f001137118701bc9c0f8b0160c9",
-            "conclusion": "A derivation $D$ defines the $A$-linear map $\\theta$ with $\\theta(x\\otimes y)=xD(y)$.",
+            "conclusion": "A derivation $D$ defines the $A$-linear map $\\widetilde D$ with $\\widetilde D(x\\otimes y)=xD(y)$.",
             "notation": [
               {
-                "math": "$\\theta$",
+                "math": "$\\widetilde D$",
                 "lean": "D.tensorProductTo"
               }
             ]
@@ -3521,56 +4477,8 @@
       }
     },
     {
-      "id": "5.1-s07-product",
-      "item": "5.1",
-      "label": "Step",
-      "title": "Evaluate the extension on a product",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "Derivation.tensorProductTo_mul",
-          "lines": [
-            80,
-            83
-          ],
-          "sha256": "eae62bcdc2c95f93f9dfc60ab52513592bc3013b06b5b353ce1d7dbe2a8d1537",
-          "title": "Evaluate the extension on a product",
-          "role": "key",
-          "context": {
-            "declaration": "Derivation.tensorProductTo_mul",
-            "lines": [
-              80,
-              99
-            ],
-            "sha256": "0f0ef91cf812b55f3ad45efe45bd7561c2846b43be8d07454b00a79f77b14477",
-            "conclusion": "$\\theta(uv)=\\mu(u)\\theta(v)+\\mu(v)\\theta(u)$.",
-            "notation": [
-              {
-                "math": "$\\theta$",
-                "lean": "D.tensorProductTo"
-              },
-              {
-                "math": "$\\mu$",
-                "lean": "TensorProduct.lmul' R"
-              },
-              {
-                "math": "$u$, $v$",
-                "lean": "x, y"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.1-s08-descend",
-      "item": "5.1",
+      "id": "6.1-s07-descend",
+      "item": "6.1",
       "label": "Step",
       "title": "The extension vanishes on $J^2$",
       "span": "inline",
@@ -3593,7 +4501,7 @@
               297
             ],
             "sha256": "733942850bf95a8a2b88a2cf13b7c9de2911f5a6b928ccfeb66709ab5a65288a",
-            "conclusion": "The map $\\theta$ restricted to $J$ factors through $J/J^2=\\Omega_{A/k}$.",
+            "conclusion": "The map $\\widetilde D$ restricted to $J$ factors through $J/J^2=\\Omega_{A/k}$.",
             "notation": [
               {
                 "math": "$\\varphi$",
@@ -3603,7 +4511,8 @@
                 "math": "$J^2$ as a submodule of $J$",
                 "lean": "KaehlerDifferential.ideal R S • ⊤"
               }
-            ]
+            ],
+            "bookkeeping": "That $\\widetilde D$ vanishes on $J^2$ comes from `tensorProductTo_mul`, the formula $\\widetilde D(uv)=\\mu(u)\\widetilde D(v)+\\mu(v)\\widetilde D(u)$, since $\\mu$ vanishes on $J$."
           }
         }
       ],
@@ -3613,8 +4522,8 @@
       }
     },
     {
-      "id": "5.1-s09-value",
-      "item": "5.1",
+      "id": "6.1-s08-value",
+      "item": "6.1",
       "label": "Step",
       "title": "Recover the derivation",
       "span": "inline",
@@ -3657,184 +4566,8 @@
       }
     },
     {
-      "id": "5.2-s01-kernel",
-      "item": "5.2",
-      "label": "Step",
-      "title": "The relations between differentials",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.kerTotal_eq",
-          "lines": [
-            565,
-            567
-          ],
-          "sha256": "ab970fc899f021909f79518c62c86dc806db9eba4e9de3637a66a49c3ad2f333",
-          "title": "The relations between differentials",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.kerTotal_eq",
-            "lines": [
-              565,
-              573
-            ],
-            "sha256": "e78e7ec5cc6a23ba336aadbe55c70a155e097d6e3719250ab9de34b69e75dd9e",
-            "conclusion": "The kernel of $A^{(A)}\\to\\Omega_{A/k}$ is the submodule generated by the listed relations.",
-            "notation": [
-              {
-                "math": "$A^{(A)}$",
-                "lean": "S →₀ S"
-              },
-              {
-                "math": "$[a]\\mapsto da$",
-                "lean": "Finsupp.linearCombination S (KaehlerDifferential.D R S)"
-              },
-              {
-                "math": "The submodule of relations",
-                "lean": "KaehlerDifferential.kerTotal R S"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.2-s02-derivation",
-      "item": "5.2",
-      "label": "Step",
-      "title": "The quotient receives a derivation",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.derivationQuotKerTotal",
-          "lines": [
-            542,
-            550
-          ],
-          "sha256": "a347e11021a0ccca445884b9a5a0dcd7893add5a93c68015f562368a5096a1cf",
-          "title": "The quotient receives a derivation",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.derivationQuotKerTotal",
-            "lines": [
-              542,
-              550
-            ],
-            "sha256": "a347e11021a0ccca445884b9a5a0dcd7893add5a93c68015f562368a5096a1cf",
-            "conclusion": "Sending $a$ to the class of $[a]$ is a $k$-derivation.",
-            "notation": [
-              {
-                "math": "$Q$",
-                "lean": "(S →₀ S) ⧸ KaehlerDifferential.kerTotal R S"
-              },
-              {
-                "math": "The class of $[a]$",
-                "lean": "1𝖣a"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.2-s03-composite",
-      "item": "5.2",
-      "label": "Step",
-      "title": "The composite is the quotient map",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
-          "lines": [
-            556,
-            563
-          ],
-          "sha256": "bca1633dc6fb03266bb2f361e352e5a139e374cf1991234fa78d72855a0c17c0",
-          "title": "The composite is the quotient map",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.derivationQuotKerTotal_lift_comp_linearCombination",
-            "lines": [
-              556,
-              563
-            ],
-            "sha256": "bca1633dc6fb03266bb2f361e352e5a139e374cf1991234fa78d72855a0c17c0",
-            "conclusion": "The composite $A^{(A)}\\to\\Omega_{A/k}\\to Q$ is the quotient map.",
-            "notation": [
-              {
-                "math": "$\\Omega_{A/k}\\to Q$",
-                "lean": "(KaehlerDifferential.derivationQuotKerTotal R S).liftKaehlerDifferential"
-              },
-              {
-                "math": "The quotient map",
-                "lean": "Submodule.mkQ _"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.2-s04-conclude",
-      "item": "5.2",
-      "label": "Step",
-      "title": "Conclude that there are no other relations",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.kerTotal_eq",
-          "lines": [
-            569,
-            571
-          ],
-          "sha256": "88b31bb819647fdf09bd64ff6aac55f2068903cb111a7cc5771d7c5854fca6f7",
-          "title": "Conclude that there are no other relations",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.kerTotal_eq",
-            "lines": [
-              565,
-              573
-            ],
-            "sha256": "e78e7ec5cc6a23ba336aadbe55c70a155e097d6e3719250ab9de34b69e75dd9e",
-            "conclusion": "The kernel of the first map is contained in the kernel of the composite.",
-            "notation": [
-              {
-                "math": "The submodule of relations",
-                "lean": "KaehlerDifferential.kerTotal R S"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.3-s01-basis",
-      "item": "5.3",
+      "id": "6.2-s01-basis",
+      "item": "6.2",
       "label": "Step",
       "title": "Differentials of a polynomial algebra",
       "span": "inline",
@@ -3874,482 +4607,8 @@
       }
     },
     {
-      "id": "5.3-s02-gradient",
-      "item": "5.3",
-      "label": "Step",
-      "title": "Map differentials to partial derivatives",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-          "lines": [
-            36,
-            36
-          ],
-          "sha256": "fb002a954a5bd0ce5001554f3c73cc11babe73cc15e9712d6032bc091b98faae",
-          "title": "Map differentials to partial derivatives",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-            "lines": [
-              34,
-              59
-            ],
-            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
-            "conclusion": "The derivation with $X_s\\mapsto e_s$ induces $\\theta:\\Omega_{P/k}\\to F$.",
-            "notation": [
-              {
-                "math": "$F$",
-                "lean": "σ →₀ MvPolynomial σ R"
-              },
-              {
-                "math": "$e_s$",
-                "lean": "Finsupp.single s 1"
-              }
-            ],
-            "bookkeeping": "`mkDerivation` is the derivation with prescribed values on the variables; `mvPolynomialBasis_repr_apply` identifies its coordinates with the partial derivatives."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.3-s03-inverse",
-      "item": "5.3",
-      "label": "Step",
-      "title": "Define the inverse on the basis",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-          "lines": [
-            37,
-            37
-          ],
-          "sha256": "680e6164bbaa47e1f562e1182b831b223af959ec7eb85fba84b2fe538c1bc867",
-          "title": "Define the inverse on the basis",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-            "lines": [
-              34,
-              59
-            ],
-            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
-            "conclusion": "The map $\\eta$ sends $e_s$ to $dX_s$.",
-            "notation": [
-              {
-                "math": "$dX_s$",
-                "lean": "D _ _ (MvPolynomial.X s)"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.3-s04-agree",
-      "item": "5.3",
-      "label": "Step",
-      "title": "Compare two derivations on the variables",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-          "lines": [
-            44,
-            59
-          ],
-          "sha256": "54a6aa921af16afe53bbbc4bcf3e82da0377a3c919aa3fc8283f0399dff67d46",
-          "title": "Compare two derivations on the variables",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialEquiv",
-            "lines": [
-              34,
-              59
-            ],
-            "sha256": "0287efe2622468b43646d717fcee568955cf3da07fc7c9a92fd9afc336f8c94f",
-            "conclusion": "The composite $\\eta\\circ\\theta$ fixes $df$ for every polynomial $f$.",
-            "notation": [
-              {
-                "math": "$f$",
-                "lean": "a"
-              }
-            ],
-            "bookkeeping": "Lean proves this by induction on the polynomial: constants, sums, and multiplication by a variable."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s01-sequence",
-      "item": "5.4",
-      "label": "Step",
-      "title": "The conormal sequence",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
-          "lines": [
-            864,
-            867
-          ],
-          "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
-          "title": "The conormal sequence",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
-            "lines": [
-              864,
-              867
-            ],
-            "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
-            "conclusion": "The sequence is exact at $A\\otimes_P\\Omega_{P/k}$.",
-            "notation": [
-              {
-                "math": "$k$, $P$, $A$",
-                "lean": "R, A, B"
-              },
-              {
-                "math": "$\\delta$",
-                "lean": "kerCotangentToTensor R A B"
-              },
-              {
-                "math": "$\\beta$",
-                "lean": "KaehlerDifferential.mapBaseChange R A B"
-              }
-            ],
-            "bookkeeping": "Exactness at $\\Omega_{A/k}$ is the next lemma, `mapBaseChange_surjective`."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s02-linear",
-      "item": "5.4",
-      "label": "Step",
-      "title": "Differentials of a multiple",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.kerToTensor",
-          "lines": [
-            794,
-            797
-          ],
-          "sha256": "c6288dfc9e5c8f1ce258b7c179d4b0ef5ef3d4f53ef5f20e856b6f75f0344e1a",
-          "title": "Differentials of a multiple",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.kerToTensor",
-            "lines": [
-              790,
-              797
-            ],
-            "sha256": "f808bd7444c6962cea05113fb94efba92ab790cd8750b3c523e95e3fd77778e0",
-            "conclusion": "The map $x\\mapsto1\\otimes dx$ on $\\mathfrak a$ is $P$-linear.",
-            "notation": [
-              {
-                "math": "$p$, $x$",
-                "lean": "r, x"
-              },
-              {
-                "math": "$\\bar x=0$",
-                "lean": "RingHom.mem_ker.mp x.prop"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s03-defined",
-      "item": "5.4",
-      "label": "Step",
-      "title": "The first map is well defined",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.kerCotangentToTensor",
-          "lines": [
-            801,
-            810
-          ],
-          "sha256": "a76afa86f3f597b1691f3ad32c5078a11c2857a127846b46a28ed4e523a69cf6",
-          "title": "The first map is well defined",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.kerCotangentToTensor",
-            "lines": [
-              801,
-              810
-            ],
-            "sha256": "a76afa86f3f597b1691f3ad32c5078a11c2857a127846b46a28ed4e523a69cf6",
-            "conclusion": "The map $x\\mapsto1\\otimes dx$ vanishes on $\\mathfrak a^2$.",
-            "notation": [
-              {
-                "math": "$\\mathfrak a$",
-                "lean": "RingHom.ker (algebraMap A B)"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s04-complex",
-      "item": "5.4",
-      "label": "Step",
-      "title": "The composite is zero",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-          "lines": [
-            825,
-            828
-          ],
-          "sha256": "9e7bc238d8d95c878bfe2b9f9b3ade27e5812a979b0857b327c01a9e85010495",
-          "title": "The composite is zero",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-            "lines": [
-              818,
-              862
-            ],
-            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
-            "conclusion": "The image of $\\delta$ is contained in the kernel of $\\beta$.",
-            "notation": [
-              {
-                "math": "$\\beta(1\\otimes dx)=d\\bar x$",
-                "lean": "mapBaseChange_tmul, map_D"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s05-represent",
-      "item": "5.4",
-      "label": "Step",
-      "title": "Represent the element over the polynomial side",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-          "lines": [
-            830,
-            832
-          ],
-          "sha256": "2779662ca27f8051adf94c80f7868936840bda89e96511f82d20cb031219f935",
-          "title": "Represent the element over the polynomial side",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-            "lines": [
-              818,
-              862
-            ],
-            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
-            "conclusion": "Every element of $A\\otimes_P\\Omega_{P/k}$ has the form $1\\otimes\\omega_0$ with $\\omega_0\\in\\Omega_{P/k}$.",
-            "notation": [
-              {
-                "math": "$\\omega_0$",
-                "lean": "x"
-              }
-            ],
-            "bookkeeping": "The next step writes $\\omega_0$ as a finite sum $\\sum_ix_i\\,dp_i$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s06-lift",
-      "item": "5.4",
-      "label": "Step",
-      "title": "Lift the relations",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.ker_map_of_surjective",
-          "lines": [
-            716,
-            724
-          ],
-          "sha256": "111b2a8ded1acf521a140e0bdc5e89e4f7425fc832da3d8105b0b82b0d15034e",
-          "title": "Lift the relations",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.ker_map_of_surjective",
-            "lines": [
-              716,
-              724
-            ],
-            "sha256": "111b2a8ded1acf521a140e0bdc5e89e4f7425fc832da3d8105b0b82b0d15034e",
-            "conclusion": "An element of $\\Omega_{P/k}$ that maps to zero in $\\Omega_{A/k}$ is represented by an element of $P^{(P)}$ that maps to zero in $A^{(A)}$.",
-            "notation": [
-              {
-                "math": "$P^{(P)}\\to A^{(A)}$",
-                "lean": "finsupp_map"
-              },
-              {
-                "math": "$[p]\\mapsto dp$",
-                "lean": "Finsupp.linearCombination A (D R A)"
-              }
-            ],
-            "bookkeeping": "The lemma `kerTotal_map'` says that the relations for $A$ are the images of those for $P$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s07-fibres",
-      "item": "5.4",
-      "label": "Step",
-      "title": "Group the terms by their image",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-          "lines": [
-            845,
-            847
-          ],
-          "sha256": "2a633995a606f5a78b02ec716a1044c9b93dfb55814de2e959c6c1be082f7b71",
-          "title": "Group the terms by their image",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-            "lines": [
-              818,
-              862
-            ],
-            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
-            "conclusion": "For each $a\\in A$, the sum of the $x_i$ with $\\bar p_i=a$ lies in $\\mathfrak a$.",
-            "notation": [
-              {
-                "math": "$a$",
-                "lean": "c"
-              },
-              {
-                "math": "$p_i$, $x_i$",
-                "lean": "i, x i"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.4-s08-image",
-      "item": "5.4",
-      "label": "Step",
-      "title": "Write the element as an image",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-          "lines": [
-            848,
-            862
-          ],
-          "sha256": "73ae43c5a918a5477f4f81a2dfebe79d3a040e503b7771527593b5389097107f",
-          "title": "Write the element as an image",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.range_kerCotangentToTensor",
-            "lines": [
-              818,
-              862
-            ],
-            "sha256": "0e3865039597116bae409f186db8831133199634daf6d247991aaf7165e2b723",
-            "conclusion": "For each $a$, the terms with $\\bar p_i=a$ add up to an element of the image of $\\delta$.",
-            "notation": [
-              {
-                "math": "$a$, $q_a$",
-                "lean": "c, a"
-              },
-              {
-                "math": "$p_i-q_a+\\mathfrak a^2$",
-                "lean": "Ideal.toCotangent _ ⟨i - a, _⟩"
-              }
-            ],
-            "bookkeeping": "Lean treats one $a$ at a time; `sum_mem` adds the results."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.5-s01-bijection",
-      "item": "5.5",
+      "id": "6.3-s01-bijection",
+      "item": "6.3",
       "label": "Step",
       "title": "Lifts correspond to derivations",
       "span": "inline",
@@ -4397,8 +4656,8 @@
       }
     },
     {
-      "id": "5.5-s02-product",
-      "item": "5.5",
+      "id": "6.3-s02-product",
+      "item": "6.3",
       "label": "Step",
       "title": "Multiply two values of the sum",
       "span": "display",
@@ -4445,8 +4704,8 @@
       }
     },
     {
-      "id": "5.5-s03-leibniz",
-      "item": "5.5",
+      "id": "6.3-s03-leibniz",
+      "item": "6.3",
       "label": "Step",
       "title": "Multiplicativity is the Leibniz rule",
       "span": "inline",
@@ -4490,8 +4749,8 @@
       }
     },
     {
-      "id": "5.6-s01-statement",
-      "item": "5.6",
+      "id": "6.4-s01-statement",
+      "item": "6.4",
       "label": "Step",
       "title": "Vanishing of differentials and uniqueness of lifts",
       "span": "inline",
@@ -4514,7 +4773,7 @@
               120
             ],
             "sha256": "c32c41d15fca984eaaa92f91739ca27dc74daba35289c2734add9e4659297c78",
-            "conclusion": "An algebra is formally unramified if and only if infinitesimal lifts are unique.",
+            "conclusion": "The module of differentials vanishes if and only if infinitesimal lifts are unique.",
             "notation": [
               {
                 "math": "$\\Omega_{A/k}=0$",
@@ -4534,8 +4793,8 @@
       }
     },
     {
-      "id": "5.6-s02-unique",
-      "item": "5.6",
+      "id": "6.4-s02-unique",
+      "item": "6.4",
       "label": "Step",
       "title": "No differentials, no second lift",
       "span": "inline",
@@ -4574,8 +4833,8 @@
       }
     },
     {
-      "id": "5.6-s03-two",
-      "item": "5.6",
+      "id": "6.4-s03-two",
+      "item": "6.4",
       "label": "Step",
       "title": "Two lifts of the identity",
       "span": "inline",
@@ -4614,8 +4873,8 @@
       }
     },
     {
-      "id": "5.6-s04-vanish",
-      "item": "5.6",
+      "id": "6.4-s04-vanish",
+      "item": "6.4",
       "label": "Step",
       "title": "All differentials vanish",
       "span": "inline",
@@ -4655,42 +4914,41 @@
       }
     },
     {
-      "id": "5.7-s01-bijection",
-      "item": "5.7",
+      "id": "6.5-s01-statement",
+      "item": "6.5",
       "label": "Step",
-      "title": "Retractions correspond to sections",
+      "title": "Formal smoothness and infinitesimal lifting",
       "span": "inline",
       "targets": [
         {
           "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Kaehler",
-          "declaration": "retractionKerCotangentToTensorEquivSection",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
           "lines": [
-            324,
-            326
+            370,
+            373
           ],
-          "sha256": "8b8171362c9abd9b83ebe3c0b55481e95b70b9bd1971e780e11a423a792e4cb8",
-          "title": "Retractions correspond to sections",
+          "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
+          "title": "Formal smoothness and infinitesimal lifting",
           "role": "key",
           "context": {
-            "declaration": "retractionKerCotangentToTensorEquivSection",
+            "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
             "lines": [
-              324,
-              370
+              370,
+              373
             ],
-            "sha256": "39d473e6b57c4f72d312819fc63b4b2d2bb80a261f03a9e7bf5d09017d38c49a",
-            "conclusion": "Retractions of $\\delta$ correspond bijectively to $k$-algebra sections of $P/\\mathfrak a^2\\to A$.",
+            "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
+            "conclusion": "Mathlib's condition holds if and only if every homomorphism to a quotient by a square-zero ideal has a lift.",
             "notation": [
               {
-                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
-                "lean": "l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id"
+                "math": "$\\Omega_{A/k}$ is projective and $H_1(\\mathit{N\\!L}_{A/k})=0$",
+                "lean": "FormallySmooth R A"
               },
               {
-                "math": "$P/\\mathfrak a^2\\to A$",
-                "lean": "(IsScalarTower.toAlgHom R P S).kerSquareLift"
+                "math": "Reduction of maps modulo $I$",
+                "lean": "(Ideal.Quotient.mkₐ R I).comp"
               }
-            ],
-            "bookkeeping": "Lean first replaces $P$ by $P/\\mathfrak a^2$, so that the kernel has square zero."
+            ]
           }
         }
       ],
@@ -4700,11 +4958,145 @@
       }
     },
     {
-      "id": "5.7-s02-lift",
-      "item": "5.7",
+      "id": "6.5-s02-sequence",
+      "item": "6.5",
+      "label": "Step",
+      "title": "The conormal sequence",
+      "span": "display",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Basic",
+          "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
+          "lines": [
+            864,
+            867
+          ],
+          "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
+          "title": "The conormal sequence",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
+            "lines": [
+              864,
+              867
+            ],
+            "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
+            "conclusion": "The sequence is exact at $A\\otimes_P\\Omega_{P/k}$.",
+            "notation": [
+              {
+                "math": "$k$, $P$, $A$",
+                "lean": "R, A, B"
+              },
+              {
+                "math": "$\\delta$",
+                "lean": "kerCotangentToTensor R A B"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "KaehlerDifferential.mapBaseChange R A B"
+              }
+            ],
+            "bookkeeping": "Exactness at $\\Omega_{A/k}$ is the next lemma, `mapBaseChange_surjective`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.5-s03-free",
+      "item": "6.5",
+      "label": "Step",
+      "title": "The middle term is free",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
+          "declaration": "KaehlerDifferential.mvPolynomialBasis",
+          "lines": [
+            63,
+            65
+          ],
+          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+          "title": "The middle term is free",
+          "role": "key",
+          "context": {
+            "declaration": "KaehlerDifferential.mvPolynomialBasis",
+            "lines": [
+              63,
+              65
+            ],
+            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
+            "conclusion": "The module $\\Omega_{P/k}$ has a basis, so its base change to $A$ is free.",
+            "notation": [
+              {
+                "math": "$P$",
+                "lean": "MvPolynomial σ R"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.5-s04-summand",
+      "item": "6.5",
+      "label": "Step",
+      "title": "Projectivity and injectivity amount to a retraction",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.FormallySmooth.iff_split_injection",
+          "lines": [
+            290,
+            299
+          ],
+          "sha256": "0853b8226ea6edf87291ba100d9a40292fbb70c6a5d2096966c04304d1e2bd86",
+          "title": "Projectivity and injectivity amount to a retraction",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.iff_split_injection",
+            "lines": [
+              290,
+              302
+            ],
+            "sha256": "ebb4dd2eaa9c59740794e32005036b58b3ef88aa97289db72119350a0e454bd6",
+            "conclusion": "Mathlib's condition holds if and only if $\\delta$ has a retraction.",
+            "notation": [
+              {
+                "math": "$\\delta$",
+                "lean": "kerCotangentToTensor R P A"
+              },
+              {
+                "math": "$\\beta$",
+                "lean": "KaehlerDifferential.mapBaseChange R P A"
+              }
+            ],
+            "bookkeeping": "Lean proves both directions at once, for any formally smooth $P$ that maps onto $A$. If $\\Omega_{A/k}$ is projective and $\\delta$ is injective, the conormal sequence splits; conversely, a retraction $\\rho$ makes $\\Omega_{A/k}\\cong\\ker\\rho$ a direct summand of a free module."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.5-s05-lift",
+      "item": "6.5",
       "label": "Step",
       "title": "Describe every lift",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",
@@ -4745,8 +5137,8 @@
       }
     },
     {
-      "id": "5.7-s03-vanish",
-      "item": "5.7",
+      "id": "6.5-s06-vanish",
+      "item": "6.5",
       "label": "Step",
       "title": "The retraction condition",
       "span": "inline",
@@ -4790,219 +5182,42 @@
       }
     },
     {
-      "id": "5.8-s01-statement",
-      "item": "5.8",
-      "label": "Step",
-      "title": "Formal smoothness and infinitesimal lifting",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
-          "lines": [
-            370,
-            373
-          ],
-          "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
-          "title": "Formal smoothness and infinitesimal lifting",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
-            "lines": [
-              370,
-              373
-            ],
-            "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
-            "conclusion": "An algebra is formally smooth if and only if it has the infinitesimal lifting property.",
-            "notation": [
-              {
-                "math": "Reduction of maps modulo $I$",
-                "lean": "(Ideal.Quotient.mkₐ R I).comp"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.8-s02-free",
-      "item": "5.8",
-      "label": "Step",
-      "title": "The middle term is free",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialBasis",
-          "lines": [
-            63,
-            65
-          ],
-          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-          "title": "The middle term is free",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialBasis",
-            "lines": [
-              63,
-              65
-            ],
-            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-            "conclusion": "The module $\\Omega_{P/k}$ has a basis, so its base change to $A$ is free.",
-            "notation": [
-              {
-                "math": "$P$",
-                "lean": "MvPolynomial σ R"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.8-s03-split",
-      "item": "5.8",
-      "label": "Step",
-      "title": "A projective quotient splits the sequence",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.comp_surjective",
-          "lines": [
-            84,
-            89
-          ],
-          "sha256": "5ff9217d80bc869f037572ed821b83da93b5998d5e08755a76f03e1e7f112954",
-          "title": "A projective quotient splits the sequence",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.comp_surjective",
-            "lines": [
-              80,
-              109
-            ],
-            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
-            "conclusion": "If $\\delta$ is injective and $\\Omega_{A/k}$ is projective, then $\\delta$ has a retraction.",
-            "notation": [
-              {
-                "math": "$\\rho$",
-                "lean": "l"
-              },
-              {
-                "math": "$\\delta$",
-                "lean": "P.toExtension.cotangentComplex"
-              },
-              {
-                "math": "$\\beta$",
-                "lean": "P.toExtension.toKaehler"
-              }
-            ],
-            "bookkeeping": "`split_tfae'` is the splitting lemma for exact sequences."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.8-s04-summand",
-      "item": "5.8",
-      "label": "Step",
-      "title": "A retraction gives projectivity and injectivity",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.iff_split_injection",
-          "lines": [
-            290,
-            299
-          ],
-          "sha256": "0853b8226ea6edf87291ba100d9a40292fbb70c6a5d2096966c04304d1e2bd86",
-          "title": "A retraction gives projectivity and injectivity",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.iff_split_injection",
-            "lines": [
-              290,
-              302
-            ],
-            "sha256": "ebb4dd2eaa9c59740794e32005036b58b3ef88aa97289db72119350a0e454bd6",
-            "conclusion": "The algebra $A$ is formally smooth if and only if $\\delta$ has a retraction.",
-            "notation": [
-              {
-                "math": "$\\delta$",
-                "lean": "kerCotangentToTensor R P A"
-              },
-              {
-                "math": "$\\beta$",
-                "lean": "KaehlerDifferential.mapBaseChange R P A"
-              }
-            ],
-            "bookkeeping": "Lean proves both directions at once, for any formally smooth $P$ that maps onto $A$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.8-s05-section",
-      "item": "5.8",
+      "id": "6.5-s07-section",
+      "item": "6.5",
       "label": "Step",
       "title": "Replace the retraction by a section",
       "span": "inline",
       "targets": [
         {
           "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+          "module": "Mathlib.RingTheory.Smooth.Kaehler",
+          "declaration": "retractionKerCotangentToTensorEquivSection",
           "lines": [
-            330,
-            335
+            324,
+            326
           ],
-          "sha256": "959f471612d791e6adb602ed5f1a201aaf80837032d2e6c39456ddeca0540dc5",
+          "sha256": "8b8171362c9abd9b83ebe3c0b55481e95b70b9bd1971e780e11a423a792e4cb8",
           "title": "Replace the retraction by a section",
           "role": "key",
           "context": {
-            "declaration": "Algebra.FormallySmooth.iff_split_surjection",
+            "declaration": "retractionKerCotangentToTensorEquivSection",
             "lines": [
-              330,
-              335
+              324,
+              370
             ],
-            "sha256": "959f471612d791e6adb602ed5f1a201aaf80837032d2e6c39456ddeca0540dc5",
-            "conclusion": "The algebra $A$ is formally smooth if and only if $P/\\mathfrak a^2\\to A$ has a $k$-algebra section.",
+            "sha256": "39d473e6b57c4f72d312819fc63b4b2d2bb80a261f03a9e7bf5d09017d38c49a",
+            "conclusion": "Retractions of $\\delta$ correspond bijectively to $k$-algebra sections of $P/\\mathfrak a^2\\to A$.",
             "notation": [
               {
-                "math": "$P\\to A$",
-                "lean": "f"
+                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
+                "lean": "l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id"
               },
               {
                 "math": "$P/\\mathfrak a^2\\to A$",
-                "lean": "f.kerSquareLift"
-              },
-              {
-                "math": "$\\sigma$",
-                "lean": "g"
+                "lean": "(IsScalarTower.toAlgHom R P S).kerSquareLift"
               }
-            ]
+            ],
+            "bookkeeping": "Lean first replaces $P$ by $P/\\mathfrak a^2$, so that the kernel has square zero."
           }
         }
       ],
@@ -5012,8 +5227,8 @@
       }
     },
     {
-      "id": "5.8-s06-polynomial",
-      "item": "5.8",
+      "id": "6.5-s08-polynomial",
+      "item": "6.5",
       "label": "Step",
       "title": "Lift on the polynomial algebra",
       "span": "inline",
@@ -5056,8 +5271,8 @@
       }
     },
     {
-      "id": "5.8-s07-factor",
-      "item": "5.8",
+      "id": "6.5-s09-factor",
+      "item": "6.5",
       "label": "Step",
       "title": "The lift kills the square of the kernel",
       "span": "inline",
@@ -5100,8 +5315,8 @@
       }
     },
     {
-      "id": "5.8-s08-compose",
-      "item": "5.8",
+      "id": "6.5-s10-compose",
+      "item": "6.5",
       "label": "Step",
       "title": "Compose with the section",
       "span": "inline",
@@ -5144,8 +5359,8 @@
       }
     },
     {
-      "id": "5.8-s09-converse",
-      "item": "5.8",
+      "id": "6.5-s11-converse",
+      "item": "6.5",
       "label": "Step",
       "title": "Lift the identity",
       "span": "inline",

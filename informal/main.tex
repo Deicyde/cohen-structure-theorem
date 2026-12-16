@@ -16,10 +16,16 @@
 % Do not leave one line of a paragraph alone at a page break.
 \clubpenalty=10000
 \widowpenalty=10000
+% Fill each page.  With a ragged bottom, the class's bonus for a break before a
+% heading or around a numbered result would win over every later break and leave
+% the foot of the page empty.
+\makeatletter
+\AtBeginDocument{\@secpenalty=0 \@beginparpenalty=0 \@endparpenalty=0 \@itempenalty=0 }
+\makeatother
 
 \usepackage[T1]{fontenc}
 \usepackage{lmodern}
-\usepackage[letterpaper,margin=1.15in]{geometry}
+\usepackage[letterpaper,margin=1in]{geometry}
 \usepackage{amsmath,amssymb}
 \usepackage{amsthm}
 \usepackage{xcolor}
@@ -44,27 +50,46 @@
 
 \maketitle
 
-This is an informal account of how Cohen's structure theorem~\cite{cohen} for complete
-local rings containing a field is proved in TauCeti~\cite{library}, which builds on
-Mathlib~\cite{mathlib}.  It is intended to be read with the
-\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}.
+A complete Noetherian local ring that contains a field is a quotient of a ring of formal power
+series over its residue field. This is the equal characteristic case of Cohen's structure
+theorem~\cite{cohen}, and the subject of this paper. We follow the proof that has been formalized in
+the Lean library TauCeti~\cite{library}, which builds on Mathlib~\cite{mathlib}. In the
+\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, the statements and the
+steps of the proofs are linked to the Lean code.
+
+The proof has two parts. A complete local ring $R$ containing a field contains a copy of its
+residue field $\kappa$, called a coefficient field (Sections~\ref{sec:1} and~\ref{sec:2}). Power
+series over $\kappa$ can then be evaluated at generators $x_1,\dots,x_n$ of the maximal ideal, which
+gives a surjection $\pow\kappa\longrightarrow R$ (Sections~\ref{sec:3} and~\ref{sec:4}).
+Section~\ref{sec:5} turns to rings such as the $p$-adic integers, which contain no field: there
+$\kappa$ is replaced by its ring of Witt vectors, at least when $\kappa$ is perfect.
+Section~\ref{sec:6} relates our definitions to those of Mathlib, which use differentials.
+Hochster's notes~\cite{hochster} prove the structure theorem in all characteristics by other means,
+with Hensel's lemma and $p$-bases in place of formal smoothness.
 
 \input{sections}
 
 \begin{thebibliography}{9}
 \raggedright
+\setlength{\itemsep}{2pt}\setlength{\parsep}{0pt}
 \bibitem{cohen} I. S. Cohen, On the structure and ideal theory of complete local
   rings, \emph{Trans. Amer. Math. Soc.} \textbf{59} (1946), 54--106.
-\bibitem{library}
-  The TauCeti contributors, \emph{TauCeti}, a library of
-  formal mathematics in Lean~4, \url{https://github.com/TauCetiProject/TauCeti}, commit
-  \texttt{37f5e9dce5ac83d2825198ac72d7f5d64eb26c85}.
+\bibitem{hochster} M. Hochster, \emph{The structure theory of complete local rings}, lecture notes,
+  University of Michigan,
+  \url{https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2026/04/Structure.pdf}.
 \bibitem{mathlib}
   The mathlib community, \emph{Mathlib}, the mathematical library of Lean~4,
   \url{https://github.com/leanprover-community/mathlib4}, commit
-  \texttt{1b1ccf4b088b32fa3f23f2de1127433254a81e1e}.
+  \href{https://github.com/leanprover-community/mathlib4/tree/1b1ccf4b088b32fa3f23f2de1127433254a81e1e}{\texttt{1b1ccf4b088b}}.
+\bibitem{rabinoff} J. Rabinoff, The theory of Witt vectors,
+  \href{https://arxiv.org/abs/1409.7445}{arXiv:1409.7445}, 2014.
+\bibitem{serre} J.-P. Serre, \emph{Local Fields}, Graduate Texts in Mathematics~67, Springer, 1979.
 \bibitem{reference} The Stacks project authors, \emph{The Stacks project},
   \url{https://stacks.math.columbia.edu}, 2026.
+\bibitem{library}
+  The TauCeti contributors, \emph{TauCeti}, a library of
+  formal mathematics in Lean~4, \url{https://github.com/TauCetiProject/TauCeti}, commit
+  \href{https://github.com/TauCetiProject/TauCeti/tree/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85}{\texttt{37f5e9dce5ac}}.
 \end{thebibliography}
 
 \end{document}

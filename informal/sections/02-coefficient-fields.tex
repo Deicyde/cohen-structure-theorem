@@ -1,8 +1,9 @@
-Let $k$ be a ring. A $k$-algebra $A$ is \fcnotion{Algebra.FormallyUnramified}{formally unramified} over $k$ if
-$\Omega_{A/k}=0$. Equivalently (\itemref{5.6}),
-\fcnotion[Uniqueness of infinitesimal lifts]{Algebra.FormallyUnramified.iff_comp_injective}{infinitesimal
-lifts are unique}: for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
-$k$-algebra homomorphism $A\longrightarrow B/I$ has at most one lift $A\longrightarrow B$.
+Let $k$ be a ring. A $k$-algebra $A$ is
+\fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{formally
+unramified} over $k$ if, for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
+$k$-algebra homomorphism $A\longrightarrow B/I$ has at most one
+lift $A\longrightarrow B$~\cite[Tag~00UN]{reference}. Mathlib's definition is that the module of
+differentials of $A$ over $k$ is zero, which is equivalent (\itemref{6.4}).
 
 A ring $R$ is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for an ideal $I$ if
 $\bigcap_nI^n=0$ and, for every sequence $(a_n)$ in $R$ with $a_m\equiv a_n\pmod{I^m}$ whenever
@@ -17,7 +18,8 @@ Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
 to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
 We call $R$ a \emph{complete local ring} if it is complete for $\fm$. If
 $s:\kappa\longrightarrow R$ is a ring homomorphism with $\pi\circ s=\id_\kappa$, its image is
-called a \emph{coefficient field} of $R$.
+called a \emph{coefficient field} of $R$: it is a subfield of $R$ that $\pi$ maps isomorphically onto
+$\kappa$~\cite[p.~1]{hochster}.
 
 \begin{theorem}[id=2.1]{Lifting the residue field}
 Let $R$ be a complete local ring that is an algebra over a ring $k$. If $\kappa$ is formally smooth
@@ -71,3 +73,50 @@ need not be perfect, but $R$ is also an algebra over the prime field $\Fp\subset
 \proofstep{2.2-s03-charp}{Apply the argument over the prime field}{Since $\Fp$ is perfect, the same
 argument over $\Fp$ gives $s$.}
 \end{proofpassage}
+
+For Noetherian $R$, two other proofs of \itemref{2.2} are given in~\cite{hochster}: by Hensel's lemma
+when $R$ contains a field of characteristic zero (p.~4), and by lifting a $p$-base of $\kappa$ when
+$R$ has characteristic $p$ (p.~12).
+
+\begin{textresult}{example}{2.3}{Two coefficient fields}
+Let $\kappa=\Fp(t)$ and $R=\ps\kappa x$, a complete local ring with maximal ideal $(x)$ and residue
+field $\kappa$. The constants form a coefficient field. To find another, note that if $g\in\Fp[t]$
+is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$, so it is a unit of $R$. Hence
+$t\mapsto t+x$ extends to a ring homomorphism $s:\kappa\longrightarrow R$, and
+$\pi\circ s=\id_\kappa$. Its image $\Fp(t+x)$ is a coefficient field that does not contain $t$,
+because the only element of the image that reduces to $t$ is $s(t)=t+x$.
+
+By \itemref{2.1} with $k=\Fp$, the field $\kappa$ is therefore not formally unramified over $\Fp$.
+This is typical. A Noetherian complete local ring of characteristic $p$ that is not a field has more
+than one coefficient field whenever its residue field is not perfect~\cite[p.~13]{hochster}, and
+exactly one when it is perfect (\itemref{5.4}).
+\end{textresult}
+
+\begin{textresult}{example}{2.4}{Completeness is needed}
+Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
+from~\cite[pp.~2--3]{hochster}. It is a local ring containing the field $\mathbb R$, and its residue
+field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$. A ring homomorphism $s:\mathbb C\longrightarrow R$
+would give an element $s(i)$ of $R\subseteq\mathbb R(x)$ with square $-1$. There is none, since the
+square of a rational function is nonnegative at every real number where it is defined. So $R$ has no
+coefficient field.
+
+Its completion $\widehat R=\invlim R/\fm^n$ has one by \itemref{2.2}, and we can write it down. Let
+$u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
+$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and the element
+$\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
+satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
+$\widehat R$. The partial sums $x$, $x+\tfrac12xu$, $\dots$ represent the values at the class of $x$
+of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.1}, taken with $k=\mathbb R$.
+\end{textresult}
+
+\begin{textresult}{example}{2.5}{A coefficient field that is not a subalgebra}
+In \itemref{2.2}, the homomorphism $s$ cannot always be chosen linear over the given field. Let
+$\kappa=\Fp(\tau)$ and $R=\ps\kappa u$, and make $R$ an algebra over the field $k=\Fp(t)$ by
+$t\mapsto\tau^p-u$; this is possible because a nonzero polynomial in $\tau^p-u$ has a nonzero
+constant term, so it is a unit of $R$. The image of $t$ in $\kappa$ is $\tau^p$. If
+$s:\kappa\longrightarrow R$ is a $k$-algebra homomorphism with $\pi\circ s=\id_\kappa$, then
+$s(\tau)=\tau+w$ for some $w\in(u)$, and $\tau^p-u=s(\tau^p)=s(\tau)^p=\tau^p+w^p$. So
+$u=-w^p\in(u^p)$, which is false. By \itemref{2.1}, the extension $\kappa/k$ is therefore not
+formally smooth: the hypothesis that $K$ is perfect cannot be dropped from \itemref{1.2}, and this
+is why the proof of \itemref{2.2} replaces $k$ by $\Fp$.
+\end{textresult}

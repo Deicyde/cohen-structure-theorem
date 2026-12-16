@@ -7,18 +7,21 @@
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
 % the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/12/14 v1.2 notation]
+\ProvidesPackage{notation}[2026/12/15 v1.3 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
 \RequirePackage{tikz}
 \usetikzlibrary{arrows.meta}
 
-% Number systems and the prime field.
+% Number systems, the prime field and the p-adic integers.
 \providecommand\N{\mathbb{N}}
+\providecommand\Z{\mathbb{Z}}
+\providecommand\Q{\mathbb{Q}}
 \providecommand\Fp{\mathbb{F}_p}
+\providecommand\Zp{\mathbb{Z}_p}
 
-% The kernel of k[A] -> A, and the naive cotangent complex.
+% The kernel of a surjection onto A, and the naive cotangent complex.
 \newcommand\fa{\mathfrak{a}}
 \newcommand\NL{\mathit{N\!L}}
 
@@ -36,6 +39,8 @@
 % Polynomials and power series in the variables X_1, ..., X_n.
 \newcommand\pol[1]{#1[X_1,\dots,X_n]}
 \newcommand\pow[1]{#1[\mkern-2mu[X_1,\dots,X_n]\mkern-2mu]}
+% Power series in other variables: \ps{k}{t} is k[[t]].
+\newcommand\ps[2]{#1[\mkern-2mu[#2]\mkern-2mu]}
 
 % Standing hypotheses (one \fcdefhyp per key of hypotheses.json).
 \fcdefhyp{\hypCompleteLocal}{complete-local}{$R$ is a complete local ring containing a field}

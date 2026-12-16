@@ -108,35 +108,46 @@ def read_targets(config, library, packages=None):
     return result
 
 
+RESULT_KINDS = ('lemma', 'proposition', 'theorem', 'corollary', 'example')
+
+
 def mathlib_results(config, item_ids):
-    """The numbered results that Mathlib proves: `{id: kind}`.
+    """The numbered results that are not statements of TauCeti: `{id: kind}`.
 
     items.json holds only statements of TauCeti, so these are listed beside the steps
-    that link them. Every step of such a result must point into Mathlib, and every
-    step belongs to exactly one of the two lists.
+    that link them. A result with `"links": "mathlib"` is one that Mathlib proves: it
+    has a linked step, and all its steps point into Mathlib. A result with
+    `"links": "none"` is the text's own, an example or a result that neither library
+    states, and it owns no step. Every step belongs to an item or to a result.
     """
-    results = {}
+    results, linked = {}, set()
     for row in config.get('results', []):
         rid = row.get('id')
         if not isinstance(rid, str) or not re.fullmatch(r'[1-9][0-9]*\.[1-9][0-9]*', rid) or rid in results:
-            raise ValueError(f'invalid or repeated Mathlib result: {rid}')
+            raise ValueError(f'invalid or repeated result: {rid}')
         if rid in item_ids:
             raise ValueError(f'{rid}: a result cannot also be an item of items.json')
-        if row.get('kind') not in ('lemma', 'proposition') or not row.get('title'):
-            raise ValueError(f'{rid}: a Mathlib result needs a kind and a title')
+        if row.get('kind') not in RESULT_KINDS or not row.get('title'):
+            raise ValueError(f'{rid}: a result needs a kind and a title')
+        if row.get('links') not in ('mathlib', 'none'):
+            raise ValueError(f'{rid}: a result links to mathlib or to none')
         results[rid] = row['kind']
+        if row['links'] == 'mathlib':
+            linked.add(rid)
     used = set()
     for step in config['steps']:
         item = step['item']
         if not step['id'].startswith(item + '-'):
             raise ValueError(f'{step["id"]}: step belongs to another item')
-        if item in results:
+        if item in linked:
             used.add(item)
             if any(target.get('package') != 'mathlib' for target in step['targets']):
                 raise ValueError(f'{step["id"]}: a Mathlib result must link to Mathlib')
+        elif item in results:
+            raise ValueError(f'{step["id"]}: a result that links to none cannot own a step')
         elif item not in item_ids:
             raise ValueError(f'{step["id"]}: step refers to an unknown item')
-    if used != set(results):
+    if used != linked:
         raise ValueError('a Mathlib result has no linked step')
     return results
 
@@ -198,11 +209,43 @@ def equation_box(geo, start, end, dimensions, pad, sp_per_bp):
             width+2*pad, height+depth+2*pad]
 
 
+ACCENT_BP = 3.5       # ink thinner than this is not a line of text
+ACCENT_GAP_BP = 2.0   # an accent is at most this far above the line it belongs to
+
+
+def join_accents(page):
+    """Count as ink the blank rows between a line of text and the accents over it.
+
+    The marker tool reads every run of ink rows as one line. A tilde over a capital letter
+    can lie above everything else on its line, with blank rows below it. Read as a line of
+    its own, it carries the highlight of a sentence that begins or ends on that line to the
+    margin, across the sentence beside it. A thin run that is nearer to the line above
+    belongs to that line (the foot of a subscript, say) and is left alone.
+    """
+    runs, start = [], None
+    for r in range(page.h + 1):
+        inked = r < page.h and page.rows[r] is not None
+        if inked and start is None:
+            start = r
+        elif not inked and start is not None:
+            runs.append((start, r - 1))
+            start = None
+    for n in range(len(runs) - 1):
+        (top, bottom), below = runs[n], runs[n + 1][0]
+        gap = below - bottom - 1
+        if bottom - top + 1 > ACCENT_BP * page.sy or gap > ACCENT_GAP_BP * page.sy:
+            continue
+        if n and top - runs[n - 1][1] - 1 <= gap:
+            continue
+        for r in range(bottom + 1, below):
+            page.rows[r] = page.rows[bottom]
+
+
 def proof_boxes(build, config, fc, markers):
     aux = fc.read_aux(build.aux)
     raw = build.aux.read_text()
     actual, dimensions, results = [], {}, []
-    for command, count in [('step', 3), ('math', 4), ('result', 3)]:
+    for command, count in [('step', 3), ('math', 4), ('result', 4)]:
         for match in re.finditer(r'\\cst@aux'+command+r'(?![A-Za-z@])', raw):
             groups = fc._groups(raw, match.end(), count)
             if groups is None:
@@ -219,13 +262,15 @@ def proof_boxes(build, config, fc, markers):
     expected = [(s['id'], s['span'], s['title']) for s in config['steps']]
     if actual != expected:
         raise ValueError('sentence/equation markers do not match proofsteps.json in order and title')
-    if results != [(r['id'], r['kind'], r['title']) for r in config.get('results', [])]:
-        raise ValueError('Mathlib results do not match proofsteps.json in order, kind and title')
+    if results != [(r['id'], r['kind'], r['title'], r['links']) for r in config.get('results', [])]:
+        raise ValueError('numbered results do not match proofsteps.json in order, kind, title and links')
     if set(dimensions) != {s['id'] for s in config['steps'] if s['span']=='display'}:
         raise ValueError('equation dimensions do not match the marked equations')
     geo = markers.Geometry(aux.geometry, fc.pdf_pages(build.pdf))
     params = markers.Params.of(build.config.boxes)
     ink = markers.render_pages(build.pdf, geo, params)
+    for page in ink:
+        join_accents(page)
     rows = []
     for step in config['steps']:
         name = 'fc:proof:' + step['id']
@@ -463,7 +508,8 @@ def main():
     # Preserve the existing statement records; place steps beside an unambiguous owner.
     owner_items = {step['item'] for step in config['steps']}
     owner_kinds = {item['id']: item['kind'] for item in item_table
-                   if item['id'] in owner_items and not item['parts']} | results
+                   if item['id'] in owner_items and not item['parts']}
+    owner_kinds |= {rid: kind for rid, kind in results.items() if rid in owner_items}
     for item, kind in owner_kinds.items():
         section = item.split('.')[0]
         aid = kind + '-' + item

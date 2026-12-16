@@ -201,7 +201,9 @@ class DependencyRangeValidation(unittest.TestCase):
 
 class MathlibResults(unittest.TestCase):
     def setUp(self):
-        self.config = {'results': [{'id': '5.1', 'kind': 'lemma', 'title': 'Example'}], 'steps': [
+        self.config = {'results': [{'id': '5.1', 'kind': 'lemma', 'title': 'Example', 'links': 'mathlib'},
+                                   {'id': '5.2', 'kind': 'example', 'title': 'Example', 'links': 'none'}],
+                       'steps': [
             {'id': '1.1-own', 'item': '1.1', 'targets': [{}]},
             {'id': '5.1-dependency', 'item': '5.1', 'targets': [{'package': 'mathlib'}]}]}
 
@@ -209,7 +211,7 @@ class MathlibResults(unittest.TestCase):
         return proof_steps.mathlib_results(self.config, {'1.1'})
 
     def test_results_stand_beside_items(self):
-        self.assertEqual(self.check(), {'5.1': 'lemma'})
+        self.assertEqual(self.check(), {'5.1': 'lemma', '5.2': 'example'})
 
     def test_result_cannot_link_to_tauceti(self):
         self.config['steps'][1]['targets'].append({})
@@ -231,8 +233,23 @@ class MathlibResults(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'no linked step'):
             self.check()
 
+    def test_unlinked_result_cannot_own_a_step(self):
+        self.config['steps'].append({'id': '5.2-own', 'item': '5.2', 'targets': [{'package': 'mathlib'}]})
+        with self.assertRaisesRegex(ValueError, 'cannot own a step'):
+            self.check()
+
+    def test_result_must_say_what_it_links_to(self):
+        del self.config['results'][0]['links']
+        with self.assertRaisesRegex(ValueError, 'links to mathlib or to none'):
+            self.check()
+
+    def test_unknown_kind_is_rejected(self):
+        self.config['results'][1]['kind'] = 'remark'
+        with self.assertRaisesRegex(ValueError, 'needs a kind and a title'):
+            self.check()
+
     def test_item_listed_twice_is_rejected(self):
-        self.config['results'].append({'id': '1.1', 'kind': 'lemma', 'title': 'Example'})
+        self.config['results'].append({'id': '1.1', 'kind': 'lemma', 'title': 'Example', 'links': 'none'})
         with self.assertRaisesRegex(ValueError, 'also be an item'):
             self.check()
 
@@ -269,6 +286,38 @@ class SentenceGeometry(unittest.TestCase):
             [[6,.3,.8,.5,.02],[7,.1,.1,.4,.02]])
         self.assertEqual([r['location']['page'] for r in rows],[6,7])
         self.assertNotEqual(*[r['extensions'][proof_steps.NS]['region'] for r in rows])
+
+
+class AccentRows(unittest.TestCase):
+    class Page:
+        sy = 1.5
+
+        def __init__(self, picture):
+            self.rows = [(3, 9, 7) if c == '#' else None for c in picture]
+            self.h = len(self.rows)
+
+        def picture(self):
+            return ''.join('.' if row is None else '#' for row in self.rows)
+
+    def joined(self, picture):
+        page = self.Page(picture)
+        proof_steps.join_accents(page)
+        return page.picture()
+
+    def test_accent_joins_the_line_below(self):
+        self.assertEqual(self.joined('..##########.....##..##########..'),
+                         '..##########.....##############..')
+
+    def test_foot_of_the_line_above_is_left_alone(self):
+        self.assertEqual(self.joined('..##########.##...##########..'),
+                         '..##########.##...##########..')
+
+    def test_distant_and_thick_runs_are_left_alone(self):
+        for picture in ['..##....##########..', '..######..##########..', '..##..']:
+            self.assertEqual(self.joined(picture), picture)
+
+    def test_accent_on_the_first_line_of_a_page(self):
+        self.assertEqual(self.joined('#.##########'), '############')
 
 
 class ExportIntegrity(unittest.TestCase):

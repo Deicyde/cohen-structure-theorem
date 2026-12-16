@@ -1,31 +1,8 @@
-Let $k$ be a ring, let $A$ be a $k$-algebra, and let $J$ be the kernel of the multiplication map
-$A\otimes_kA\longrightarrow A$. The
-\fcnotion{KaehlerDifferential}{module of differentials} of $A$ over $k$ is the $A$-module
-$\Omega_{A/k}=J/J^2$, and the \fcnotion{KaehlerDifferential.D}{universal derivation}
-$d:A\longrightarrow\Omega_{A/k}$ sends $a$ to the class of $1\otimes a-a\otimes1$
-(\itemref{5.1}).
-
-Let $k[A]$ be the polynomial algebra with one variable for each element of $A$, and let $\fa$ be
-the kernel of the natural surjection $k[A]\longrightarrow A$. The
-\fcnotion{Algebra.Extension.cotangentComplex}{naive cotangent complex}
-$\NL_{A/k}$~\cite[Tag~00S0]{reference} is the complex of $A$-modules
-\[
-  \fa/\fa^2\xrightarrow{\ \delta\ }A\otimes_{k[A]}\Omega_{k[A]/k},\qquad
-  \delta(x+\fa^2)=1\otimes dx,
-\]
-with terms in degrees $1$ and $0$. Its homology in degree $0$ is $\Omega_{A/k}$ (\itemref{5.4}), and its
-\fcnotion[First homology of the cotangent complex]{Algebra.H1Cotangent}{first homology
-$H_1(\NL_{A/k})$} is the kernel of $\delta$. The algebra $A$ is
-\fcnotion{Algebra.FormallySmooth}{formally smooth} over $k$ if $\Omega_{A/k}$ is a projective
-$A$-module and $H_1(\NL_{A/k})=0$.
-
-Equivalently (\itemref{5.8}), $A$ has the
-\fcnotion[Infinitesimal lifting property]{Algebra.FormallySmooth.iff_comp_surjective}{infinitesimal
-lifting property}: for every $k$-algebra $B$ and every ideal $I\subseteq B$ with $I^2=0$, each
-$k$-algebra homomorphism $f:A\longrightarrow B/I$ lifts to a $k$-algebra homomorphism
-$g:A\longrightarrow B$.
+Let $k$ be a ring and let $A$ be a $k$-algebra. Given a $k$-algebra $B$, an ideal $I\subseteq B$, and
+a $k$-algebra homomorphism $f:A\longrightarrow B/I$, a \emph{lift} of $f$ is a
+$k$-algebra homomorphism $g:A\longrightarrow B$ whose composite with $B\longrightarrow B/I$ is $f$.
 \begin{center}
-\begin{tikzpicture}[x=2.6cm,y=1.35cm,>=stealth]
+\begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};
   \node (B) at (1,1) {$B$};
   \node (Q) at (1,0) {$B/I$};
@@ -34,6 +11,21 @@ $g:A\longrightarrow B$.
   \draw[->,dashed] (A) -- node[above left] {$\scriptstyle g$} (B);
 \end{tikzpicture}
 \end{center}
+The algebra $A$ is
+\fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{formally
+smooth} over $k$ if every such $f$ has a lift whenever $I^2=0$~\cite[Tag~00TI]{reference}. Mathlib's definition is a
+condition on the differentials of $A$ instead; Section~\ref{sec:6} states it and explains why it is
+equivalent to this one (\itemref{6.5}).
+
+A polynomial algebra $k[X_s:s\in S]$ is formally smooth over $k$: to lift $f$, send each $X_s$ to an
+element of $B$ that reduces to $f(X_s)$. The algebra $A=k[X]/(X^2)$ is not formally smooth over a
+nonzero ring $k$. Indeed, let $B=k[X]/(X^3)$ and $I=(X^2)/(X^3)$, so that $I^2=0$ and $B/I=A$. A lift of
+$\id_A$ would send the class of $X$ to an element $b=X+cX^2$ with $c\in k$ and $b^2=0$, but
+$b^2=X^2\ne0$ in $B$.
+
+A field $K$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $K$ is separable.
+Every field of characteristic zero is perfect, and a field of characteristic $p>0$ is perfect if and
+only if each of its elements is a $p$-th power.
 
 \begin{lemma}[id=1.1]{Lifting $p$-th powers}
 Let $p$ be a prime, let $B$ be a ring in which $p=0$, and let $I\subseteq B$ be an
@@ -52,19 +44,19 @@ The endomorphism therefore factors through $B/I$.
 \end{proofpassage}
 
 \begin{theorem}[id=1.2]{Extensions of perfect fields}
-Every field extension $L$ of a \fcnotion{PerfectField}{perfect field} $K$ is formally
-smooth over $K$.
+Every field extension $L$ of a perfect field $K$ is formally smooth over $K$.
 \leanref{TauCeti.formallySmooth_of_perfectField}
 \end{theorem}
 
 \begin{proofpassage}{1.2-lift}{Proof}{Separability and Frobenius}
-We verify the infinitesimal lifting property. Let $B$ be a $K$-algebra, let $I\subseteq B$ be an
-ideal with $I^2=0$, and let $f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a
-lift $L\longrightarrow B$ of $f$.
+Let $B$ be a $K$-algebra, let $I\subseteq B$ be an ideal with $I^2=0$, and let
+$f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a lift $L\longrightarrow B$ of
+$f$.
 
 Suppose first that $K$ has characteristic zero.
 \proofstep{1.2-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
-over $K$,} and let $E=K(S)$.
+over $K$:} a subset that is algebraically independent over $K$ and such that $L$ is algebraic over
+$E=K(S)$.
 \proofstep{1.2-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
 characteristic zero, the algebraic extension $L/E$ is separable.}
 \proofstep{1.2-s03-polynomial}{Lift on the polynomial algebra}{The $K$-algebra $K[S]$ is a
@@ -130,19 +122,17 @@ $(M,g)$.}
 
 Suppose that there is an element $a\in L\setminus M$.
 \proofstep{1.2-s23-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
-\proofstep{1.2-s24-irreducible}{The minimal polynomial of the new element}{Since the Frobenius map of
-$L$ is injective, $a^p$ has no $p$-th root in $M$. For a prime $p$, a polynomial $X^p-c$ over a field
-is irreducible if it has no root in that field, so $X^p-a^p$ is the minimal polynomial of $a$ over
-$M$.}
+\proofstep{1.2-s24-irreducible}{The minimal polynomial of the new element}{Over $L$ we have
+$X^p-a^p=(X-a)^p$, so a monic factor of degree $j$ with $0<j<p$ is $(X-a)^j$. Its coefficient $-ja$
+of $X^{j-1}$ is not in $M$, because $j$ is a unit in $M$ and $a\notin M$. Hence $X^p-a^p$ is
+irreducible over $M$, and it is the minimal polynomial of $a$ over $M$.}
 \proofstep{1.2-s25-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
-By \eqref{eq:1.2-psi},
-\proofequation{1.2-s26-value}{The chosen lift has the required $p$-th power}{
-  g(a^p)=\psi(a^p)=\Phi(f(a))=b^p.
-}
+\proofstep{1.2-s26-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.2-psi},
+$g(a^p)=\psi(a^p)=\Phi(f(a))=b^p$.}
 \proofstep{1.2-s27-extend}{Extend to the simple extension}{Hence $g$ extends to a homomorphism
 $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
 \begin{center}
-\begin{tikzpicture}[x=2.7cm,y=1.45cm,>=stealth]
+\begin{tikzpicture}[x=2.7cm,y=1.1cm,>=stealth]
   \node (M) at (0,1) {$M$};
   \node (N) at (1,1) {$M(a)$};
   \node (L) at (2,1) {$L$};

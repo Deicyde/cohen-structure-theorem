@@ -16,27 +16,35 @@
   \clubpenalty\@M\widowpenalty\@M
   \noindent\textit{#2 (#3).}\enspace\ignorespaces
 }{%
-  \unskip\nobreak\hfill\ensuremath{\square}\par\endgroup\smallskip}
-% A numbered result that is stated in Mathlib, not in TauCeti.  The item environments of
-% fcmarkers accept only declarations of TauCeti, so these have their own record; their
-% statements and proofs are linked by \proofstep.  \itemref{<id>} refers to them.
+  \leavevmode\unskip\penalty9999 \hbox{}\nobreak\hfill\quad\hbox{\ensuremath{\square}}\par\endgroup\smallskip}
+% A numbered result that is not a statement of TauCeti.  The item environments of
+% fcmarkers accept only declarations of TauCeti, so these have their own record;
+% \itemref{<id>} refers to them.
 %   \begin{mathlibresult}{lemma}{5.1}{Title} ... \end{mathlibresult}
-\def\cst@auxresult#1#2#3{}
+%     A result that Mathlib proves.  Its statement and proof are linked by \proofstep.
+%   \begin{textresult}{example}{2.3}{Title} ... \end{textresult}
+%     An example, or a result that neither library states.  It has no linked step.
+\def\cst@auxresult#1#2#3#4{}
 \@namedef{cst@kind@lemma}{Lemma}
 \@namedef{cst@kind@proposition}{Proposition}
-\newenvironment{mathlibresult}[3]{%
+\@namedef{cst@kind@theorem}{Theorem}
+\@namedef{cst@kind@corollary}{Corollary}
+\@namedef{cst@kind@example}{Example}
+\newcommand\cst@beginresult[4]{%
   \iffc@initem\PackageError{proofsteps}{Result #2 is inside an item}{Results cannot be nested.}\fi
-  \@ifundefined{cst@kind@#1}{\PackageError{proofsteps}{Unknown kind #1}{Use lemma or proposition.}}{}%
+  \@ifundefined{cst@kind@#1}{\PackageError{proofsteps}{Unknown kind #1}%
+    {Use lemma, proposition, theorem, corollary or example.}}{}%
   \@ifundefined{fc@seen@#2}{}{\PackageError{proofsteps}{Result #2 appears twice}{Use each id once.}}%
   \expandafter\global\expandafter\let\csname fc@seen@#2\endcsname\@empty
   \gdef\fc@curid{#2}\def\cst@env{fc@#1}%
   \postdisplaypenalty\@M
   \begin{fc@#1}[{#3}]\label{item:#2}%
   \fc@auxwrite{\string\fc@auxkind{#2}{\csname cst@kind@#1\endcsname}}%
-  \fc@auxwrite{\string\cst@auxresult{#2}{#1}{\detokenize{#3}}}%
-  \ignorespaces
-}{%
-  \expandafter\end\expandafter{\cst@env}\gdef\fc@curid{}}
+  \fc@auxwrite{\string\cst@auxresult{#2}{#1}{\detokenize{#3}}{#4}}%
+  \ignorespaces}
+\newcommand\cst@endresult{\expandafter\end\expandafter{\cst@env}\gdef\fc@curid{}}
+\newenvironment{mathlibresult}[3]{\cst@beginresult{#1}{#2}{#3}{mathlib}}{\cst@endresult}
+\newenvironment{textresult}[3]{\cst@beginresult{#1}{#2}{#3}{none}}{\cst@endresult}
 % Save horizontal positions without adding text, spacing, or paragraph breaks.
 \newcommand{\proofstep}[3]{%
   \begingroup\cst@record{#1}{inline}{#2}%
