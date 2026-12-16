@@ -174,10 +174,12 @@ longer and may break across pages.
 The paper opens with one paragraph under the title, with no heading and no
 diagram. Keep it short. Its first sentence states the theorem in general and
 in one clause: a complete Noetherian local ring is a quotient of a ring of
-formal power series. It does not say over which ring: the author had the
-clause "over $K$ if $R$ contains a field, and over a complete discrete
-valuation ring otherwise" cut in version 16. Do not put it back; Theorems 4.2
-and 6.4 say it. Then come the two parts of the proof for rings that contain a
+formal power series over a field or a discrete valuation ring. The author
+had the longer clause "over $K$ if $R$ contains a field, and over a complete
+discrete valuation ring otherwise" cut in version 16, and in version 18
+accepted the words "over a field or a discrete valuation ring" in its place:
+without them the sentence holds for every ring, since $R=R[[X]]/(X)$. Do not
+lengthen it; Theorems 4.2 and 6.4 give the details. Then come the two parts of the proof for rings that contain a
 field, with the sections that prove them, the source of the proof, the
 sentence that Sections 5 and 6 sketch the general case, and the viewer.
 Do not present the paper as an account of the equal characteristic case only.
