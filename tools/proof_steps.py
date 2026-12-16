@@ -108,7 +108,7 @@ def read_targets(config, library, packages=None):
     return result
 
 
-RESULT_KINDS = ('lemma', 'proposition', 'theorem', 'corollary', 'example')
+RESULT_KINDS = ('definition', 'lemma', 'proposition', 'theorem', 'corollary', 'example')
 
 
 def mathlib_results(config, item_ids):
@@ -117,8 +117,9 @@ def mathlib_results(config, item_ids):
     items.json holds only statements of TauCeti, so these are listed beside the steps
     that link them. A result with `"links": "mathlib"` is one that Mathlib proves: it
     has a linked step, and all its steps point into Mathlib. A result with
-    `"links": "none"` is the text's own, an example or a result that neither library
-    states, and it owns no step. Every step belongs to an item or to a result.
+    `"links": "none"` is the text's own, a definition, an example or a result that
+    neither library states, and it owns no step. Every step belongs to an item or to a
+    result.
     """
     results, linked = {}, set()
     for row in config.get('results', []):

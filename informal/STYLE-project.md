@@ -32,7 +32,7 @@ forms equivalent, and the card beside it shows that theorem:
 
 | Notion | Where the text defines it | Lean theorem on the card |
 | --- | --- | --- |
-| Formally smooth | Section 1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
+| Formally smooth | Definition 1.1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
 | Formally unramified | Section 2, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
 | Complete for $I$ | Section 2: $\bigcap_nI^n=0$, and compatible sequences have limits | the same; $R\cong\varprojlim R/I^n$ is `AdicCompletion.of_bijective_iff` |
 | Differentials | Section 6: $\Omega_{A/k}=J/J^2$, with $J$ the kernel of $A\otimes_kA\to A$ | the same |
@@ -42,13 +42,16 @@ theorem that carries part of the proof, give Mathlib's argument too. Do not
 substitute a different proof for either one. The exceptions are steps where
 the library quotes a general theorem and the case at hand has a short direct
 reason: give the reason, and say in the reading note what the library does. In
-1.1 the text lifts the variables, where Mathlib checks its definition by
-differentials. In 1.4 the text proves the irreducibility of $X^p-a^p$ directly.
+1.2 the text lifts the variables, where Mathlib checks its definition by
+differentials. In 1.5 the text proves the irreducibility of $X^p-a^p$ directly.
 
-1. Define lifts and formal smoothness, with polynomial algebras (1.1) and
-   $k[X]/(X^2)$ (1.2) as examples. Lift $p$-th powers along a square-zero
-   ideal (1.3), then prove that every extension of a perfect field is formally
-   smooth (1.4).
+1. State formal smoothness as a numbered definition (1.1) that ends with the
+   lifting diagram. The diagram shows what a lift is, so the text does not
+   define the word in a sentence of its own. Polynomial algebras (1.2) and
+   $k[X]/(X^2)$ (1.3) are the examples; in 1.3, say why the image of the
+   class of $X$ must square to zero. Lift $p$-th powers along a square-zero
+   ideal (1.4), then prove that every extension of a perfect field is formally
+   smooth (1.5).
 2. Lift the residue field of a complete local ring, and obtain a coefficient
    field from the prime field or from a subfield of characteristic zero.
    Examples: two coefficient fields; a ring that is not complete; a
@@ -66,13 +69,13 @@ differentials. In 1.4 the text proves the irreducibility of $X^p-a^p$ directly.
    coefficient field is unique. The section ends with one sentence and a
    citation for the corresponding description of formal smoothness.
 
-TauCeti states no result of Sections 5 and 6, and neither example of Section 1,
-so they are not in `items.json`. A result that Mathlib proves uses the
-`mathlibresult` environment, and each of its linked steps points into Mathlib.
-An example, or a result that neither library states (1.2, 5.4, 5.7, 5.9), uses
-the `textresult` environment and has no linked step. Both kinds are listed
-under `results` in `proofsteps.json`, with `"links": "mathlib"` or
-`"links": "none"`.
+TauCeti states no result of Sections 5 and 6, and neither the definition nor
+the examples of Section 1, so they are not in `items.json`. A result that
+Mathlib proves uses the `mathlibresult` environment, and each of its linked
+steps points into Mathlib. A definition (1.1), an example, or a result that
+neither library states (1.3, 5.4, 5.7, 5.9) uses the `textresult` environment
+and has no linked step. Both kinds are listed under `results` in
+`proofsteps.json`, with `"links": "mathlib"` or `"links": "none"`.
 
 The introduction has two paragraphs: what the theorem says and where the proof
 comes from, then the plan of the sections. Introduce each letter where it is
@@ -100,9 +103,9 @@ Keep shared notation in [notation.sty](notation.sty).
 | $B$, $I$ | The ring and the ideal in a lifting problem; in Section 5, a ring complete for $I$ |
 | $f$, $g$ | A homomorphism to $B/I$ and a lift of it |
 | $L/K$ | Field extension, with $K$ perfect |
-| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.3 |
+| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.4 |
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
-| $S$, $E$ | In 1.4, a transcendence basis of $L$ over $K$ and the field $K(S)$ |
+| $S$, $E$ | In 1.5, a transcendence basis of $L$ over $K$ and the field $K(S)$ |
 | $(M,g)$ | A partial lift |
 | $R$, $\kappa$, $\pi$ | Complete local ring, residue field, reduction map |
 | $s$ | Section of $\pi$; in 3.1, the map $A\to R$; in 5.9, the map $W(\kappa)\to R$ |
@@ -130,7 +133,7 @@ It stands for Lean's field $k$ with an algebra structure on $R$.
   over the prime field. Example 2.5 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
-- In the characteristic zero half of 1.4, the lifts over $E$ are $E$-algebra
+- In the characteristic zero half of 1.5, the lifts over $E$ are $E$-algebra
   homomorphisms. Uniqueness fails for lifts that are only $K$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
   introduction says that the ring contains a field, and Section 5 says where
@@ -158,11 +161,11 @@ These Lean details belong in the notes, not in the text:
 
 - Mathlib proves that nilpotent lifting follows from the square-zero case by
   induction on the ideal.
-- In 1.1, Mathlib proves that a polynomial algebra is formally smooth from its
+- In 1.2, Mathlib proves that a polynomial algebra is formally smooth from its
   own definition: the algebra presents itself with kernel zero, so the first
   homology of its cotangent complex vanishes. The text lifts the variables.
 - TauCeti defines $L^{p^n}$ for every $n$ and uses $n=1$.
-- In 1.4, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
+- In 1.5, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
   theorem on $X^p-c$ for $c$ without a $p$-th root, which holds in every
   characteristic. The text gives the reason in characteristic $p$.
 - Mathlib states successive approximation for modules over the power series ring.
@@ -181,7 +184,7 @@ Mark a notion only where its definition helps the reader, at its first use.
 ## References
 
 The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
-argument in 1.4, 2.1, and 3.1, and Hochster's notes, which prove the theorem in
+argument in 1.5, 2.1, and 3.1, and Hochster's notes, which prove the theorem in
 all characteristics by other means.
 
 Cite Hochster's notes by page wherever the text overlaps them. The pages cited

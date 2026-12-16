@@ -23,8 +23,9 @@
 %   \begin{mathlibresult}{lemma}{5.1}{Title} ... \end{mathlibresult}
 %     A result that Mathlib proves.  Its statement and proof are linked by \proofstep.
 %   \begin{textresult}{example}{2.3}{Title} ... \end{textresult}
-%     An example, or a result that neither library states.  It has no linked step.
+%     A definition, an example, or a result that neither library states.  It has no linked step.
 \def\cst@auxresult#1#2#3#4{}
+\@namedef{cst@kind@definition}{Definition}
 \@namedef{cst@kind@lemma}{Lemma}
 \@namedef{cst@kind@proposition}{Proposition}
 \@namedef{cst@kind@theorem}{Theorem}
@@ -33,7 +34,7 @@
 \newcommand\cst@beginresult[4]{%
   \iffc@initem\PackageError{proofsteps}{Result #2 is inside an item}{Results cannot be nested.}\fi
   \@ifundefined{cst@kind@#1}{\PackageError{proofsteps}{Unknown kind #1}%
-    {Use lemma, proposition, theorem, corollary or example.}}{}%
+    {Use definition, lemma, proposition, theorem, corollary or example.}}{}%
   \@ifundefined{fc@seen@#2}{}{\PackageError{proofsteps}{Result #2 appears twice}{Use each id once.}}%
   \expandafter\global\expandafter\let\csname fc@seen@#2\endcsname\@empty
   \gdef\fc@curid{#2}\def\cst@env{fc@#1}%

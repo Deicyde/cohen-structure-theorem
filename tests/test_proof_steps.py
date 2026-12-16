@@ -243,6 +243,10 @@ class MathlibResults(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'links to mathlib or to none'):
             self.check()
 
+    def test_definition_is_a_result_kind(self):
+        self.config['results'][1]['kind'] = 'definition'
+        self.assertEqual(self.check(), {'5.1': 'lemma', '5.2': 'definition'})
+
     def test_unknown_kind_is_rejected(self):
         self.config['results'][1]['kind'] = 'remark'
         with self.assertRaisesRegex(ValueError, 'needs a kind and a title'):
