@@ -70,7 +70,11 @@ differentials. In 1.5 the text proves the irreducibility of $X^p-a^p$ directly.
 3. Evaluate power series at generators of an ideal, and prove surjectivity by
    successive approximation. Example: the approximation carried out by hand.
 4. Combine the two constructions. Example: the cusp.
-5. Mixed characteristic with a perfect residue field: Teichmüller
+5. Open with the reason that a local ring contains a field exactly when it
+   has the characteristic of its residue field: a few sentences after the
+   cited notes, in the running text, not a numbered result. The argument does
+   not use the Noetherian hypothesis of the notes. Then mixed characteristic
+   with a perfect residue field: Teichmüller
    representatives, the ring of Witt vectors by its properties, tilting and
    Fontaine's map, the universal property, and the structure theorem. TauCeti
    has none of this; the results that Mathlib states are linked to Mathlib.
@@ -213,7 +217,9 @@ argument in 1.5, 2.2, and 3.1, and Hochster's notes, which prove the theorem in
 all characteristics by other means.
 
 Cite Hochster's notes by page wherever the text overlaps them. The pages cited
-were read: the definitions of coefficient field and mixed characteristic (1),
+were read: the definitions of coefficient field and mixed characteristic, and
+the reason that a local ring contains a field exactly when it has the
+characteristic of its residue field (1),
 the localization of $\mathbb R[x]$ at $(x^2+1)$, where the notes write $t$ (2--3), the coefficient field in
 characteristic zero (4), the perfect residue field (5), the proposition on
 maps from power series rings (7), the structure theorem (8), $p$-bases (12),
