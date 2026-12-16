@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "02cbfc820572d7076b7d333b5e61de373abed4b4a5d251bdbfe45bab4c7a67a8"
+      "sha256": "d069b7a8316f24f0030190559b19ab8b4776262e5bf4098d09ef18c619f2c1ae"
     },
     "count": 122,
     "directory": "annotations",
     "export": {
-      "commit": "b91be1f3351dbb387bbf2b02aab81691519acfdf",
+      "commit": "be001f4e2213835f01be8857f552248fa1cb5afc",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "13769a70a78e5c06b5e9642d3d682c80245d5e27381833dc5f356f6e56c9c43a"
+        "sha256": "6a6b03230152aaca174a55e4d5060bfbf54facb489316f8077611985c0269d81"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "1cf037ecbfa5b0c8eef0268c20f2cb3645572b3103ad95a48d3c00bedc52ea53"
+        "sha256": "8277d3fd43ecb83feb7d4a6393ff34489fe86dae23244c7f66917ff55d69be65"
       },
       {
         "path": "informal/notation.sty",
@@ -217,7 +217,7 @@
       },
       {
         "path": "informal/sections/06-coefficient-rings.tex",
-        "sha256": "dedcd8735c228ea477c1de997d4946823f3ebfa7418db96eabffd25139117e2d"
+        "sha256": "563bd52d8befbacec94a3cb90e4994a82c1fee17e033c80482ce9e17a184f89b"
       },
       {
         "path": "tools/mathlib_hovers.py",
@@ -232,6 +232,6 @@
         "sha256": "62495258a46179abfcd3245234f38254cfb01a606f7f9743564f8a1f1f05a223"
       }
     ],
-    "manifest_sha256": "6561444be35f0efec0502ebf882e2de22559c2bd35b7510ab4639c811d42660a"
+    "manifest_sha256": "f9c893304d31d8f52c464a16f107121046356ebec73596fdcb06a28074d8f5ab"
   }
 }

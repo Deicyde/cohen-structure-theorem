@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.340373, 0.238321, 0.265277, 0.019255]
+        "rect": [0.340373, 0.172348, 0.265277, 0.019413]
       },
       "title": "Choose a minimal generating family",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.340373, 0.238321, 0.60565, 0.238321, 0.60565, 0.257576, 0.340373, 0.257576]
+            [0.340373, 0.172348, 0.60565, 0.172348, 0.60565, 0.191761, 0.340373, 0.191761]
           ],
           "region": "proof-4.2-s01-generators@p006"
         }

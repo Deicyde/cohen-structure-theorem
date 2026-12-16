@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.218622, 0.353693, 0.613482, 0.017203]
+        "rect": [0.218622, 0.212279, 0.613482, 0.017045]
       },
       "title": "The extension still lifts the given map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.218622, 0.353693, 0.832104, 0.353693, 0.832104, 0.370896, 0.218622, 0.370896]
+            [0.218622, 0.212279, 0.832104, 0.212279, 0.832104, 0.229324, 0.218622, 0.229324]
           ],
           "region": "proof-1.7-s17-lifts@p003"
         }

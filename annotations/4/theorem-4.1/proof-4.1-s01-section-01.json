@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.367214, 0.090278, 0.466858, 0.019571]
+        "page": 5,
+        "rect": [0.367214, 0.828598, 0.466858, 0.019413]
       },
       "title": "Choose a coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.367214, 0.090278, 0.834072, 0.090278, 0.834072, 0.109849, 0.367214, 0.109849]
+            [0.367214, 0.828598, 0.834072, 0.828598, 0.834072, 0.848011, 0.367214, 0.848011]
           ],
-          "region": "proof-4.1-s01-section@p006"
+          "region": "proof-4.1-s01-section@p005"
         }
       }
     }
@@ -63,8 +63,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",
