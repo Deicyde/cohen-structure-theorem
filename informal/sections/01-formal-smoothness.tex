@@ -1,15 +1,15 @@
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
 \textup{\cite[Tags~00TI, 00UN]{reference}}
-Let $k$ be a ring and $A$ a $k$-algebra. For a $k$-algebra $B$ and an ideal $I\subseteq B$ with
+Let $R$ be a ring and $A$ an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with
 $I^2=0$, composition with the quotient map $B\longrightarrow B/I$ is a map
 \[
-  \Hom_k(A,B)\longrightarrow\Hom_k(A,B/I)
+  \Hom_R(A,B)\longrightarrow\Hom_R(A,B/I)
 \]
-between sets of $k$-algebra homomorphisms. The algebra $A$ is
+between sets of $R$-algebra homomorphisms. The algebra $A$ is
 \fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{\emph{formally
-smooth}} over $k$ if this map is surjective for all such $B$ and $I$, and
+smooth}} over $R$ if this map is surjective for all such $B$ and $I$, and
 \fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
-unramified}} over $k$ if it is injective for all such $B$ and $I$. Thus every
+unramified}} over $R$ if it is injective for all such $B$ and $I$. Thus every
 $f:A\longrightarrow B/I$ has a lift $g:A\longrightarrow B$ in the first case, and at most one in the
 second:
 \begin{center}
@@ -26,39 +26,39 @@ second:
 
 \begin{mathlibresult}{example}{1.2}{Polynomial algebras}
 \proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
-$k[X_s:s\in S]$, in any set of variables, is formally smooth over $k$.} Indeed, given $f$ as in
-\itemref{1.1}, choose $b_s\in B$ reducing to $f(X_s)$ for each $s\in S$. The $k$-algebra
+$R[X_s:s\in S]$, in any set of variables, is formally smooth over $R$.} Indeed, given $f$ as in
+\itemref{1.1}, choose $b_s\in B$ reducing to $f(X_s)$ for each $s\in S$. The $R$-algebra
 homomorphism $g$ with $g(X_s)=b_s$ lifts $f$, since its composite with $B\longrightarrow B/I$
 agrees with $f$ on every $X_s$. The hypothesis $I^2=0$ was not needed.
 \end{mathlibresult}
 
 \begin{textresult}{example}{1.3}{An algebra that is not formally smooth}
-The algebra $A=k[X]/(X^2)$ is not formally smooth over a nonzero ring $k$. Indeed, let
-$B=k[X]/(X^3)$ and $I=(X^2)/(X^3)$, so that $I^2=0$ and $B/I=A$. A lift $g$ of $\id_A$ would send
-the class $x\in A$ of $X$ to the class $b\in B$ of $X+cX^2$ for some $c\in k$, since $b$ reduces
+The algebra $A=R[X]/(X^2)$ is not formally smooth over a nonzero ring $R$. Indeed, let
+$B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$, so that $I^2=0$ and $B/I=A$. A lift $g$ of $\id_A$ would send
+the class $x\in A$ of $X$ to the class $b\in B$ of $X+cX^2$ for some $c\in R$, since $b$ reduces
 to $x$ modulo $I$. As $x^2=0$ and $g$ is a ring homomorphism, $b^2=g(x^2)=0$. But $b^2$ is the
 class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$, and it is not zero in $B$.
 \end{textresult}
 
-A field $K$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $K$ is separable.
+A field $k$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $k$ is separable.
 This holds in characteristic zero; in characteristic $p>0$ it means that every element is a
 $p$-th power. We now prove that every field extension of a perfect field is formally smooth
 (\itemref{1.7}). The proof uses \itemref{1.4} in characteristic zero, and \itemref{1.5} and
 \itemref{1.6} in characteristic $p$.
 
 \begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
-\proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/K$ be a
-field extension, and let $S\subseteq L$ be algebraically independent over $K$. If $L$ is a separable
-algebraic extension of $E=K(S)$, then $L$ is formally smooth over $K$.}
+\proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a
+field extension, and let $S\subseteq L$ be algebraically independent over $k$. If $L$ is a separable
+algebraic extension of $E=k(S)$, then $L$ is formally smooth over $k$.}
 \end{mathlibresult}
 
 \begin{proofpassage}{1.4-newton}{Sketch of proof}{Newton's method}
-Let $f:L\longrightarrow B/I$ be a $K$-algebra homomorphism, for a $K$-algebra $B$ and an ideal
+Let $f:L\longrightarrow B/I$ be a $k$-algebra homomorphism, for a $k$-algebra $B$ and an ideal
 $I\subseteq B$ with $I^2=0$.
-\proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{K[S]}$ has
-a lift $K[S]\longrightarrow B$,}
+\proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{k[S]}$ has
+a lift $k[S]\longrightarrow B$,}
 \proofstep{1.4-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
-field $E$ of $K[S]$, because an element of $B$ that is a unit modulo $I$ is a unit.}
+field $E$ of $k[S]$, because an element of $B$ that is a unit modulo $I$ is a unit.}
 \proofstep{1.4-s04-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
 $E$-algebra through it.}
 Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and let $b\in B$ lift $f(\alpha)$.
@@ -110,37 +110,37 @@ $X\mapsto b$ defines $g'$, because $b^p=g(a^p)$.}
 \end{proofpassage}
 
 \begin{theorem}[id=1.7]{Extensions of perfect fields}
-Every field extension $L$ of a perfect field $K$ is formally smooth over $K$.
+Every field extension $L$ of a perfect field $k$ is formally smooth over $k$.
 \leanref{TauCeti.formallySmooth_of_perfectField}
 \end{theorem}
 
 \begin{proofpassage}{1.7-lift}{Proof}{Separability and Frobenius}
-Suppose first that $K$ has characteristic zero.
+Suppose first that $k$ has characteristic zero.
 \proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
-over $K$:} a subset that is algebraically independent over $K$ and such that $L$ is algebraic over
-$E=K(S)$.
+over $k$:} a subset that is algebraically independent over $k$ and such that $L$ is algebraic over
+$E=k(S)$.
 \proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
 characteristic zero, the algebraic extension $L/E$ is separable,}
 \proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so $L$ is formally
-smooth over $K$ by \itemref{1.4}.}
+smooth over $k$ by \itemref{1.4}.}
 
-Now suppose that $K$ has characteristic $p>0$. The extension $L/K(S)$ may then be inseparable for every
-transcendence basis $S$, so we use the Frobenius map instead. Let $B$ be a $K$-algebra, let
-$I\subseteq B$ be an ideal with $I^2=0$, and let $f:L\longrightarrow B/I$ be a $K$-algebra
+Now suppose that $k$ has characteristic $p>0$. The extension $L/k(S)$ may then be inseparable for every
+transcendence basis $S$, so we use the Frobenius map instead. Let $B$ be a $k$-algebra, let
+$I\subseteq B$ be an ideal with $I^2=0$, and let $f:L\longrightarrow B/I$ be a $k$-algebra
 homomorphism. We construct a lift of $f$.
 \proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
 \itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
-\proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
-$K=K^p\subseteq L^p$.}
+\proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
+$k=k^p\subseteq L^p$.}
 A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The Frobenius map
 $L\longrightarrow L^p$ is an isomorphism, so
 \proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
   \psi:L^p\longrightarrow B,\qquad \psi(a^p)=\Phi(f(a))
 }
 is a ring homomorphism.
-\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{It is $K$-linear, since an
-element of $K$ has the form $c^p$ with $c\in K$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
+\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{It is $k$-linear, since an
+element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
 \proofstep{1.7-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 

@@ -1,16 +1,16 @@
-A local ring $R$ with maximal ideal $\fm$ and residue field $\kappa$ contains a field exactly when
-$R$ and $\kappa$ have the same characteristic~\cite[p.~1]{hochster}. Indeed, a field $k\subseteq R$
-embeds in $\kappa$, because a ring homomorphism from a field to a nonzero ring is injective, so $R$
-and $\kappa$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
-then it contains $\Fp$. If $\kappa$ has characteristic zero, then every nonzero integer $n$ has
-nonzero image in $\kappa$, so $n\notin\fm$ and $n$ is a unit of $R$; hence $R$ contains $\Q$. In the remaining
+A local ring $(R,\fm,K)$ contains a field exactly when
+$R$ and $K$ have the same characteristic~\cite[p.~1]{hochster}. Indeed, a field $k\subseteq R$
+embeds in $K$, because a ring homomorphism from a field to a nonzero ring is injective, so $R$
+and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
+then it contains $\Fp$. If $K$ has characteristic zero, then every nonzero integer $n$ has
+nonzero image in $K$, so $n\notin\fm$ and $n$ is a unit of $R$; hence $R$ contains $\Q$. In the remaining
 case $R$ has \emph{mixed characteristic}: the
-characteristic of $\kappa$ is a prime $p$, and $p\ne0$ in $R$, as for the ring $\Zp$ of $p$-adic
-integers. Such a ring has no coefficient field. Cohen's theorem replaces $\kappa$ by a complete
+characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for the ring $\Zp$ of $p$-adic
+integers. Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
 discrete valuation ring (a local principal ideal domain that is not a field) with maximal ideal $(p)$
-and residue field $\kappa$~\cite{cohen}, \cite[pp.~24--25]{hochster}. When $\kappa$ is perfect, this ring is the
-ring $W(\kappa)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
-general case. TauCeti does not treat mixed characteristic.
+and residue field $K$~\cite{cohen}, \cite[pp.~24--25]{hochster}. When $K$ is perfect, this ring is the
+ring $W(K)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
+general case.
 
 Fix a prime $p$. A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if the map
 $x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p^n$-th root
@@ -75,39 +75,39 @@ $-[2]$. The map $[\,\cdot\,]$ is not additive, since $[1]+[1]=2\ne[2]$.
 
 \begin{textresult}{corollary}{5.4}{The coefficient field when the residue field is perfect}
 \textup{(compare~\cite[p.~5]{hochster})}
-Let $R$ be a complete local ring in which $p=0$, with perfect residue field $\kappa$. Then
-$[\,\cdot\,]:\kappa\longrightarrow R$ is a ring homomorphism, and its image is the only coefficient
+Let $(R,\fm,K)$ be a complete local ring in which $p=0$, and suppose that $K$ is perfect. Then
+$[\,\cdot\,]:K\longrightarrow R$ is a ring homomorphism, and its image is the only coefficient
 field of $R$. It consists of the elements of $R$ that are $p^n$-th powers for every $n$.
 \end{textresult}
 
 \begin{proofpassage}{5.4-unique}{Proof}{Roots of every order}
 By \itemref{5.2} with $B=R$ and $I=\fm$, the map $[\,\cdot\,]$ is multiplicative and additive, and
-$\pi([a])=a$. If $s:\kappa\longrightarrow R$ is a ring homomorphism with $\pi\circ s=\id_\kappa$, then
+$[a]$ has residue $a$. If $s$ is a section of the residue map, then
 $s(a)=s(a^{1/p^n})^{p^n}$ is a lift of $a$ that is a $p^n$-th power for every $n$, so $s(a)=[a]$.
 The last statement holds because an element that is a $p^n$-th power for every $n$ is the
 representative of its residue.
 \end{proofpassage}
 
 \begin{mathlibresult}{theorem}{5.5}{Witt vectors}
-Let $\kappa$ be a perfect ring in which $p=0$. There is a
-ring \fcnotion[Ring of Witt vectors]{WittVector}{$W(\kappa)$}, the ring of \emph{Witt vectors} of
-$\kappa$, such that
+Let $S$ be a perfect ring in which $p=0$. There is a
+ring \fcnotion[Ring of Witt vectors]{WittVector}{$W(S)$}, the ring of \emph{Witt vectors} of
+$S$, such that
 \proofstep{5.5-s01-torsion}{The prime is not a zero divisor}{$p$ is not a zero divisor in
-$W(\kappa)$,}
-\proofstep{5.5-s02-complete}{The ring of Witt vectors is complete}{$W(\kappa)$ is complete for the
+$W(S)$,}
+\proofstep{5.5-s02-complete}{The ring of Witt vectors is complete}{$W(S)$ is complete for the
 ideal $(p)$,}
-\proofstep{5.5-s03-quotient}{Reduction modulo the prime}{and $W(\kappa)/pW(\kappa)\cong\kappa$.}
+\proofstep{5.5-s03-quotient}{Reduction modulo the prime}{and $W(S)/pW(S)\cong S$.}
 \proofstep{5.5-s04-functorial}{Witt vectors are functorial}{A ring homomorphism
-$f:\kappa\longrightarrow\kappa'$ of such rings induces a ring homomorphism
-$W(f):W(\kappa)\longrightarrow W(\kappa')$ with $W(f)([a])=[f(a)]$ for every $a\in\kappa$.}
+$f:S\longrightarrow S'$ of such rings induces a ring homomorphism
+$W(f):W(S)\longrightarrow W(S')$ with $W(f)([a])=[f(a)]$ for every $a\in S$.}
 \end{mathlibresult}
 
-Here $[a]\in W(\kappa)$ is the Teichmüller representative of $a$, for $B=W(\kappa)$ and $I=(p)$. We
-do not construct $W(\kappa)$; see~\cite[Chapter~II, \S\S5--6]{serre} or~\cite{rabinoff}. In
-Witt's construction, its elements are sequences in $\kappa$, which are added and multiplied by
+Here $[a]\in W(S)$ is the Teichmüller representative of $a$, for $B=W(S)$ and $I=(p)$. We
+do not construct $W(S)$; see~\cite[Chapter~II, \S\S5--6]{serre} or~\cite{rabinoff}. In
+Witt's construction, its elements are sequences in $S$, which are added and multiplied by
 universal polynomials.
-\proofstep{5.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(\kappa)$ is a sum
-$\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $\kappa$.}
+\proofstep{5.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(S)$ is a sum
+$\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$.}
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
@@ -120,39 +120,39 @@ which $p=0$,} called the \emph{tilt} of $B$.
 $\theta:W(B^\flat)\longrightarrow B$}
 \proofstep{5.6-s03-value}{The value on a Teichmüller representative}{with $\theta([x])=x^\sharp$
 for every $x\in B^\flat$,} where $x^\sharp$ is as in \itemref{5.2} with $I=(p)$.
-\proofstep{5.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $\kappa$ is a perfect ring
-in which $p=0$, then every ring homomorphism $f:\kappa\longrightarrow B/pB$ is $x\mapsto x_0$ composed
-with a unique ring homomorphism $f^\flat:\kappa\longrightarrow B^\flat$,} namely
+\proofstep{5.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $S$ is a perfect ring
+in which $p=0$, then every ring homomorphism $f:S\longrightarrow B/pB$ is $x\mapsto x_0$ composed
+with a unique ring homomorphism $f^\flat:S\longrightarrow B^\flat$,} namely
 $f^\flat(a)=(f(a^{1/p^n}))_n$.
 \end{mathlibresult}
 
 Only the existence of $\theta$, which is known as Fontaine's map, is not routine. We do not prove it.
 
 \begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
-Let $\kappa$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
-$I$ containing $p$. Then every ring homomorphism $f:\kappa\longrightarrow B/I$ lifts uniquely to
-$W(\kappa)$: there is exactly one ring homomorphism $g:W(\kappa)\longrightarrow B$ such that $g(w)$
+Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
+$I$ containing $p$. Then every ring homomorphism $f:S\longrightarrow B/I$ lifts uniquely to
+$W(S)$: there is exactly one ring homomorphism $g:W(S)\longrightarrow B$ such that $g(w)$
 reduces modulo $I$ to the image under $f$ of the class of $w$ modulo $p$, for every $w$.
 \end{textresult}
 
 \begin{proofpassage}{5.7-lift}{Sketch of proof}{Teichmüller expansions and Fontaine's map}
-Let $g$ be such a homomorphism. For $a\in\kappa$, the element $g([a^{1/p^n}])$ reduces to
+Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
 $f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{5.2}, $g([a])=x^\sharp$ for the
-sequence $x_n=f(a^{1/p^n})$. Since $g(p^nW(\kappa))\subseteq I^n$, this determines $g$ on every sum
+sequence $x_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
 $\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, then $g=\theta\circ W(f^\flat)$ is a lift of $f$,
 with $\theta$ and $f^\flat$ as in \itemref{5.6}, because
 $g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. The general case
 follows by applying this one to the rings $B/I^m$, in which $p$ is nilpotent. By \itemref{5.2} for
 the ring $B_m=B/(I^m+pB)$, in which $p=0$, and the image of $I$, the map $a\mapsto x^\sharp$ with
-$x_n=f(a^{1/p^n})$ is a ring homomorphism $\kappa\longrightarrow B_m$ that lifts $f$. The resulting
-maps $W(\kappa)\longrightarrow B/I^m$ are compatible by uniqueness, and their limit is $g$.
+$x_n=f(a^{1/p^n})$ is a ring homomorphism $S\longrightarrow B_m$ that lifts $f$. The resulting
+maps $W(S)\longrightarrow B/I^m$ are compatible by uniqueness, and their limit is $g$.
 \end{proofpassage}
 
 When $B/I$ is perfect, \itemref{5.7} is classical~\cite[Chapter~II, \S5]{serre}. It implies that the
-first three properties of \itemref{5.5} determine $W(\kappa)$ up to isomorphism: the lift of
-$\id_\kappa$ to another ring with these properties preserves Teichmüller expansions, so it is
+first three properties of \itemref{5.5} determine $W(S)$ up to isomorphism: the lift of
+$\id_S$ to another ring with these properties preserves Teichmüller expansions, so it is
 bijective. For $I=(p)$, the theorem and \itemref{5.6} give a bijection between the ring homomorphisms
-$W(\kappa)\longrightarrow B$ and $\kappa\longrightarrow B^\flat$. In the language of categories, $W$
+$W(S)\longrightarrow B$ and $S\longrightarrow B^\flat$. In the language of categories, $W$
 is left adjoint to tilting, and $\theta$ corresponds to the identity of $B^\flat$.
 
 \begin{mathlibresult}{example}{5.8}{The $p$-adic integers}
@@ -163,27 +163,27 @@ $0,\dots,p-1$. By \itemref{5.3},
 in $\Z_5$ we have $2-[2]\equiv-55\pmod{125}$, and continuing as in the proof of the expansion gives
 $2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.
 
-For a nonzero perfect ring $\kappa$, the automorphism $a\mapsto a^p$ induces an automorphism $F$ of
-$W(\kappa)$, with $F\bigl(\sum_n[a_n]p^n\bigr)=\sum_n[a_n^p]p^n$. It is not the map $w\mapsto w^p$,
+For a nonzero perfect ring $S$ in which $p=0$, the automorphism $a\mapsto a^p$ induces an automorphism $F$ of
+$W(S)$, with $F\bigl(\sum_n[a_n]p^n\bigr)=\sum_n[a_n^p]p^n$. It is not the map $w\mapsto w^p$,
 which is not additive, although $F(w)\equiv w^p\pmod p$.
 \proofstep{5.8-s02-frobenius}{Frobenius on the $p$-adic integers}{On $W(\Fp)=\Zp$ the automorphism
 $F$ is the identity.}
 \end{mathlibresult}
 
 \begin{textresult}{theorem}{5.9}{The structure theorem for a perfect residue field}
-Let $R$ be a complete local ring whose residue field $\kappa$ is perfect of characteristic $p$, and
-let $x_1,\dots,x_n$ generate its maximal ideal $\fm$. Then there is a unique ring homomorphism
-$s:W(\kappa)\longrightarrow R$ that induces the identity on residue fields, and there is a surjective
-ring homomorphism $\varphi:\pow{W(\kappa)}\longrightarrow R$ with $\varphi|_{W(\kappa)}=s$ and
+Let $(R,\fm,K)$ be a complete local ring such that $K$ is perfect of characteristic $p$, and
+let $x_1,\dots,x_n$ generate $\fm$. Then there is a unique ring homomorphism
+$s:W(K)\longrightarrow R$ that induces the identity on residue fields, and there is a surjective
+ring homomorphism $\varphi:\pow{W(K)}\longrightarrow R$ with $\varphi|_{W(K)}=s$ and
 $\varphi(X_i)=x_i$ for every $i$.
 \end{textresult}
 
 \begin{proofpassage}{5.9-present}{Proof}{The universal property and evaluation}
-Since $p\in\fm$, \itemref{5.7} with $B=R$, $I=\fm$ and $f=\id_\kappa$ gives $s$. Its composite with
-$R\longrightarrow R/\fm$ is the reduction $W(\kappa)\longrightarrow\kappa$, which is surjective, so
-\itemref{3.1} with $A=W(\kappa)$ and $I=\fm$ gives $\varphi$.
+Since $p\in\fm$, \itemref{5.7} with $S=K$, $B=R$, $I=\fm$ and $f=\id_K$ gives $s$. Its composite
+with the residue map is the reduction $W(K)\longrightarrow K$, which is surjective, so
+\itemref{3.1} with $A=W(K)$ and $I=\fm$ gives $\varphi$.
 \end{proofpassage}
 
-If $p=0$ in $R$, then $s$ factors through $W(\kappa)/pW(\kappa)=\kappa$, and we recover
+If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
 \itemref{4.1} with the coefficient field of \itemref{5.4}. For $R=\Zp[\sqrt p]$ and $x_1=\sqrt p$,
 the map $\varphi:\ps\Zp X\longrightarrow R$ has kernel $(X^2-p)$.

@@ -9,6 +9,10 @@
     "mathlib": {
       "url": "https://github.com/leanprover-community/mathlib4",
       "commit": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e"
+    },
+    "stacks": {
+      "url": "https://github.com/AxiomMath/Stacks",
+      "commit": "0fda22615cc667db43a1f335ab21abba659c976e"
     }
   },
   "results": [
@@ -135,38 +139,38 @@
     {
       "id": "6.1",
       "kind": "definition",
-      "title": "Cohen rings",
-      "links": "none"
+      "title": "Coefficient rings",
+      "links": "stacks"
     },
     {
       "id": "6.2",
       "kind": "example",
-      "title": "Three Cohen rings",
+      "title": "Some coefficient rings",
       "links": "none"
     },
     {
       "id": "6.3",
       "kind": "theorem",
-      "title": "Existence of Cohen rings",
-      "links": "none"
+      "title": "Existence of coefficient rings",
+      "links": "stacks"
     },
     {
       "id": "6.4",
       "kind": "theorem",
-      "title": "Maps from a Cohen ring",
-      "links": "none"
+      "title": "The structure theorem for complete local rings",
+      "links": "stacks"
     },
     {
       "id": "6.5",
       "kind": "theorem",
-      "title": "The structure theorem for complete local rings",
-      "links": "none"
+      "title": "Complete regular local rings",
+      "links": "stacks"
     },
     {
       "id": "6.6",
       "kind": "theorem",
-      "title": "Complete regular local rings",
-      "links": "none"
+      "title": "Power series subrings",
+      "links": "stacks"
     }
   ],
   "steps": [
@@ -198,7 +202,7 @@
             "conclusion": "The polynomial algebra over $R$ in the variables indexed by $\\sigma$ is formally smooth over $R$.",
             "notation": [
               {
-                "math": "$k$",
+                "math": "$R$",
                 "lean": "R"
               },
               {
@@ -206,7 +210,7 @@
                 "lean": "σ"
               },
               {
-                "math": "$k[X_s:s\\in S]$",
+                "math": "$R[X_s:s\\in S]$",
                 "lean": "MvPolynomial σ R"
               }
             ],
@@ -244,18 +248,22 @@
               51
             ],
             "sha256": "509d0d229e5595c546de0f947f6b5b7b3f7d65fac9b4076c0c2aa1266acb45ac",
-            "conclusion": "If $L$ is separable over the field generated over $K$ by an algebraically independent family, then $L$ is formally smooth over $K$.",
+            "conclusion": "If $L$ is separable over the field generated over $k$ by an algebraically independent family, then $L$ is formally smooth over $k$.",
             "notation": [
+              {
+                "math": "The ground field $k$",
+                "lean": "K"
+              },
               {
                 "math": "$S$",
                 "lean": "Set.range v"
               },
               {
-                "math": "$S$ is algebraically independent over $K$",
+                "math": "$S$ is algebraically independent over $k$",
                 "lean": "hb"
               },
               {
-                "math": "$E=K(S)$",
+                "math": "$E=k(S)$",
                 "lean": "IntermediateField.adjoin K (Set.range v)"
               },
               {
@@ -263,7 +271,7 @@
                 "lean": "Algebra.IsSeparable (IntermediateField.adjoin K (Set.range v)) L"
               }
             ],
-            "bookkeeping": "The proof has three lines: $E$ is formally smooth over $K$, the separable extension $L/E$ is formally smooth and formally unramified, and formally smooth algebras compose. The sketch in the text follows the proofs of these three facts."
+            "bookkeeping": "The proof has three lines: $E$ is formally smooth over $k$, the separable extension $L/E$ is formally smooth and formally unramified, and formally smooth algebras compose. The sketch in the text follows the proofs of these three facts."
           }
         }
       ],
@@ -297,10 +305,10 @@
               33
             ],
             "sha256": "34e6cc40c4560221f0cd8ae88c9608f66fdc2f1aa8cbf1ce0d67095d362dc10d",
-            "conclusion": "The polynomial algebra $K[S]$ is formally smooth over $K$.",
+            "conclusion": "The polynomial algebra $k[S]$ is formally smooth over $k$.",
             "notation": [
               {
-                "math": "$K[S]$",
+                "math": "$k[S]$",
                 "lean": "adjoin K (Set.range v)"
               },
               {
@@ -308,7 +316,7 @@
                 "lean": "hb.aevalEquiv"
               }
             ],
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.2."
+            "bookkeeping": "Algebraic independence identifies $k[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.2."
           }
         }
       ],
@@ -345,7 +353,7 @@
             "conclusion": "Every element that must be inverted has a unit as its image in $B$, so the lift extends to the localization.",
             "notation": [
               {
-                "math": "$K[S]$",
+                "math": "$k[S]$",
                 "lean": "R"
               },
               {
@@ -353,11 +361,11 @@
                 "lean": "Q"
               },
               {
-                "math": "The nonzero elements of $K[S]$",
+                "math": "The nonzero elements of $k[S]$",
                 "lean": "M"
               },
               {
-                "math": "$E$, the fraction field of $K[S]$",
+                "math": "$E$, the fraction field of $k[S]$",
                 "lean": "Rₘ"
               },
               {
@@ -365,7 +373,7 @@
                 "lean": "e"
               }
             ],
-            "bookkeeping": "The lemma is stated for any localization. In this proof it is applied to the nonzero elements of $K[S]$."
+            "bookkeeping": "The lemma is stated for any localization. In this proof it is applied to the nonzero elements of $k[S]$."
           }
         }
       ],
@@ -406,7 +414,7 @@
                 "lean": "f'"
               },
               {
-                "math": "The fields $K$, $E$, $L$",
+                "math": "The fields $k$, $E$, $L$",
                 "lean": "R, A, B"
               },
               {
@@ -962,7 +970,7 @@
                 "lean": "hb"
               }
             ],
-            "bookkeeping": "In Lean, $M$ is an intermediate field of an extension $L/K$ and the homomorphisms are $K$-linear. The text does not mention $K$, because a ring homomorphism that extends a $K$-linear one is $K$-linear. The theorem is private to its file."
+            "bookkeeping": "In Lean, $M$ is an intermediate field of an extension $L/k$ and the homomorphisms are $k$-linear. The text does not mention $k$, because a ring homomorphism that extends a $k$-linear one is $k$-linear. The theorem is private to its file."
           }
         }
       ],
@@ -1086,8 +1094,12 @@
               265
             ],
             "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
-            "conclusion": "The extension $L/K$ has a transcendence basis $S$.",
+            "conclusion": "The extension $L/k$ has a transcendence basis $S$.",
             "notation": [
+              {
+                "math": "The perfect field $k$",
+                "lean": "K"
+              },
               {
                 "math": "$S$",
                 "lean": "s"
@@ -1131,7 +1143,7 @@
             "conclusion": "The extension $L/E$ is algebraic, and $E$ is perfect because it has characteristic zero, so $L/E$ is separable.",
             "notation": [
               {
-                "math": "$E=K(S)$",
+                "math": "$E=k(S)$",
                 "lean": "IntermediateField.adjoin K (Set.range ((↑) : s → L))"
               }
             ],
@@ -1167,10 +1179,10 @@
               265
             ],
             "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
-            "conclusion": "The extension $L/K$ is separably generated, so it is formally smooth.",
+            "conclusion": "The extension $L/k$ is separably generated, so it is formally smooth.",
             "notation": [
               {
-                "math": "$S$ is algebraically independent over $K$",
+                "math": "$S$ is algebraically independent over $k$",
                 "lean": "hs.1"
               }
             ],
@@ -1206,10 +1218,10 @@
               265
             ],
             "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
-            "conclusion": "The ring $B$ is a $K$-algebra, so $p=0$ in $B$.",
+            "conclusion": "The ring $B$ is a $k$-algebra, so $p=0$ in $B$.",
             "notation": [
               {
-                "math": "The map $K\\to B$",
+                "math": "The map $k\\to B$",
                 "lean": "algebraMap K B"
               }
             ]
@@ -1244,10 +1256,10 @@
               40
             ],
             "sha256": "60ce0e25528ded5c8b0971671d2ad517307479cd8493023632d0bec953dfbac9",
-            "conclusion": "Every element of $K$ is the $p$-th power of an element of $K$, so $K\\subseteq L^p$.",
+            "conclusion": "Every element of $k$ is the $p$-th power of an element of $k$, so $k\\subseteq L^p$.",
             "notation": [
               {
-                "math": "$K$, $L$",
+                "math": "$k$, $L$",
                 "lean": "k, F"
               },
               {
@@ -1362,7 +1374,7 @@
               202
             ],
             "sha256": "4eb8d875cccf095c18488cbf1f821592267518d7a855d6b686b304d11af57a97",
-            "conclusion": "For $c\\in K$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
+            "conclusion": "For $c\\in k$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
             "notation": [
               {
                 "math": "$c$",
@@ -1373,7 +1385,7 @@
                 "lean": "c"
               }
             ],
-            "bookkeeping": "The letters are exchanged: Lean starts with the element of $K$, called `c`, and writes it as the $p$-th power of `d`."
+            "bookkeeping": "The letters are exchanged: Lean starts with the element of $k$, called `c`, and writes it as the $p$-th power of `d`."
           }
         }
       ],
@@ -1463,7 +1475,7 @@
                 "lean": "base"
               }
             ],
-            "bookkeeping": "A `PartialLift` is an intermediate field with a $K$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`."
+            "bookkeeping": "A `PartialLift` is an intermediate field with a $k$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`."
           }
         }
       ],
@@ -2028,14 +2040,14 @@
               98
             ],
             "sha256": "832409997b5d4d3a7edc87fb35ac1926448e41404c67caadefeda04936bf7a85",
-            "conclusion": "The map to be lifted is the identity of $\\kappa$.",
+            "conclusion": "The map to be lifted is the identity of $K$.",
             "notation": [
               {
-                "math": "$\\kappa$",
+                "math": "$K$",
                 "lean": "ResidueField R"
               },
               {
-                "math": "$\\mathrm{id}_\\kappa$",
+                "math": "The identity of $K$",
                 "lean": "AlgHom.id k (ResidueField R)"
               }
             ]
@@ -2066,7 +2078,7 @@
                 "lean": "f"
               },
               {
-                "math": "$k$",
+                "math": "The field $k$",
                 "lean": "R"
               },
               {
@@ -2080,7 +2092,7 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "TauCeti lifts the identity of $\\kappa$, and Mathlib starts the sequence from that map."
+        "summary": "TauCeti lifts the identity of $K$, and Mathlib starts the sequence from that map."
       }
     },
     {
@@ -2241,7 +2253,7 @@
             "conclusion": "Since $R$ is complete, it is isomorphic to its completion.",
             "notation": [
               {
-                "math": "$k$",
+                "math": "The field $k$",
                 "lean": "R"
               },
               {
@@ -2265,7 +2277,7 @@
       "id": "2.2-s05-section",
       "item": "2.2",
       "label": "Step",
-      "title": "The limit is a section of the reduction map",
+      "title": "The limit is a section of the residue map",
       "span": "inline",
       "targets": [
         {
@@ -2275,7 +2287,7 @@
             106
           ],
           "sha256": "0903cf58d715db66808005730ee3203a9610a8ea792c97a971a1c4f17736f0ee",
-          "title": "The limit is a section of the reduction map",
+          "title": "The limit is a section of the residue map",
           "role": "key",
           "context": {
             "declaration": "residue_residueFieldSection",
@@ -2284,10 +2296,10 @@
               106
             ],
             "sha256": "ed507dc16b20319f91df1f90343c59781f8b59f877d3a378c6eaba28635b02f9",
-            "conclusion": "The lift $s$ reduces to the identity of $\\kappa$.",
+            "conclusion": "The composite of $s$ with the residue map is the identity of $K$.",
             "notation": [
               {
-                "math": "$\\pi$",
+                "math": "The residue map $R\\to K$",
                 "lean": "residue R"
               },
               {
@@ -2295,7 +2307,7 @@
                 "lean": "residueFieldSection k R"
               }
             ],
-            "bookkeeping": "The reduction map `residue R` is by definition the quotient map to $R/\\mathfrak m$."
+            "bookkeeping": "The residue map `residue R` is by definition the quotient map to $R/\\mathfrak m$."
           }
         }
       ],
@@ -2417,7 +2429,7 @@
               184
             ],
             "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
-            "conclusion": "For every $a\\in\\kappa$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
+            "conclusion": "For every $a\\in K$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
             "notation": [
               {
                 "math": "$a$",
@@ -3356,10 +3368,10 @@
               156
             ],
             "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
-            "conclusion": "Cohen's theorem gives the section $s$ of the reduction map.",
+            "conclusion": "Theorem 2.3 gives a section $s$ of the residue map.",
             "notation": [
               {
-                "math": "$s$ and $\\pi\\circ s=\\mathrm{id}_\\kappa$",
+                "math": "$s$, and the fact that it is a section of the residue map",
                 "lean": "s, hs"
               }
             ]
@@ -3394,7 +3406,7 @@
               156
             ],
             "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
-            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_\\kappa=s$ and $\\varphi(X_i)=x_i$.",
+            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_K=s$ and $\\varphi(X_i)=x_i$.",
             "notation": [
               {
                 "math": "Every class is reached by $s$",
@@ -3928,18 +3940,18 @@
               57
             ],
             "sha256": "e2811147cb9c683483fe9ccfa3290b04e8885ee527a1c1b2111dba8d4894344f",
-            "conclusion": "If $xp=0$ in $W(k)$, then $x=0$.",
+            "conclusion": "If $xp=0$ in $W(S)$, then $x=0$.",
             "notation": [
               {
-                "math": "$\\kappa$",
+                "math": "The perfect ring $S$",
                 "lean": "k"
               },
               {
-                "math": "$W(\\kappa)$",
+                "math": "$W(S)$",
                 "lean": "𝕎 k"
               },
               {
-                "math": "$\\kappa$ is perfect, and $p=0$ in it",
+                "math": "$S$ is perfect, and $p=0$ in it",
                 "lean": "[CharP k p] [PerfectRing k p]"
               }
             ],
@@ -3977,8 +3989,12 @@
               133
             ],
             "sha256": "5a4d55e7c0b058a49c772960f7e560c58d8277c1f62c89151338a2fb3b3b05ba",
-            "conclusion": "The ring $W(k)$ is complete for the ideal generated by $p$.",
+            "conclusion": "The ring $W(S)$ is complete for the ideal generated by $p$.",
             "notation": [
+              {
+                "math": "$W(S)$",
+                "lean": "𝕎 k"
+              },
               {
                 "math": "The ideal $(p)$",
                 "lean": "Ideal.span {(p : 𝕎 k)}"
@@ -4018,10 +4034,14 @@
               107
             ],
             "sha256": "a3b17020d535c499094f69bd0dc8d1421b7dcb60ac0ba4ca03bcf4556e977332",
-            "conclusion": "The quotient of $W(k)$ by the ideal $(p)$ is isomorphic to $k$.",
+            "conclusion": "The quotient of $W(S)$ by the ideal $(p)$ is isomorphic to $S$.",
             "notation": [
               {
-                "math": "The map $W(\\kappa)\\to\\kappa$",
+                "math": "$S$, $W(S)$",
+                "lean": "k, 𝕎 k"
+              },
+              {
+                "math": "The map $W(S)\\to S$",
                 "lean": "constantCoeff"
               }
             ],
@@ -4300,10 +4320,10 @@
               335
             ],
             "sha256": "02b0b1df2c9cccbf5c15fbf6a7850993bb0af606017f0f88f560feefbe321fc4",
-            "conclusion": "For a perfect ring $R$, the homomorphisms $R\\to S$ correspond bijectively to the homomorphisms from $R$ to the perfection of $S$.",
+            "conclusion": "For a perfect ring $S$ in which $p=0$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
             "notation": [
               {
-                "math": "$\\kappa$",
+                "math": "The perfect ring $S$",
                 "lean": "R"
               },
               {
@@ -4323,7 +4343,7 @@
                 "lean": "invFun"
               }
             ],
-            "bookkeeping": "Both rings have characteristic $p$. The tilt of $B$ is the perfection of $B/pB$."
+            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect ring $S$ of the text. The tilt of $B$ is the perfection of $B/pB$."
           }
         }
       ],
@@ -4410,6 +4430,636 @@
               }
             ],
             "bookkeeping": "Mathlib defines the Frobenius map of $W(R)$ for every ring $R$ by polynomials. In characteristic $p$ it is the map induced by $x\\mapsto x^p$, by `frobenius_eq_map_frobenius`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.1-s01-definition",
+      "item": "6.1",
+      "label": "Step",
+      "title": "The definition of a coefficient ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CoefficientRing",
+          "declaration": "LocalSubring.IsCoefficientRing",
+          "lines": [
+            100,
+            115
+          ],
+          "sha256": "0883f4574e5d5f902028c74ca1b1a93ac1076571cd1f0fcd94f19cbc2ec5340b",
+          "title": "The definition of a coefficient ring",
+          "role": "key",
+          "context": {
+            "declaration": "LocalSubring.IsCoefficientRing",
+            "lines": [
+              100,
+              115
+            ],
+            "sha256": "0883f4574e5d5f902028c74ca1b1a93ac1076571cd1f0fcd94f19cbc2ec5340b",
+            "conclusion": "A local subring $V$ of a local ring $R$ is a coefficient ring when the four conditions hold: its maximal ideal is $V\\cap\\mathfrak m$, it is complete, it maps onto the residue field of $R$, and $V\\cap\\mathfrak m=pV$.",
+            "notation": [
+              {
+                "math": "$V$",
+                "lean": "Λ"
+              },
+              {
+                "math": "The maximal ideal of $V$ is $V\\cap\\mathfrak m$",
+                "lean": "isLocalHom"
+              },
+              {
+                "math": "$V$ is complete for its maximal ideal",
+                "lean": "isAdicComplete"
+              },
+              {
+                "math": "The residue map sends $V$ onto $K$",
+                "lean": "residueField_map_surjective"
+              },
+              {
+                "math": "$p$, the characteristic of $K$",
+                "lean": "ringChar (ResidueField R)"
+              },
+              {
+                "math": "$V\\cap\\mathfrak m=pV$",
+                "lean": "comap_maximalIdeal_eq_span_ringChar"
+              }
+            ],
+            "bookkeeping": "The ring `R` is a local ring, declared before these lines; Lean does not ask that it be complete. That $V$ is a local ring is part of the type `LocalSubring R`. The map of residue fields is injective, being a homomorphism of fields, so it is an isomorphism when it is surjective."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.3-s01-statement",
+      "item": "6.3",
+      "label": "Step",
+      "title": "Every complete local ring has a coefficient ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+          "lines": [
+            673,
+            675
+          ],
+          "sha256": "7e32c9acc102bcba60a43fbb9226a2453f542748993838a82f0d9674fc8d6599",
+          "title": "Every complete local ring has a coefficient ring",
+          "role": "key",
+          "context": {
+            "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+            "lines": [
+              673,
+              682
+            ],
+            "sha256": "7d162f27f2dee521d1a36116064d8f8b31ca6536900015de51b19647b8ccf4a3",
+            "conclusion": "A complete local ring $R$ has a coefficient ring. This is the first of the two parts of the Lean theorem.",
+            "notation": [
+              {
+                "math": "$R$ is a complete local ring",
+                "lean": "[IsLocalRing R] [IsAdicComplete (maximalIdeal R) R]"
+              },
+              {
+                "math": "$V$",
+                "lean": "Λ : LocalSubring R"
+              },
+              {
+                "math": "$V$ is a coefficient ring of $R$",
+                "lean": "Λ.IsCoefficientRing"
+              }
+            ],
+            "bookkeeping": "The second part, after `∧`, is linked from Theorem 6.4. The proof applies `exists_isCoefficientRing_of_hasCoefficientRingHom` to `hasCoefficientRingHom R`: the first says that the image of a suitable homomorphism is a coefficient ring, and the second provides the homomorphism, as in the sketch."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.3-s02-dvr",
+      "item": "6.3",
+      "label": "Step",
+      "title": "A discrete valuation ring with the given residue field",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CohenRing",
+          "declaration": "IsCohenRing.exists_residueField_ringEquiv",
+          "lines": [
+            349,
+            352
+          ],
+          "sha256": "72b4a1a63c5d24e58d11a326dde9c10a98a2e124b54e72f280eb343803ac1ad2",
+          "title": "A discrete valuation ring with the given residue field",
+          "role": "key",
+          "context": {
+            "declaration": "IsCohenRing.exists_residueField_ringEquiv",
+            "lines": [
+              349,
+              353
+            ],
+            "sha256": "e36c1e74abb0f9eeae2c2e45c6df3c1eafc386a603b31ebd2caecc19fb05cac4",
+            "conclusion": "For a field of characteristic $p$, there is a complete discrete valuation ring with maximal ideal $(p)$ whose residue field is isomorphic to the given field.",
+            "notation": [
+              {
+                "math": "$K$",
+                "lean": "k"
+              },
+              {
+                "math": "$C$",
+                "lean": "Λ"
+              },
+              {
+                "math": "$C$ is a complete discrete valuation ring",
+                "lean": "IsCohenRing Λ"
+              },
+              {
+                "math": "The maximal ideal of $C$ is $(p)$",
+                "lean": "maximalIdeal Λ = Ideal.span {(p : Λ)}"
+              },
+              {
+                "math": "The residue field of $C$ is $K$",
+                "lean": "Nonempty (ResidueField Λ ≃+* k)"
+              }
+            ],
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. The proof is the term `CohenRingExistence.solution`, which is constructed earlier in the file."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.3-s03-smooth",
+      "item": "6.3",
+      "label": "Step",
+      "title": "Formal smoothness modulo powers of the prime",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CohenRing",
+          "declaration": "IsCohenRing.existsUnique_formallySmooth_zmod_quotient",
+          "lines": [
+            680,
+            683
+          ],
+          "sha256": "72ae3750fff36e38fd1560b8df9d8e6b9b95429470a493515549a1b23c1236dc",
+          "title": "Formal smoothness modulo powers of the prime",
+          "role": "key",
+          "context": {
+            "declaration": "IsCohenRing.existsUnique_formallySmooth_zmod_quotient",
+            "lines": [
+              680,
+              691
+            ],
+            "sha256": "0ddbed24fbf9f8ffffc5bb6dfa04d74c7612e65ce57c225d45b08b5daa4e2f37",
+            "conclusion": "There is exactly one ring homomorphism $\\mathbb Z/p^n\\mathbb Z\\to C/p^nC$, and it is formally smooth.",
+            "notation": [
+              {
+                "math": "$C$",
+                "lean": "Λ"
+              },
+              {
+                "math": "The residue field of $C$ has characteristic $p$",
+                "lean": "CharP (ResidueField Λ) p"
+              },
+              {
+                "math": "$\\mathbb Z/p^n\\mathbb Z$",
+                "lean": "ZMod (p ^ n)"
+              },
+              {
+                "math": "$C/p^nC$",
+                "lean": "Λ ⧸ Ideal.span {(p : Λ) ^ n}"
+              },
+              {
+                "math": "$C/p^nC$ is formally smooth over $\\mathbb Z/p^n\\mathbb Z$",
+                "lean": "φ.FormallySmooth"
+              }
+            ],
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. `φ.FormallySmooth` says that `φ` makes its target a formally smooth algebra over its source. The proof of Theorem 6.3 uses the same fact in the form `IsCohenRing.formallySmooth_quotient_span_pow`, stated just above these lines for a given algebra structure."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.3-s04-lift",
+      "item": "6.3",
+      "label": "Step",
+      "title": "Lift through the powers of the maximal ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+          "lines": [
+            369,
+            371
+          ],
+          "sha256": "33edfc381ef0ac3fe6acfa8509bd793852fee675fb3da911739391b3f72716cd",
+          "title": "Lift one power of the maximal ideal at a time",
+          "role": "key",
+          "context": {
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+            "lines": [
+              344,
+              424
+            ],
+            "sha256": "285c9389dcaace55f1bdb6368c2d436211f47633a09b00befbf18d6728705fd0",
+            "conclusion": "There is a ring homomorphism $C\\to R$ that reduces to the given map $C\\to R/\\mathfrak m$, built one step at a time from maps $C\\to R/\\mathfrak m^n$ that send $p^n$ to zero.",
+            "notation": [
+              {
+                "math": "$C$",
+                "lean": "Λ"
+              },
+              {
+                "math": "$s_1$, composed with $C\\to C/pC$",
+                "lean": "ψ"
+              },
+              {
+                "math": "$s_n$ is defined on $C/p^nC$",
+                "lean": "fun n g => g ((p : Λ) ^ n) = 0"
+              },
+              {
+                "math": "$s$",
+                "lean": "f"
+              }
+            ],
+            "bookkeeping": "`exists_ringHom_of_liftStep`, earlier in the file, turns a rule for lifting one step into a homomorphism to $R$; this is where the completeness of $R$ is used. The theorem is private to its file."
+          }
+        },
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+          "lines": [
+            399,
+            401
+          ],
+          "sha256": "0207b43ea9b4da7d21902d6f149c19ffdce103070dfb2aaece2941438c0d373d",
+          "title": "Lift one step by formal smoothness",
+          "role": "key",
+          "context": {
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+            "lines": [
+              344,
+              424
+            ],
+            "sha256": "285c9389dcaace55f1bdb6368c2d436211f47633a09b00befbf18d6728705fd0",
+            "conclusion": "Formal smoothness of $C/p^{n+1}C$ over $\\mathbb Z/p^{n+1}\\mathbb Z$ lifts the map to $R/\\mathfrak m^n$ along $R/\\mathfrak m^{n+1}\\to R/\\mathfrak m^n$.",
+            "notation": [
+              {
+                "math": "The composite of $C/p^{n+1}C\\to C/p^nC$ with $s_n$",
+                "lean": "g₁"
+              },
+              {
+                "math": "The map $R/\\mathfrak m^{n+1}\\to R/\\mathfrak m^n$",
+                "lean": "π"
+              },
+              {
+                "math": "It is surjective, and its kernel is nilpotent",
+                "lean": "hsurj, hnil"
+              },
+              {
+                "math": "$s_{n+1}$, composed with $C\\to C/p^{n+1}C$",
+                "lean": "the first component after `refine`"
+              }
+            ],
+            "bookkeeping": "Above these lines, three `Algebra (ZMod (p ^ (n + 1)))` structures make the quotients algebras over $\\mathbb Z/p^{n+1}\\mathbb Z$; this uses $p\\in\\mathfrak m$ (`hpR`). The formal smoothness is `hfs`, which is Tag 0329 in the form `IsCohenRing.formallySmooth_quotient_span_pow`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "Set up the induction, then lift one step by formal smoothness."
+      }
+    },
+    {
+      "id": "6.3-s05-image",
+      "item": "6.3",
+      "label": "Step",
+      "title": "The image is a coefficient ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_isCoefficientRing_of_hasCoefficientRingHom",
+          "lines": [
+            441,
+            443
+          ],
+          "sha256": "d14b86d186284704daf27c5d255f7b5ff8d8ba15367f7cf99622675d37bc6ec2",
+          "title": "The image is a coefficient ring",
+          "role": "key",
+          "context": {
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_isCoefficientRing_of_hasCoefficientRingHom",
+            "lines": [
+              441,
+              512
+            ],
+            "sha256": "68d50aca5942d5361a10cda53dbf58f1eb5ded2d4be50acc46c84c5dc8a15107",
+            "conclusion": "If $R$ receives a homomorphism as in the sketch, then $R$ has a coefficient ring.",
+            "notation": [
+              {
+                "math": "The ring $C$ and the homomorphism $s$",
+                "lean": "h : HasCoefficientRingHom R"
+              },
+              {
+                "math": "The image of $s$",
+                "lean": "Λ : LocalSubring R"
+              }
+            ],
+            "bookkeeping": "`HasCoefficientRingHom R` says that there are a ring that is a field or a complete discrete valuation ring, whose maximal ideal is generated by the residue characteristic of $R$, and a homomorphism from it to $R$ that sends nonunits into $\\mathfrak m$ and is surjective on residue fields. The proof takes the image of this homomorphism. The image is complete because it is isomorphic to the source or its maximal ideal is nilpotent. The theorem is private to its file."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.4-s01-quotient",
+      "item": "6.4",
+      "label": "Step",
+      "title": "A quotient of a power series ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+          "lines": [
+            676,
+            679
+          ],
+          "sha256": "86713173452402a988d8dec56448f4484e91906b51fb14edc67765586a86b01c",
+          "title": "A quotient of a power series ring",
+          "role": "key",
+          "context": {
+            "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+            "lines": [
+              673,
+              682
+            ],
+            "sha256": "7d162f27f2dee521d1a36116064d8f8b31ca6536900015de51b19647b8ccf4a3",
+            "conclusion": "If $\\mathfrak m$ is finitely generated, there is a surjective ring homomorphism onto $R$ from a power series ring in finitely many variables over a ring that is a field or a complete discrete valuation ring. This is the second of the two parts of the Lean theorem.",
+            "notation": [
+              {
+                "math": "$\\mathfrak m$ is finitely generated",
+                "lean": "(maximalIdeal R).FG"
+              },
+              {
+                "math": "The field or the ring $C$",
+                "lean": "Λ"
+              },
+              {
+                "math": "$C$ is a complete discrete valuation ring",
+                "lean": "IsCohenRing Λ"
+              },
+              {
+                "math": "The power series ring in $n$ variables",
+                "lean": "MvPowerSeries (Fin n) Λ"
+              },
+              {
+                "math": "The surjection",
+                "lean": "f"
+              }
+            ],
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. The Lean statement does not say where the variables go, nor what the map is on constants; the proof, linked from the proof in the text, evaluates at generators of $\\mathfrak m$. In the proof the ring `Λ` is a field only when $K$ has characteristic zero. When $K$ has characteristic $p$ it is $C$, also if $R$ contains a field, and then the surjection factors through the power series ring over $C/pC=K$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.4-s02-evaluate",
+      "item": "6.4",
+      "label": "Step",
+      "title": "Evaluate power series at the generators",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_surjective_mvPowerSeries_of_hasCoefficientRingHom",
+          "lines": [
+            571,
+            574
+          ],
+          "sha256": "1e15309c9e8ed3442b5a8cdb72fc094b29ff4901071664780528f37c8dbd4b43",
+          "title": "Choose generators and evaluate",
+          "role": "key",
+          "context": {
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_surjective_mvPowerSeries_of_hasCoefficientRingHom",
+            "lines": [
+              565,
+              574
+            ],
+            "sha256": "f2c45a214b6de2ff383bc1d1796843b4695a228c0e1584a28a43ad2b42b4accc",
+            "conclusion": "Take the ring and the homomorphism of Theorem 6.3, choose generators of $\\mathfrak m$, and evaluate power series at them.",
+            "notation": [
+              {
+                "math": "$C$ and $s$",
+                "lean": "Λ, f"
+              },
+              {
+                "math": "The composite $C\\to R\\to K$ is surjective",
+                "lean": "hf"
+              },
+              {
+                "math": "$x_1,\\dots,x_n$, and the fact that they generate $\\mathfrak m$",
+                "lean": "y, hy"
+              },
+              {
+                "math": "The surjection",
+                "lean": "F"
+              }
+            ],
+            "bookkeeping": "The theorem is private to its file."
+          }
+        },
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_surjective_eval₂Hom",
+          "lines": [
+            523,
+            528
+          ],
+          "sha256": "7ecbcaf6e41f98fc8d8c3c95d0e5e7dc314c15c7e9c562ce90e236ca0b9f3c4b",
+          "title": "Power series onto a complete ring, again",
+          "role": "key",
+          "context": {
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.exists_surjective_eval₂Hom",
+            "lines": [
+              523,
+              560
+            ],
+            "sha256": "84dc60e7be97e7de509d4c2d2121f861d1dbc37f92ff18dd41682ae6ef575f35",
+            "conclusion": "If $R$ is complete for an ideal $I$ generated by $y_1,\\dots,y_n$ and a homomorphism $f$ to $R$ is surjective modulo $I$, then there is a surjective homomorphism from the power series ring that sends $X_i$ to $y_i$ and is $f$ on constants.",
+            "notation": [
+              {
+                "math": "$A$ and $s$",
+                "lean": "Λ, f"
+              },
+              {
+                "math": "$x_i$",
+                "lean": "y i"
+              },
+              {
+                "math": "$\\varphi$",
+                "lean": "F"
+              },
+              {
+                "math": "$\\varphi(X_i)=x_i$",
+                "lean": "F (MvPowerSeries.X i) = y i"
+              },
+              {
+                "math": "$\\varphi|_A=s$",
+                "lean": "F (MvPowerSeries.C c) = f c"
+              }
+            ],
+            "bookkeeping": "This is the statement of Theorem 3.1, which this library proves for itself."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "Apply the evaluation theorem to the ring and the homomorphism of Theorem 6.3."
+      }
+    },
+    {
+      "id": "6.5-s01-equal",
+      "item": "6.5",
+      "label": "Step",
+      "title": "A regular ring containing a field",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.Regular",
+          "declaration": "IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries",
+          "lines": [
+            362,
+            366
+          ],
+          "sha256": "f95d09c2c59e4356fc0032d1a5fee2c0a007fc77bc013657252ac7bbeb88cef4",
+          "title": "A regular ring containing a field",
+          "role": "key",
+          "context": {
+            "declaration": "IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries",
+            "lines": [
+              362,
+              373
+            ],
+            "sha256": "a9264726c2a47ed98cd79c3b80e425ac9ffd6499e75eacf87a87b3a3b2730c55",
+            "conclusion": "A complete regular local ring that is an algebra over a field is isomorphic to the power series ring in $d$ variables over its residue field. This is the first of the two parts of the Lean theorem.",
+            "notation": [
+              {
+                "math": "$R$ is a regular local ring",
+                "lean": "[IsRegularLocalRing R]"
+              },
+              {
+                "math": "$R$ is complete",
+                "lean": "[IsAdicComplete (maximalIdeal R) R]"
+              },
+              {
+                "math": "$d$",
+                "lean": "d, hd"
+              },
+              {
+                "math": "$R$ contains a field",
+                "lean": "[Field F] [Algebra F R]"
+              },
+              {
+                "math": "$R\\cong K[[X_1,\\dots,X_d]]$",
+                "lean": "Nonempty (R ≃+* MvPowerSeries (Fin d) (ResidueField R))"
+              }
+            ],
+            "bookkeeping": "Mathlib's `IsRegularLocalRing` includes that the ring is Noetherian. Lean takes $d$ to be the dimension of $\\mathfrak m/\\mathfrak m^2$ over $K$, which for a regular ring is $\\dim R$. The second part of the theorem is the same isomorphism over a given coefficient field. The two cases of mixed characteristic are not part of Tag 0C0S; for them the text cites Hochster's notes."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "6.6-s01-finite",
+      "item": "6.6",
+      "label": "Step",
+      "title": "Finite over a power series ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.RegularSubring",
+          "declaration": "IsLocalRing.exists_injective_finite_mvPowerSeries",
+          "lines": [
+            569,
+            576
+          ],
+          "sha256": "3cdc8d8db1423f704210307a0d524949b3f4140fbc544c8386a298cf6c97e1f6",
+          "title": "Finite over a power series ring",
+          "role": "key",
+          "context": {
+            "declaration": "IsLocalRing.exists_injective_finite_mvPowerSeries",
+            "lines": [
+              569,
+              582
+            ],
+            "sha256": "da1ca6a6c5855800b3f3d19f7748ab070f317b97bd82052cf42c74de54e4d5de",
+            "conclusion": "A complete Noetherian local domain $R$ receives an injective and finite ring homomorphism from a power series ring over a ring that is a field or a complete discrete valuation ring.",
+            "notation": [
+              {
+                "math": "$R$ is a complete Noetherian local domain",
+                "lean": "[IsNoetherianRing R] [IsLocalRing R] [IsDomain R] [IsAdicComplete (maximalIdeal R) R]"
+              },
+              {
+                "math": "The field or the discrete valuation ring",
+                "lean": "Λ"
+              },
+              {
+                "math": "The power series ring",
+                "lean": "MvPowerSeries (Fin d) Λ"
+              },
+              {
+                "math": "The subring is isomorphic to the power series ring",
+                "lean": "Function.Injective f"
+              },
+              {
+                "math": "$R$ is a finitely generated module over the subring",
+                "lean": "f.Finite"
+              }
+            ],
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. The Lean statement also says that the power series ring is a complete regular local ring and that the homomorphism is surjective on residue fields."
           }
         }
       ],

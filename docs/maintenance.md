@@ -23,6 +23,16 @@ informal/ source and curation
 or equation. Its hashes protect the excerpts and their enclosing declarations.
 `tools/proof_steps.py` exports these links beside the statement links.
 
+The links lead to three libraries, each at a pinned commit: TauCeti, its
+Mathlib dependency, and the formalization of the Stacks project by Axiom Math
+(`AxiomMath/Stacks`), which Section 6 uses. The last one is not a dependency
+of TauCeti. It has its own Lean toolchain and its own Mathlib, and its pin is
+recorded only in `informal/proofsteps.json`, under `dependencies.stacks`. All
+of its files linked here are in `StacksFrontier`, the part of that library
+written by AI agents and not yet reviewed by people. If a link moves to
+another part of that library, or the files are reviewed, update the sentence
+about this in the introduction of the text and in the README.
+
 The root documents, Makefile, tools, and tests are project-owned. Files listed
 in a `GENERATED.json` are producer-owned. The overlay command also manages
 `site/index.html`, `pdf-overlay/overlay.config.json`, and its two workflows.
@@ -68,19 +78,24 @@ Rebuild if any other file under `informal/` changes before the export.
 
 ## Export statements and proof steps
 
-Prepare checkouts of TauCeti and its Mathlib dependency at the commits in
-`informal/informalize.json` and `informal/proofsteps.json`. Mathlib must be in
-`mathlib/` under the packages directory. Choose a new, versioned URL for the PDF.
+Prepare checkouts of TauCeti, of its Mathlib dependency and of the
+formalization of the Stacks project at the commits in
+`informal/informalize.json` and `informal/proofsteps.json`. Put Mathlib in
+`mathlib/` and the formalization of the Stacks project in `stacks/` under one
+packages directory. Only the source files are read, so sparse checkouts of the
+linked files are enough, and nothing is compiled. Choose a new, versioned URL
+for the PDF.
 
 ```sh
 PRODUCER=/path/to/formal-companion
 TAUCETI=/path/to/pinned/TauCeti
+PACKAGES=/path/to/packages
 PDF_URL=https://example.org/NEW_TAG/cohen-tauceti.pdf
 
 python3 tools/proof_steps.py \
   --formal-companion "$PRODUCER" \
   --library-src "$TAUCETI" \
-  --packages-src "$TAUCETI/.lake/packages" \
+  --packages-src "$PACKAGES" \
   --build-dir build/release/a \
   --pdf-url "$PDF_URL"
 make check
@@ -105,6 +120,27 @@ make check
 
 The workspace must contain the matching Verso package. The command refuses
 missing or stale snippets. It uses the Linux `nice` and `ionice` commands.
+It keeps the statements already committed for the cards of Section 6, which
+it cannot build.
+
+The cards of Section 6 show code of the formalization of the Stacks project,
+which needs a build of its own. In a checkout of that library at its pinned
+commit, add the Verso package at the tag of the library's Lean toolchain, list
+the linked modules in a `literate.toml`, and run `lake build :literateHtml`.
+Then merge the hovers of those cards into the same file:
+
+```sh
+python3 tools/stacks_hovers.py \
+  --formal-companion "$PRODUCER" \
+  --stacks-project /path/to/prepared/verso/Stacks
+make check
+```
+
+This command builds nothing. It refuses a workspace at another commit, an
+edited source file, and any card left without hovers. The `build` record of
+`pdf-overlay/verso.json` names the Verso revision of the TauCeti build only.
+The pages of the other library were rendered with the Verso release of its own
+toolchain, `v4.37.0-rc1` at the current pin.
 
 ## Publish
 

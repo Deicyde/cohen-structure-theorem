@@ -4,6 +4,9 @@
 Uses the producer's code-only page adapter and dependency-aware hover exporter.
 Only compiled rendering inputs under .lake/build are rewritten; Lean sources,
 dependency pins, and the PDF are unchanged.
+
+Cards that link to a pinned library outside TauCeti's build keep the hovers already
+committed for them; tools/stacks_hovers.py writes those.
 """
 from __future__ import annotations
 
@@ -37,6 +40,36 @@ def uncovered(verso, value, entries):
         if ends:
             rows.append((path, dict(annotation, object=ends)))
     return rows
+
+
+def foreign_pins():
+    """Pinned libraries that TauCeti's build does not contain, as {repository: commit}."""
+    packages = json.loads((ROOT / "informal/proofsteps.json").read_text()).get("dependencies", {})
+    return {pin["url"]: pin["commit"] for name, pin in packages.items() if name != "mathlib"}
+
+
+def keep_foreign(verso, value, entries, pins, committed):
+    """Carry over the committed statements of the cards that link to a library in `pins`.
+
+    A statement is kept only if it is still the excerpt of a card that pins the recorded commit.
+    """
+    cards = {(target, text) for _path, end, target, text in verso.bundle_cards(entries)
+             if pins.get(end.get("uri")) == end.get("version")}
+    for url, commit in pins.items():
+        if committed.get("build", {}).get("dependencies", {}).get(url) != commit:
+            continue
+        kept = {}
+        for target, alternatives in committed["statements"].items():
+            current = [runs for runs in alternatives if (target, "".join(run[1] for run in runs)) in cards]
+            if target.startswith(url + "/blob/" + commit + "/") and current:
+                kept[target] = current
+        if not kept:
+            continue
+        used = {str(run[2]) for alternatives in kept.values() for runs in alternatives for run in runs
+                if len(run) > 2 and run[2] is not None}
+        verso.merge_statements(value, {"hovers": {key: committed["hovers"][key] for key in sorted(used, key=int)},
+                                       "statements": kept})
+        value["build"].setdefault("dependencies", {})[url] = commit
 
 
 def main():
@@ -104,19 +137,25 @@ def main():
     shutil.rmtree(plain, ignore_errors=True)
     shutil.copytree(work / ".lake/build/literate-html", plain)
     verso.merge_statements(value, verso.extract_pages(plain, uncovered(verso, value, entries))[0])
+    foreign = foreign_pins()
+    committed = ROOT / "pdf-overlay/verso.json"
+    if foreign and committed.is_file():
+        keep_foreign(verso, value, entries, foreign, json.loads(committed.read_text()))
     counts["statements"] = sum(map(len, value["statements"].values()))
     problems = verso.committed_problems(value)
     stale = verso.unpinned(value, entries)
     if problems or stale:
         raise ValueError("; ".join([*problems, *([stale] if stale else [])]))
     value, joined = verso.joined(value, entries)
+    bare = [end for _, annotation in uncovered(verso, value, entries) for end in annotation["object"]]
     missing = [end["location"].get("declaration") or f'{end["location"]["module"]}:{end["location"]["lines"][0]}'
-               for _, annotation in uncovered(verso, value, entries) for end in annotation["object"]]
+               for end in bare if end.get("uri") not in foreign]
     if missing or joined["dropped"]:
         raise ValueError("missing or stale hover statements: " + ", ".join(missing))
     verso.write_out(ROOT / "pdf-overlay/verso.json", verso.dumps_lines(value))
     print(json.dumps({"mathlib_cards": len(ends), "mathlib_modules": len(modules),
-                      "hovers": len(value["hovers"]), **counts, "dropped": joined["dropped"]},
+                      "hovers": len(value["hovers"]), **counts, "dropped": joined["dropped"],
+                      "left_for_stacks_hovers": len(bare) - len(missing)},
                      indent=2))
 
 

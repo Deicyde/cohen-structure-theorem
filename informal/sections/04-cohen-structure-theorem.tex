@@ -1,28 +1,27 @@
 \begin{fcassumptions}
-Suppose that \hypCompleteLocal, with maximal ideal $\fm$, residue field $\kappa=R/\fm$, and
-reduction map $\pi:R\longrightarrow\kappa$.
+Suppose that \hypCompleteLocal.
 
 \begin{theorem}[id=4.1]{Presentation from generators}
-Let $x_1,\dots,x_n$ generate $\fm$. Then there are ring homomorphisms
-$s:\kappa\longrightarrow R$ and $\varphi:\pow\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$
-and $\varphi|_\kappa=s$, such that $\varphi$ is surjective and $\varphi(X_i)=x_i$ for every $i$.
+Let $x_1,\dots,x_n$ generate $\fm$. Then there are a section $s:K\longrightarrow R$ of the residue
+map and a surjective ring homomorphism $\varphi:\pow K\longrightarrow R$ with $\varphi|_K=s$ and
+$\varphi(X_i)=x_i$ for every $i$.
 \leanref{TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal}
 \end{theorem}
 
 \begin{proofpassage}{4.1-present}{Proof}{From a coefficient field}
-\proofstep{4.1-s01-section}{Choose a coefficient field}{By \itemref{2.3}, there is a ring homomorphism
-$s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$.}
-\proofstep{4.1-s02-present}{Evaluate power series at the generators}{Since $\pi\circ s$ is
-surjective, \itemref{3.1} with $A=\kappa$ and $I=\fm$ gives $\varphi$.}
+\proofstep{4.1-s01-section}{Choose a coefficient field}{By \itemref{2.3}, the residue map has a
+section $s:K\longrightarrow R$.}
+\proofstep{4.1-s02-present}{Evaluate power series at the generators}{Since the composite of $s$ with
+the residue map is surjective, \itemref{3.1} with $A=K$ and $I=\fm$ gives $\varphi$.}
 \end{proofpassage}
 
 \begin{theorem}[id=4.2]{The Cohen structure theorem}
 \fcref{Tag 032A}
 Let $\fm$ be \fcnotion[Finitely generated ideal]{Submodule.FG}{finitely generated}, and let $n$ be its
 \fcnotion[Minimal number of generators]{Submodule.spanFinrank}{minimal number of generators}.
-Then there are ring homomorphisms ${s:\kappa\longrightarrow R}$ and
-${\varphi:\pow\kappa\longrightarrow R}$ with $\pi\circ s=\id_\kappa$ and $\varphi|_\kappa=s$, such
-that $\varphi$ is surjective and the elements $\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.
+Then there are a section ${s:K\longrightarrow R}$ of the residue map and a surjective ring
+homomorphism ${\varphi:\pow K\longrightarrow R}$ with $\varphi|_K=s$ such that the elements
+$\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.
 \leanref{TauCeti.exists_surjective_mvPowerSeries_spanFinrank}
 \end{theorem}
 
@@ -37,22 +36,22 @@ $\varphi(X_i)=x_i$, the elements $\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm
 
 In particular, every complete Noetherian local ring containing a field is a quotient of a power
 series ring in finitely many variables over its residue field~\cite[p.~8]{hochster}. By Nakayama's
-lemma, the number $n$ of variables in \itemref{4.2} is the dimension of the $\kappa$-vector space
+lemma, the number $n$ of variables in \itemref{4.2} is the dimension of the $K$-vector space
 $\fm/\fm^2$.
 
 \end{fcassumptions}
 
 \begin{textresult}{example}{4.3}{A cusp}
-Let $k$ be a field, and let $R\subseteq\ps kt$ be the ring of power series with no term of degree
-$1$. It is a local ring with residue field $k$ and maximal ideal $\fm=(t^2,t^3)$, the set of series
+Let $K$ be a field, and let $R\subseteq\ps Kt$ be the ring of power series with no term of degree
+$1$. It is a local ring with residue field $K$ and maximal ideal $\fm=(t^2,t^3)$, the set of series
 of order at least $2$. For $j\ge1$, the power $\fm^j$ is the set of series of order at least $2j$.
 Hence $R$ is complete, the space $\fm/\fm^2$ has basis $t^2,t^3$, and the number of variables in
-\itemref{4.2} is $2$. The constants are a coefficient field, and \itemref{3.1} with $A=k$ gives the
-surjection $\varphi:\ps k{X,Y}\longrightarrow R$ of \itemref{4.1} with $\varphi(X)=t^2$ and
+\itemref{4.2} is $2$. The constants are a coefficient field, and \itemref{3.1} with $A=K$ gives the
+surjection $\varphi:\ps K{X,Y}\longrightarrow R$ of \itemref{4.1} with $\varphi(X)=t^2$ and
 $\varphi(Y)=t^3$. Its kernel contains $Y^2-X^3$. Replacing $Y^2$ by $X^3$ in every monomial, as often
 as possible, changes a series by a multiple of $Y^2-X^3$. So every series is
 congruent modulo $Y^2-X^3$ to one of the form $F_0(X)+YF_1(X)$, and $\varphi$ sends this to
 $F_0(t^2)+t^3F_1(t^2)$, which is zero only if $F_0=F_1=0$, because the two terms involve even and odd
-powers of $t$. Hence $R\cong\ps k{X,Y}/(Y^2-X^3)$.
+powers of $t$. Hence $R\cong\ps K{X,Y}/(Y^2-X^3)$.
 One variable would not be enough, since $\fm$ is not a principal ideal.
 \end{textresult}

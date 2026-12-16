@@ -34,8 +34,8 @@
     },
     {
       "number": "6",
-      "title": "Cohen rings and the general structure theorem",
-      "slug": "cohen-rings"
+      "title": "Coefficient rings and the general structure theorem",
+      "slug": "coefficient-rings"
     }
   ],
   "items": [
@@ -113,11 +113,11 @@
       "section": "2",
       "kind": "theorem",
       "title": "Lifting the residue field",
-      "gist": "The residue map of a complete local k-algebra R has a k-algebra section when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
+      "gist": "For a field k, the residue map of a complete local k-algebra R has a k-algebra section when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library names one section and proves separately that it is a section and that it is the only one.",
+      "departures": "The library names one section and proves separately that it is a section and that it is the only one. It allows any commutative ring of scalars; the text takes a field k, which is the only case it uses.",
       "declarations": [
         {
           "name": "TauCeti.residueFieldSection",
@@ -164,7 +164,7 @@
             "the residue field is formally smooth over the ring of scalars",
             "the residue field is formally unramified over the ring of scalars",
             "a homomorphism of algebras from the residue field to the local ring",
-            "that homomorphism is a section of the reduction map"
+            "that homomorphism is a section of the residue map"
           ]
         }
       ]
@@ -174,7 +174,7 @@
       "section": "2",
       "kind": "theorem",
       "title": "Existence of a coefficient field",
-      "gist": "The reduction map of a complete local ring containing a field has a section that is a ring homomorphism.",
+      "gist": "The residue map of a complete local ring containing a field has a section that is a ring homomorphism.",
       "parts": [],
       "in_v1": true,
       "reference": null,
@@ -268,7 +268,7 @@
         "source": "module docstring",
         "declaration": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
       },
-      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a Cohen ring in place of the field when the characteristics differ. The library's theorem is the case of a ring containing a field. It also says that the number of variables is the minimal number of generators, which the tag does not state.",
+      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a complete discrete valuation ring in place of the field when the characteristics differ; Section 6 states that case. The library's theorem is the case of a ring containing a field. It also says that the number of variables is the minimal number of generators, which the tag does not state.",
       "declarations": [
         {
           "name": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",

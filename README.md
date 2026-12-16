@@ -5,6 +5,14 @@ proves Cohen's structure theorem for complete local rings containing a field.
 Statements and selected proof steps link directly to their Lean counterparts
 through [Literature Links](https://mathlib-initiative.github.io/literature-links/).
 
+The last section states the theorem for all complete local rings, in the
+language of coefficient rings. TauCeti does not cover that case, so the
+statements of that section link to
+[the formalization of the Stacks project](https://github.com/AxiomMath/Stacks)
+by Axiom Math, where each is found by its tag. The files linked there were
+written by AI agents and have not yet been reviewed by people; Lean has checked
+their proofs.
+
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
 [Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v11/cohen-tauceti.pdf) ·
 [Browse the annotations](annotations/)

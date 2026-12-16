@@ -28,15 +28,26 @@ def digest(raw):
     return hashlib.sha256(raw).hexdigest()
 
 
+# The libraries other than TauCeti that a proof step may link to: the repository each is
+# pinned from, the roots of its module names, and whether informal/declarations.json
+# must list it at the same revision (it does for a library whose notions the text links).
+PACKAGES = {
+    'mathlib': {'url': 'https://github.com/leanprover-community/mathlib4',
+                'modules': ('Mathlib',), 'inventory': True},
+    'stacks': {'url': 'https://github.com/AxiomMath/Stacks',
+               'modules': ('StacksCore', 'StacksFrontier'), 'inventory': False},
+}
+
+
 def target_library(config, target):
     """The target's explicitly pinned dependency, or the exposition's own library."""
     package = target.get('package')
     if package is None:
         return config['library']
-    if package != 'mathlib':
+    if package not in PACKAGES:
         raise ValueError('unsupported proof-step package')
     pin = config.get('dependencies', {}).get(package, {})
-    if (pin.get('url') != 'https://github.com/leanprover-community/mathlib4'
+    if (pin.get('url') != PACKAGES[package]['url']
             or not re.fullmatch(r'[0-9a-f]{40}', pin.get('commit', ''))):
         raise ValueError('proof-step dependency needs its pinned repository and commit')
     return pin
@@ -73,8 +84,8 @@ def read_targets(config, library, packages=None):
             module = target['module']
             pin = target_library(config, target)
             package = target.get('package')
-            prefix = 'Mathlib' if package else 'TauCeti'
-            if not re.fullmatch(prefix + r'(?:\.[A-Za-z_][A-Za-z0-9_]*)+', module):
+            roots = PACKAGES[package]['modules'] if package else ('TauCeti',)
+            if not re.fullmatch('(?:' + '|'.join(roots) + r')(?:\.[A-Za-z_][A-Za-z0-9_]*)+', module):
                 raise ValueError(f'{sid}: invalid module')
             relative = module.replace('.', '/') + '.lean'
             source = library
@@ -117,11 +128,13 @@ def mathlib_results(config, item_ids):
     items.json holds only declarations that TauCeti exports, so these are listed beside
     the steps that link them. A result with `"links": "mathlib"` is one that Mathlib
     proves: it has a linked step, and all its steps point into Mathlib. A result with
-    `"links": "library"` is a lemma that TauCeti proves in a private declaration: it has
-    a linked step, and its first step, its statement, points into TauCeti. A result with
-    `"links": "none"` is the text's own, a definition, an example or a result that
-    neither library states, and it owns no step. Every step belongs to an item or to a
-    result.
+    `"links": "stacks"` is a statement of the Stacks project that the formalization of
+    the Stacks project by Axiom Math states under its tag: it has a linked step, and all
+    its steps point into that library. A result with `"links": "library"` is a lemma that
+    TauCeti proves in a private declaration: it has a linked step, and its first step,
+    its statement, points into TauCeti. A result with `"links": "none"` is the text's
+    own, a definition, an example or a result that no linked library states, and it owns
+    no step. Every step belongs to an item or to a result.
     """
     results, linked = {}, {}
     for row in config.get('results', []):
@@ -132,8 +145,8 @@ def mathlib_results(config, item_ids):
             raise ValueError(f'{rid}: a result cannot also be an item of items.json')
         if row.get('kind') not in RESULT_KINDS or not row.get('title'):
             raise ValueError(f'{rid}: a result needs a kind and a title')
-        if row.get('links') not in ('mathlib', 'library', 'none'):
-            raise ValueError(f'{rid}: a result links to mathlib, to library or to none')
+        if row.get('links') not in (*PACKAGES, 'library', 'none'):
+            raise ValueError(f'{rid}: a result links to mathlib, to stacks, to library or to none')
         results[rid] = row['kind']
         if row['links'] != 'none':
             linked[rid] = row['links']
@@ -146,6 +159,8 @@ def mathlib_results(config, item_ids):
             packages = {target.get('package') for target in step['targets']}
             if linked[item] == 'mathlib' and packages != {'mathlib'}:
                 raise ValueError(f'{step["id"]}: a Mathlib result must link to Mathlib')
+            if linked[item] == 'stacks' and packages != {'stacks'}:
+                raise ValueError(f'{step["id"]}: a Stacks result must link to the Stacks formalization')
             if linked[item] == 'library' and item not in used and packages != {None}:
                 raise ValueError(f'{step["id"]}: the statement of a library result must link to the library')
             used.add(item)
@@ -169,7 +184,7 @@ def validate_context(target, raw, sid):
     if digest(source) != context.get('sha256'):
         raise ValueError(f'{sid}: enclosing declaration changed')
     declaration = re.compile(r'(?:(?:public|private|noncomputable|protected|unsafe) )*'
-                             r'(?:theorem|lemma|def|abbrev|instance)(?: \(priority := \w+\))?(?: ([^\s:{(\[]+))?(?=[\s:{(\[]|$)')
+                             r'(?:theorem|lemma|def|abbrev|instance|structure|class)(?: \(priority := \w+\))?(?: ([^\s:{(\[]+))?(?=[\s:{(\[]|$)')
     match = declaration.match(raw[bounds[0]-1].decode())
     if not match or not names_declaration(context.get('declaration'), match[1]):
         raise ValueError(f'{sid}: wrong enclosing declaration name')
@@ -464,9 +479,14 @@ def main():
     config = json.loads((ROOT / CONFIG).read_text())
     declarations = json.loads((ROOT / 'informal/declarations.json').read_text())
     for package, pin in config.get('dependencies', {}).items():
+        if package not in PACKAGES:
+            raise ValueError('unsupported proof-step package')
         known = {(r.get('repo'), r.get('commit')) for r in declarations['references']
                  if r.get('package') == package}
-        if (pin['url'].removeprefix('https://'), pin['commit']) not in known:
+        # A library with no notion in the inventory is pinned by read_targets alone, which
+        # compares each linked file with the checkout at the pinned revision.
+        if ((known or PACKAGES[package]['inventory'])
+                and (pin['url'].removeprefix('https://'), pin['commit']) not in known):
             raise ValueError('proof-step dependency differs from the pinned source inventory')
     targets = read_targets(config, args.library_src, args.packages_src)
     item_table = json.loads((ROOT / 'informal/items.json').read_text())['items']
@@ -570,7 +590,8 @@ def main():
     manifest['manifest_sha256'] = sync.manifest_sha256(found.files)
     inputs = {row['path']: row for row in manifest['inputs']}
     source_paths = list((ROOT / 'informal').rglob('*.tex')) + list((ROOT / 'informal').glob('*.sty'))
-    for rel in [CONFIG, 'tools/proof_steps.py', 'tools/mathlib_hovers.py', *[p.relative_to(ROOT).as_posix() for p in source_paths]]:
+    for rel in [CONFIG, 'tools/proof_steps.py', 'tools/mathlib_hovers.py', 'tools/stacks_hovers.py',
+                *[p.relative_to(ROOT).as_posix() for p in source_paths]]:
         inputs[rel] = {'path': rel, 'sha256': digest((ROOT / rel).read_bytes())}
     manifest['inputs'] = [inputs[k] for k in sorted(inputs)]
     sync.record_annotations(ROOT, manifest)

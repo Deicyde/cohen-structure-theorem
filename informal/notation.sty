@@ -7,7 +7,7 @@
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
 % the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/12/16 v1.4 notation]
+\ProvidesPackage{notation}[2026/12/16 v1.5 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
@@ -34,10 +34,10 @@
 % Polynomials and power series in the variables X_1, ..., X_n.
 \newcommand\pol[1]{#1[X_1,\dots,X_n]}
 \newcommand\pow[1]{#1[\mkern-2mu[X_1,\dots,X_n]\mkern-2mu]}
-% Power series in other variables: \ps{k}{t} is k[[t]].
+% Power series in other variables: \ps{K}{t} is K[[t]].
 \newcommand\ps[2]{#1[\mkern-2mu[#2]\mkern-2mu]}
 
 % Standing hypotheses (one \fcdefhyp per key of hypotheses.json).
-\fcdefhyp{\hypCompleteLocal}{complete-local}{$R$ is a complete local ring containing a field}
+\fcdefhyp{\hypCompleteLocal}{complete-local}{$(R,\fm,K)$ is a complete local ring containing a field}
 
 \endinput

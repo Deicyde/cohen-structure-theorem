@@ -198,6 +198,41 @@ class DependencyRangeValidation(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'invalid module'):
             self.check()
 
+    def test_each_package_has_its_own_repository_and_module_roots(self):
+        target = self.config['steps'][0]['targets'][0]
+        target['package'] = 'stacks'
+        with self.assertRaisesRegex(ValueError, 'pinned repository and commit'):
+            self.check()
+        self.config['dependencies']['stacks'] = dict(self.config['dependencies']['mathlib'])
+        with self.assertRaisesRegex(ValueError, 'pinned repository and commit'):
+            self.check()
+        self.config['dependencies']['stacks']['url'] = 'https://github.com/AxiomMath/Stacks'
+        with self.assertRaisesRegex(ValueError, 'invalid module'):
+            self.check()
+
+    def test_second_package_is_read_from_its_own_checkout(self):
+        repo = self.packages / 'stacks'
+        source = repo / 'StacksFrontier/Example.lean'
+        source.parent.mkdir(parents=True)
+        source.write_text('public structure Sample : Prop where\n  holds : True\n')
+        subprocess.run(['git', 'init', '-q', str(repo)], check=True)
+        subprocess.run(['git', '-C', str(repo), 'add', 'StacksFrontier/Example.lean'], check=True)
+        subprocess.run(['git', '-C', str(repo), '-c', 'user.name=Test', '-c',
+                        'user.email=test@example.invalid', '-c', 'commit.gpgsign=false',
+                        'commit', '-qm', 'fixture'], check=True)
+        commit = subprocess.check_output(['git', '-C', str(repo), 'rev-parse', 'HEAD'], text=True).strip()
+        self.config['dependencies']['stacks'] = {'url': 'https://github.com/AxiomMath/Stacks', 'commit': commit}
+        whole = b'public structure Sample : Prop where\n  holds : True\n'
+        self.config['steps'][0]['targets'][0] = {
+            'package': 'stacks', 'module': 'StacksFrontier.Example', 'lines': [1, 2],
+            'sha256': hashlib.sha256(whole).hexdigest(), 'role': 'key',
+            'context': {'declaration': 'Sample', 'lines': [1, 2], 'sha256': hashlib.sha256(whole).hexdigest(),
+                        'conclusion': 'A structure may be the enclosing declaration.'}}
+        self.assertEqual(self.check()['1.1-test'][0][1], whole.decode().rstrip('\n'))
+        source.write_text('public structure Other : Prop where\n  holds : True\n')
+        with self.assertRaisesRegex(ValueError, 'differs from its pinned revision'):
+            self.check()
+
 
 class MathlibResults(unittest.TestCase):
     def setUp(self):
@@ -240,7 +275,18 @@ class MathlibResults(unittest.TestCase):
 
     def test_result_must_say_what_it_links_to(self):
         del self.config['results'][0]['links']
-        with self.assertRaisesRegex(ValueError, 'links to mathlib, to library or to none'):
+        with self.assertRaisesRegex(ValueError, 'links to mathlib, to stacks, to library or to none'):
+            self.check()
+
+    def test_stacks_result_links_only_to_the_stacks_formalization(self):
+        self.config['results'].append({'id': '6.1', 'kind': 'theorem', 'title': 'Example', 'links': 'stacks'})
+        self.config['steps'].append({'id': '6.1-statement', 'item': '6.1', 'targets': [{'package': 'stacks'}]})
+        self.assertEqual(self.check()['6.1'], 'theorem')
+        self.config['steps'][-1]['targets'] = [{'package': 'mathlib'}]
+        with self.assertRaisesRegex(ValueError, 'must link to the Stacks formalization'):
+            self.check()
+        self.config['steps'].pop()
+        with self.assertRaisesRegex(ValueError, 'no linked step'):
             self.check()
 
     def library_lemma(self):
