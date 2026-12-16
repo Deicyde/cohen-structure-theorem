@@ -1,22 +1,22 @@
 {
-  "id": "proof-2.1-s01-nilpotent",
+  "id": "proof-2.2-s01-nilpotent",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.471749, 0.77451, 0.05161]
+        "rect": [0.112745, 0.483112, 0.77451, 0.051926]
       },
       "title": "Lift along nilpotent ideals",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.480443, 0.471749, 0.887255, 0.471749, 0.887255, 0.48911, 0.480443, 0.48911],
-            [0.112745, 0.48911, 0.887255, 0.48911, 0.887255, 0.507576, 0.112745, 0.507576],
-            [0.112745, 0.507576, 0.882353, 0.507576, 0.882353, 0.523359, 0.112745, 0.523359]
+            [0.480443, 0.483112, 0.887255, 0.483112, 0.887255, 0.500789, 0.480443, 0.500789],
+            [0.112745, 0.500789, 0.887255, 0.500789, 0.887255, 0.519255, 0.112745, 0.519255],
+            [0.112745, 0.519255, 0.882353, 0.519255, 0.882353, 0.535038, 0.112745, 0.535038]
           ],
-          "region": "proof-2.1-s01-nilpotent@p003"
+          "region": "proof-2.2-s01-nilpotent@p003"
         }
       }
     }
@@ -36,7 +36,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s01-nilpotent-1",
+            "id": "proof-2.2-s01-nilpotent-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -85,7 +85,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s01-nilpotent-2",
+            "id": "proof-2.2-s01-nilpotent-2",
             "kind": "proof_step"
           },
           "destination": {

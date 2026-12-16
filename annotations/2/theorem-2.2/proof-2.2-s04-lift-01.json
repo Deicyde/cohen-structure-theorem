@@ -1,20 +1,20 @@
 {
-  "id": "proof-2.1-s04-lift",
+  "id": "proof-2.2-s04-lift",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.195654, 0.541193, 0.633435, 0.017835]
+        "rect": [0.195654, 0.552715, 0.633435, 0.017992]
       },
       "title": "Lift to the next quotient",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.195654, 0.541193, 0.829089, 0.541193, 0.829089, 0.559028, 0.195654, 0.559028]
+            [0.195654, 0.552715, 0.829089, 0.552715, 0.829089, 0.570707, 0.195654, 0.570707]
           ],
-          "region": "proof-2.1-s04-lift@p003"
+          "region": "proof-2.2-s04-lift@p003"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s04-lift-1",
+            "id": "proof-2.2-s04-lift-1",
             "kind": "proof_step"
           },
           "destination": {

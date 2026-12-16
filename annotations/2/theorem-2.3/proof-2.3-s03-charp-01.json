@@ -1,20 +1,20 @@
 {
-  "id": "proof-2.2-s03-charp",
+  "id": "proof-2.3-s03-charp",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.115196, 0.745423, 0.430851, 0.018782]
+        "rect": [0.115196, 0.757102, 0.430851, 0.018624]
       },
       "title": "Apply the argument over the prime field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.745423, 0.546047, 0.745423, 0.546047, 0.764205, 0.115196, 0.764205]
+            [0.115196, 0.757102, 0.546047, 0.757102, 0.546047, 0.775726, 0.115196, 0.775726]
           ],
-          "region": "proof-2.2-s03-charp@p003"
+          "region": "proof-2.3-s03-charp@p003"
         }
       }
     }
@@ -33,7 +33,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.2-s03-charp-1",
+            "id": "proof-2.3-s03-charp-1",
             "kind": "proof_step"
           },
           "destination": {

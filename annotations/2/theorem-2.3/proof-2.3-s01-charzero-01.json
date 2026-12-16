@@ -1,20 +1,21 @@
 {
-  "id": "proof-2.1-s08-intersection",
+  "id": "proof-2.3-s01-charzero",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.436105, 0.613321, 0.253002, 0.019571]
+        "rect": [0.112745, 0.702967, 0.77451, 0.036301]
       },
-      "title": "The powers of the maximal ideal intersect in zero",
+      "title": "A field of characteristic zero is perfect",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.436105, 0.613321, 0.689107, 0.613321, 0.689107, 0.632892, 0.436105, 0.632892]
+            [0.599748, 0.702967, 0.887255, 0.702967, 0.887255, 0.722538, 0.599748, 0.722538],
+            [0.112745, 0.722538, 0.805149, 0.722538, 0.805149, 0.739268, 0.112745, 0.739268]
           ],
-          "region": "proof-2.1-s08-intersection@p003"
+          "region": "proof-2.3-s01-charzero@p003"
         }
       }
     }
@@ -25,37 +26,37 @@
       "uri": "https://github.com/TauCetiProject/TauCeti",
       "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
       "location": {
-        "lines": [114, 116],
+        "lines": [134, 135],
         "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
       },
-      "title": "The powers of the maximal ideal intersect in zero",
+      "title": "A field of characteristic zero is perfect",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s08-intersection-1",
+            "id": "proof-2.3-s01-charzero-1",
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L114-L116",
+            "fragment": "L134-L135",
             "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "This is the Hausdorff half of completeness.",
-            "conclusion": "The intersection of the powers of $\\mathfrak m$ is zero.",
-            "declaration": "eq_residueFieldSection",
-            "lines": [110, 119],
+            "bookkeeping": "Theorem 1.5 is a typeclass instance, so Lean uses it without naming it.",
+            "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
+            "declaration": "exists_residueFieldSection",
+            "lines": [131, 138],
             "notation": [
               {
-                "lean": "⨅ n : ℕ, maximalIdeal R ^ n",
-                "math": "$\\bigcap_n\\mathfrak m^n$"
+                "lean": "residueFieldSection k R",
+                "math": "$s$"
               }
             ]
           },
           "snippet": {
-            "line": 114,
-            "text": "  have hI : ⨅ n : ℕ, maximalIdeal R ^ n = ⊥ := by\n    simpa only [smul_eq_mul, Ideal.mul_top] using\n      (IsAdicComplete.toIsHausdorff (I := maximalIdeal R) (M := R)).iInf_pow_smul"
+            "line": 134,
+            "text": "  · -- in characteristic zero `k` is perfect\n    exact ⟨residueFieldSection k R, residue_residueFieldSection k R⟩"
           }
         }
       }

@@ -1,21 +1,20 @@
 {
-  "id": "proof-2.2-s01-charzero",
+  "id": "proof-2.2-s06-section",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.691288, 0.77451, 0.036301]
+        "rect": [0.717099, 0.570707, 0.165254, 0.020833]
       },
-      "title": "A field of characteristic zero is perfect",
+      "title": "The limit is a section of the reduction map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.599748, 0.691288, 0.887255, 0.691288, 0.887255, 0.710859, 0.599748, 0.710859],
-            [0.112745, 0.710859, 0.805149, 0.710859, 0.805149, 0.727589, 0.112745, 0.727589]
+            [0.717099, 0.570707, 0.882353, 0.570707, 0.882353, 0.59154, 0.717099, 0.59154]
           ],
-          "region": "proof-2.2-s01-charzero@p003"
+          "region": "proof-2.2-s06-section@p003"
         }
       }
     }
@@ -26,28 +25,32 @@
       "uri": "https://github.com/TauCetiProject/TauCeti",
       "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
       "location": {
-        "lines": [134, 135],
+        "lines": [105, 106],
         "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
       },
-      "title": "A field of characteristic zero is perfect",
+      "title": "The limit is a section of the reduction map",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.2-s01-charzero-1",
+            "id": "proof-2.2-s06-section-1",
             "kind": "proof_step"
           },
           "destination": {
-            "fragment": "L134-L135",
+            "fragment": "L105-L106",
             "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Theorem 1.5 is a typeclass instance, so Lean uses it without naming it.",
-            "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
-            "declaration": "exists_residueFieldSection",
-            "lines": [131, 138],
+            "bookkeeping": "The reduction map `residue R` is by definition the quotient map to $R/\\mathfrak m$.",
+            "conclusion": "The lift $s$ reduces to the identity of $\\kappa$.",
+            "declaration": "residue_residueFieldSection",
+            "lines": [102, 106],
             "notation": [
+              {
+                "lean": "residue R",
+                "math": "$\\pi$"
+              },
               {
                 "lean": "residueFieldSection k R",
                 "math": "$s$"
@@ -55,8 +58,8 @@
             ]
           },
           "snippet": {
-            "line": 134,
-            "text": "  · -- in characteristic zero `k` is perfect\n    exact ⟨residueFieldSection k R, residue_residueFieldSection k R⟩"
+            "line": 105,
+            "text": "  AlgHom.congr_fun (Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete\n    (AlgHom.id k (ResidueField R))).choose_spec a"
           }
         }
       }

@@ -1,20 +1,20 @@
 {
-  "id": "proof-2.1-s02-start",
+  "id": "proof-2.2-s02-start",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.14287, 0.523359, 0.283871, 0.017835]
+        "rect": [0.14287, 0.535038, 0.283871, 0.017677]
       },
       "title": "Start from the identity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.14287, 0.523359, 0.426741, 0.523359, 0.426741, 0.541194, 0.14287, 0.541194]
+            [0.14287, 0.535038, 0.426741, 0.535038, 0.426741, 0.552715, 0.14287, 0.552715]
           ],
-          "region": "proof-2.1-s02-start@p003"
+          "region": "proof-2.2-s02-start@p003"
         }
       }
     }
@@ -33,7 +33,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s02-start-1",
+            "id": "proof-2.2-s02-start-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -77,7 +77,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s02-start-2",
+            "id": "proof-2.2-s02-start-2",
             "kind": "proof_step"
           },
           "destination": {

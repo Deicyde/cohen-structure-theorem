@@ -1,15 +1,15 @@
 {
-  "id": "theorem-2.1",
+  "id": "theorem-2.2",
   "kind": "theorem",
   "subject": {
     "location": {
       "page": 3,
-      "rect": [0.112745, 0.387942, 0.77451, 0.054924]
+      "rect": [0.112745, 0.399621, 0.77451, 0.054924]
     },
-    "title": "Theorem 2.1 (Lifting the residue field)",
+    "title": "Theorem 2.2 (Lifting the residue field)",
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
-        "region": "theorem-2.1@p003"
+        "region": "theorem-2.2@p003"
       }
     }
   },

@@ -1,21 +1,21 @@
 {
-  "id": "proof-2.1-s03-kernel",
+  "id": "proof-2.2-s03-kernel",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.523359, 0.77451, 0.035669]
+        "rect": [0.112745, 0.535038, 0.77451, 0.035669]
       },
       "title": "The kernel at each stage is nilpotent",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.434776, 0.523359, 0.887255, 0.523359, 0.887255, 0.541194, 0.434776, 0.541194],
-            [0.112745, 0.541193, 0.192909, 0.541193, 0.192909, 0.559028, 0.112745, 0.559028]
+            [0.434776, 0.535038, 0.887255, 0.535038, 0.887255, 0.552715, 0.434776, 0.552715],
+            [0.112745, 0.552715, 0.192909, 0.552715, 0.192909, 0.570707, 0.112745, 0.570707]
           ],
-          "region": "proof-2.1-s03-kernel@p003"
+          "region": "proof-2.2-s03-kernel@p003"
         }
       }
     }
@@ -35,7 +35,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s03-kernel-1",
+            "id": "proof-2.2-s03-kernel-1",
             "kind": "proof_step"
           },
           "destination": {

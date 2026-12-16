@@ -1,20 +1,20 @@
 {
-  "id": "proof-2.1-s09-equal",
+  "id": "proof-2.2-s09-equal",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.692598, 0.613321, 0.155489, 0.019571]
+        "rect": [0.692598, 0.625, 0.155489, 0.019571]
       },
       "title": "Conclude that the sections agree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.692598, 0.613321, 0.848087, 0.613321, 0.848087, 0.632892, 0.692598, 0.632892]
+            [0.692598, 0.625, 0.848087, 0.625, 0.848087, 0.644571, 0.692598, 0.644571]
           ],
-          "region": "proof-2.1-s09-equal@p003"
+          "region": "proof-2.2-s09-equal@p003"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.1-s09-equal-1",
+            "id": "proof-2.2-s09-equal-1",
             "kind": "proof_step"
           },
           "destination": {

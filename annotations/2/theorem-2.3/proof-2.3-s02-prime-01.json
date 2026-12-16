@@ -1,21 +1,21 @@
 {
-  "id": "proof-2.2-s02-prime",
+  "id": "proof-2.3-s02-prime",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.710859, 0.77451, 0.034564]
+        "rect": [0.112745, 0.722538, 0.77451, 0.034565]
       },
       "title": "Replace the field by its prime field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.816517, 0.710859, 0.887255, 0.710859, 0.887255, 0.727589, 0.816517, 0.727589],
-            [0.112745, 0.727588, 0.882353, 0.727588, 0.882353, 0.745423, 0.112745, 0.745423]
+            [0.816517, 0.722538, 0.887255, 0.722538, 0.887255, 0.739268, 0.816517, 0.739268],
+            [0.112745, 0.739268, 0.882353, 0.739268, 0.882353, 0.757103, 0.112745, 0.757103]
           ],
-          "region": "proof-2.2-s02-prime@p003"
+          "region": "proof-2.3-s02-prime@p003"
         }
       }
     }
@@ -34,7 +34,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-2.2-s02-prime-1",
+            "id": "proof-2.3-s02-prime-1",
             "kind": "proof_step"
           },
           "destination": {
