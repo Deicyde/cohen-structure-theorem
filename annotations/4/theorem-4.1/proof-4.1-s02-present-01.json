@@ -5,16 +5,18 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.21147, 0.865215, 0.539206, 0.018624]
+        "page": 6,
+        "rect": [0.112745, 0.090278, 0.77451, 0.055556]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.21147, 0.865215, 0.750676, 0.865215, 0.750676, 0.883839, 0.21147, 0.883839]
+            [0.8393, 0.090278, 0.887255, 0.090278, 0.887255, 0.109849, 0.8393, 0.109849],
+            [0.112745, 0.109848, 0.887255, 0.109848, 0.887255, 0.127051, 0.112745, 0.127051],
+            [0.112745, 0.127052, 0.134259, 0.127052, 0.134259, 0.145834, 0.112745, 0.145834]
           ],
-          "region": "proof-4.1-s02-present@p005"
+          "region": "proof-4.1-s02-present@p006"
         }
       }
     }
@@ -42,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_\\kappa=s$ and $\\varphi(X_i)=x_i$.",
+            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_K=s$ and $\\varphi(X_i)=x_i$.",
             "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
             "lines": [148, 156],
             "notation": [
@@ -67,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

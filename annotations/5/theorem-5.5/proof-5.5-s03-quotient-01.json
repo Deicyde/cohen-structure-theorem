@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.192366, 0.769255, 0.182548, 0.017203]
+        "rect": [0.191537, 0.769255, 0.186273, 0.017203]
       },
       "title": "Reduction modulo the prime",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.192366, 0.769255, 0.374914, 0.769255, 0.374914, 0.786458, 0.192366, 0.786458]
+            [0.191537, 0.769255, 0.37781, 0.769255, 0.37781, 0.786458, 0.191537, 0.786458]
           ],
           "region": "proof-5.5-s03-quotient@p007"
         }
@@ -44,13 +44,17 @@
           },
           "proof_context": {
             "bookkeeping": "The map `constantCoeff` takes the first entry of a Witt vector. It is surjective, and `ker_constantCoeff` says that its kernel is $(p)$.",
-            "conclusion": "The quotient of $W(k)$ by the ideal $(p)$ is isomorphic to $k$.",
+            "conclusion": "The quotient of $W(S)$ by the ideal $(p)$ is isomorphic to $S$.",
             "declaration": "WittVector.quotientPEquiv",
             "lines": [105, 107],
             "notation": [
               {
+                "lean": "k, 𝕎 k",
+                "math": "$S$, $W(S)$"
+              },
+              {
                 "lean": "constantCoeff",
-                "math": "The map $W(\\kappa)\\to\\kappa$"
+                "math": "The map $W(S)\\to S$"
               }
             ]
           },

@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.553903, 0.339962, 0.095105, 0.018308]
+        "rect": [0.293057, 0.437816, 0.073308, 0.017045]
       },
-      "title": "Reduction map",
+      "title": "Residue map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:IsLocalRing.residue@p003"

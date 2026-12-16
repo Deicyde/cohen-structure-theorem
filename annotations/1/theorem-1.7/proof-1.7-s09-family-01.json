@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.126894, 0.77451, 0.034406]
+        "rect": [0.112745, 0.205808, 0.77451, 0.034407]
       },
       "title": "Order the partial lifts by extension",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.14287, 0.126894, 0.887255, 0.126894, 0.887255, 0.143939, 0.14287, 0.143939],
-            [0.112745, 0.143939, 0.498638, 0.143939, 0.498638, 0.1613, 0.112745, 0.1613]
+            [0.14287, 0.205808, 0.887255, 0.205808, 0.887255, 0.222853, 0.14287, 0.222853],
+            [0.112745, 0.222854, 0.498638, 0.222854, 0.498638, 0.240215, 0.112745, 0.240215]
           ],
           "region": "proof-1.7-s09-family@p003"
         }
@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "A `PartialLift` is an intermediate field with a $K$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`.",
+            "bookkeeping": "A `PartialLift` is an intermediate field with a $k$-algebra homomorphism to $B$, and `φ₁ ≤ φ₂` means that `φ₂` extends `φ₁`.",
             "conclusion": "The family consists of the partial lifts of $f$ that extend $\\psi$.",
             "declaration": "exists_comp_eq_of_charP",
             "lines": [219, 246],

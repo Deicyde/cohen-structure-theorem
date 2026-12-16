@@ -6,14 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.67298, 0.77451, 0.032828]
+        "rect": [0.207393, 0.785985, 0.155489, 0.019571]
       },
       "title": "Conclude that the sections agree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.777311, 0.67298, 0.887255, 0.67298, 0.887255, 0.690341, 0.777311, 0.690341],
-            [0.112745, 0.690341, 0.161158, 0.690341, 0.161158, 0.705808, 0.112745, 0.705808]
+            [0.207393, 0.785985, 0.362882, 0.785985, 0.362882, 0.805556, 0.207393, 0.805556]
           ],
           "region": "proof-2.2-s08-equal@p003"
         }
@@ -44,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "For every $a\\in\\kappa$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
+            "conclusion": "For every $a\\in K$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
             "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
             "lines": [162, 184],
             "notation": [

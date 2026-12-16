@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "5bbec514dd2f14f8594a06cb61d196789737319ffd0d15129630282eefcae6be"
+      "sha256": "c29837d85f4658c4388a0c4fd7bbeed665e65135b3dc259fcba314aa35349a8d"
     },
-    "count": 109,
+    "count": 119,
     "directory": "annotations",
     "export": {
-      "commit": "9cafda79f80923882953b02be316b5063c23125a",
+      "commit": "a2bcba1a16ca604f7e407c4a103fb61bc11fd490",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -169,65 +169,69 @@
       },
       {
         "path": "informal/items.json",
-        "sha256": "251e42787361c00ce5ec16b46c24349e2f28e6a1ac14ff76d1e9b9e3241cdf38"
+        "sha256": "fbbfc4331c4373d7872c3a734b90b5b535b9a38e646da21e4dbc22ec6403bf67"
       },
       {
         "path": "informal/main.tex",
-        "sha256": "7e954682366a7c619965d7808eb99fc9ea98e5ec0378f7ecdeec7a320c3c039a"
+        "sha256": "aa5638d06fd9f361c7a69dca078640fcb509ba82f0321bdb0098815913dd506c"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "9b84105283a2743ea2a312771e63f423df82e1b1b02c185c59f607d4e8264a05"
+        "sha256": "74654da30971cb04820209957ffee449a58eae1136c3f773db1b89ffe4a64361"
       },
       {
         "path": "informal/notation.sty",
-        "sha256": "05b3cf87535e8c496a25441cdd092f4f1dc67d9d153ad1ebd1e5fa234acb7213"
+        "sha256": "33112fed1f7878df2f0b62c4484066e84fcc0d1cb379b8af97f029e048e6dade"
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "6ff3ed8c17d1a9fbaa9fca7c114f768afbf471a091221262727d83e33dc83dd2"
+        "sha256": "e1d7ef991a3fc25d574439aa588ae622f0a6f8d0343f6a364ef8086be569820a"
       },
       {
         "path": "informal/proofsteps.sty",
-        "sha256": "561a58cf5872e69a364dc83f110ceff64a630f99bb3cbbc951e1ea4623b5c090"
+        "sha256": "c86579ff8dff419816c49a1a5c25ecb6c56156a71b659e4c9a84e2c5e1199ac6"
       },
       {
         "path": "informal/sections.tex",
-        "sha256": "b5f08de9ee72ab72adf9dc5008f8f55815a22ae994df97ba66ae92c105f0af80"
+        "sha256": "9a76661619a72b43e91ca355760c0f58f422d98e2b2a372ede972529d12ed5a5"
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "f534cae2ef1dbbbd3c707856a61bb3756c3d738d9bebe16d341d96409f38caff"
+        "sha256": "5ee704a8a22c72e356613600a5dd8b8762e4ed799dda40a001ac774fccade715"
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "2c1cda9bbf832ae6a58a3b35b4921c88e070fd0f4837e511e27481f9ec3102da"
+        "sha256": "3ded908727dd1a5fae83b9e4740340235d0575ed50d2d3e8153d81d1dc219602"
       },
       {
         "path": "informal/sections/03-power-series.tex",
-        "sha256": "369c59304bb89fcc19e22a7f32c2dddd7f267f5584ce4a26f9632fd5bb3f7cb4"
+        "sha256": "a9d817b6d2be8d1f44a2773e196e278094e165d99bf80ee015d6648637af6e3f"
       },
       {
         "path": "informal/sections/04-cohen-structure-theorem.tex",
-        "sha256": "e50c082551d1d8eebe86d9efe8be4179c560d0d0a0a85225fecf07ffb08d9768"
+        "sha256": "4c3504dbc2e202d06b9c8a80f6a3bcf0ac052b718b6c722c5eae9d78a5cd06db"
       },
       {
         "path": "informal/sections/05-witt-vectors.tex",
-        "sha256": "9f56ef49df5dedacff749b83a10f1e1a33a013867a2e21ec8548732a902445cb"
+        "sha256": "8dcdb111ac9217aa2f8adac795d00b054052ef20a16c258517d00ced2963535c"
       },
       {
-        "path": "informal/sections/06-cohen-rings.tex",
-        "sha256": "88ae73c86db76a8c7307115fda51fe43493afe78e879ad67ec56f7c629898a9e"
+        "path": "informal/sections/06-coefficient-rings.tex",
+        "sha256": "0bddaf28f181c0b8bee5a58cc6328de65441004798e01b82069addc30060880f"
       },
       {
         "path": "tools/mathlib_hovers.py",
-        "sha256": "393c1457e369de51157fd8eb58a4f849a498437f97df4e5e3d0cb11e23740fe2"
+        "sha256": "42361ed184cdedcc4b867ad342d55fa0682b4e5e2a26e08d2a79a1e69c80019f"
       },
       {
         "path": "tools/proof_steps.py",
-        "sha256": "f9cd31ce19d3be20a7df491587876d8a8050895ee0d1cb18e00b601eb4984470"
+        "sha256": "2e3133ac5dffa60cd94e88e5f217702feff77fb6d3baf8d5d02b935292d1044f"
+      },
+      {
+        "path": "tools/stacks_hovers.py",
+        "sha256": "9af52a7e7417697195fe8d0cf9bba0e49f51980f9ed92954a935ce81045cfe72"
       }
     ],
-    "manifest_sha256": "f60f0066199d5fbbca52d76d192cf7d844c7e116ec1a9876747f5d69bb81c753"
+    "manifest_sha256": "033b4dfbaefb3bbdde376dfc030bb49df0a870c3831b5e88f1bdc09a28b73aa7"
   }
 }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.308953, 0.60101, 0.165318, 0.020833]
+        "rect": [0.315097, 0.69697, 0.500341, 0.020991]
       },
-      "title": "The limit is a section of the reduction map",
+      "title": "The limit is a section of the residue map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.308953, 0.60101, 0.474271, 0.60101, 0.474271, 0.621843, 0.308953, 0.621843]
+            [0.315097, 0.69697, 0.815438, 0.69697, 0.815438, 0.717961, 0.315097, 0.717961]
           ],
           "region": "proof-2.2-s05-section@p003"
         }
@@ -28,7 +28,7 @@
         "lines": [105, 106],
         "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
       },
-      "title": "The limit is a section of the reduction map",
+      "title": "The limit is a section of the residue map",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
@@ -42,14 +42,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The reduction map `residue R` is by definition the quotient map to $R/\\mathfrak m$.",
-            "conclusion": "The lift $s$ reduces to the identity of $\\kappa$.",
+            "bookkeeping": "The residue map `residue R` is by definition the quotient map to $R/\\mathfrak m$.",
+            "conclusion": "The composite of $s$ with the residue map is the identity of $K$.",
             "declaration": "residue_residueFieldSection",
             "lines": [102, 106],
             "notation": [
               {
                 "lean": "residue R",
-                "math": "$\\pi$"
+                "math": "The residue map $R\\to K$"
               },
               {
                 "lean": "residueFieldSection k R",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.464497, 0.253788, 0.366255, 0.019571]
+        "rect": [0.471286, 0.316761, 0.358956, 0.019571]
       },
       "title": "Lift on the polynomial algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.464497, 0.253788, 0.830752, 0.253788, 0.830752, 0.273359, 0.464497, 0.273359]
+            [0.471286, 0.316761, 0.830242, 0.316761, 0.830242, 0.336332, 0.471286, 0.336332]
           ],
           "region": "proof-1.4-s02-polynomial@p002"
         }
@@ -43,14 +43,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.2.",
-            "conclusion": "The polynomial algebra $K[S]$ is formally smooth over $K$.",
+            "bookkeeping": "Algebraic independence identifies $k[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.2.",
+            "conclusion": "The polynomial algebra $k[S]$ is formally smooth over $k$.",
             "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
             "lines": [25, 33],
             "notation": [
               {
                 "lean": "adjoin K (Set.range v)",
-                "math": "$K[S]$"
+                "math": "$k[S]$"
               },
               {
                 "lean": "hb.aevalEquiv",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.198676, 0.24637, 0.598394, 0.017519]
+        "rect": [0.198676, 0.325442, 0.598394, 0.017519]
       },
       "title": "Contradict maximality",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.198676, 0.24637, 0.79707, 0.24637, 0.79707, 0.263889, 0.198676, 0.263889]
+            [0.198676, 0.325442, 0.79707, 0.325442, 0.79707, 0.342961, 0.198676, 0.342961]
           ],
           "region": "proof-1.7-s18-contradiction@p003"
         }

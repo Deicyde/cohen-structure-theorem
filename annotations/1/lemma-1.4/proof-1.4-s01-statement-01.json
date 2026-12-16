@@ -6,15 +6,15 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.112745, 0.170139, 0.77451, 0.054924]
+        "rect": [0.112745, 0.23327, 0.77451, 0.054924]
       },
       "title": "Separably generated extensions are formally smooth",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.499321, 0.170139, 0.887254, 0.170139, 0.887254, 0.189394, 0.499321, 0.189394],
-            [0.112745, 0.189394, 0.887255, 0.189394, 0.887255, 0.206755, 0.112745, 0.206755],
-            [0.112745, 0.206755, 0.310808, 0.206755, 0.310808, 0.225063, 0.112745, 0.225063]
+            [0.501231, 0.23327, 0.887255, 0.23327, 0.887255, 0.252525, 0.501231, 0.252525],
+            [0.112745, 0.252525, 0.887255, 0.252525, 0.887255, 0.269886, 0.112745, 0.269886],
+            [0.112745, 0.269886, 0.304235, 0.269886, 0.304235, 0.288194, 0.112745, 0.288194]
           ],
           "region": "proof-1.4-s01-statement@p002"
         }
@@ -45,22 +45,26 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The proof has three lines: $E$ is formally smooth over $K$, the separable extension $L/E$ is formally smooth and formally unramified, and formally smooth algebras compose. The sketch in the text follows the proofs of these three facts.",
-            "conclusion": "If $L$ is separable over the field generated over $K$ by an algebraically independent family, then $L$ is formally smooth over $K$.",
+            "bookkeeping": "The proof has three lines: $E$ is formally smooth over $k$, the separable extension $L/E$ is formally smooth and formally unramified, and formally smooth algebras compose. The sketch in the text follows the proofs of these three facts.",
+            "conclusion": "If $L$ is separable over the field generated over $k$ by an algebraically independent family, then $L$ is formally smooth over $k$.",
             "declaration": "Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable",
             "lines": [44, 51],
             "notation": [
+              {
+                "lean": "K",
+                "math": "The ground field $k$"
+              },
               {
                 "lean": "Set.range v",
                 "math": "$S$"
               },
               {
                 "lean": "hb",
-                "math": "$S$ is algebraically independent over $K$"
+                "math": "$S$ is algebraically independent over $k$"
               },
               {
                 "lean": "IntermediateField.adjoin K (Set.range v)",
-                "math": "$E=K(S)$"
+                "math": "$E=k(S)$"
               },
               {
                 "lean": "Algebra.IsSeparable (IntermediateField.adjoin K (Set.range v)) L",

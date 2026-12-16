@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.32345, 0.545455, 0.281507, 0.020202]
+        "rect": [0.322981, 0.641414, 0.284931, 0.02036]
       },
       "title": "Start from the identity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.32345, 0.545455, 0.604957, 0.545455, 0.604957, 0.565657, 0.32345, 0.565657]
+            [0.322981, 0.641414, 0.607912, 0.641414, 0.607912, 0.661774, 0.322981, 0.661774]
           ],
           "region": "proof-2.2-s01-start@p003"
         }
@@ -42,17 +42,17 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "The map to be lifted is the identity of $\\kappa$.",
+            "conclusion": "The map to be lifted is the identity of $K$.",
             "declaration": "residueFieldSection",
             "lines": [95, 98],
             "notation": [
               {
                 "lean": "ResidueField R",
-                "math": "$\\kappa$"
+                "math": "$K$"
               },
               {
                 "lean": "AlgHom.id k (ResidueField R)",
-                "math": "$\\mathrm{id}_\\kappa$"
+                "math": "The identity of $K$"
               }
             ]
           },
@@ -97,7 +97,7 @@
               },
               {
                 "lean": "R",
-                "math": "$k$"
+                "math": "The field $k$"
               },
               {
                 "lean": "S, I",
@@ -121,7 +121,7 @@
       },
       "proof": {
         "kind": "chain",
-        "summary": "TauCeti lifts the identity of $\\kappa$, and Mathlib starts the sequence from that map."
+        "summary": "TauCeti lifts the identity of $K$, and Mathlib starts the sequence from that map."
       },
       "provenance": {
         "actor": "agent",

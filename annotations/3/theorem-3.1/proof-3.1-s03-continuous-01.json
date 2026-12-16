@@ -5,30 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.878946, 0.77451, 0.036458]
-      },
-      "title": "Polynomial evaluation is uniformly continuous",
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "quads": [
-            [0.605843, 0.878946, 0.887255, 0.878946, 0.887255, 0.895834, 0.605843, 0.895834],
-            [0.112745, 0.895833, 0.887255, 0.895833, 0.887255, 0.915404, 0.112745, 0.915404]
-          ],
-          "region": "proof-3.1-s03-continuous@p004"
-        }
-      }
-    },
-    {
-      "location": {
         "page": 5,
-        "rect": [0.112745, 0.090909, 0.618893, 0.018466]
+        "rect": [0.112745, 0.160985, 0.77451, 0.051768]
       },
       "title": "Polynomial evaluation is uniformly continuous",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.112745, 0.090909, 0.731638, 0.090909, 0.731638, 0.109375, 0.112745, 0.109375]
+            [0.605843, 0.160985, 0.887255, 0.160985, 0.887255, 0.177715, 0.605843, 0.177715],
+            [0.112745, 0.177715, 0.887255, 0.177715, 0.887255, 0.196023, 0.112745, 0.196023],
+            [0.112745, 0.196023, 0.731638, 0.196023, 0.731638, 0.212753, 0.112745, 0.212753]
           ],
           "region": "proof-3.1-s03-continuous@p005"
         }
@@ -93,8 +79,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4, 5],
-        "printed": [4, 5]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.413205, 0.75221, 0.261045, 0.017045]
+        "rect": [0.412843, 0.75221, 0.261011, 0.017045]
       },
       "title": "The prime is not a zero divisor",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.413205, 0.75221, 0.67425, 0.75221, 0.67425, 0.769255, 0.413205, 0.769255]
+            [0.412843, 0.75221, 0.673854, 0.75221, 0.673854, 0.769255, 0.412843, 0.769255]
           ],
           "region": "proof-5.5-s01-torsion@p007"
         }
@@ -44,21 +44,21 @@
           },
           "proof_context": {
             "bookkeeping": "The proof writes multiplication by $p$ as the Frobenius map after the Verschiebung map. Both are injective.",
-            "conclusion": "If $xp=0$ in $W(k)$, then $x=0$.",
+            "conclusion": "If $xp=0$ in $W(S)$, then $x=0$.",
             "declaration": "WittVector.eq_zero_of_p_mul_eq_zero",
             "lines": [55, 57],
             "notation": [
               {
                 "lean": "k",
-                "math": "$\\kappa$"
+                "math": "The perfect ring $S$"
               },
               {
                 "lean": "𝕎 k",
-                "math": "$W(\\kappa)$"
+                "math": "$W(S)$"
               },
               {
                 "lean": "[CharP k p] [PerfectRing k p]",
-                "math": "$\\kappa$ is perfect, and $p=0$ in it"
+                "math": "$S$ is perfect, and $p=0$ in it"
               }
             ]
           },

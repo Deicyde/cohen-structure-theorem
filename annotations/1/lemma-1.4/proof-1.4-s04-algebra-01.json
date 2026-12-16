@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.115196, 0.290404, 0.308482, 0.015625]
+        "rect": [0.115196, 0.35322, 0.308482, 0.015783]
       },
       "title": "Reduce to the extension over the intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.290404, 0.423678, 0.290404, 0.423678, 0.306029, 0.115196, 0.306029]
+            [0.115196, 0.35322, 0.423678, 0.35322, 0.423678, 0.369003, 0.115196, 0.369003]
           ],
           "region": "proof-1.4-s04-algebra@p002"
         }
@@ -54,7 +54,7 @@
               },
               {
                 "lean": "R, A, B",
-                "math": "The fields $K$, $E$, $L$"
+                "math": "The fields $k$, $E$, $L$"
               },
               {
                 "lean": "C",

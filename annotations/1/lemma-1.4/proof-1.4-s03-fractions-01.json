@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.112745, 0.253788, 0.77451, 0.036616]
+        "rect": [0.112745, 0.316761, 0.77451, 0.036459]
       },
       "title": "Extend the lift to the fraction field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.834844, 0.253788, 0.887255, 0.253788, 0.887255, 0.273359, 0.834844, 0.273359],
-            [0.112745, 0.273359, 0.882353, 0.273359, 0.882353, 0.290404, 0.112745, 0.290404]
+            [0.834844, 0.316761, 0.887255, 0.316761, 0.887255, 0.336332, 0.834844, 0.336332],
+            [0.112745, 0.336332, 0.882353, 0.336332, 0.882353, 0.35322, 0.112745, 0.35322]
           ],
           "region": "proof-1.4-s03-fractions@p002"
         }
@@ -44,14 +44,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The lemma is stated for any localization. In this proof it is applied to the nonzero elements of $K[S]$.",
+            "bookkeeping": "The lemma is stated for any localization. In this proof it is applied to the nonzero elements of $k[S]$.",
             "conclusion": "Every element that must be inverted has a unit as its image in $B$, so the lift extends to the localization.",
             "declaration": "Algebra.FormallySmooth.of_isLocalization",
             "lines": [481, 494],
             "notation": [
               {
                 "lean": "R",
-                "math": "$K[S]$"
+                "math": "$k[S]$"
               },
               {
                 "lean": "Q",
@@ -59,11 +59,11 @@
               },
               {
                 "lean": "M",
-                "math": "The nonzero elements of $K[S]$"
+                "math": "The nonzero elements of $k[S]$"
               },
               {
                 "lean": "Rₘ",
-                "math": "$E$, the fraction field of $K[S]$"
+                "math": "$E$, the fraction field of $k[S]$"
               },
               {
                 "lean": "e",

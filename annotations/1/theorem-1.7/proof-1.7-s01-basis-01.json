@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.112745, 0.701389, 0.77451, 0.036143]
+        "rect": [0.112745, 0.76452, 0.77451, 0.035985]
       },
       "title": "Choose a transcendence basis",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.762299, 0.701389, 0.887255, 0.701389, 0.887255, 0.72096, 0.762299, 0.72096],
-            [0.112745, 0.72096, 0.364932, 0.72096, 0.364932, 0.737532, 0.112745, 0.737532]
+            [0.761344, 0.76452, 0.887255, 0.76452, 0.887255, 0.784091, 0.761344, 0.784091],
+            [0.112745, 0.784091, 0.350802, 0.784091, 0.350802, 0.800505, 0.112745, 0.800505]
           ],
           "region": "proof-1.7-s01-basis@p002"
         }
@@ -43,10 +43,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "The extension $L/K$ has a transcendence basis $S$.",
+            "conclusion": "The extension $L/k$ has a transcendence basis $S$.",
             "declaration": "formallySmooth_of_perfectField",
             "lines": [253, 265],
             "notation": [
+              {
+                "lean": "K",
+                "math": "The perfect field $k$"
+              },
               {
                 "lean": "s",
                 "math": "$S$"

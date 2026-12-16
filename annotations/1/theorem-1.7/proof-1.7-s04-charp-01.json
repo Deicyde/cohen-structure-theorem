@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.289917, 0.82339, 0.17189, 0.017361]
+        "rect": [0.157464, 0.886364, 0.157343, 0.019255]
       },
       "title": "The prime $p$ is zero in $B$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.289917, 0.82339, 0.461807, 0.82339, 0.461807, 0.840751, 0.289917, 0.840751]
+            [0.157464, 0.886364, 0.314807, 0.886364, 0.314807, 0.905619, 0.157464, 0.905619]
           ],
           "region": "proof-1.7-s04-charp@p002"
         }
@@ -42,13 +42,13 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "The ring $B$ is a $K$-algebra, so $p=0$ in $B$.",
+            "conclusion": "The ring $B$ is a $k$-algebra, so $p=0$ in $B$.",
             "declaration": "formallySmooth_of_perfectField",
             "lines": [253, 265],
             "notation": [
               {
                 "lean": "algebraMap K B",
-                "math": "The map $K\\to B$"
+                "math": "The map $k\\to B$"
               }
             ]
           },

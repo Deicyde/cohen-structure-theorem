@@ -12,9 +12,9 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.75838, 0.146149, 0.887255, 0.146149, 0.887255, 0.165088, 0.75838, 0.165088],
+            [0.756909, 0.146149, 0.887255, 0.146149, 0.887255, 0.165088, 0.756909, 0.165088],
             [0.112745, 0.165088, 0.887255, 0.165088, 0.887255, 0.181818, 0.112745, 0.181818],
-            [0.112745, 0.181818, 0.444333, 0.181818, 0.444333, 0.202967, 0.112745, 0.202967]
+            [0.112745, 0.181818, 0.44602, 0.181818, 0.44602, 0.202967, 0.112745, 0.202967]
           ],
           "region": "proof-5.6-s04-perfection@p008"
         }
@@ -45,14 +45,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Both rings have characteristic $p$. The tilt of $B$ is the perfection of $B/pB$.",
-            "conclusion": "For a perfect ring $R$, the homomorphisms $R\\to S$ correspond bijectively to the homomorphisms from $R$ to the perfection of $S$.",
+            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect ring $S$ of the text. The tilt of $B$ is the perfection of $B/pB$.",
+            "conclusion": "For a perfect ring $S$ in which $p=0$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
             "declaration": "Perfection.lift",
             "lines": [319, 335],
             "notation": [
               {
                 "lean": "R",
-                "math": "$\\kappa$"
+                "math": "The perfect ring $S$"
               },
               {
                 "lean": "S",

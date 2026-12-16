@@ -6,15 +6,15 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.112745, 0.504419, 0.77451, 0.055872]
+        "rect": [0.112745, 0.567551, 0.77451, 0.055555]
       },
       "title": "A homomorphism extends to a $p$-th root",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.41511, 0.504419, 0.887255, 0.504419, 0.887255, 0.523832, 0.41511, 0.523832],
-            [0.112745, 0.523832, 0.887255, 0.523832, 0.887255, 0.540877, 0.112745, 0.540877],
-            [0.112745, 0.540878, 0.778712, 0.540878, 0.778712, 0.560291, 0.112745, 0.560291]
+            [0.41511, 0.567551, 0.887255, 0.567551, 0.887255, 0.586806, 0.41511, 0.586806],
+            [0.112745, 0.586806, 0.887255, 0.586806, 0.887255, 0.603694, 0.112745, 0.603694],
+            [0.112745, 0.603693, 0.778712, 0.603693, 0.778712, 0.623106, 0.112745, 0.623106]
           ],
           "region": "proof-1.6-s01-statement@p002"
         }
@@ -45,7 +45,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "In Lean, $M$ is an intermediate field of an extension $L/K$ and the homomorphisms are $K$-linear. The text does not mention $K$, because a ring homomorphism that extends a $K$-linear one is $K$-linear. The theorem is private to its file.",
+            "bookkeeping": "In Lean, $M$ is an intermediate field of an extension $L/k$ and the homomorphisms are $k$-linear. The text does not mention $k$, because a ring homomorphism that extends a $k$-linear one is $k$-linear. The theorem is private to its file.",
             "conclusion": "A partial lift defined at $a^p$ but not at $a$ extends to $M(a)$, with any value $b$ at $a$ whose $p$-th power is its value at $a^p$.",
             "declaration": "PartialLift.exists_le_of_pow_mem",
             "lines": [122, 152],

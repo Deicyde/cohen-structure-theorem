@@ -6,14 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.112745, 0.737532, 0.77451, 0.034248]
+        "rect": [0.313767, 0.800505, 0.568586, 0.017677]
       },
       "title": "The remaining algebraic extension is separable",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.375393, 0.737532, 0.887255, 0.737532, 0.887255, 0.755367, 0.375393, 0.755367],
-            [0.112745, 0.755366, 0.195038, 0.755366, 0.195038, 0.77178, 0.112745, 0.77178]
+            [0.313767, 0.800505, 0.882353, 0.800505, 0.882353, 0.818182, 0.313767, 0.818182]
           ],
           "region": "proof-1.7-s02-separable@p002"
         }
@@ -50,7 +49,7 @@
             "notation": [
               {
                 "lean": "IntermediateField.adjoin K (Set.range ((↑) : s → L))",
-                "math": "$E=K(S)$"
+                "math": "$E=k(S)$"
               }
             ]
           },

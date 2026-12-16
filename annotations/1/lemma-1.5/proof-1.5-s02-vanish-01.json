@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.161538, 0.473643, 0.291729, 0.020044]
+        "rect": [0.161538, 0.536616, 0.291729, 0.020202]
       },
       "title": "The endomorphism vanishes on the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.161538, 0.473643, 0.453267, 0.473643, 0.453267, 0.493687, 0.161538, 0.493687]
+            [0.161538, 0.536616, 0.453267, 0.536616, 0.453267, 0.556818, 0.161538, 0.556818]
           ],
           "region": "proof-1.5-s02-vanish@p002"
         }

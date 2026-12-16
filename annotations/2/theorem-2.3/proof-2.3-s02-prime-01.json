@@ -6,16 +6,30 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.804451, 0.77451, 0.034564]
+        "rect": [0.817088, 0.883523, 0.070167, 0.018308]
       },
       "title": "Replace the field by its prime field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.816517, 0.804451, 0.887255, 0.804451, 0.887255, 0.821339, 0.816517, 0.821339],
-            [0.112745, 0.821338, 0.882353, 0.821338, 0.882353, 0.839015, 0.112745, 0.839015]
+            [0.817088, 0.883523, 0.887255, 0.883523, 0.887255, 0.901831, 0.817088, 0.901831]
           ],
           "region": "proof-2.3-s02-prime@p003"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.090909, 0.769608, 0.019571]
+      },
+      "title": "Replace the field by its prime field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.090909, 0.882353, 0.090909, 0.882353, 0.11048, 0.112745, 0.11048]
+          ],
+          "region": "proof-2.3-s02-prime@p004"
         }
       }
     }
@@ -64,8 +78,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [3, 4],
+        "printed": [3, 4]
       },
       "proof": {
         "kind": "direct",

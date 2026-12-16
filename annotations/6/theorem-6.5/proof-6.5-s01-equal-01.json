@@ -1,0 +1,98 @@
+{
+  "id": "proof-6.5-s01-equal",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 10,
+        "rect": [0.115196, 0.371843, 0.370586, 0.017519]
+      },
+      "title": "A regular ring containing a field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.371843, 0.485782, 0.371843, 0.485782, 0.389362, 0.115196, 0.389362]
+          ],
+          "region": "proof-6.5-s01-equal@p010"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/AxiomMath/Stacks",
+      "version": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "location": {
+        "declaration": "IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries",
+        "lines": [362, 366],
+        "module": "StacksFrontier.RingTheory.CompleteLocalRing.Regular"
+      },
+      "title": "A regular ring containing a field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.5-s01-equal-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L362-L366",
+            "href": "https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/CompleteLocalRing/Regular.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Mathlib's `IsRegularLocalRing` includes that the ring is Noetherian. Lean takes $d$ to be the dimension of $\\mathfrak m/\\mathfrak m^2$ over $K$, which for a regular ring is $\\dim R$. The second part of the theorem is the same isomorphism over a given coefficient field. The two cases of mixed characteristic are not part of Tag 0C0S; for them the text cites Hochster's notes.",
+            "conclusion": "A complete regular local ring that is an algebra over a field is isomorphic to the power series ring in $d$ variables over its residue field. This is the first of the two parts of the Lean theorem.",
+            "declaration": "IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries",
+            "lines": [362, 373],
+            "notation": [
+              {
+                "lean": "[IsRegularLocalRing R]",
+                "math": "$R$ is a regular local ring"
+              },
+              {
+                "lean": "[IsAdicComplete (maximalIdeal R) R]",
+                "math": "$R$ is complete"
+              },
+              {
+                "lean": "d, hd",
+                "math": "$d$"
+              },
+              {
+                "lean": "[Field F] [Algebra F R]",
+                "math": "$R$ contains a field"
+              },
+              {
+                "lean": "Nonempty (R ≃+* MvPowerSeries (Fin d) (ResidueField R))",
+                "math": "$R\\cong K[[X_1,\\dots,X_d]]$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 362,
+            "text": "public theorem IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries (R : Type u)\n    [CommRing R] [IsRegularLocalRing R] [IsAdicComplete (maximalIdeal R) R] (d : ℕ)\n    (hd : Module.finrank (ResidueField R) (CotangentSpace R) = d) :\n    (∀ (F : Type v) [Field F] [Algebra F R],\n        Nonempty (R ≃+* MvPowerSeries (Fin d) (ResidueField R))) ∧"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [10],
+        "printed": [10]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.090909, 0.77451, 0.035985]
+        "rect": [0.112745, 0.170139, 0.77451, 0.035669]
       },
       "title": "The lift is linear over the perfect field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.322334, 0.090909, 0.887255, 0.090909, 0.887255, 0.109375, 0.322334, 0.109375],
-            [0.112745, 0.109375, 0.286197, 0.109375, 0.286197, 0.126894, 0.112745, 0.126894]
+            [0.327298, 0.170139, 0.887255, 0.170139, 0.887255, 0.188447, 0.327298, 0.188447],
+            [0.112745, 0.188447, 0.286197, 0.188447, 0.286197, 0.205808, 0.112745, 0.205808]
           ],
           "region": "proof-1.7-s07-linear@p003"
         }
@@ -43,8 +43,8 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The letters are exchanged: Lean starts with the element of $K$, called `c`, and writes it as the $p$-th power of `d`.",
-            "conclusion": "For $c\\in K$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
+            "bookkeeping": "The letters are exchanged: Lean starts with the element of $k$, called `c`, and writes it as the $p$-th power of `d`.",
+            "conclusion": "For $c\\in k$, the value $\\psi(c^p)$ is the image of $c^p$ in $B$.",
             "declaration": "powFieldLift",
             "lines": [193, 202],
             "notation": [
