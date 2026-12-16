@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Theorem 1.4 is a typeclass instance, so Lean uses it without naming it.",
+            "bookkeeping": "Theorem 1.5 is a typeclass instance, so Lean uses it without naming it.",
             "conclusion": "In characteristic zero the given field $k$ is perfect, so the residue field lifts over $k$.",
             "declaration": "exists_residueFieldSection",
             "lines": [131, 138],

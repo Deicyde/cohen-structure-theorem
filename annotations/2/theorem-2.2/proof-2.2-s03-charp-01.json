@@ -42,7 +42,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Finite fields are perfect, and Theorem 1.4 is used as a typeclass instance.",
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.5 is used as a typeclass instance.",
             "conclusion": "The prime field is perfect, so the residue field lifts over $\\mathbb F_p$.",
             "declaration": "exists_residueFieldSection",
             "lines": [131, 138],

@@ -1,0 +1,86 @@
+{
+  "id": "proof-1.5-s15-powers",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.572917, 0.77451, 0.035984]
+      },
+      "title": "The $p$-th powers form an intermediate field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.796537, 0.572917, 0.887255, 0.572917, 0.887255, 0.590594, 0.796537, 0.590594],
+            [0.112745, 0.590593, 0.295069, 0.590593, 0.295069, 0.608901, 0.112745, 0.608901]
+          ],
+          "region": "proof-1.5-s15-powers@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [37, 40],
+        "module": "TauCeti.FieldTheory.Frobenius.Range"
+      },
+      "title": "The $p$-th powers form an intermediate field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.5-s15-powers-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L37-L40",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/FieldTheory/Frobenius/Range.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The library defines $L^{p^n}$ as an intermediate field for every $n$. The proof uses $n=1$.",
+            "conclusion": "Every element of $K$ is the $p$-th power of an element of $K$, so $K\\subseteq L^p$.",
+            "declaration": "frobeniusPowers",
+            "lines": [35, 40],
+            "notation": [
+              {
+                "lean": "k, F",
+                "math": "$K$, $L$"
+              },
+              {
+                "lean": "(iterateFrobenius F p n).fieldRange",
+                "math": "$L^p$, when $n=1$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 37,
+            "text": "  exact (iterateFrobenius F p n).fieldRange.toIntermediateField fun c ↦ by\n    refine ⟨algebraMap k F ((iterateFrobeniusEquiv k p n).symm c), ?_⟩\n    rw [← RingHom.map_iterateFrobenius, ← coe_iterateFrobeniusEquiv,\n      RingEquiv.apply_symm_apply]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
