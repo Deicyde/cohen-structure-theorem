@@ -91,7 +91,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "In characteristic zero the library cites Mathlib's theorem on separably generated extensions, which the text states as a lemma and sketches. In characteristic p the text follows the library's proof; the step that adjoins a p-th root is a private lemma of the library, which the text states as a lemma of its own.",
+      "departures": "In characteristic zero the library cites Mathlib's theorem on separably generated extensions, which the text states as a lemma and sketches. In characteristic p the text follows the library's proof; the step that adjoins a p-th root is a private lemma of the library, which the text states as a lemma of its own. The remark in the proof that the lift on the p-th powers is the only lift when the extension field is perfect, so that this field is then formally unramified, is not linked to Lean.",
       "declarations": [
         {
           "name": "TauCeti.formallySmooth_of_perfectField",
@@ -205,7 +205,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library indexes the variables by any finite type; the text numbers them.",
+      "departures": "The library indexes the variables by any finite type; the text numbers them. The library proves the theorem with topologies: it extends the evaluation of polynomials by uniform continuity, and it quotes Mathlib's lemma on successive approximation for modules. The text gives the same argument with congruences modulo the powers of I, one degree at a time; the note on each step says what Lean does there.",
       "declarations": [
         {
           "name": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
