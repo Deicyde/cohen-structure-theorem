@@ -142,6 +142,10 @@ could be a fourth lemma, at the cost of about four lines.
    representatives, the ring of Witt vectors by its properties, tilting and
    Fontaine's map, the universal property, and the structure theorem. TauCeti
    has none of this; the results that Mathlib states are linked to Mathlib.
+   Tilting (5.6) and the sketch of 5.7 are the least elementary part of the
+   paper, and they say why $W(K)$ maps to $R$. After version 20 the author
+   was asked whether to cut them to a bare statement of 5.7, and answered
+   "Keep it". Do not cut them, and do not ask again.
 6. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
    of $R$ with its three cases (6.1); examples, among them a ring of mixed
