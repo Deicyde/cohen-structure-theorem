@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "c3522cb3993cfc9ab9356ad0abb2bfe844705fed",
- "pdf_sha256": "7249599afafe41998f383d5b0d059ffd68026f98d2993334218eb35af93db00a",
+ "source_commit": "f0a2fd06450472e35c6e988e78cf26b089ee77ad",
+ "pdf_sha256": "6b631db4ed843852a63e80f51342e38b4f8c2837c37897762cea0161974da1ac",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -20,14 +20,14 @@
    "label": "item:1.5",
    "number": "1.5",
    "section": "1",
-   "title": "Lifting $p$-th powers",
+   "title": "$b^p$ defines a ring homomorphism",
    "parts": [],
    "decls": [
     "Ideal.Quotient.powLift",
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [2, 0.112745, 0.353535, 0.77451, 0.039141]
+    [2, 0.112745, 0.261679, 0.77451, 0.037879]
    ]
   },
   {
@@ -36,13 +36,13 @@
    "label": "item:1.7",
    "number": "1.7",
    "section": "1",
-   "title": "Extensions of perfect fields",
+   "title": "Every extension of a perfect field is formally smooth",
    "parts": [],
    "decls": [
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.600694, 0.77451, 0.035354]
+    [2, 0.112745, 0.508838, 0.77451, 0.020202]
    ]
   },
   {
@@ -51,7 +51,7 @@
    "label": "item:2.2",
    "number": "2.2",
    "section": "2",
-   "title": "Lifting the residue field",
+   "title": "A section of the residue map for a formally smooth residue field",
    "parts": [],
    "decls": [
     "TauCeti.residueFieldSection",
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.430556, 0.77451, 0.07197]
+    [3, 0.112745, 0.339646, 0.77451, 0.072285]
    ]
   },
   {
@@ -68,13 +68,13 @@
    "label": "item:2.3",
    "number": "2.3",
    "section": "2",
-   "title": "Existence of a coefficient field",
+   "title": "The residue map of a complete local ring containing a field has a section",
    "parts": [],
    "decls": [
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.775253, 0.77451, 0.037879]
+    [3, 0.112745, 0.68024, 0.77451, 0.038194]
    ]
   },
   {
@@ -83,13 +83,13 @@
    "label": "item:3.1",
    "number": "3.1",
    "section": "3",
-   "title": "Power series onto a complete ring",
+   "title": "A surjective ring homomorphism to a complete ring",
    "parts": [],
    "decls": [
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [4, 0.112745, 0.712121, 0.77451, 0.072917]
+    [4, 0.112745, 0.601957, 0.77451, 0.072285]
    ]
   },
   {
@@ -98,13 +98,13 @@
    "label": "item:4.1",
    "number": "4.1",
    "section": "4",
-   "title": "Presentation from generators",
+   "title": "A section and a surjective ring homomorphism",
    "parts": [],
    "decls": [
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [5, 0.112745, 0.763573, 0.77451, 0.055556]
+    [5, 0.112745, 0.633523, 0.77451, 0.054293]
    ]
   },
   {
@@ -119,7 +119,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
    ],
    "boxes": [
-    [6, 0.112745, 0.090278, 0.77451, 0.072917]
+    [5, 0.112745, 0.835227, 0.77451, 0.072601]
    ]
   },
   {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.591758, 0.575442, 0.128249, 0.018624]
+    [1, 0.591758, 0.490846, 0.128249, 0.018624]
    ]
   },
   {
@@ -141,7 +141,7 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.397283, 0.594066, 0.156895, 0.01673]
+    [1, 0.397283, 0.50947, 0.156895, 0.01673]
    ]
   },
   {
@@ -151,7 +151,7 @@
    "label": "notion:3",
    "number": "n3",
    "boxes": [
-    [1, 0.227502, 0.877841, 0.055977, 0.019097]
+    [1, 0.227502, 0.798927, 0.055977, 0.019097]
    ]
   },
   {
@@ -161,7 +161,7 @@
    "label": "notion:4",
    "number": "n4",
    "boxes": [
-    [3, 0.388497, 0.30524, 0.075657, 0.019413]
+    [3, 0.388497, 0.21875, 0.075657, 0.019413]
    ]
   },
   {
@@ -171,7 +171,7 @@
    "label": "notion:5",
    "number": "n5",
    "boxes": [
-    [3, 0.528286, 0.30524, 0.112109, 0.019413]
+    [3, 0.528286, 0.21875, 0.112109, 0.019413]
    ]
   },
   {
@@ -181,7 +181,7 @@
    "label": "notion:6",
    "number": "n6",
    "boxes": [
-    [3, 0.698581, 0.30524, 0.095829, 0.019413]
+    [3, 0.698581, 0.21875, 0.095829, 0.019413]
    ]
   },
   {
@@ -192,7 +192,7 @@
    "number": "n7",
    "title": "Residue map",
    "boxes": [
-    [3, 0.293057, 0.324653, 0.073308, 0.016888]
+    [3, 0.293057, 0.238163, 0.073308, 0.016888]
    ]
   },
   {
@@ -203,7 +203,7 @@
    "number": "n8",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.245508, 0.358586, 0.071771, 0.018624]
+    [3, 0.245508, 0.272254, 0.071771, 0.018782]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "number": "n9",
    "title": "Power series ring",
    "boxes": [
-    [4, 0.572362, 0.661616, 0.134164, 0.021938]
+    [4, 0.572362, 0.553977, 0.134164, 0.02178]
    ]
   },
   {
@@ -225,7 +225,7 @@
    "number": "n10",
    "title": "Finitely generated ideal",
    "boxes": [
-    [6, 0.681003, 0.090278, 0.135852, 0.019729]
+    [5, 0.681003, 0.835227, 0.135852, 0.019571]
    ]
   },
   {
@@ -236,7 +236,7 @@
    "number": "n11",
    "title": "Minimal number of generators",
    "boxes": [
-    [6, 0.181315, 0.110006, 0.240077, 0.016572]
+    [5, 0.181315, 0.854798, 0.240077, 0.016414]
    ]
   },
   {
@@ -246,7 +246,7 @@
    "label": "notion:12",
    "number": "n12",
    "boxes": [
-    [6, 0.479451, 0.69334, 0.055977, 0.016098]
+    [6, 0.479451, 0.606218, 0.055977, 0.016256]
    ]
   },
   {
@@ -257,7 +257,7 @@
    "number": "n13",
    "title": "Ring of Witt vectors",
    "boxes": [
-    [7, 0.799325, 0.733586, 0.047584, 0.019255]
+    [7, 0.691065, 0.532513, 0.047584, 0.019255]
    ]
   }
  ]
