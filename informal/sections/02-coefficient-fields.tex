@@ -79,8 +79,9 @@ because the only element of the image with residue $t$ is $s(t)=t+x$.
 
 By \itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$.
 This is typical. A Noetherian complete local ring of characteristic $p$ that is not a field has more
-than one coefficient field whenever its residue field is not perfect~\cite[p.~13]{hochster}, and
-exactly one when it is perfect (\itemref{5.4}).
+than one coefficient field whenever its residue field is not perfect~\cite[p.~13]{hochster}. When
+it is perfect, it is formally unramified over $\Fp$ (proof of \itemref{1.7}), so the coefficient
+field is unique (\itemref{5.4}).
 \end{textresult}
 
 \named\begin{textresult}{example}{2.5}{Completeness is needed}
@@ -99,8 +100,9 @@ $u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
 $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
 satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
-$\widehat R$. The partial sums $x$, $x+\tfrac12xu$, $\dots$ represent the values at the class of $x$
-of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2} with $k=\mathbb R$.
+$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values at the class of $x$
+of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2} with $k=\mathbb R$; each comes from the
+one before by a step of Newton's method for $T^2+1$, as in the sketch of \itemref{1.4}.
 \end{textresult}
 
 \begin{textresult}{example}{2.7}{No coefficient field contains the given field}

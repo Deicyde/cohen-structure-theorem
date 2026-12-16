@@ -1020,7 +1020,7 @@
                 "lean": "c"
               }
             ],
-            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text argues directly, because in characteristic $p$ the polynomial is $(X-a)^p$."
+            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text finds the minimal polynomial directly: it divides $X^p-a^p=(X-a)^p$, so it is a power of $X-a$."
           }
         }
       ],
@@ -2575,52 +2575,10 @@
       }
     },
     {
-      "id": "3.1-s01-topology",
+      "id": "3.1-s01-monomials",
       "item": "3.1",
       "label": "Step",
-      "title": "Choose the topologies",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
-          "lines": [
-            342,
-            346
-          ],
-          "sha256": "320ed09de825c011949b8445595b5fac0a67ce267e7164611370063c878b8f2b",
-          "title": "Choose the topologies",
-          "role": "key",
-          "context": {
-            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
-            "lines": [
-              336,
-              354
-            ],
-            "sha256": "8678dff66e3efc84e01d5976b2b7e88fdb070a5964ffa6a91b2d1297545de5ff",
-            "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
-            "notation": [
-              {
-                "math": "The discrete topology on $A$",
-                "lean": "UniformSpace A := ⊥"
-              },
-              {
-                "math": "The topology on $R$ is $I$-adic",
-                "lean": "hI"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "3.1-s02-nilpotent",
-      "item": "3.1",
-      "label": "Step",
-      "title": "The generators are topologically nilpotent",
+      "title": "Monomials of high degree have values in high powers of the ideal",
       "span": "inline",
       "targets": [
         {
@@ -2630,7 +2588,7 @@
             143
           ],
           "sha256": "3d72bb213a663d9251e7247090f798e4baaa6f3df62325871b6a46cd7813634c",
-          "title": "The generators are topologically nilpotent",
+          "title": "Monomials of high degree have values in high powers of the ideal",
           "role": "key",
           "context": {
             "declaration": "IsAdic.isTopologicallyNilpotent_of_mem",
@@ -2645,7 +2603,8 @@
                 "math": "The element of $I$",
                 "lean": "a"
               }
-            ]
+            ],
+            "bookkeeping": "Lean states this for one element of $I$, in the language of topology: its powers tend to zero in the $I$-adic topology. The text uses the consequence for monomials: $x^d$ is a product of $|d|$ elements of $I$, so it lies in $I^{|d|}$."
           }
         }
       ],
@@ -2655,10 +2614,10 @@
       }
     },
     {
-      "id": "3.1-s03-continuous",
+      "id": "3.1-s02-congruent",
       "item": "3.1",
       "label": "Step",
-      "title": "Polynomial evaluation is uniformly continuous",
+      "title": "Values depend only on the terms of low degree",
       "span": "inline",
       "targets": [
         {
@@ -2670,7 +2629,7 @@
             191
           ],
           "sha256": "9041f27622a052bca3bccdf31bf4398dffa548120078ec829df057355fe302ba",
-          "title": "Polynomial evaluation is uniformly continuous",
+          "title": "Values depend only on the terms of low degree",
           "role": "key",
           "context": {
             "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
@@ -2679,7 +2638,7 @@
               191
             ],
             "sha256": "ebe3736cfa3956321d77af8b4026f6361a43c12ff82d3155c93a0aebb9316a3e",
-            "conclusion": "If the coefficients at finitely many exponents are sent into the open ideal, so is the polynomial.",
+            "conclusion": "If the coefficients of a polynomial at finitely many exponents are sent into the open ideal, so is the value of the polynomial.",
             "notation": [
               {
                 "math": "$A$, $R$",
@@ -2698,7 +2657,7 @@
                 "lean": "φ, a"
               }
             ],
-            "bookkeeping": "Mathlib treats any topology defined by ideals. If $X^d$ is not among the finitely many exceptions, one of its variables has a large enough exponent for the corresponding power of $x_i$ to lie in the ideal."
+            "bookkeeping": "Mathlib states this as the uniform continuity of polynomial evaluation, for any topology defined by ideals on the target and the topology of coefficientwise convergence on polynomials. Its finite set consists of the exponents $d$ in which no variable has an exponent large enough for the corresponding power of $x_i$ to lie in the ideal. For the ideal $I^m$ the text takes the exponents with $|d|<m$ instead, which gives the same conclusion: the difference of two polynomials with the same terms of degree less than $m$ is sent into $I^m$."
           }
         }
       ],
@@ -2708,60 +2667,54 @@
       }
     },
     {
-      "id": "3.1-s04-extend",
+      "id": "3.1-s03-complete",
       "item": "3.1",
       "label": "Step",
-      "title": "Extend evaluation to power series",
+      "title": "Completeness defines the value of a power series",
       "span": "inline",
       "targets": [
         {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
-          "declaration": "MvPowerSeries.eval₂Hom",
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
           "lines": [
-            226,
-            231
+            342,
+            346
           ],
-          "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
-          "title": "Extend evaluation to power series",
+          "sha256": "320ed09de825c011949b8445595b5fac0a67ce267e7164611370063c878b8f2b",
+          "title": "Completeness defines the value of a power series",
           "role": "key",
           "context": {
-            "declaration": "MvPowerSeries.eval₂Hom",
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
             "lines": [
-              226,
-              231
+              336,
+              354
             ],
-            "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
-            "conclusion": "A uniformly continuous homomorphism on polynomials extends to power series.",
+            "sha256": "8678dff66e3efc84e01d5976b2b7e88fdb070a5964ffa6a91b2d1297545de5ff",
+            "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
             "notation": [
               {
-                "math": "$A$, $R$",
-                "lean": "R, S"
+                "math": "The discrete topology on $A$",
+                "lean": "UniformSpace A := ⊥"
               },
               {
-                "math": "$\\varphi$",
-                "lean": "eval₂Hom hφ ha"
-              },
-              {
-                "math": "$s$ and the $x_i$",
-                "lean": "φ, a"
+                "math": "The topology on $R$ is $I$-adic",
+                "lean": "hI"
               }
             ],
-            "bookkeeping": "`denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring. The theorem `uniformContinuous_eval₂`, later in the file, shows that the extension is continuous."
+            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\varepsilon(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences."
           }
         }
       ],
       "proof": {
-        "kind": "helper",
+        "kind": "direct",
         "summary": ""
       }
     },
     {
-      "id": "3.1-s05-series",
+      "id": "3.1-s04-series",
       "item": "3.1",
       "label": "Step",
       "title": "Evaluate a power series as a convergent sum",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",
@@ -2796,7 +2749,56 @@
                 "lean": "d.prod fun s e => (a s) ^ e"
               }
             ],
-            "bookkeeping": "`HasSum` says that the series converges to the given value."
+            "bookkeeping": "`HasSum` says that the series converges to the given value: every sum over a large enough finite set of exponents is congruent to it modulo $I^m$. The text takes this as the meaning of the sum."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s05-homomorphism",
+      "item": "3.1",
+      "label": "Step",
+      "title": "Evaluation is a ring homomorphism",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation",
+          "declaration": "MvPowerSeries.eval₂Hom",
+          "lines": [
+            226,
+            231
+          ],
+          "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
+          "title": "Evaluation is a ring homomorphism",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.eval₂Hom",
+            "lines": [
+              226,
+              231
+            ],
+            "sha256": "af3814824f4d0c446a166ba036a8492eb0994e10f92aeb72ba2f7b25adc43672",
+            "conclusion": "Evaluation of polynomials extends to a ring homomorphism on power series.",
+            "notation": [
+              {
+                "math": "$A$, $R$",
+                "lean": "R, S"
+              },
+              {
+                "math": "$\\varphi$",
+                "lean": "eval₂Hom hφ ha"
+              },
+              {
+                "math": "$s$ and the $x_i$",
+                "lean": "φ, a"
+              }
+            ],
+            "bookkeeping": "Mathlib extends evaluation from polynomials by uniform continuity. `denseRange_toMvPowerSeries` states that polynomials are dense in the power series ring, and `IsDenseInducing.extendRingHom` that the extension of a ring homomorphism is a ring homomorphism. In the text, density is the fact that a power series $F$ is the limit of its truncations $F_m$, and the extension is a ring homomorphism because truncation commutes with sums and, up to terms of degree at least $m$, with products."
           }
         }
       ],
@@ -2849,105 +2851,7 @@
       }
     },
     {
-      "id": "3.1-s07-complete",
-      "item": "3.1",
-      "label": "Step",
-      "title": "The power series ring is complete",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
-          "lines": [
-            210,
-            219
-          ],
-          "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
-          "title": "The power series ring is complete",
-          "role": "key",
-          "context": {
-            "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
-            "lines": [
-              210,
-              219
-            ],
-            "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
-            "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
-            "notation": [
-              {
-                "math": "$A$",
-                "lean": "R"
-              },
-              {
-                "math": "$J$",
-                "lean": "Ideal.span (Set.range X)"
-              },
-              {
-                "math": "The ideal of the variables in the polynomial ring",
-                "lean": "MvPolynomial.idealOfVars σ R"
-              },
-              {
-                "math": "The isomorphism with the completion",
-                "lean": "toAdicCompletionAlgEquiv σ R"
-              }
-            ],
-            "bookkeeping": "`AdicCompletion.isAdicComplete` shows that the completion for a finitely generated ideal is complete."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "3.1-s08-ideal",
-      "item": "3.1",
-      "label": "Step",
-      "title": "The ideal of the variables generates the given ideal",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
-          "lines": [
-            315,
-            319
-          ],
-          "sha256": "6c7d3ac6f8d9bede1769c513feba5b29629de7799059499829ac37d17c123b0e",
-          "title": "The ideal of the variables generates the given ideal",
-          "role": "key",
-          "context": {
-            "declaration": "MvPowerSeries.eval₂_surjective",
-            "lines": [
-              309,
-              328
-            ],
-            "sha256": "f94c9be36e47c8a5efaa7e20dfeec27f0ab28ebb653b298447ffafda3a1443fc",
-            "conclusion": "The images $x_i$ of the variables generate $I$.",
-            "notation": [
-              {
-                "math": "$\\varphi$",
-                "lean": "eval₂Hom hφ ha"
-              },
-              {
-                "math": "$J$",
-                "lean": "Ideal.span (Set.range X)"
-              },
-              {
-                "math": "$(x_1,\\dots,x_n)=I$",
-                "lean": "hspan"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "3.1-s09-sequence",
+      "id": "3.1-s07-sequence",
       "item": "3.1",
       "label": "Step",
       "title": "Construct successive approximations",
@@ -2982,7 +2886,7 @@
                 "lean": "eval I _ n y"
               },
               {
-                "math": "$J$",
+                "math": "The ideal of the variables",
                 "lean": "I"
               },
               {
@@ -2998,7 +2902,7 @@
                 "lean": "f"
               }
             ],
-            "bookkeeping": "Mathlib treats $R$ as a module over $A[[X_1,\\dots,X_n]]$. The submodule `I ^ n • ⊤` is $J^n$ in `M` and $I^n$ in `N`."
+            "bookkeeping": "Mathlib treats $R$ as a module over $A[[X_1,\\dots,X_n]]$. Write $J$ for the ideal of the variables. The submodule `I ^ n • ⊤` is $J^n$ in `M` and $I^n$ in `N`. Mathlib's approximations are arbitrary power series with $F_{m+1}\\equiv F_m$ modulo $J^m$. In the text, $F_m$ consists of the terms of degree less than $m$ of one power series, so this congruence holds by construction, and only the condition on the values is displayed."
           }
         },
         {
@@ -3040,11 +2944,58 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "State the two congruences, then construct the sequence recursively."
+        "summary": "State what the approximations must satisfy, then construct them one at a time."
       }
     },
     {
-      "id": "3.1-s10-expand",
+      "id": "3.1-s08-generate",
+      "item": "3.1",
+      "label": "Step",
+      "title": "The values of the monomials generate the powers of the ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation",
+          "lines": [
+            315,
+            319
+          ],
+          "sha256": "6c7d3ac6f8d9bede1769c513feba5b29629de7799059499829ac37d17c123b0e",
+          "title": "The values of the monomials generate the powers of the ideal",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.eval₂_surjective",
+            "lines": [
+              309,
+              328
+            ],
+            "sha256": "f94c9be36e47c8a5efaa7e20dfeec27f0ab28ebb653b298447ffafda3a1443fc",
+            "conclusion": "The images $x_i$ of the variables generate $I$.",
+            "notation": [
+              {
+                "math": "$\\varphi$",
+                "lean": "eval₂Hom hφ ha"
+              },
+              {
+                "math": "The ideal of the variables",
+                "lean": "Ideal.span (Set.range X)"
+              },
+              {
+                "math": "$(x_1,\\dots,x_n)=I$",
+                "lean": "hspan"
+              }
+            ],
+            "bookkeeping": "Lean states the case $m=1$: the ideal of the variables is mapped onto $I$. Its $m$-th power, which the monomials of degree $m$ generate, is therefore mapped onto $I^m$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "3.1-s09-expand",
       "item": "3.1",
       "label": "Step",
       "title": "Expand the error",
@@ -3068,22 +3019,22 @@
               389
             ],
             "sha256": "936555766792dae3f9897d55dff5ee1a88ac7ba6b2a37358c65ec44b57a3c0c2",
-            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with elements of $\\varphi(J^m)$.",
+            "conclusion": "An element of $I^m$ is a sum of products of elements of $R$ with values of power series in the $m$-th power of the ideal of the variables.",
             "notation": [
               {
-                "math": "$J$",
+                "math": "The ideal of the variables",
                 "lean": "I"
               },
               {
-                "math": "$G_j\\in J^m$",
+                "math": "A power series in its $m$-th power, such as $X^d$ with $|d|=m$",
                 "lean": "r, hr"
               },
               {
-                "math": "$r_j$",
+                "math": "$r_d$",
                 "lean": "y"
               }
             ],
-            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums. Its `r` is $G_j$, not $r_j$."
+            "bookkeeping": "Lean argues by induction on such a sum: it treats one product, then sums. Its `r` is the power series, not the coefficient $r_d$. The text uses only the monomials of degree $m$, which generate that power."
           }
         }
       ],
@@ -3093,7 +3044,7 @@
       }
     },
     {
-      "id": "3.1-s11-constants",
+      "id": "3.1-s10-constants",
       "item": "3.1",
       "label": "Step",
       "title": "Approximate the coefficients by constants",
@@ -3118,15 +3069,15 @@
             "conclusion": "Every class modulo $I$ is the image of a constant power series.",
             "notation": [
               {
-                "math": "$r_j$",
+                "math": "$r_d$",
                 "lean": "y"
               },
               {
-                "math": "$a_j$",
+                "math": "$a_d$",
                 "lean": "r"
               },
               {
-                "math": "The constant power series $a_j$",
+                "math": "The constant power series $a_d$",
                 "lean": "C r"
               }
             ],
@@ -3140,7 +3091,7 @@
       }
     },
     {
-      "id": "3.1-s12-correct",
+      "id": "3.1-s11-correct",
       "item": "3.1",
       "label": "Step",
       "title": "Improve the approximation by one power",
@@ -3164,26 +3115,26 @@
               389
             ],
             "sha256": "936555766792dae3f9897d55dff5ee1a88ac7ba6b2a37358c65ec44b57a3c0c2",
-            "conclusion": "Replacing $r_j$ by the image of a constant changes each product by an element of $I^{m+1}$.",
+            "conclusion": "Replacing $r_d$ by the image of a constant changes each product by an element of $I^{m+1}$.",
             "notation": [
               {
-                "math": "$G_j$",
+                "math": "$X^d$",
                 "lean": "r"
               },
               {
-                "math": "$r_j$",
+                "math": "$r_d$",
                 "lean": "y"
               },
               {
-                "math": "The constant $a_j$",
+                "math": "The constant $a_d$",
                 "lean": "x"
               },
               {
-                "math": "$a_jG_j$",
+                "math": "$a_dX^d$",
                 "lean": "r • x"
               }
             ],
-            "bookkeeping": "Lean's `r` is $G_j$, not $r_j$."
+            "bookkeeping": "Lean's `r` is the power series $X^d$, not $r_d$."
           }
         },
         {
@@ -3211,7 +3162,7 @@
                 "lean": "x"
               },
               {
-                "math": "$\\sum_j a_jG_j$",
+                "math": "$\\sum_{|d|=m}a_dX^d$",
                 "lean": "z"
               },
               {
@@ -3224,11 +3175,11 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "Correct one product at a time, then add the correction to $F_m$."
+        "summary": "Correct one product at a time, then add the corrections to $F_m$."
       }
     },
     {
-      "id": "3.1-s13-limit",
+      "id": "3.1-s12-limit",
       "item": "3.1",
       "label": "Step",
       "title": "Pass to the limit",
@@ -3259,7 +3210,7 @@
                 "lean": "x"
               },
               {
-                "math": "$J$, $A[[X_1,\\dots,X_n]]$",
+                "math": "The ideal of the variables, $A[[X_1,\\dots,X_n]]$",
                 "lean": "I, M"
               }
             ]
@@ -3295,15 +3246,54 @@
               }
             ]
           }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.AdicCompletion.Completeness",
+          "lines": [
+            210,
+            219
+          ],
+          "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
+          "title": "The power series ring is complete",
+          "role": "key",
+          "context": {
+            "declaration": "MvPowerSeries.instIsAdicCompleteSpanRangeXOfFinite",
+            "lines": [
+              210,
+              219
+            ],
+            "sha256": "c6a21da6bd0dc5550159221fed1dccfdf1bf5859b0eac2ed80c6fcbb00ee8d36",
+            "conclusion": "A power series ring in finitely many variables is complete for the ideal of the variables.",
+            "notation": [
+              {
+                "math": "$A$",
+                "lean": "R"
+              },
+              {
+                "math": "The ideal of the variables in the power series ring",
+                "lean": "Ideal.span (Set.range X)"
+              },
+              {
+                "math": "The ideal of the variables in the polynomial ring",
+                "lean": "MvPolynomial.idealOfVars σ R"
+              },
+              {
+                "math": "The isomorphism with the completion",
+                "lean": "toAdicCompletionAlgEquiv σ R"
+              }
+            ],
+            "bookkeeping": "The power series ring is the completion of the polynomial ring for the ideal of its variables, and `AdicCompletion.isAdicComplete` shows that the completion for a finitely generated ideal is complete. Lean needs this because its approximations are arbitrary power series. In the text they are the truncations of the power series $F$ with coefficients $a_d$, so $F$ is their limit by construction."
+          }
         }
       ],
       "proof": {
         "kind": "chain",
-        "summary": "Form the limit in the completion, then realize it as a power series."
+        "summary": "Form the limit in the completion, then realize it as a power series, because the power series ring is complete."
       }
     },
     {
-      "id": "3.1-s14-value",
+      "id": "3.1-s13-value",
       "item": "3.1",
       "label": "Step",
       "title": "The limit has the required value",
@@ -3334,7 +3324,7 @@
                 "lean": "x"
               },
               {
-                "math": "$J$, $R$",
+                "math": "The ideal of the variables, $R$",
                 "lean": "I, N"
               },
               {

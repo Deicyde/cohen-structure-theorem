@@ -41,9 +41,11 @@ class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$, and it is not zero in $B$.
 
 A field $k$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $k$ is separable.
 This holds in characteristic zero; in characteristic $p>0$ it means that every element is a
-$p$-th power. We now prove that every field extension of a perfect field is formally smooth
-(\itemref{1.7}). The proof uses \itemref{1.4} in characteristic zero, and \itemref{1.5} and
-\itemref{1.6} in characteristic $p$.
+$p$-th power. We now prove that every field extension $L$ of a perfect field is formally smooth
+(\itemref{1.7}). In characteristic zero, a lift is chosen freely on a transcendence basis of $L$,
+and Newton's method then determines it on the rest of $L$ (\itemref{1.4}). In characteristic $p$,
+the Frobenius map determines it on the $p$-th powers (\itemref{1.5}), and it is then chosen freely,
+one $p$-th root at a time (\itemref{1.6}).
 
 \begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
 \proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a
@@ -100,10 +102,9 @@ ring homomorphism $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
 \end{libraryresult}
 
 \begin{proofpassage}{1.6-minimal}{Proof}{The minimal polynomial}
-\proofstep{1.6-s02-irreducible}{The minimal polynomial of the new element}{Over $L$, a monic factor
-of $X^p-a^p=(X-a)^p$ of degree $j$ with $0<j<p$ is $(X-a)^j$, and its coefficient $-ja$ of $X^{j-1}$
-is not in $M$, since $j$ is a unit of $M$ and $a\notin M$. So $X^p-a^p$ is irreducible over $M$,
-and it is the minimal polynomial of $a$.}
+\proofstep{1.6-s02-irreducible}{The minimal polynomial of the new element}{The minimal polynomial
+of $a$ over $M$ divides $X^p-a^p=(X-a)^p$, so it is $(X-a)^j$ with $1\le j\le p$. Its coefficient
+$-ja$ of $X^{j-1}$ lies in $M$, and $a\notin M$, so $j=0$ in $M$, that is, $j=p$.}
 \proofstep{1.6-s03-extend}{Extend to the simple extension}{Hence $M(a)\cong M[X]/(X^p-a^p)$, and
 $X\mapsto b$ defines $g'$, because $b^p=g(a^p)$.}
 \end{proofpassage}
@@ -151,8 +152,10 @@ $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, so there is a ring homomorph
 since an element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
 \proofstep{1.7-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
+If $L$ is perfect, then $L^p=L$, and $\psi$ is a lift of $f$, the only one; so $L$ is then also
+formally unramified over $k$.
 
-\proofstep{1.7-s09-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$,
+\proofstep{1.7-s09-family}{Order the partial lifts by extension}{In general, consider the pairs $(M,g)$,
 where $M$ is a field with $L^p\subseteq M\subseteq L$ and $g:M\longrightarrow B$ is a lift of
 $f|_M$ extending $\psi$, and order them by extension.}
 \proofstep{1.7-s10-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one
