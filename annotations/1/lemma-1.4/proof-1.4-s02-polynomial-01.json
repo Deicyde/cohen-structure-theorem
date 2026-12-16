@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.471286, 0.316761, 0.358956, 0.019571]
+        "rect": [0.177324, 0.350379, 0.349284, 0.018466]
       },
       "title": "Lift on the polynomial algebra",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.471286, 0.316761, 0.830242, 0.316761, 0.830242, 0.336332, 0.471286, 0.336332]
+            [0.177324, 0.350379, 0.526608, 0.350379, 0.526608, 0.368845, 0.177324, 0.368845]
           ],
           "region": "proof-1.4-s02-polynomial@p002"
         }

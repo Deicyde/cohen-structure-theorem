@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.115196, 0.35322, 0.308482, 0.015783]
+        "rect": [0.582624, 0.368845, 0.299729, 0.015467]
       },
       "title": "Reduce to the extension over the intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.35322, 0.423678, 0.35322, 0.423678, 0.369003, 0.115196, 0.369003]
+            [0.582624, 0.368845, 0.882353, 0.368845, 0.882353, 0.384312, 0.582624, 0.384312]
           ],
           "region": "proof-1.4-s04-algebra@p002"
         }

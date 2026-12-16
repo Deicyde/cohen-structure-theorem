@@ -1,21 +1,21 @@
 {
-  "id": "proof-6.4-s01-quotient",
+  "id": "proof-6.4-s03-quotient",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 10,
-        "rect": [0.112745, 0.177715, 0.77451, 0.0363]
+        "rect": [0.112745, 0.178346, 0.77451, 0.03567]
       },
       "title": "A quotient of a power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.500679, 0.177715, 0.887255, 0.177715, 0.887255, 0.19555, 0.500679, 0.19555],
-            [0.112745, 0.195549, 0.469317, 0.195549, 0.469317, 0.214015, 0.112745, 0.214015]
+            [0.249082, 0.178346, 0.887255, 0.178346, 0.887255, 0.195234, 0.249082, 0.195234],
+            [0.112745, 0.195234, 0.231757, 0.195234, 0.231757, 0.214016, 0.112745, 0.214016]
           ],
-          "region": "proof-6.4-s01-quotient@p010"
+          "region": "proof-6.4-s03-quotient@p010"
         }
       }
     }
@@ -35,7 +35,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-6.4-s01-quotient-1",
+            "id": "proof-6.4-s03-quotient-1",
             "kind": "proof_step"
           },
           "destination": {

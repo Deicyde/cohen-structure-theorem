@@ -6,13 +6,14 @@
     {
       "location": {
         "page": 10,
-        "rect": [0.115196, 0.371843, 0.370586, 0.017519]
+        "rect": [0.112745, 0.354798, 0.77451, 0.036616]
       },
       "title": "A regular ring containing a field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.371843, 0.485782, 0.371843, 0.485782, 0.389362, 0.115196, 0.389362]
+            [0.493995, 0.354798, 0.887255, 0.354798, 0.887255, 0.374053, 0.493995, 0.374053],
+            [0.112745, 0.374053, 0.602188, 0.374053, 0.602188, 0.391414, 0.112745, 0.391414]
           ],
           "region": "proof-6.5-s01-equal@p010"
         }
@@ -43,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Mathlib's `IsRegularLocalRing` includes that the ring is Noetherian. Lean takes $d$ to be the dimension of $\\mathfrak m/\\mathfrak m^2$ over $K$, which for a regular ring is $\\dim R$. The second part of the theorem is the same isomorphism over a given coefficient field. The two cases of mixed characteristic are not part of Tag 0C0S; for them the text cites Hochster's notes.",
+            "bookkeeping": "Mathlib's `IsRegularLocalRing` includes that the ring is Noetherian. Lean takes $d$ to be the dimension of $\\mathfrak m/\\mathfrak m^2$ over $K$, which for a regular ring is $\\dim R$. The second part of the theorem is the same isomorphism over a given coefficient field. A ring that contains no field is not part of Tag 0C0S; the next sentence is linked to another file of the same library.",
             "conclusion": "A complete regular local ring that is an algebra over a field is isomorphic to the power series ring in $d$ variables over its residue field. This is the first of the two parts of the Lean theorem.",
             "declaration": "IsRegularLocalRing.nonempty_ringEquiv_and_algEquiv_mvPowerSeries",
             "lines": [362, 373],

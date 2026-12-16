@@ -1,21 +1,21 @@
 {
-  "id": "proof-6.4-s02-evaluate",
+  "id": "proof-6.4-s04-evaluate",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 10,
-        "rect": [0.112745, 0.243371, 0.77451, 0.034249]
+        "rect": [0.112745, 0.243371, 0.77451, 0.035038]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
             [0.481157, 0.243371, 0.887255, 0.243371, 0.887255, 0.259943, 0.481157, 0.259943],
-            [0.112745, 0.259943, 0.817445, 0.259943, 0.817445, 0.27762, 0.112745, 0.27762]
+            [0.112745, 0.259943, 0.817445, 0.259943, 0.817445, 0.278409, 0.112745, 0.278409]
           ],
-          "region": "proof-6.4-s02-evaluate@p010"
+          "region": "proof-6.4-s04-evaluate@p010"
         }
       }
     }
@@ -35,7 +35,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-6.4-s02-evaluate-1",
+            "id": "proof-6.4-s04-evaluate-1",
             "kind": "proof_step"
           },
           "destination": {
@@ -88,7 +88,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-6.4-s02-evaluate-2",
+            "id": "proof-6.4-s04-evaluate-2",
             "kind": "proof_step"
           },
           "destination": {

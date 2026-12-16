@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.359034, 0.681503, 0.413954, 0.020202]
+        "rect": [0.359034, 0.728851, 0.413954, 0.020202]
       },
       "title": "Frobenius on the $p$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.359034, 0.681503, 0.772988, 0.681503, 0.772988, 0.701705, 0.359034, 0.701705]
+            [0.359034, 0.728851, 0.772988, 0.728851, 0.772988, 0.749053, 0.359034, 0.749053]
           ],
           "region": "proof-5.8-s02-frobenius@p008"
         }
