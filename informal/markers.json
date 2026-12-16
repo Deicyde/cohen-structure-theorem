@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "bac1702373baed8f7f25b8806fe3bb72a0f06623",
- "pdf_sha256": "518712a37c1f6438310947f392cab0933fee66f62d15be861ae85a0b4ad4c019",
+ "source_commit": "bcb618753fd4926962fa48eabfb6f27993edf4c5",
+ "pdf_sha256": "465533662c48a4d08a10384ebff3980a0b06b6815915018fd991d842db4e5b71",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -15,10 +15,10 @@
  "box_format": "[page, x, y, w, h]; page 1-based; fractions of the page from the top left",
  "entries": [
   {
-   "id": "1.1",
+   "id": "1.3",
    "kind": "lemma",
-   "label": "item:1.1",
-   "number": "1.1",
+   "label": "item:1.3",
+   "number": "1.3",
    "section": "1",
    "title": "Lifting $p$-th powers",
    "parts": [],
@@ -27,14 +27,14 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [1, 0.112745, 0.828914, 0.77451, 0.039141]
+    [1, 0.112745, 0.87721, 0.77451, 0.039141]
    ]
   },
   {
-   "id": "1.2",
+   "id": "1.4",
    "kind": "theorem",
-   "label": "item:1.2",
-   "number": "1.2",
+   "label": "item:1.4",
+   "number": "1.4",
    "section": "1",
    "title": "Extensions of perfect fields",
    "parts": [],
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.090278, 0.77451, 0.035669]
+    [2, 0.112745, 0.137626, 0.77451, 0.035669]
    ]
   },
   {
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.339646, 0.77451, 0.054924]
+    [3, 0.112745, 0.387942, 0.77451, 0.054924]
    ]
   },
   {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.59375, 0.77451, 0.037879]
+    [3, 0.112745, 0.643308, 0.77451, 0.037879]
    ]
   },
   {
@@ -89,7 +89,7 @@
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [4, 0.112745, 0.592172, 0.77451, 0.072601]
+    [4, 0.112745, 0.650253, 0.77451, 0.072601]
    ]
   },
   {
@@ -104,7 +104,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [5, 0.112745, 0.629735, 0.77451, 0.055556]
+    [5, 0.112745, 0.681503, 0.77451, 0.055871]
    ]
   },
   {
@@ -119,7 +119,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
    ],
    "boxes": [
-    [5, 0.112745, 0.74053, 0.77451, 0.072917]
+    [5, 0.112745, 0.795455, 0.77451, 0.072917]
    ]
   },
   {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.252404, 0.630997, 0.130204, 0.020991]
+    [1, 0.25151, 0.63447, 0.12998, 0.023043]
    ]
   },
   {
@@ -140,7 +140,7 @@
    "label": "notion:2",
    "number": "n2",
    "boxes": [
-    [1, 0.242326, 0.772412, 0.055977, 0.017045]
+    [1, 0.242326, 0.817866, 0.055977, 0.018939]
    ]
   },
   {
@@ -151,7 +151,7 @@
    "number": "n3",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [3, 0.368816, 0.121528, 0.154652, 0.017835]
+    [3, 0.388672, 0.185606, 0.156794, 0.017992]
    ]
   },
   {
@@ -162,7 +162,7 @@
    "number": "n4",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.233663, 0.191761, 0.071771, 0.017361]
+    [3, 0.233663, 0.238952, 0.071771, 0.017203]
    ]
   },
   {
@@ -173,7 +173,7 @@
    "number": "n5",
    "title": "Completeness and the inverse limit",
    "boxes": [
-    [3, 0.216593, 0.22601, 0.227955, 0.020676]
+    [3, 0.216593, 0.273043, 0.227955, 0.020991]
    ]
   },
   {
@@ -183,7 +183,7 @@
    "label": "notion:6",
    "number": "n6",
    "boxes": [
-    [3, 0.236817, 0.2631, 0.076334, 0.016888]
+    [3, 0.236817, 0.31029, 0.076334, 0.01673]
    ]
   },
   {
@@ -193,7 +193,7 @@
    "label": "notion:7",
    "number": "n7",
    "boxes": [
-    [3, 0.358883, 0.2631, 0.112786, 0.016888]
+    [3, 0.358883, 0.31029, 0.112786, 0.01673]
    ]
   },
   {
@@ -204,7 +204,7 @@
    "number": "n8",
    "title": "Reduction map",
    "boxes": [
-    [3, 0.583468, 0.2631, 0.096134, 0.016888]
+    [3, 0.583468, 0.31029, 0.096134, 0.01673]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "label": "notion:9",
    "number": "n9",
    "boxes": [
-    [3, 0.14587, 0.279987, 0.095662, 0.017677]
+    [3, 0.14587, 0.32702, 0.095662, 0.017677]
    ]
   },
   {
@@ -225,7 +225,7 @@
    "number": "n10",
    "title": "Power series ring",
    "boxes": [
-    [4, 0.2574, 0.546875, 0.138926, 0.016572]
+    [4, 0.2574, 0.60827, 0.138926, 0.01673]
    ]
   },
   {
@@ -236,7 +236,7 @@
    "number": "n11",
    "title": "Finitely generated ideal",
    "boxes": [
-    [5, 0.702447, 0.74053, 0.137527, 0.019729]
+    [5, 0.702447, 0.795455, 0.137527, 0.019571]
    ]
   },
   {
@@ -247,7 +247,7 @@
    "number": "n12",
    "title": "Minimal number of generators",
    "boxes": [
-    [5, 0.207999, 0.760259, 0.240768, 0.016572]
+    [5, 0.207999, 0.815025, 0.240768, 0.016572]
    ]
   },
   {
@@ -257,7 +257,7 @@
    "label": "notion:13",
    "number": "n13",
    "boxes": [
-    [6, 0.479451, 0.458176, 0.055977, 0.017519]
+    [6, 0.479451, 0.50584, 0.055977, 0.015783]
    ]
   },
   {
@@ -268,7 +268,7 @@
    "number": "n14",
    "title": "Ring of Witt vectors",
    "boxes": [
-    [7, 0.800837, 0.453914, 0.045896, 0.019255]
+    [7, 0.800837, 0.481376, 0.045896, 0.019255]
    ]
   },
   {
@@ -278,7 +278,7 @@
    "label": "notion:15",
    "number": "n15",
    "boxes": [
-    [8, 0.164511, 0.834754, 0.09615, 0.017361]
+    [8, 0.164511, 0.85322, 0.09615, 0.017361]
    ]
   },
   {
@@ -288,7 +288,7 @@
    "label": "notion:16",
    "number": "n16",
    "boxes": [
-    [8, 0.591986, 0.886364, 0.176749, 0.018624]
+    [9, 0.591986, 0.090593, 0.176749, 0.017992]
    ]
   },
   {
@@ -298,51 +298,7 @@
    "label": "notion:17",
    "number": "n17",
    "boxes": [
-    [9, 0.413912, 0.089015, 0.156761, 0.022254]
-   ]
-  },
-  {
-   "id": "notion:Algebra.FormallyUnramified",
-   "notion": "Algebra.FormallyUnramified",
-   "words": "definition of a formally unramified algebra",
-   "label": "notion:18",
-   "number": "n18",
-   "title": "Formally unramified algebra",
-   "boxes": [
-    [9, 0.698988, 0.735795, 0.188267, 0.01815],
-    [9, 0.112745, 0.753946, 0.147769, 0.017519]
-   ]
-  },
-  {
-   "id": "notion:Algebra.Extension.cotangentComplex",
-   "notion": "Algebra.Extension.cotangentComplex",
-   "words": "naive cotangent complex",
-   "label": "notion:19",
-   "number": "n19",
-   "boxes": [
-    [10, 0.603289, 0.160669, 0.196622, 0.018939]
-   ]
-  },
-  {
-   "id": "notion:Algebra.H1Cotangent",
-   "notion": "Algebra.H1Cotangent",
-   "words": "first homology $H_1(\\NL_{A/k})$",
-   "label": "notion:20",
-   "number": "n20",
-   "title": "First homology of the cotangent complex",
-   "boxes": [
-    [10, 0.172784, 0.237058, 0.204408, 0.020833]
-   ]
-  },
-  {
-   "id": "notion:Algebra.FormallySmooth",
-   "notion": "Algebra.FormallySmooth",
-   "words": "formally smooth",
-   "label": "notion:21",
-   "number": "n21",
-   "title": "Formally smooth algebra",
-   "boxes": [
-    [10, 0.642433, 0.237058, 0.129016, 0.020833]
+    [9, 0.413912, 0.108586, 0.156761, 0.019729]
    ]
   }
  ]
