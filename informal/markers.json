@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "68c4a7e9515ce1fc533f2ac0a8aa2f3d8370a6bf",
- "pdf_sha256": "1f53ab604a4f57938d1eb4d83fd87aa409bdba414e9ef48dd936b1d4127b5626",
+ "source_commit": "978b3198679bfc9d53b2c3c1a34408826fdef359",
+ "pdf_sha256": "9c537e7cd7379bad2f897811f179b4c8ad383f612cd0da84c9a919d424a74263",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -15,10 +15,10 @@
  "box_format": "[page, x, y, w, h]; page 1-based; fractions of the page from the top left",
  "entries": [
   {
-   "id": "1.4",
+   "id": "1.5",
    "kind": "lemma",
-   "label": "item:1.4",
-   "number": "1.4",
+   "label": "item:1.5",
+   "number": "1.5",
    "section": "1",
    "title": "Lifting $p$-th powers",
    "parts": [],
@@ -27,14 +27,14 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [2, 0.112745, 0.136048, 0.77451, 0.038826]
+    [2, 0.112745, 0.406566, 0.77451, 0.039141]
    ]
   },
   {
-   "id": "1.5",
+   "id": "1.7",
    "kind": "theorem",
-   "label": "item:1.5",
-   "number": "1.5",
+   "label": "item:1.7",
+   "number": "1.7",
    "section": "1",
    "title": "Extensions of perfect fields",
    "parts": [],
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.233902, 0.77451, 0.035354]
+    [2, 0.112745, 0.653725, 0.77451, 0.035354]
    ]
   },
   {
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.418876, 0.77451, 0.089015]
+    [3, 0.112745, 0.447601, 0.77451, 0.089331]
    ]
   },
   {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.708333, 0.77451, 0.05524]
+    [3, 0.112745, 0.719697, 0.77451, 0.05524]
    ]
   },
   {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.592113, 0.602588, 0.128711, 0.018624]
+    [1, 0.592113, 0.612058, 0.128711, 0.018624]
    ]
   },
   {
@@ -141,7 +141,7 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.398851, 0.621212, 0.15707, 0.016888]
+    [1, 0.398851, 0.630682, 0.15707, 0.01673]
    ]
   },
   {
@@ -151,7 +151,7 @@
    "label": "notion:3",
    "number": "n3",
    "boxes": [
-    [2, 0.242789, 0.090593, 0.055977, 0.019097]
+    [2, 0.237389, 0.090593, 0.055977, 0.019097]
    ]
   },
   {
@@ -161,7 +161,7 @@
    "label": "notion:4",
    "number": "n4",
    "boxes": [
-    [3, 0.208526, 0.311237, 0.07618, 0.018308]
+    [3, 0.208526, 0.339962, 0.07618, 0.018308]
    ]
   },
   {
@@ -171,7 +171,7 @@
    "label": "notion:5",
    "number": "n5",
    "boxes": [
-    [3, 0.330129, 0.311237, 0.112632, 0.018308]
+    [3, 0.330129, 0.339962, 0.112632, 0.018308]
    ]
   },
   {
@@ -182,7 +182,7 @@
    "number": "n6",
    "title": "Reduction map",
    "boxes": [
-    [3, 0.553903, 0.311237, 0.095105, 0.018308]
+    [3, 0.553903, 0.339962, 0.095105, 0.018308]
    ]
   },
   {
@@ -192,7 +192,7 @@
    "label": "notion:7",
    "number": "n7",
    "boxes": [
-    [3, 0.115196, 0.329545, 0.095687, 0.019571]
+    [3, 0.115196, 0.35827, 0.095687, 0.019571]
    ]
   },
   {
@@ -203,7 +203,7 @@
    "number": "n8",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.599038, 0.329545, 0.071771, 0.019571]
+    [3, 0.599038, 0.35827, 0.071771, 0.019571]
    ]
   },
   {
@@ -246,7 +246,7 @@
    "label": "notion:12",
    "number": "n12",
    "boxes": [
-    [6, 0.479451, 0.694287, 0.055977, 0.015783]
+    [6, 0.479451, 0.709754, 0.055977, 0.017519]
    ]
   },
   {
@@ -258,36 +258,6 @@
    "title": "Ring of Witt vectors",
    "boxes": [
     [7, 0.800837, 0.732955, 0.045896, 0.019255]
-   ]
-  },
-  {
-   "id": "notion:Derivation",
-   "notion": "Derivation",
-   "words": "$k$-derivation",
-   "label": "notion:14",
-   "number": "n14",
-   "boxes": [
-    [9, 0.164511, 0.285985, 0.09615, 0.017361]
-   ]
-  },
-  {
-   "id": "notion:KaehlerDifferential",
-   "notion": "KaehlerDifferential",
-   "words": "module of differentials",
-   "label": "notion:15",
-   "number": "n15",
-   "boxes": [
-    [9, 0.591986, 0.337753, 0.176749, 0.015941]
-   ]
-  },
-  {
-   "id": "notion:KaehlerDifferential.D",
-   "notion": "KaehlerDifferential.D",
-   "words": "universal derivation",
-   "label": "notion:16",
-   "number": "n16",
-   "boxes": [
-    [9, 0.413912, 0.353693, 0.156761, 0.019729]
    ]
   }
  ]
