@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "c23b512b68526265a02202d4287a194528a5a92c",
- "pdf_sha256": "a6ba399ac68868e39849cc19bf79675cc32d98c4c2a63624d5c972ceaa123342",
+ "source_commit": "b0171c80e8cc5f32cae28a5d46bb1df2951d2a22",
+ "pdf_sha256": "6ed963d32c230c273afe5a889e9ba9717faa6881fb191fcd9231471a8bc0dbbf",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.591758, 0.66351, 0.128249, 0.018624]
+    [1, 0.591758, 0.660669, 0.128249, 0.018782]
    ]
   },
   {
@@ -141,7 +141,7 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.397283, 0.682134, 0.156895, 0.016888]
+    [1, 0.397283, 0.679451, 0.156895, 0.016888]
    ]
   },
   {
