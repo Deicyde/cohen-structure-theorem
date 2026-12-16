@@ -2,7 +2,7 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "978b3198679bfc9d53b2c3c1a34408826fdef359",
+ "source_commit": "8290f27f01ee31ddcfa4530044522b598e6cb46b",
  "pdf_sha256": "9c537e7cd7379bad2f897811f179b4c8ad383f612cd0da84c9a919d424a74263",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
