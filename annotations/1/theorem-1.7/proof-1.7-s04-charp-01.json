@@ -1,0 +1,80 @@
+{
+  "id": "proof-1.7-s04-charp",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.289917, 0.82339, 0.17189, 0.017361]
+      },
+      "title": "The prime $p$ is zero in $B$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.289917, 0.82339, 0.461807, 0.82339, 0.461807, 0.840751, 0.289917, 0.840751]
+          ],
+          "region": "proof-1.7-s04-charp@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [265, 265],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The prime $p$ is zero in $B$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.7-s04-charp-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L265-L265",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The ring $B$ is a $K$-algebra, so $p=0$ in $B$.",
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [253, 265],
+            "notation": [
+              {
+                "lean": "algebraMap K B",
+                "math": "The map $K\\to B$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 265,
+            "text": "    rw [← map_natCast (algebraMap K B), CharP.cast_eq_zero, map_zero]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

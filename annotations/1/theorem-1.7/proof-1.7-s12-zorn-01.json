@@ -1,0 +1,86 @@
+{
+  "id": "proof-1.7-s12-zorn",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.112745, 0.161301, 0.77451, 0.033933]
+      },
+      "title": "Choose a maximal partial lift",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.534043, 0.161301, 0.887255, 0.161301, 0.887255, 0.177715, 0.534043, 0.177715],
+            [0.112745, 0.177715, 0.171773, 0.177715, 0.171773, 0.195234, 0.112745, 0.195234]
+          ],
+          "region": "proof-1.7-s12-zorn@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [225, 225],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Choose a maximal partial lift",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.7-s12-zorn-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L225-L225",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The argument of `zorn_le_nonempty₀` is the upper bound for a nonempty chain.",
+            "conclusion": "Zorn's lemma gives a maximal pair $(M,g)$ in the family.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ",
+                "math": "$(M,g)$"
+              },
+              {
+                "lean": "hφ",
+                "math": "Its maximality and lifting property"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 225,
+            "text": "  obtain ⟨φ, -, hφ⟩ := zorn_le_nonempty₀ S (fun c hcS hc y hy ↦ by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

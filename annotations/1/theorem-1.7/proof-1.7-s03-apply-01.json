@@ -1,0 +1,81 @@
+{
+  "id": "proof-1.7-s03-apply",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.198529, 0.755366, 0.370319, 0.016414]
+      },
+      "title": "Apply the lemma on separably generated extensions",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.198529, 0.755366, 0.568848, 0.755366, 0.568848, 0.77178, 0.198529, 0.77178]
+          ],
+          "region": "proof-1.7-s03-apply@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [262, 262],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Apply the lemma on separably generated extensions",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.7-s03-apply-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L262-L262",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`of_algebraicIndependent_of_isSeparable` is Mathlib's theorem on separably generated extensions. The separability of $L/E$ from the previous step is found by instance search.",
+            "conclusion": "The extension $L/K$ is separably generated, so it is formally smooth.",
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [253, 265],
+            "notation": [
+              {
+                "lean": "hs.1",
+                "math": "$S$ is algebraically independent over $K$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 262,
+            "text": "    exact .of_algebraicIndependent_of_isSeparable hs.1"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

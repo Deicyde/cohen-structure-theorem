@@ -1,0 +1,91 @@
+{
+  "id": "proof-2.2-s02-kernel",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.112745, 0.545455, 0.77451, 0.037405]
+      },
+      "title": "The kernel at each stage has square zero",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.612328, 0.545455, 0.887255, 0.545455, 0.887255, 0.565657, 0.612328, 0.565657],
+            [0.112745, 0.565657, 0.545863, 0.565657, 0.545863, 0.58286, 0.112745, 0.58286]
+          ],
+          "region": "proof-2.2-s02-kernel@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+        "lines": [48, 51],
+        "module": "Mathlib.RingTheory.Smooth.AdicCompletion"
+      },
+      "title": "The kernel at each stage has square zero",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s02-kernel-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L48-L51",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/AdicCompletion.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly.",
+            "conclusion": "The ideal $\\mathfrak m^n/\\mathfrak m^{n+1}$ of $R/\\mathfrak m^{n+1}$ is nilpotent.",
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [36, 52],
+            "notation": [
+              {
+                "lean": "m + 1",
+                "math": "$n$"
+              },
+              {
+                "lean": "T",
+                "math": "$R/\\mathfrak m^{n+1}$"
+              },
+              {
+                "lean": "J",
+                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 48,
+            "text": "    haveI : J ^ (m + 1 + 1) = 0 := by\n      rw [← Ideal.map_pow, Submodule.zero_eq_bot, ← pow_mul]\n      exact eq_bot_mono (Ideal.map_mono <| Ideal.pow_le_pow_right (by simp))\n        (Ideal.map_quotient_self _)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

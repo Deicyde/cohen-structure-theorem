@@ -1,0 +1,85 @@
+{
+  "id": "proof-1.5-s02-vanish",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.161538, 0.473643, 0.291729, 0.020044]
+      },
+      "title": "The endomorphism vanishes on the ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.161538, 0.473643, 0.453267, 0.473643, 0.453267, 0.493687, 0.161538, 0.493687]
+          ],
+          "region": "proof-1.5-s02-vanish@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [42, 44],
+        "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero"
+      },
+      "title": "The endomorphism vanishes on the ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.5-s02-vanish-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L42-L44",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Ideal/Quotient/SquareZero.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "This is the condition that `lift I` needs to factor the homomorphism through $B/I$.",
+            "conclusion": "Every element of $I$ has $p$-th power zero.",
+            "declaration": "Ideal.Quotient.powLift",
+            "lines": [34, 44],
+            "notation": [
+              {
+                "lean": "hi",
+                "math": "$i\\in I$"
+              },
+              {
+                "lean": "hi2",
+                "math": "$i^2=0$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 42,
+            "text": "    fun i hi ↦ by\n      have hi2 : i ^ 2 = 0 := by simpa [hI] using pow_mem_pow hi 2\n      exact pow_eq_zero_of_le hp.out.two_le hi2"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

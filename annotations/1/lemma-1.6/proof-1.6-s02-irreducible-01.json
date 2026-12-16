@@ -1,0 +1,88 @@
+{
+  "id": "proof-1.6-s02-irreducible",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.569444, 0.77451, 0.053977]
+      },
+      "title": "The minimal polynomial of the new element",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.389128, 0.569444, 0.887255, 0.569444, 0.887255, 0.588226, 0.389128, 0.588226],
+            [0.112745, 0.588226, 0.887255, 0.588226, 0.887255, 0.606376, 0.112745, 0.606376],
+            [0.112745, 0.606376, 0.821797, 0.606376, 0.821797, 0.623421, 0.112745, 0.623421]
+          ],
+          "region": "proof-1.6-s02-irreducible@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "declaration": "TauCeti.PartialLift.exists_le_of_pow_mem",
+        "lines": [129, 139],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "The minimal polynomial of the new element",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.6-s02-irreducible-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L129-L139",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text argues directly, because in characteristic $p$ the polynomial is $(X-a)^p$.",
+            "conclusion": "The polynomial $X^p-a^p$ is irreducible over $M$, so it is the minimal polynomial of $a$.",
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [122, 152],
+            "notation": [
+              {
+                "lean": "⟨a ^ p, hap⟩",
+                "math": "$a^p$ as an element of $M$"
+              },
+              {
+                "lean": "c",
+                "math": "A supposed $p$-th root in $M$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 129,
+            "text": "  have hirr : Irreducible (X ^ p - C (⟨a ^ p, hap⟩ : M)) :=\n    _root_.irreducible_X_pow_sub_C_of_prime Fact.out fun c hc ↦ ha <| by\n      have hc' : (c : L) ^ p = a ^ p := congrArg Subtype.val hc\n      rw [← frobenius_def p, ← frobenius_def p] at hc'\n      exact frobenius_inj L p hc' ▸ c.2\n  have hroot : aeval a (X ^ p - C (⟨a ^ p, hap⟩ : M)) = 0 := by simp\n  have hint : IsIntegral M a := ⟨_, monic_X_pow_sub_C _ (Fact.out : p.Prime).ne_zero, by\n    rwa [← aeval_def]⟩\n  have hmin : minpoly M a = X ^ p - C (⟨a ^ p, hap⟩ : M) :=\n    (minpoly.eq_of_irreducible_of_monic hirr hroot\n      (monic_X_pow_sub_C _ (Fact.out : p.Prime).ne_zero)).symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
