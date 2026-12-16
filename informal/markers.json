@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "1c45c243bd474fade72dffa07dfd2ddad60166c9",
- "pdf_sha256": "5d664d823d0a24d8c46d95e563fbdd63d9b4d5925ee7598cc4bc9585815253c7",
+ "source_commit": "1f95a63cff1d8288f42eb175f98071cbf7361e78",
+ "pdf_sha256": "43525efcc04acc6599874fd5f8b0428f6a1387507cb4c988c3c61355c87a6f82",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -27,7 +27,7 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [2, 0.112745, 0.261679, 0.77451, 0.037879]
+    [2, 0.112745, 0.262626, 0.77451, 0.037879]
    ]
   },
   {
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.508838, 0.77451, 0.020202]
+    [2, 0.112745, 0.50947, 0.77451, 0.020202]
    ]
   },
   {
@@ -51,7 +51,7 @@
    "label": "item:2.2",
    "number": "2.2",
    "section": "2",
-   "title": "A section of the residue map for a formally smooth residue field",
+   "title": "A coefficient field for a formally smooth residue field",
    "parts": [],
    "decls": [
     "TauCeti.residueFieldSection",
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.339646, 0.77451, 0.072285]
+    [3, 0.112745, 0.327652, 0.77451, 0.05524]
    ]
   },
   {
@@ -68,13 +68,13 @@
    "label": "item:2.3",
    "number": "2.3",
    "section": "2",
-   "title": "The residue map of a complete local ring containing a field has a section",
+   "title": "A complete local ring containing a field has a coefficient field",
    "parts": [],
    "decls": [
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.68024, 0.77451, 0.038194]
+    [3, 0.112745, 0.658144, 0.77451, 0.037879]
    ]
   },
   {
@@ -161,7 +161,7 @@
    "label": "notion:4",
    "number": "n4",
    "boxes": [
-    [3, 0.388497, 0.21875, 0.075657, 0.019413]
+    [3, 0.388497, 0.219697, 0.075657, 0.019413]
    ]
   },
   {
@@ -171,7 +171,7 @@
    "label": "notion:5",
    "number": "n5",
    "boxes": [
-    [3, 0.528286, 0.21875, 0.112109, 0.019413]
+    [3, 0.528286, 0.219697, 0.112109, 0.019413]
    ]
   },
   {
@@ -181,7 +181,7 @@
    "label": "notion:6",
    "number": "n6",
    "boxes": [
-    [3, 0.698581, 0.21875, 0.095829, 0.019413]
+    [3, 0.698581, 0.219697, 0.095829, 0.019413]
    ]
   },
   {
@@ -192,7 +192,7 @@
    "number": "n7",
    "title": "Residue map",
    "boxes": [
-    [3, 0.293057, 0.238163, 0.073308, 0.016888]
+    [3, 0.293057, 0.23911, 0.073308, 0.016888]
    ]
   },
   {
@@ -203,7 +203,7 @@
    "number": "n8",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.245508, 0.272254, 0.071771, 0.018782]
+    [3, 0.394413, 0.327652, 0.070052, 0.019729]
    ]
   },
   {
