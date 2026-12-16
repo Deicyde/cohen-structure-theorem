@@ -5,7 +5,7 @@ integers. Such a ring has no coefficient field. Cohen's theorem replaces $\kappa
 discrete valuation ring (a local principal ideal domain that is not a field) with maximal ideal $(p)$
 and residue field $\kappa$~\cite{cohen}, \cite[pp.~24--25]{hochster}. When $\kappa$ is perfect, this ring is the
 ring $W(\kappa)$ of Witt vectors, the subject of this section. TauCeti does not treat mixed
-characteristic; we link to Mathlib where it has the statement.
+characteristic.
 
 Fix a prime $p$. A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if the map
 $x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p^n$-th root
@@ -99,7 +99,7 @@ $W(f):W(\kappa)\longrightarrow W(\kappa')$ with $W(f)([a])=[f(a)]$ for every $a\
 
 Here $[a]\in W(\kappa)$ is the Teichmüller representative of $a$, for $B=W(\kappa)$ and $I=(p)$. We
 do not construct $W(\kappa)$; see~\cite[Chapter~II, \S\S5--6]{serre} or~\cite{rabinoff}. In
-Mathlib, following Witt, its elements are sequences in $\kappa$, which are added and multiplied by
+Witt's construction, its elements are sequences in $\kappa$, which are added and multiplied by
 universal polynomials.
 \proofstep{5.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(\kappa)$ is a sum
 $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $\kappa$.}

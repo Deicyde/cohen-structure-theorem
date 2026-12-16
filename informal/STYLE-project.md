@@ -10,37 +10,45 @@ The text is an expository paper of at most ten pages, for a reader who has
 taken a first graduate course in commutative algebra: field extensions, local
 rings, completions, tensor products. Assume nothing else. Define formal
 smoothness, formal unramifiedness, perfect fields and rings, complete local
-rings, coefficient fields, derivations, differentials, projective modules and
-the naive cotangent complex where they are first used.
+rings, coefficient fields, derivations and differentials where they are first
+used.
 
 Prefer a worked example to a proof. Every theorem of Sections 1 to 4 keeps the
 proof that TauCeti formalizes; elsewhere a sketch is enough, and a result may be
-stated without proof if the text says so. Put an example after the result it
-illustrates, and compute something in it.
+stated without proof if the text says so. Put an example after the result or
+definition it illustrates, as a numbered example, and compute something in it.
+
+The paper is about the mathematics. It names Mathlib once, in the introduction,
+as the library that TauCeti builds on. Elsewhere, do not say which library has
+a statement or how a library defines a notion: the viewer shows that beside the
+text. In particular the text does not give Mathlib's definition of a formally
+smooth algebra, by differentials and the naive cotangent complex. The lifting
+definition is the standard one and is all the proofs use.
 
 Sections 1 and 2 define formal smoothness and formal unramifiedness by lifting
-along an ideal of square zero, which is the form the proofs use. Mathlib defines
-them by differentials. Section 6 gives Mathlib's definitions and the reasons
-they agree, so the card beside the first definition shows the Lean theorem that
-proves the equivalence:
+along an ideal of square zero. Mathlib defines them by differentials, so each
+definition in the text is marked with the Lean theorem that proves the two
+forms equivalent, and the card beside it shows that theorem:
 
-| Notion | Where the text defines it | Mathlib's definition, in Section 6 |
+| Notion | Where the text defines it | Lean theorem on the card |
 | --- | --- | --- |
-| Formally smooth | Section 1, existence of lifts, `Algebra.FormallySmooth.iff_comp_surjective` | $\Omega_{A/k}$ projective and $H_1(\mathit{NL}_{A/k})=0$ (6.5) |
-| Formally unramified | Section 2, uniqueness of lifts, `Algebra.FormallyUnramified.iff_comp_injective` | $\Omega_{A/k}=0$ (6.4) |
+| Formally smooth | Section 1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
+| Formally unramified | Section 2, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
 | Complete for $I$ | Section 2: $\bigcap_nI^n=0$, and compatible sequences have limits | the same; $R\cong\varprojlim R/I^n$ is `AdicCompletion.of_bijective_iff` |
 | Differentials | Section 6: $\Omega_{A/k}=J/J^2$, with $J$ the kernel of $A\otimes_kA\to A$ | the same |
-| Naive cotangent complex | Section 6: $\mathfrak a/\mathfrak a^2\to A\otimes_{k[A]}\Omega_{k[A]/k}$ for $k[A]\to A$ | the same |
 
 The argument of Sections 1 to 4 is TauCeti's. Where TauCeti uses a Mathlib
 theorem that carries part of the proof, give Mathlib's argument too. Do not
-substitute a different proof for either one. The one exception is a step where
-the library quotes a general theorem and the case at hand has a two-line
-reason: give the reason, and say in the reading note what the library quotes.
-In 1.2 this is the irreducibility of $X^p-a^p$.
+substitute a different proof for either one. The exceptions are steps where
+the library quotes a general theorem and the case at hand has a short direct
+reason: give the reason, and say in the reading note what the library does. In
+1.1 the text lifts the variables, where Mathlib checks its definition by
+differentials. In 1.4 the text proves the irreducibility of $X^p-a^p$ directly.
 
-1. Lift $p$-th powers along a square-zero ideal, then prove that every
-   extension of a perfect field is formally smooth.
+1. Define lifts and formal smoothness, with polynomial algebras (1.1) and
+   $k[X]/(X^2)$ (1.2) as examples. Lift $p$-th powers along a square-zero
+   ideal (1.3), then prove that every extension of a perfect field is formally
+   smooth (1.4).
 2. Lift the residue field of a complete local ring, and obtain a coefficient
    field from the prime field or from a subfield of characteristic zero.
    Examples: two coefficient fields; a ring that is not complete; a
@@ -52,15 +60,19 @@ In 1.2 this is the irreducibility of $X^p-a^p$.
    representatives, the ring of Witt vectors by its properties, tilting and
    Fontaine's map, the universal property, and the structure theorem. TauCeti
    has none of this; the results that Mathlib states are linked to Mathlib.
-6. Derivations and differentials, why the universal derivation is a
-   derivation, and the two equivalences of the table above.
+6. Derivations and differentials: why the universal derivation is a
+   derivation, why two lifts differ by a derivation, and the test
+   $\Omega_{A/k}=0$ for formal unramifiedness, which explains when a
+   coefficient field is unique. The section ends with one sentence and a
+   citation for the corresponding description of formal smoothness.
 
-TauCeti states no result of Sections 5 and 6, so they are not in `items.json`.
-A result that Mathlib proves uses the `mathlibresult` environment, and each of
-its linked steps points into Mathlib. An example, or a result that neither
-library states (5.4, 5.7, 5.9), uses the `textresult` environment and has no
-linked step. Both kinds are listed under `results` in `proofsteps.json`, with
-`"links": "mathlib"` or `"links": "none"`.
+TauCeti states no result of Sections 5 and 6, and neither example of Section 1,
+so they are not in `items.json`. A result that Mathlib proves uses the
+`mathlibresult` environment, and each of its linked steps points into Mathlib.
+An example, or a result that neither library states (1.2, 5.4, 5.7, 5.9), uses
+the `textresult` environment and has no linked step. Both kinds are listed
+under `results` in `proofsteps.json`, with `"links": "mathlib"` or
+`"links": "none"`.
 
 The introduction has two paragraphs: what the theorem says and where the proof
 comes from, then the plan of the sections. Introduce each letter where it is
@@ -74,8 +86,6 @@ Keep shared notation in [notation.sty](notation.sty).
 | --- | --- |
 | `\N`, `\Z`, `\Q` | Natural numbers, integers, rational numbers |
 | `\Fp`, `\Zp` | The field with $p$ elements, the ring of $p$-adic integers |
-| `\fa` | Kernel of $k[A]\to A$ |
-| `\NL` | Naive cotangent complex |
 | `\Hom`, `\Der` | Linear maps, derivations |
 | `\fm` | Maximal ideal of $R$ |
 | `\id` | Identity homomorphism |
@@ -90,9 +100,9 @@ Keep shared notation in [notation.sty](notation.sty).
 | $B$, $I$ | The ring and the ideal in a lifting problem; in Section 5, a ring complete for $I$ |
 | $f$, $g$ | A homomorphism to $B/I$ and a lift of it |
 | $L/K$ | Field extension, with $K$ perfect |
-| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.1 |
+| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.3 |
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
-| $S$, $E$ | In 1.2, a transcendence basis of $L$ over $K$ and the field $K(S)$ |
+| $S$, $E$ | In 1.4, a transcendence basis of $L$ over $K$ and the field $K(S)$ |
 | $(M,g)$ | A partial lift |
 | $R$, $\kappa$, $\pi$ | Complete local ring, residue field, reduction map |
 | $s$ | Section of $\pi$; in 3.1, the map $A\to R$; in 5.9, the map $W(\kappa)\to R$ |
@@ -104,8 +114,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | $B^\flat$, $\theta$, $f^\flat$ | Tilt, Fontaine's map, and the map to the tilt induced by $f$ |
 | $J$ | In Section 6, the kernel of $A\otimes_kA\to A$ |
 | $d$, $\widetilde D$ | The universal derivation; the extension of a derivation $D$ to $A\otimes_kA$ |
-| $P$, $\delta$, $\beta$ | In Section 6, $k[A]$ and the two maps of the conormal sequence |
-| $\rho$, $\sigma$, $\tau$ | A retraction of $\delta$; a section of $P/\mathfrak a^2\to A$; a lift of $P\to A$ |
+| $P$ | In 6.2, a polynomial algebra |
 
 ## Hypotheses and specialization
 
@@ -121,7 +130,7 @@ It stands for Lean's field $k$ with an algebra structure on $R$.
   over the prime field. Example 2.5 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
-- In the characteristic zero half of 1.2, the lifts over $E$ are $E$-algebra
+- In the characteristic zero half of 1.4, the lifts over $E$ are $E$-algebra
   homomorphisms. Uniqueness fails for lifts that are only $K$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
   introduction says that the ring contains a field, and Section 5 says where
@@ -149,8 +158,11 @@ These Lean details belong in the notes, not in the text:
 
 - Mathlib proves that nilpotent lifting follows from the square-zero case by
   induction on the ideal.
+- In 1.1, Mathlib proves that a polynomial algebra is formally smooth from its
+  own definition: the algebra presents itself with kernel zero, so the first
+  homology of its cotangent complex vanishes. The text lifts the variables.
 - TauCeti defines $L^{p^n}$ for every $n$ and uses $n=1$.
-- In 1.2, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
+- In 1.4, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
   theorem on $X^p-c$ for $c$ without a $p$-th root, which holds in every
   characteristic. The text gives the reason in characteristic $p$.
 - Mathlib states successive approximation for modules over the power series ring.
@@ -163,15 +175,13 @@ These Lean details belong in the notes, not in the text:
   truncated Witt vectors.
 - In 6.4, Mathlib finds the two lifts of the identity from the endomorphisms
   zero and the identity of $\Omega_{A/k}$.
-- In 6.5, Mathlib builds the section from the retraction directly, without
-  describing all lifts.
 
 Mark a notion only where its definition helps the reader, at its first use.
 
 ## References
 
 The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
-argument in 1.2, 2.1, and 3.1, and Hochster's notes, which prove the theorem in
+argument in 1.4, 2.1, and 3.1, and Hochster's notes, which prove the theorem in
 all characteristics by other means.
 
 Cite Hochster's notes by page wherever the text overlaps them. The pages cited
@@ -200,14 +210,12 @@ with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
   formally smooth algebra by lifting.
 - [Tag 00UN](https://stacks.math.columbia.edu/tag/00UN), the definition of a
   formally unramified algebra by uniqueness of lifts.
-- [Tag 031J](https://stacks.math.columbia.edu/tag/031J), (1) and (6), for the
-  two forms of formal smoothness, in 6.5.
+- [Tag 031J](https://stacks.math.columbia.edu/tag/031J), (1) and (6), cited
+  once at the end of Section 6 for the description of formal smoothness by
+  differentials, which the text does not state.
 - [Tag 00UO](https://stacks.math.columbia.edu/tag/00UO), for the two forms of
   formal unramifiedness, in 6.4.
-- [Tag 00S0](https://stacks.math.columbia.edu/tag/00S0), for the naive cotangent
-  complex.
 - [Tag 05GG](https://stacks.math.columbia.edu/tag/05GG), in 3.1: the completion
   of a ring for a finitely generated ideal is complete for the extended ideal.
 
-The Stacks project takes the lifting forms as its definitions; the library takes
-the differential ones.
+The Stacks project takes the lifting forms as its definitions, as the text does.

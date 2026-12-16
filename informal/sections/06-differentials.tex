@@ -1,7 +1,6 @@
-Mathlib defines formal smoothness and formal unramifiedness by conditions on differentials, and
-TauCeti states its theorems for those definitions. We give them and sketch, following Mathlib, why
-they agree with those of Sections~\ref{sec:1} and~\ref{sec:2}. Let $k$ be a ring and $A$ a
-$k$-algebra.
+Two lifts of the same homomorphism differ by a derivation. This leads to a test for formal
+unramifiedness in terms of differentials, and it explains when a coefficient field is unique. Let
+$k$ be a ring and $A$ a $k$-algebra.
 
 A \fcnotion{Derivation}{$k$-derivation} from $A$ to an $A$-module $M$ is a $k$-linear map
 $D:A\longrightarrow M$ with $D(ab)=aD(b)+bD(a)$ for all $a,b\in A$; an example is $f\mapsto f'$ from
@@ -42,7 +41,7 @@ $J^2$, so it induces an $A$-linear map $\varphi:\Omega_{A/k}\longrightarrow M$,}
 \proofstep{6.1-s08-value}{Recover the derivation}{with $\varphi(da)=D(a)-aD(1)=D(a)$.}
 \end{proofpassage}
 
-\begin{mathlibresult}{example}{6.2}{Polynomial algebras and fields}
+\begin{mathlibresult}{example}{6.2}{Differentials of polynomial algebras and fields}
 \proofstep{6.2-s01-basis}{Differentials of a polynomial algebra}{For a polynomial algebra
 $P=k[X_s:s\in S]$, the $P$-module $\Omega_{P/k}$ is free with basis $(dX_s)_{s\in S}$,} and
 $df=\sum_s(\partial f/\partial X_s)\,dX_s$. This follows from \itemref{6.1}, because a
@@ -74,9 +73,7 @@ only if $D$ is a $k$-derivation.} In that case $D(1)=0$, so $g+D$ is a homomorph
 \begin{mathlibresult}{proposition}{6.4}{Formally unramified algebras}
 \textup{\cite[Tag~00UO]{reference}}
 \proofstep{6.4-s01-statement}{Vanishing of differentials and uniqueness of lifts}{The algebra $A$ is
-formally unramified over $k$ if and only if $\Omega_{A/k}=0$.} The second condition is Mathlib's
-\fcnotion[Formally unramified algebra]{Algebra.FormallyUnramified}{definition of a formally unramified
-algebra}.
+formally unramified over $k$ if and only if $\Omega_{A/k}=0$.}
 \end{mathlibresult}
 
 \begin{proofpassage}{6.4-unique}{Proof}{Two lifts into the tensor square}
@@ -94,56 +91,5 @@ $\Fp$, and
 $\Fp(t)$ is not. With \itemref{2.1}, this explains again why the coefficient field is unique in
 \itemref{5.4} and not in \itemref{2.3}, where the two coefficient fields give two lifts of
 $\id_\kappa$ to $\kappa[x]/(x^2)$ that differ by the derivation $f\mapsto f'x$.
-
-An $A$-module is \emph{projective} if it is a direct summand of a free module. Let $P=k[A]$ be the
-polynomial algebra over $k$ with one variable for each element of $A$, and let $\fa$ be the kernel of
-the natural surjection $P\longrightarrow A$, which we write $x\mapsto\bar x$. The
-\fcnotion{Algebra.Extension.cotangentComplex}{naive cotangent complex}
-$\NL_{A/k}$~\cite[Tag~00S0]{reference} is the map of $A$-modules
-\[
-  \delta:\fa/\fa^2\longrightarrow A\otimes_P\Omega_{P/k},\qquad\delta(x+\fa^2)=1\otimes dx,
-\]
-and its \fcnotion[First homology of the cotangent complex]{Algebra.H1Cotangent}{first homology
-$H_1(\NL_{A/k})$} is the kernel of $\delta$. Mathlib calls $A$
-\fcnotion[Formally smooth algebra]{Algebra.FormallySmooth}{formally smooth} over $k$ if
-$\Omega_{A/k}$ is a projective $A$-module and $H_1(\NL_{A/k})=0$.
-
-\begin{mathlibresult}{proposition}{6.5}{Formally smooth algebras}
-\textup{\cite[Tag~031J]{reference}}
-\proofstep{6.5-s01-statement}{Formal smoothness and infinitesimal lifting}{The algebra $A$ is formally
-smooth over $k$, in the sense of Section~\ref{sec:1}, if and only if $\Omega_{A/k}$ is a projective
-$A$-module and $H_1(\NL_{A/k})=0$.}
-\end{mathlibresult}
-
-\begin{proofpassage}{6.5-split}{Sketch of proof}{Splitting the conormal sequence}
-We use without proof that the sequence of $A$-modules
-\proofequation{6.5-s02-sequence}{The conormal sequence}{
-  \fa/\fa^2\xrightarrow{\ \delta\ }A\otimes_P\Omega_{P/k}\xrightarrow{\ \beta\ }\Omega_{A/k}
-  \longrightarrow0,\qquad\beta(a\otimes dx)=a\,d\bar x,
-}
-is exact.
-\proofstep{6.5-s03-free}{The middle term is free}{Its middle term is a free $A$-module, by
-\itemref{6.2}.}
-\proofstep{6.5-s04-summand}{Projectivity and injectivity amount to a retraction}{Hence $\Omega_{A/k}$
-is projective and $\delta$ is injective if and only if $\delta$ has an $A$-linear retraction.}
-By \itemref{6.3} and \itemref{6.1} for $P$, the lifts of $P\longrightarrow A$ to $P/\fa^2$ are the
-maps $\tau$ with
-\proofstep{6.5-s05-lift}{Describe every lift}{$\tau(x)=(x+\fa^2)-\rho(1\otimes dx)$,} for the
-$A$-linear maps $\rho:A\otimes_P\Omega_{P/k}\longrightarrow\fa/\fa^2$.
-\proofstep{6.5-s06-vanish}{The retraction condition}{Since $1\otimes dx=\delta(x+\fa^2)$ for
-$x\in\fa$, the map $\tau$ vanishes on $\fa$ if and only if $\rho\circ\delta=\id$.}
-\proofstep{6.5-s07-section}{Replace the retraction by a section}{A lift that vanishes on $\fa$ is the
-same as a $k$-algebra homomorphism $\sigma:A\longrightarrow P/\fa^2$ that is a section of
-$P/\fa^2\longrightarrow A$, so $\delta$ has a retraction if and only if there is such a $\sigma$.}
-
-\proofstep{6.5-s08-polynomial}{Lift on the polynomial algebra}{Given $\sigma$ and a $k$-algebra
-homomorphism $f:A\longrightarrow B/I$ with $I^2=0$, choose a lift of $f(a)$ for each $a\in A$. This
-gives a $k$-algebra homomorphism $h:P\longrightarrow B$ that lifts
-$P\longrightarrow A\longrightarrow B/I$.}
-\proofstep{6.5-s09-factor}{The lift kills the square of the kernel}{Then $h(\fa)\subseteq I$, so
-$h(\fa^2)\subseteq I^2=0$ and $h$ induces a homomorphism $\bar h:P/\fa^2\longrightarrow B$,}
-\proofstep{6.5-s10-compose}{Compose with the section}{and $\bar h\circ\sigma:A\longrightarrow B$
-lifts $f$.}
-\proofstep{6.5-s11-converse}{Lift the identity}{Conversely, if $A$ is formally smooth in the sense of
-Section~\ref{sec:1}, then a lift of $\id_A$ to $P/\fa^2$ is such a section $\sigma$.}
-\end{proofpassage}
+Formal smoothness has a similar but more involved description in terms of
+differentials~\cite[Tag~031J]{reference}, which we have not needed.

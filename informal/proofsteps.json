@@ -13,6 +13,18 @@
   },
   "results": [
     {
+      "id": "1.1",
+      "kind": "example",
+      "title": "Polynomial algebras",
+      "links": "mathlib"
+    },
+    {
+      "id": "1.2",
+      "kind": "example",
+      "title": "An algebra that is not formally smooth",
+      "links": "none"
+    },
+    {
       "id": "2.3",
       "kind": "example",
       "title": "Two coefficient fields",
@@ -105,7 +117,7 @@
     {
       "id": "6.2",
       "kind": "example",
-      "title": "Polynomial algebras and fields",
+      "title": "Differentials of polynomial algebras and fields",
       "links": "mathlib"
     },
     {
@@ -119,18 +131,61 @@
       "kind": "proposition",
       "title": "Formally unramified algebras",
       "links": "mathlib"
-    },
-    {
-      "id": "6.5",
-      "kind": "proposition",
-      "title": "Formally smooth algebras",
-      "links": "mathlib"
     }
   ],
   "steps": [
     {
-      "id": "1.1-s01-frobenius",
+      "id": "1.1-s01-polynomial",
       "item": "1.1",
+      "label": "Step",
+      "title": "Polynomial algebras are formally smooth",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Basic",
+          "declaration": "Algebra.instFormallySmoothMvPolynomial",
+          "lines": [
+            111,
+            117
+          ],
+          "sha256": "50bfb954fe22d865f6dba7127031253ffd87ddf09821a49c2a5fcc64154ac344",
+          "title": "Polynomial algebras are formally smooth",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.instFormallySmoothMvPolynomial",
+            "lines": [
+              111,
+              117
+            ],
+            "sha256": "50bfb954fe22d865f6dba7127031253ffd87ddf09821a49c2a5fcc64154ac344",
+            "conclusion": "The polynomial algebra over $R$ in the variables indexed by $\\sigma$ is formally smooth over $R$.",
+            "notation": [
+              {
+                "math": "$k$",
+                "lean": "R"
+              },
+              {
+                "math": "$S$",
+                "lean": "σ"
+              },
+              {
+                "math": "$k[X_s:s\\in S]$",
+                "lean": "MvPolynomial σ R"
+              }
+            ],
+            "bookkeeping": "Lean's `FormallySmooth` is a condition on differentials, and `FormallySmooth.iff_comp_surjective` proves it equivalent to the lifting property of the text. This instance verifies that condition: the polynomial algebra is a presentation of itself with kernel zero (`Generators.ker_mvPolynomial`), so the first homology of its cotangent complex vanishes, and the first component, that the module of differentials is projective, is found by instance search. The text lifts the variables instead."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.3-s01-frobenius",
+      "item": "1.3",
       "label": "Step",
       "title": "The $p$-th power map is a ring endomorphism",
       "span": "inline",
@@ -172,8 +227,8 @@
       }
     },
     {
-      "id": "1.1-s02-vanish",
-      "item": "1.1",
+      "id": "1.3-s02-vanish",
+      "item": "1.3",
       "label": "Step",
       "title": "The endomorphism vanishes on the ideal",
       "span": "inline",
@@ -215,8 +270,8 @@
       }
     },
     {
-      "id": "1.2-s01-basis",
-      "item": "1.2",
+      "id": "1.4-s01-basis",
+      "item": "1.4",
       "label": "Step",
       "title": "Choose a transcendence basis",
       "span": "inline",
@@ -257,8 +312,8 @@
       }
     },
     {
-      "id": "1.2-s02-separable",
-      "item": "1.2",
+      "id": "1.4-s02-separable",
+      "item": "1.4",
       "label": "Step",
       "title": "The remaining algebraic extension is separable",
       "span": "inline",
@@ -296,8 +351,8 @@
       }
     },
     {
-      "id": "1.2-s03-polynomial",
-      "item": "1.2",
+      "id": "1.4-s03-polynomial",
+      "item": "1.4",
       "label": "Step",
       "title": "Lift on the polynomial algebra",
       "span": "inline",
@@ -331,7 +386,7 @@
                 "lean": "hb.aevalEquiv"
               }
             ],
-            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. Mathlib proves that polynomial rings are formally smooth from its definition by differentials, not by choosing lifts of the $f(x)$."
+            "bookkeeping": "Algebraic independence identifies $K[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.1."
           }
         }
       ],
@@ -341,8 +396,8 @@
       }
     },
     {
-      "id": "1.2-s04-fractions",
-      "item": "1.2",
+      "id": "1.4-s04-fractions",
+      "item": "1.4",
       "label": "Step",
       "title": "Extend the lift to the fraction field",
       "span": "inline",
@@ -398,8 +453,8 @@
       }
     },
     {
-      "id": "1.2-s05-algebra",
-      "item": "1.2",
+      "id": "1.4-s05-algebra",
+      "item": "1.4",
       "label": "Step",
       "title": "Reduce to the extension over the intermediate field",
       "span": "inline",
@@ -451,8 +506,8 @@
       }
     },
     {
-      "id": "1.2-s06-approximate",
-      "item": "1.2",
+      "id": "1.4-s06-approximate",
+      "item": "1.4",
       "label": "Step",
       "title": "The chosen lift is a root modulo the ideal",
       "span": "inline",
@@ -503,8 +558,8 @@
       }
     },
     {
-      "id": "1.2-s07-derivative",
-      "item": "1.2",
+      "id": "1.4-s07-derivative",
+      "item": "1.4",
       "label": "Step",
       "title": "Separability makes the derivative a unit",
       "span": "inline",
@@ -556,8 +611,8 @@
       }
     },
     {
-      "id": "1.2-s08-newton",
-      "item": "1.2",
+      "id": "1.4-s08-newton",
+      "item": "1.4",
       "label": "Step",
       "title": "Correct the lift to a root",
       "span": "display",
@@ -605,8 +660,8 @@
       }
     },
     {
-      "id": "1.2-s09-simple",
-      "item": "1.2",
+      "id": "1.4-s09-simple",
+      "item": "1.4",
       "label": "Step",
       "title": "Define the lift on a simple extension",
       "span": "inline",
@@ -654,8 +709,8 @@
       }
     },
     {
-      "id": "1.2-s10-unique",
-      "item": "1.2",
+      "id": "1.4-s10-unique",
+      "item": "1.4",
       "label": "Step",
       "title": "The lift on a simple extension is unique",
       "span": "inline",
@@ -711,8 +766,8 @@
       }
     },
     {
-      "id": "1.2-s11-overlap",
-      "item": "1.2",
+      "id": "1.4-s11-overlap",
+      "item": "1.4",
       "label": "Step",
       "title": "The lifts are compatible",
       "span": "inline",
@@ -767,8 +822,8 @@
       }
     },
     {
-      "id": "1.2-s12-primitive",
-      "item": "1.2",
+      "id": "1.4-s12-primitive",
+      "item": "1.4",
       "label": "Step",
       "title": "Any two elements lie in a simple extension",
       "span": "inline",
@@ -812,8 +867,8 @@
       }
     },
     {
-      "id": "1.2-s13-glue",
-      "item": "1.2",
+      "id": "1.4-s13-glue",
+      "item": "1.4",
       "label": "Step",
       "title": "Glue the lifts",
       "span": "inline",
@@ -857,8 +912,8 @@
       }
     },
     {
-      "id": "1.2-s14-charp",
-      "item": "1.2",
+      "id": "1.4-s14-charp",
+      "item": "1.4",
       "label": "Step",
       "title": "The prime $p$ is zero in $B$",
       "span": "inline",
@@ -895,8 +950,8 @@
       }
     },
     {
-      "id": "1.2-s15-powers",
-      "item": "1.2",
+      "id": "1.4-s15-powers",
+      "item": "1.4",
       "label": "Step",
       "title": "The $p$-th powers form an intermediate field",
       "span": "inline",
@@ -938,8 +993,8 @@
       }
     },
     {
-      "id": "1.2-s16-psi",
-      "item": "1.2",
+      "id": "1.4-s16-psi",
+      "item": "1.4",
       "label": "Step",
       "title": "Define the lift on $p$-th powers",
       "span": "display",
@@ -1013,8 +1068,8 @@
       }
     },
     {
-      "id": "1.2-s17-linear",
-      "item": "1.2",
+      "id": "1.4-s17-linear",
+      "item": "1.4",
       "label": "Step",
       "title": "The lift is linear over the perfect field",
       "span": "inline",
@@ -1056,8 +1111,8 @@
       }
     },
     {
-      "id": "1.2-s18-reduce",
-      "item": "1.2",
+      "id": "1.4-s18-reduce",
+      "item": "1.4",
       "label": "Step",
       "title": "The map on $p$-th powers lifts the given map",
       "span": "inline",
@@ -1099,8 +1154,8 @@
       }
     },
     {
-      "id": "1.2-s19-family",
-      "item": "1.2",
+      "id": "1.4-s19-family",
+      "item": "1.4",
       "label": "Step",
       "title": "Order the partial lifts by extension",
       "span": "inline",
@@ -1146,8 +1201,8 @@
       }
     },
     {
-      "id": "1.2-s20-base",
-      "item": "1.2",
+      "id": "1.4-s20-base",
+      "item": "1.4",
       "label": "Step",
       "title": "The lift on $p$-th powers is a partial lift",
       "span": "inline",
@@ -1222,8 +1277,8 @@
       }
     },
     {
-      "id": "1.2-s21-chain",
-      "item": "1.2",
+      "id": "1.4-s21-chain",
+      "item": "1.4",
       "label": "Step",
       "title": "Chains of partial lifts have upper bounds",
       "span": "inline",
@@ -1298,8 +1353,8 @@
       }
     },
     {
-      "id": "1.2-s22-zorn",
-      "item": "1.2",
+      "id": "1.4-s22-zorn",
+      "item": "1.4",
       "label": "Step",
       "title": "Choose a maximal partial lift",
       "span": "inline",
@@ -1341,8 +1396,8 @@
       }
     },
     {
-      "id": "1.2-s23-power",
-      "item": "1.2",
+      "id": "1.4-s23-power",
+      "item": "1.4",
       "label": "Step",
       "title": "The $p$-th power lies in the domain",
       "span": "inline",
@@ -1383,8 +1438,8 @@
       }
     },
     {
-      "id": "1.2-s24-irreducible",
-      "item": "1.2",
+      "id": "1.4-s24-irreducible",
+      "item": "1.4",
       "label": "Step",
       "title": "The minimal polynomial of the new element",
       "span": "inline",
@@ -1426,8 +1481,8 @@
       }
     },
     {
-      "id": "1.2-s25-choose",
-      "item": "1.2",
+      "id": "1.4-s25-choose",
+      "item": "1.4",
       "label": "Step",
       "title": "Lift the value at the new element",
       "span": "inline",
@@ -1464,8 +1519,8 @@
       }
     },
     {
-      "id": "1.2-s26-value",
-      "item": "1.2",
+      "id": "1.4-s26-value",
+      "item": "1.4",
       "label": "Step",
       "title": "The chosen lift has the required $p$-th power",
       "span": "inline",
@@ -1511,8 +1566,8 @@
       }
     },
     {
-      "id": "1.2-s27-extend",
-      "item": "1.2",
+      "id": "1.4-s27-extend",
+      "item": "1.4",
       "label": "Step",
       "title": "Extend to the simple extension",
       "span": "inline",
@@ -1558,8 +1613,8 @@
       }
     },
     {
-      "id": "1.2-s28-lifts",
-      "item": "1.2",
+      "id": "1.4-s28-lifts",
+      "item": "1.4",
       "label": "Step",
       "title": "The extension still lifts the given map",
       "span": "inline",
@@ -1600,8 +1655,8 @@
       }
     },
     {
-      "id": "1.2-s29-contradiction",
-      "item": "1.2",
+      "id": "1.4-s29-contradiction",
+      "item": "1.4",
       "label": "Step",
       "title": "Contradict maximality",
       "span": "inline",
@@ -1646,8 +1701,8 @@
       }
     },
     {
-      "id": "1.2-s30-total",
-      "item": "1.2",
+      "id": "1.4-s30-total",
+      "item": "1.4",
       "label": "Step",
       "title": "The maximal lift is defined everywhere",
       "span": "inline",
@@ -2266,7 +2321,7 @@
                 "lean": "residueFieldSection k R"
               }
             ],
-            "bookkeeping": "Theorem 1.2 is a typeclass instance, so Lean uses it without naming it."
+            "bookkeeping": "Theorem 1.4 is a typeclass instance, so Lean uses it without naming it."
           }
         }
       ],
@@ -2343,7 +2398,7 @@
                 "lean": "residueFieldSection (ZMod p) R"
               }
             ],
-            "bookkeeping": "Finite fields are perfect, and Theorem 1.2 is used as a typeclass instance."
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.4 is used as a typeclass instance."
           }
         }
       ],
@@ -4905,496 +4960,6 @@
               }
             ],
             "bookkeeping": "Lean argues by contradiction. A nonzero module has two endomorphisms, zero and the identity; they correspond to the two lifts in the text."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s01-statement",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Formal smoothness and infinitesimal lifting",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
-          "lines": [
-            370,
-            373
-          ],
-          "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
-          "title": "Formal smoothness and infinitesimal lifting",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.iff_comp_surjective",
-            "lines": [
-              370,
-              373
-            ],
-            "sha256": "827964f6744091fdf4c863b8872e90f292b000c6881c1624e0b5a6157d163475",
-            "conclusion": "Mathlib's condition holds if and only if every homomorphism to a quotient by a square-zero ideal has a lift.",
-            "notation": [
-              {
-                "math": "$\\Omega_{A/k}$ is projective and $H_1(\\mathit{N\\!L}_{A/k})=0$",
-                "lean": "FormallySmooth R A"
-              },
-              {
-                "math": "Reduction of maps modulo $I$",
-                "lean": "(Ideal.Quotient.mkₐ R I).comp"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s02-sequence",
-      "item": "6.5",
-      "label": "Step",
-      "title": "The conormal sequence",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
-          "lines": [
-            864,
-            867
-          ],
-          "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
-          "title": "The conormal sequence",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.exact_kerCotangentToTensor_mapBaseChange",
-            "lines": [
-              864,
-              867
-            ],
-            "sha256": "64898b6ec44b3c7947643c2d3773ec62cab728ea3c185d84e995bd59990a21f0",
-            "conclusion": "The sequence is exact at $A\\otimes_P\\Omega_{P/k}$.",
-            "notation": [
-              {
-                "math": "$k$, $P$, $A$",
-                "lean": "R, A, B"
-              },
-              {
-                "math": "$\\delta$",
-                "lean": "kerCotangentToTensor R A B"
-              },
-              {
-                "math": "$\\beta$",
-                "lean": "KaehlerDifferential.mapBaseChange R A B"
-              }
-            ],
-            "bookkeeping": "Exactness at $\\Omega_{A/k}$ is the next lemma, `mapBaseChange_surjective`."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s03-free",
-      "item": "6.5",
-      "label": "Step",
-      "title": "The middle term is free",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialBasis",
-          "lines": [
-            63,
-            65
-          ],
-          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-          "title": "The middle term is free",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialBasis",
-            "lines": [
-              63,
-              65
-            ],
-            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-            "conclusion": "The module $\\Omega_{P/k}$ has a basis, so its base change to $A$ is free.",
-            "notation": [
-              {
-                "math": "$P$",
-                "lean": "MvPolynomial σ R"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s04-summand",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Projectivity and injectivity amount to a retraction",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.iff_split_injection",
-          "lines": [
-            290,
-            299
-          ],
-          "sha256": "0853b8226ea6edf87291ba100d9a40292fbb70c6a5d2096966c04304d1e2bd86",
-          "title": "Projectivity and injectivity amount to a retraction",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.iff_split_injection",
-            "lines": [
-              290,
-              302
-            ],
-            "sha256": "ebb4dd2eaa9c59740794e32005036b58b3ef88aa97289db72119350a0e454bd6",
-            "conclusion": "Mathlib's condition holds if and only if $\\delta$ has a retraction.",
-            "notation": [
-              {
-                "math": "$\\delta$",
-                "lean": "kerCotangentToTensor R P A"
-              },
-              {
-                "math": "$\\beta$",
-                "lean": "KaehlerDifferential.mapBaseChange R P A"
-              }
-            ],
-            "bookkeeping": "Lean proves both directions at once, for any formally smooth $P$ that maps onto $A$. If $\\Omega_{A/k}$ is projective and $\\delta$ is injective, the conormal sequence splits; conversely, a retraction $\\rho$ makes $\\Omega_{A/k}\\cong\\ker\\rho$ a direct summand of a free module."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s05-lift",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Describe every lift",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Kaehler",
-          "declaration": "sectionOfRetractionKerToTensorAux",
-          "lines": [
-            161,
-            170
-          ],
-          "sha256": "89ea89d6521d5b7752b04e613f3244113e8d94e253260fd97b3339e9abc6ee23",
-          "title": "Describe every lift",
-          "role": "key",
-          "context": {
-            "declaration": "sectionOfRetractionKerToTensorAux",
-            "lines": [
-              161,
-              177
-            ],
-            "sha256": "1f22bb5acfee33b8d5b37d6754ac863991cab02359ec90b5512bf9d9695b8f65",
-            "conclusion": "The formula $x\\mapsto x-\\rho(1\\otimes dx)$ is multiplicative.",
-            "notation": [
-              {
-                "math": "$\\rho$",
-                "lean": "l"
-              },
-              {
-                "math": "$x$",
-                "lean": "σ x"
-              }
-            ],
-            "bookkeeping": "Lean uses this formula only for retractions, and defines the section directly by choosing a preimage $\\sigma(x)$ of each element of $A$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s06-vanish",
-      "item": "6.5",
-      "label": "Step",
-      "title": "The retraction condition",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Kaehler",
-          "declaration": "sectionOfRetractionKerToTensorAux_prop",
-          "lines": [
-            144,
-            148
-          ],
-          "sha256": "2e0171e1ae0d0fff1bc42fcdace5c68293db8305c9b438f5d1437ed630a1d095",
-          "title": "The retraction condition",
-          "role": "key",
-          "context": {
-            "declaration": "sectionOfRetractionKerToTensorAux_prop",
-            "lines": [
-              144,
-              148
-            ],
-            "sha256": "2e0171e1ae0d0fff1bc42fcdace5c68293db8305c9b438f5d1437ed630a1d095",
-            "conclusion": "If $\\rho\\circ\\delta=\\operatorname{id}$, then $x-\\rho(1\\otimes dx)$ depends only on $\\bar x$.",
-            "notation": [
-              {
-                "math": "$\\rho$",
-                "lean": "l"
-              },
-              {
-                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
-                "lean": "hl"
-              }
-            ],
-            "bookkeeping": "The converse is `retractionOfSectionOfKerSqZero_comp_kerToTensor`."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s07-section",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Replace the retraction by a section",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Kaehler",
-          "declaration": "retractionKerCotangentToTensorEquivSection",
-          "lines": [
-            324,
-            326
-          ],
-          "sha256": "8b8171362c9abd9b83ebe3c0b55481e95b70b9bd1971e780e11a423a792e4cb8",
-          "title": "Replace the retraction by a section",
-          "role": "key",
-          "context": {
-            "declaration": "retractionKerCotangentToTensorEquivSection",
-            "lines": [
-              324,
-              370
-            ],
-            "sha256": "39d473e6b57c4f72d312819fc63b4b2d2bb80a261f03a9e7bf5d09017d38c49a",
-            "conclusion": "Retractions of $\\delta$ correspond bijectively to $k$-algebra sections of $P/\\mathfrak a^2\\to A$.",
-            "notation": [
-              {
-                "math": "$\\rho\\circ\\delta=\\operatorname{id}$",
-                "lean": "l ∘ₗ (kerCotangentToTensor R P S) = LinearMap.id"
-              },
-              {
-                "math": "$P/\\mathfrak a^2\\to A$",
-                "lean": "(IsScalarTower.toAlgHom R P S).kerSquareLift"
-              }
-            ],
-            "bookkeeping": "Lean first replaces $P$ by $P/\\mathfrak a^2$, so that the kernel has square zero."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s08-polynomial",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Lift on the polynomial algebra",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.comp_surjective",
-          "lines": [
-            93,
-            97
-          ],
-          "sha256": "da2c27acf762f476a14669afb092f6eb42df43da08dbc1065fe3e63f79d10e54",
-          "title": "Lift on the polynomial algebra",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.comp_surjective",
-            "lines": [
-              80,
-              109
-            ],
-            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
-            "conclusion": "The homomorphism $h$ lifts the composite $P\\to A\\to B/I$.",
-            "notation": [
-              {
-                "math": "The chosen lifts",
-                "lean": "σ ∘ f"
-              },
-              {
-                "math": "$h$",
-                "lean": "aeval (σ ∘ f)"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s09-factor",
-      "item": "6.5",
-      "label": "Step",
-      "title": "The lift kills the square of the kernel",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.comp_surjective",
-          "lines": [
-            98,
-            103
-          ],
-          "sha256": "a2401efd550b4f69dd9ea89880cbd1b950c836cea7cb03a77f257f364480421a",
-          "title": "The lift kills the square of the kernel",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.comp_surjective",
-            "lines": [
-              80,
-              109
-            ],
-            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
-            "conclusion": "Since $h(\\mathfrak a)\\subseteq I$ and $I^2=0$, the homomorphism $h$ factors through $P/\\mathfrak a^2$.",
-            "notation": [
-              {
-                "math": "$\\bar h$",
-                "lean": "l"
-              },
-              {
-                "math": "$\\mathfrak a$",
-                "lean": "RingHom.ker (algebraMap P.Ring A)"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s10-compose",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Compose with the section",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.comp_surjective",
-          "lines": [
-            104,
-            109
-          ],
-          "sha256": "0285b8ad6d673e485dcbe037a7e1f715299c2f14a41ce446bf5e100c8beaad1c",
-          "title": "Compose with the section",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.comp_surjective",
-            "lines": [
-              80,
-              109
-            ],
-            "sha256": "4a7dc457b01d807f03fddbbc4500e7c562a3c1e58f648d10fcba47e9a6fbfebd",
-            "conclusion": "The composite $\\bar h\\circ\\sigma$ reduces to $f$ modulo $I$.",
-            "notation": [
-              {
-                "math": "$\\sigma$",
-                "lean": "g"
-              },
-              {
-                "math": "$\\bar h\\circ\\sigma$",
-                "lean": "l.comp g"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.5-s11-converse",
-      "item": "6.5",
-      "label": "Step",
-      "title": "Lift the identity",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.of_comp_surjective",
-          "lines": [
-            351,
-            362
-          ],
-          "sha256": "28505b39aeef5a0a8e36ce252c4929a7e880eb2d30bb6d28f722d558513d1cd6",
-          "title": "Lift the identity",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.of_comp_surjective",
-            "lines": [
-              345,
-              363
-            ],
-            "sha256": "52d8cdee08914120ca4e3634ed5511873a682a15e45d37b13fb4041d71d653c1",
-            "conclusion": "A lift of $\\operatorname{id}_A$ to $P/\\mathfrak a^2$ is a section, so $A$ is formally smooth.",
-            "notation": [
-              {
-                "math": "$P/\\mathfrak a^2\\to A$",
-                "lean": "f.kerSquareLift"
-              },
-              {
-                "math": "The lifting property",
-                "lean": "H"
-              }
-            ],
-            "bookkeeping": "Lean first identifies $A$ with the quotient of $P/\\mathfrak a^2$ by the kernel $\\mathfrak a/\\mathfrak a^2$."
           }
         }
       ],
