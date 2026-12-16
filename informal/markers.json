@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-tauceti",
- "source_commit": "8290f27f01ee31ddcfa4530044522b598e6cb46b",
- "pdf_sha256": "9c537e7cd7379bad2f897811f179b4c8ad383f612cd0da84c9a919d424a74263",
+ "source_commit": "c23b512b68526265a02202d4287a194528a5a92c",
+ "pdf_sha256": "a6ba399ac68868e39849cc19bf79675cc32d98c4c2a63624d5c972ceaa123342",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -27,7 +27,7 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [2, 0.112745, 0.406566, 0.77451, 0.039141]
+    [2, 0.112745, 0.469697, 0.77451, 0.038826]
    ]
   },
   {
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.653725, 0.77451, 0.035354]
+    [2, 0.112745, 0.71654, 0.77451, 0.035354]
    ]
   },
   {
@@ -59,7 +59,7 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.447601, 0.77451, 0.089331]
+    [3, 0.112745, 0.560922, 0.77451, 0.07197]
    ]
   },
   {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.719697, 0.77451, 0.05524]
+    [3, 0.112745, 0.815972, 0.77451, 0.037879]
    ]
   },
   {
@@ -89,7 +89,7 @@
     "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
    ],
    "boxes": [
-    [4, 0.112745, 0.726326, 0.77451, 0.072601]
+    [4, 0.112745, 0.829545, 0.77451, 0.072917]
    ]
   },
   {
@@ -104,7 +104,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [5, 0.112745, 0.780619, 0.77451, 0.055556]
+    [5, 0.112745, 0.86048, 0.77451, 0.055871]
    ]
   },
   {
@@ -119,7 +119,7 @@
     "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
    ],
    "boxes": [
-    [6, 0.112745, 0.090278, 0.77451, 0.072917]
+    [6, 0.112745, 0.155934, 0.77451, 0.072917]
    ]
   },
   {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.592113, 0.612058, 0.128711, 0.018624]
+    [1, 0.591758, 0.66351, 0.128249, 0.018624]
    ]
   },
   {
@@ -141,7 +141,7 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.398851, 0.630682, 0.15707, 0.01673]
+    [1, 0.397283, 0.682134, 0.156895, 0.016888]
    ]
   },
   {
@@ -151,7 +151,7 @@
    "label": "notion:3",
    "number": "n3",
    "boxes": [
-    [2, 0.237389, 0.090593, 0.055977, 0.019097]
+    [2, 0.227502, 0.153725, 0.055977, 0.018939]
    ]
   },
   {
@@ -161,7 +161,7 @@
    "label": "notion:4",
    "number": "n4",
    "boxes": [
-    [3, 0.208526, 0.339962, 0.07618, 0.018308]
+    [3, 0.388497, 0.418245, 0.075657, 0.019571]
    ]
   },
   {
@@ -171,28 +171,28 @@
    "label": "notion:5",
    "number": "n5",
    "boxes": [
-    [3, 0.330129, 0.339962, 0.112632, 0.018308]
-   ]
-  },
-  {
-   "id": "notion:IsLocalRing.residue",
-   "notion": "IsLocalRing.residue",
-   "words": "$\\pi:R\\longrightarrow\\kappa$",
-   "label": "notion:6",
-   "number": "n6",
-   "title": "Reduction map",
-   "boxes": [
-    [3, 0.553903, 0.339962, 0.095105, 0.018308]
+    [3, 0.528286, 0.418245, 0.112109, 0.019571]
    ]
   },
   {
    "id": "notion:IsLocalRing.ResidueField",
    "notion": "IsLocalRing.ResidueField",
    "words": "residue field",
+   "label": "notion:6",
+   "number": "n6",
+   "boxes": [
+    [3, 0.698581, 0.418245, 0.095829, 0.019571]
+   ]
+  },
+  {
+   "id": "notion:IsLocalRing.residue",
+   "notion": "IsLocalRing.residue",
+   "words": "$R\\longrightarrow K$",
    "label": "notion:7",
    "number": "n7",
+   "title": "Residue map",
    "boxes": [
-    [3, 0.115196, 0.35827, 0.095687, 0.019571]
+    [3, 0.293057, 0.437816, 0.073308, 0.017045]
    ]
   },
   {
@@ -203,7 +203,7 @@
    "number": "n8",
    "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.599038, 0.35827, 0.071771, 0.019571]
+    [3, 0.245508, 0.471907, 0.071771, 0.018624]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "number": "n9",
    "title": "Power series ring",
    "boxes": [
-    [4, 0.2574, 0.681976, 0.138926, 0.016572]
+    [4, 0.2574, 0.784407, 0.138926, 0.01673]
    ]
   },
   {
@@ -225,7 +225,7 @@
    "number": "n10",
    "title": "Finitely generated ideal",
    "boxes": [
-    [6, 0.702447, 0.090278, 0.137527, 0.019729]
+    [6, 0.681003, 0.155934, 0.135852, 0.019571]
    ]
   },
   {
@@ -236,7 +236,7 @@
    "number": "n11",
    "title": "Minimal number of generators",
    "boxes": [
-    [6, 0.207999, 0.110006, 0.240768, 0.016572]
+    [6, 0.181315, 0.175505, 0.240077, 0.016414]
    ]
   },
   {
@@ -246,18 +246,18 @@
    "label": "notion:12",
    "number": "n12",
    "boxes": [
-    [6, 0.479451, 0.709754, 0.055977, 0.017519]
+    [6, 0.479451, 0.758365, 0.055977, 0.016098]
    ]
   },
   {
    "id": "notion:WittVector",
    "notion": "WittVector",
-   "words": "$W(\\kappa)$",
+   "words": "$W(S)$",
    "label": "notion:13",
    "number": "n13",
    "title": "Ring of Witt vectors",
    "boxes": [
-    [7, 0.800837, 0.732955, 0.045896, 0.019255]
+    [7, 0.799325, 0.732955, 0.047584, 0.019255]
    ]
   }
  ]
