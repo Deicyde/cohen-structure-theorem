@@ -9,17 +9,11 @@ $k$-algebra homomorphism $f:A\longrightarrow B/I$ has at most one lift $g:A\long
 
 Section~\ref{sec:6} gives an equivalent condition in terms of differentials (\itemref{6.4}).
 
-A ring $R$ is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for an ideal $I$ if
-$\bigcap_nI^n=0$ and, for every sequence $(a_n)$ in $R$ with $a_m\equiv a_n\pmod{I^m}$ whenever
-$m\le n$, there is an $a\in R$ with $a_n\equiv a\pmod{I^n}$ for every $n$. These conditions say that the
-\fcnotion[Completeness and the inverse limit]{AdicCompletion.of_bijective_iff}{natural map
-$R\longrightarrow\invlim R/I^n$} is injective and surjective, that is, an isomorphism.
-
 Let $R$ be a \fcnotion{IsLocalRing}{local ring} with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$, and write
 \fcnotion[Reduction map]{IsLocalRing.residue}{$\pi:R\longrightarrow\kappa$} for the reduction map
 to the \fcnotion{IsLocalRing.ResidueField}{residue field} $\kappa=R/\fm$.
-We call $R$ a \emph{complete local ring} if it is complete for $\fm$. If
+We call $R$ a \emph{complete local ring} if it is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for $\fm$. If
 $s:\kappa\longrightarrow R$ is a ring homomorphism with $\pi\circ s=\id_\kappa$, its image is
 called a \emph{coefficient field} of $R$: it is a subfield of $R$ that $\pi$ maps isomorphically onto
 $\kappa$~\cite[p.~1]{hochster}.

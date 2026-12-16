@@ -11,7 +11,9 @@ taken a first graduate course in commutative algebra: field extensions, local
 rings, completions, tensor products. Assume nothing else. Define formal
 smoothness, formal unramifiedness, perfect fields and rings, complete local
 rings, coefficient fields, derivations and differentials where they are first
-used.
+used. Completeness for an ideal is course material, so the text does not
+define it. It says only that a complete local ring is one that is complete
+for its maximal ideal.
 
 Prefer a worked example to a proof. Every theorem of Sections 1 to 4 keeps the
 proof that TauCeti formalizes; elsewhere a sketch is enough, and a result may be
@@ -34,7 +36,7 @@ forms equivalent, and the card beside it shows that theorem:
 | --- | --- | --- |
 | Formally smooth | Definition 1.1, existence of lifts | `Algebra.FormallySmooth.iff_comp_surjective` |
 | Formally unramified | Definition 2.1, uniqueness of lifts; $\Omega_{A/k}=0$ is 6.4 | `Algebra.FormallyUnramified.iff_comp_injective` |
-| Complete for $I$ | Section 2: $\bigcap_nI^n=0$, and compatible sequences have limits | the same; $R\cong\varprojlim R/I^n$ is `AdicCompletion.of_bijective_iff` |
+| Complete for $I$ | Not defined: course material. First used in Section 2, for the maximal ideal of a local ring | Mathlib's definition `IsAdicComplete`, on that first use |
 | Differentials | Section 6: $\Omega_{A/k}=J/J^2$, with $J$ the kernel of $A\otimes_kA\to A$ | the same |
 
 The argument of Sections 1 to 4 is TauCeti's. Where TauCeti uses a Mathlib
@@ -130,7 +132,9 @@ Keep shared notation in [notation.sty](notation.sty).
 It stands for Lean's field $k$ with an algebra structure on $R$.
 
 - A complete local ring is complete for its maximal ideal, with no Noetherian
-  assumption. Completeness includes $\bigcap_n\fm^n=0$.
+  assumption. Completeness includes $\bigcap_n\fm^n=0$: the proof of 2.2 uses
+  both $R=\varprojlim R/\fm^n$ and $\bigcap_n\fm^n=0$, and Mathlib's
+  `IsAdicComplete` provides both.
 - Theorem 4.2 assumes only that $\fm$ is finitely generated. The Noetherian
   case is stated after its proof as a special case.
 - The section $s$ need not be a $k$-algebra homomorphism, so 2.3 and Section 4
