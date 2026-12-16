@@ -34,14 +34,14 @@ $X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.
 local ring has a coefficient ring.}
 \end{stacksresult}
 
-\begin{proofpassage}{6.3-lift}{Sketch of proof}{Lifting a discrete valuation ring}
+\begin{proofpassage}{6.3-lift}{Sketch}{Lifting a discrete valuation ring}
 If $p=0$, then $R$ contains $\Q$, and \itemref{2.3} gives a coefficient field. Let $p>0$.
 \proofstep{6.3-s02-dvr}{A discrete valuation ring with the given residue field}{There is a complete
 discrete valuation ring $C$ with maximal ideal $(p)$ and residue field $K$,}
 \proofstep{6.3-s03-smooth}{Formal smoothness modulo powers of the prime}{and $C/p^nC$ is formally
 smooth over $\Z/p^n\Z$ for every $n\ge1$~\cite[Tags~0328, 0329]{reference}.}
-We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now climb
-the tower of \itemref{2.2} again, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
+We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now lift
+as in the proof of \itemref{2.2}, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
 with $C/p^nC$ in place of $K$ at step $n$:
 \begin{diagram}
 \begin{tikzpicture}[x=4.4cm,y=0.95cm,>=stealth]
@@ -56,11 +56,11 @@ with $C/p^nC$ in place of $K$ at step $n$:
 \end{tikzpicture}
 \end{diagram}
 \proofstep{6.3-s04-lift}{Lift through the powers of the maximal ideal}{Since $p\in\fm$, the ring
-$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and the kernel of the map on the right has square
-zero, so formal smoothness provides the dashed arrow. The $s_n$ define a ring homomorphism
-$s:C\longrightarrow R$ that induces the identity of $K$.}
-\proofstep{6.3-s05-image}{The image is a coefficient ring}{Its kernel is $0$ or $(p^n)$, and its
-image, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
+$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and ${\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has
+square zero, so formal smoothness provides the dashed arrow. The $s_n$ define a ring homomorphism
+${s:C\longrightarrow R}$ that induces the identity of $K$.}
+\proofstep{6.3-s05-image}{The image is a coefficient ring}{Here $\ker s$ is $0$ or $(p^n)$, and
+$s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
 \end{proofpassage}
 
 The ring $C$ is determined by $K$ up to isomorphism: if $R$ is another such ring, then $s$ is
@@ -90,9 +90,9 @@ residue map is the reduction $C\longrightarrow K$, which is surjective, so \item
 and $I=\fm$ gives the surjection.}
 \end{proofpassage}
 
-In \itemref{6.4}, the diagram in the proof of \itemref{4.1} has $C\subseteq\pow C$ in place of
-$K\subseteq\pow K$, and $s$ need not be injective. For $R=\Z/p^2\Z$, the theorem gives
-$\ps\Zp X\longrightarrow\Z/p^2\Z$ with $X\mapsto p$ and kernel $(X-p,p^2)$. If $p$ is one of the
+In \itemref{6.4}, the diagram in the proof of \itemref{4.1} has ${C\subseteq\pow C}$ in place of
+${K\subseteq\pow K}$, and $s$ need not be injective. For $R=\Z/p^2\Z$, we get
+${\varphi:\ps\Zp X\longrightarrow R}$ with $\varphi(X)=p$ and $\ker\varphi=(X-p,p^2)$. If $p$ is one of the
 $x_i$, its variable can be omitted.
 
 A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is

@@ -9,11 +9,12 @@ their source relationships are recorded in [items.json](items.json).
 The text is an expository paper of at most ten pages, for a reader who has
 taken a first graduate course in commutative algebra: field extensions, local
 rings, completions, tensor products. Assume nothing else. Define formal
-smoothness, formal unramifiedness, perfect fields and rings, complete local
-rings, coefficient fields, coefficient rings and regular local rings where
-they are first used. Completeness for an ideal is course material, so the text does not
-define it. It says only that a complete local ring is one that is complete
-for its maximal ideal.
+smoothness, formal unramifiedness, perfect fields and rings, coefficient
+fields, coefficient rings and regular local rings where they are first used.
+Completeness for an ideal is course material, and so is the notion of a
+complete local ring: the text defines neither. The author had the sentence
+"We call $R$ a complete local ring if it is complete for $\fm$" cut in
+version 17. Do not put it back.
 
 Prefer a worked example to a proof. The theorems of Sections 1 to 4 keep the
 proof that TauCeti formalizes. To save space a proof may be cut to a sketch
@@ -45,7 +46,7 @@ shows that theorem:
 | --- | --- | --- |
 | Formally smooth | Definition 1.1: the map on homomorphisms is surjective, so lifts exist | `Algebra.FormallySmooth.iff_comp_surjective` |
 | Formally unramified | Definition 1.1: the same map is injective, so lifts are unique | `Algebra.FormallyUnramified.iff_comp_injective` |
-| Complete for $I$ | Not defined: course material. First used in Section 2, for the maximal ideal of a local ring | Mathlib's definition `IsAdicComplete`, on that first use |
+| Complete for $I$ | Not defined: course material. First used in the statement of 2.2, in "a complete local ring" | Mathlib's definition `IsAdicComplete`, on that first use |
 
 The argument of Sections 1 to 4 is TauCeti's. Where TauCeti uses a Mathlib
 theorem that carries part of the proof, give Mathlib's argument too, in full
@@ -86,13 +87,15 @@ could be a fourth lemma, at the cost of about four lines.
    say what a section of it is. Define a coefficient field in a numbered
    definition (2.1): first as the
    cited notes do, as a subfield that the residue map sends isomorphically
-   onto the residue field, then in the equivalent form that the theorems use,
-   as the image of a section of the residue map. Lift the
+   onto the residue field, then in the equivalent form that the proofs use,
+   as the image of a section of the residue map. State 2.2 and 2.3 for
+   coefficient fields: "$R$ has a coefficient field", not "the residue map
+   has a section". The author asked for this wording in version 17. Lift the
    residue field of a complete local ring (2.2), one square-zero ideal
    $\fm^n/\fm^{n+1}$ at a time, and obtain a coefficient
    field from the prime field or from a subfield of characteristic zero
    (2.3). Examples: two coefficient fields (2.4); a ring that is not complete
-   (2.5); a coefficient field that cannot be linear over a given field (2.6).
+   (2.5); a subfield that no coefficient field contains (2.6).
 3. Evaluate power series at generators of an ideal, and prove surjectivity by
    successive approximation. Example: the approximation carried out by hand.
 4. Combine the two constructions. Example: the cusp.
@@ -189,6 +192,9 @@ known, or where it says what the first sentence does not. Six results have
 one: Theorems 4.2, 5.7, 5.9 and 6.4, and Examples 2.5 and 4.3. No proof has
 one. Do not name a result whose statement says the same thing.
 
+A proof is headed "Proof." and a sketched proof "Sketch.", not "Sketch of
+proof.": the author's wording, version 17.
+
 Every result still has a title in the source, and so does every proof: it is
 the label the viewer shows. The PDF prints it only where `\named` comes right
 before the environment, as in
@@ -211,10 +217,10 @@ it makes unnecessary, and keep the paper within ten pages.
 | --- | --- |
 | Definition 1.1 | The lifting triangle |
 | Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
-| Proof of 2.2 | The tower $R\to\dots\to R/\fm^2\to R/\fm$ with the lifts $s_n$ of the identity of $K$ |
+| Proof of 2.2 | One inductive step: the triangle of 1.1 with $K$, $R/\fm^{n+1}$ and $R/\fm^n$, and the dashed lift $s_{n+1}$ of $s_n$ |
 | Proof of 4.1 | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$ and the surjection $\varphi$: the two parts of the proof are its two arrows into $R$ |
 | Theorem 5.7 | The square that states the universal property of $W(S)$ |
-| Sketch of 6.3 | One step of the same tower with $C/p^nC$ in place of $K$ |
+| Sketch of 6.3 | The same step with $C/p^nC$ in place of $K$, which makes it a square |
 
 Draw a diagram with TikZ inside the `diagram` environment of `notation.sty`,
 with the options `>=stealth` and plain nodes. A dashed arrow is one whose
@@ -224,6 +230,11 @@ after 6.4 refers back to the diagram in the proof of 4.1 and draws no new one.
 The environment keeps a diagram on the page of the line that leads to it, and
 inside a statement it also keeps the lines after it there. The opening has no
 diagram: the author had it moved into the text.
+
+Draw one step, not the whole construction. Versions 13 to 16 drew the tower
+$R\to\dots\to R/\fm^2\to R/\fm$ with all the lifts in the proof of 2.2; the
+author found it "more confusing than helpful" and asked for a single
+inductive step.
 
 ## Notation
 
@@ -243,7 +254,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | Letter | Meaning |
 | --- | --- |
 | $R$ | In 1.1 to 1.3, the base ring; from Section 2 on, the local ring of $(R,\fm,K)$ |
-| $k$ | The ground field, always a field: perfect in Section 1; in 2.2, a field over which $R$ is an algebra; in 2.3, a field contained in $R$ |
+| $k$ | The ground field, always a field: perfect in Section 1; in 2.2 and 2.3, a field contained in $R$ |
 | $A$ | In 1.1 to 1.3, an $R$-algebra; in 3.1, the ring of coefficients |
 | $B$, $I$ | The ring and the ideal in a lifting problem; in Section 5, a ring complete for $I$ |
 | $f$, $g$ | A homomorphism to $B/I$ and a lift of it |
@@ -267,6 +278,19 @@ Keep shared notation in [notation.sty](notation.sty).
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
 | $d$, $g$ | In 6.5, the dimension of $R$ and a power series; after it, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts |
 
+Write a kernel with $\ker$, not in words:
+$\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)$ and
+$\ker\varphi=(X^2-p)$, not "the kernel $\fm^n/\fm^{n+1}$ of" and "has kernel".
+The author asked for this in version 17. To use $\ker$ on a map, give the
+map a letter.
+
+A map $s:C\longrightarrow R$, an inclusion $K\subseteq\pow K$ and a
+$\ker(\dots)$ must not break across two lines. TeX breaks such a formula
+after its colon, arrow or relation when it falls at the end of a line. Where
+a draft shows that, put the formula in braces, as in
+`${s:C\longrightarrow R}$`, and reword the sentence if a line then becomes
+too wide.
+
 ## Hypotheses and specialization
 
 `\hypCompleteLocal` prints “$(R,\fm,K)$ is a complete local ring containing a
@@ -281,19 +305,28 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   the residue field of a $k$-algebra.
 - The letters do not change their meaning within a section, and two of them
   have one meaning throughout: $K$ is a residue field and $k$ is a ground
-  field. TauCeti states 2.2 for any commutative ring of scalars; the text
-  states it for a field $k$, which is the only case it uses, so that $k$ is
-  never a ring that is not a field.
+  field. TauCeti states 2.2 for any commutative ring of scalars over which
+  $R$ is an algebra; the text states it for a field $k$ contained in $R$,
+  which is the only case it uses, so that $k$ is never a ring that is not a
+  field.
+- Theorems 2.2 and 2.3 are stated for coefficient fields, and TauCeti's
+  theorems for sections of the residue map. Definition 2.1 translates: a
+  coefficient field is the image of a section, and a section is a
+  $k$-algebra homomorphism exactly when its image contains $k$. The proof of
+  2.2 says each direction in one sentence. Theorems 4.1 and 4.2 still name
+  the section $s$, because they need the map: $\varphi$ restricts to it.
 - A complete local ring is complete for its maximal ideal, with no Noetherian
-  assumption. Completeness includes $\bigcap_n\fm^n=0$: the proof of 2.2 uses
+  assumption. The text no longer says this in words; each statement names
+  the further hypotheses it needs. Completeness includes $\bigcap_n\fm^n=0$: the proof of 2.2 uses
   both $R=\varprojlim R/\fm^n$ and $\bigcap_n\fm^n=0$, and Mathlib's
   `IsAdicComplete` provides both. Theorems 6.5 and 6.6 assume that $R$ is
   Noetherian, and say so.
 - Theorem 4.2 assumes only that $\fm$ is finitely generated. The Noetherian
   case is stated after its proof as a special case.
-- The section $s$ need not be a $k$-algebra homomorphism, so 2.3 and Section 4
-  say only that it is a ring homomorphism. In characteristic $p$ TauCeti lifts
-  over the prime field. Example 2.6 shows that this is necessary.
+- The coefficient field of 2.3 need not contain the field that $R$ is given
+  with: in characteristic $p$ TauCeti lifts over the prime field, so its
+  section is only a ring homomorphism, and Section 4 says only that.
+  Example 2.6 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
 - In 1.4, the step of Newton's method is exact, and the sketch shows why:

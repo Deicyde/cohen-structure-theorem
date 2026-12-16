@@ -67,7 +67,7 @@
     {
       "id": "2.6",
       "kind": "example",
-      "title": "A coefficient field that is not a subalgebra",
+      "title": "No coefficient field contains the given field",
       "links": "none"
     },
     {

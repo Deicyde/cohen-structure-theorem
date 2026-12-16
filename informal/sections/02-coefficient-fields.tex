@@ -4,63 +4,46 @@ From now on, $(R,\fm,K)$ denotes a \fcnotion{IsLocalRing}{local ring} $R$ with
 \fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} is called the \emph{residue map}.
 A \emph{section} of the residue map is a ring homomorphism $s:K\longrightarrow R$ whose composite
 with it is the identity of $K$.
-We call $R$ a \emph{complete local ring} if it is \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} for $\fm$.
 
 \begin{textresult}{definition}{2.1}{Coefficient fields}
 A \emph{coefficient field} of $R$ is a subfield of $R$ that the residue map sends isomorphically
 onto $K$. Equivalently, it is the image of a section of the residue map.
 \end{textresult}
 
-\begin{theorem}[id=2.2]{A section of the residue map for a formally smooth residue field}
-Let $(R,\fm,K)$ be a complete local ring that is an algebra over a field $k$, and regard $K$ as a
-$k$-algebra through the residue map. If $K$ is formally smooth over $k$, then the residue map has a
-section $s:K\longrightarrow R$ that is a $k$-algebra homomorphism. If $K$ is also formally unramified
-over $k$, then it has only one such section.
+\begin{theorem}[id=2.2]{A coefficient field for a formally smooth residue field}
+Let $(R,\fm,K)$ be a \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} local ring
+that contains a field $k$, and regard $K$ as a $k$-algebra through the residue map. If $K$ is
+formally smooth over $k$, then $R$ has a coefficient field that contains $k$. If $K$ is also
+formally unramified over $k$, then $R$ has only one such coefficient field.
 \leanref{TauCeti.residueFieldSection}
 \leanref{TauCeti.residue_residueFieldSection}
 \leanref{TauCeti.eq_residueFieldSection}
 \end{theorem}
 
 \begin{proofpassage}{2.2-successive}{Proof}{Successive lifting}
-\proofstep{2.2-s01-start}{Start from the identity}{Let $s_1:K\longrightarrow R/\fm$ be the identity.}
-\proofstep{2.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the kernel
-$\fm^n/\fm^{n+1}$ of $R/\fm^{n+1}\longrightarrow R/\fm^n$ has square zero, because $2n\ge n+1$,}
+\proofstep{2.2-s01-start}{Start from the identity}{Let $s_1=\id_K$.}
+\proofstep{2.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the ideal
+${\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has square zero, because $2n\ge n+1$,}
 \proofstep{2.2-s03-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
-homomorphism $s_{n+1}:K\longrightarrow R/\fm^{n+1}$.}
-The lifts climb the tower of quotients of $R$:
+homomorphism $s_{n+1}$:}
 \begin{diagram}
-\begin{tikzpicture}[x=2.6cm,y=1.1cm,>=stealth,every node/.style={inner ysep=2pt}]
-  \node (R)  at (0,1) {$R$};
-  \node (d)  at (1,1) {$\cdots$};
-  \node (R3) at (2,1) {$R/\fm^3$};
-  \node (R2) at (3,1) {$R/\fm^2$};
-  \node (R1) at (4,1) {$R/\fm$};
-  \node (K)  at (0,0) {$K$};
-  \node (e)  at (1,0) {$\cdots$};
-  \node (K3) at (2,0) {$K$};
-  \node (K2) at (3,0) {$K$};
-  \node (K1) at (4,0) {$K$};
-  \draw[->] (R) -- (d);
-  \draw[->] (d) -- (R3);
-  \draw[->] (R3) -- (R2);
-  \draw[->] (R2) -- (R1);
-  \draw[double equal sign distance] (K) -- (e);
-  \draw[double equal sign distance] (e) -- (K3);
-  \draw[double equal sign distance] (K3) -- (K2);
-  \draw[double equal sign distance] (K2) -- (K1);
-  \draw[->,dash pattern=on 2.2pt off 1.6pt] (K) -- node[left] {$\scriptstyle s$} (R);
-  \draw[->,dash pattern=on 2.2pt off 1.6pt] (K3) -- node[left] {$\scriptstyle s_3$} (R3);
-  \draw[->,dash pattern=on 2.2pt off 1.6pt] (K2) -- node[left] {$\scriptstyle s_2$} (R2);
-  \draw[->] (K1) -- node[right] {$\scriptstyle s_1=\id$} (R1);
+\begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
+  \node (K) at (0,0) {$K$};
+  \node (B) at (1,1) {$R/\fm^{n+1}$};
+  \node (Q) at (1,0) {$R/\fm^n$};
+  \draw[->] (K) -- node[below] {$\scriptstyle s_n$} (Q);
+  \draw[->] (B) -- (Q);
+  \draw[->,dashed] (K) -- node[above left] {$\scriptstyle s_{n+1}$} (B);
 \end{tikzpicture}
 \end{diagram}
 \proofstep{2.2-s04-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
 $s:K\longrightarrow\invlim R/\fm^n=R$,}
 \proofstep{2.2-s05-section}{The limit is a section of the residue map}{and its composite with the
 residue map is $s_1$, the identity of $K$.}
+So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is a $k$-algebra homomorphism.
 
-Suppose that $K$ is formally unramified over $k$, and let $s$ and $t$ be sections of the residue map
-that are $k$-algebra homomorphisms.
+Suppose that $K$ is formally unramified over $k$. A coefficient field that contains $k$ is the image
+of a section that is a $k$-algebra homomorphism, so let $s$ and $t$ be two such sections.
 \proofstep{2.2-s06-agree}{Two sections agree modulo every power}{If $s$ and $t$ induce the same map
 $K\longrightarrow R/\fm^n$, then the maps $K\longrightarrow R/\fm^{n+1}$ that they induce
 are two lifts of it, so they are equal, since $\fm^n/\fm^{n+1}$ has square zero. By induction on $n$, the maps $s$
@@ -70,9 +53,8 @@ complete, $\bigcap_n\fm^n=0$,}
 \proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=t$.}
 \end{proofpassage}
 
-\begin{theorem}[id=2.3]{The residue map of a complete local ring containing a field has a section}
-Suppose that \hypCompleteLocal. Then the residue map $R\longrightarrow K$ has a section
-$s:K\longrightarrow R$.
+\begin{theorem}[id=2.3]{A complete local ring containing a field has a coefficient field}
+Suppose that \hypCompleteLocal. Then $R$ has a coefficient field.
 \leanref{TauCeti.exists_residueFieldSection}
 \end{theorem}
 
@@ -80,11 +62,11 @@ $s:K\longrightarrow R$.
 Let $k\subseteq R$ be a field.
 \proofstep{2.3-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic zero,
 then $k$ is perfect, so $K$ is formally smooth over $k$ by \itemref{1.7}, and
-\itemref{2.2} gives $s$.}
+\itemref{2.2} gives a coefficient field.}
 \proofstep{2.3-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, it
-need not be perfect, but $R$ is also an algebra over the prime field $\Fp\subseteq k$.}
+need not be perfect, but $R$ also contains the prime field $\Fp\subseteq k$.}
 \proofstep{2.3-s03-charp}{Apply the argument over the prime field}{Since $\Fp$ is perfect, the same
-argument over $\Fp$ gives $s$.}
+argument over $\Fp$ gives one.}
 \end{proofpassage}
 
 \begin{textresult}{example}{2.4}{Two coefficient fields}
@@ -118,14 +100,13 @@ $\widehat R$. The partial sums $x$, $x+\tfrac12xu$, $\dots$ represent the values
 of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2}, taken with $k=\mathbb R$.
 \end{textresult}
 
-\begin{textresult}{example}{2.6}{A coefficient field that is not a subalgebra}
-In \itemref{2.3}, the section $s$ cannot always be chosen linear over the given field. Let
-$K=\Fp(\tau)$ and $R=\ps Ku$, and make $R$ an algebra over the field $k=\Fp(t)$ by
-$t\mapsto\tau^p-u$; this is possible because a nonzero polynomial in $\tau^p-u$ has a nonzero
-constant term, so it is a unit of $R$. The image of $t$ in $K$ is $\tau^p$. If a section $s$ of the
-residue map is a $k$-algebra homomorphism, then
-$s(\tau)=\tau+w$ for some $w\in(u)$, and $\tau^p-u=s(\tau^p)=s(\tau)^p=\tau^p+w^p$. So
-$u=-w^p\in(u^p)$, which is false. By \itemref{2.2}, the extension $K/k$ is therefore not
-formally smooth: the hypothesis that $k$ is perfect cannot be dropped from \itemref{1.7}, and this
+\begin{textresult}{example}{2.6}{No coefficient field contains the given field}
+In \itemref{2.3}, the coefficient field cannot always be chosen to contain a given subfield of $R$.
+Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. A nonzero polynomial in $t$ over $\Fp$ has a
+nonzero constant term, so it is a unit of $R$, and $R$ contains the field $k=\Fp(t)$. The residue
+of $t$ is $\tau^p$. A coefficient field that contains $t$ also contains an element $\tau+w$ with
+$w\in(u)$, the one with residue $\tau$. Then $(\tau+w)^p=\tau^p+w^p$ and $t$ have the same
+residue, so they are equal, and $u=-w^p\in(u^p)$, which is false. So no coefficient field contains
+$k$. By \itemref{2.2}, the extension $K/k$ is therefore not formally smooth: the hypothesis that $k$ is perfect cannot be dropped from \itemref{1.7}, and this
 is why the proof of \itemref{2.3} replaces $k$ by $\Fp$.
 \end{textresult}

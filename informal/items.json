@@ -112,12 +112,12 @@
       "id": "2.2",
       "section": "2",
       "kind": "theorem",
-      "title": "A section of the residue map for a formally smooth residue field",
-      "gist": "For a field k, the residue map of a complete local k-algebra R has a k-algebra section when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
+      "title": "A coefficient field for a formally smooth residue field",
+      "gist": "A complete local ring R that contains a field k has a coefficient field containing k when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library names one section and proves separately that it is a section and that it is the only one. It allows any commutative ring of scalars; the text takes a field k, which is the only case it uses.",
+      "departures": "The library states the result for sections of the residue map: it names one section that is a k-algebra homomorphism, and proves separately that it is a section and that it is the only one. The text states it for the image of the section, which is a coefficient field (Definition 2.1); a section is a k-algebra homomorphism exactly when its image contains k. The library allows any commutative ring of scalars over which R is an algebra; the text takes a field k contained in R, which is the only case it uses.",
       "declarations": [
         {
           "name": "TauCeti.residueFieldSection",
@@ -173,12 +173,12 @@
       "id": "2.3",
       "section": "2",
       "kind": "theorem",
-      "title": "The residue map of a complete local ring containing a field has a section",
-      "gist": "The residue map of a complete local ring containing a field has a section that is a ring homomorphism.",
+      "title": "A complete local ring containing a field has a coefficient field",
+      "gist": "A complete local ring containing a field has a coefficient field.",
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The hypothesis that R contains a field is stated in the library as R being an algebra over some field. The section is a ring homomorphism, not necessarily linear over that field.",
+      "departures": "The library states that the residue map has a section that is a ring homomorphism; the text states that R has a coefficient field, which is the image of such a section (Definition 2.1). The hypothesis that R contains a field is stated in the library as R being an algebra over some field. The coefficient field need not contain that field.",
       "declarations": [
         {
           "name": "TauCeti.exists_residueFieldSection",
