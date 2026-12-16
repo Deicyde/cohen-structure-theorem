@@ -278,15 +278,26 @@ class MathlibResults(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, 'links to mathlib, to stacks, to library or to none'):
             self.check()
 
-    def test_stacks_result_links_only_to_the_stacks_formalization(self):
+    def test_stacks_result_links_to_the_stacks_formalization(self):
         self.config['results'].append({'id': '6.1', 'kind': 'theorem', 'title': 'Example', 'links': 'stacks'})
         self.config['steps'].append({'id': '6.1-statement', 'item': '6.1', 'targets': [{'package': 'stacks'}]})
         self.assertEqual(self.check()['6.1'], 'theorem')
         self.config['steps'][-1]['targets'] = [{'package': 'mathlib'}]
-        with self.assertRaisesRegex(ValueError, 'must link to the Stacks formalization'):
+        with self.assertRaisesRegex(ValueError, 'links to the Stacks formalization or to the library'):
             self.check()
         self.config['steps'].pop()
         with self.assertRaisesRegex(ValueError, 'no linked step'):
+            self.check()
+
+    def test_stacks_result_may_have_a_step_that_the_library_proves(self):
+        self.config['results'].append({'id': '6.1', 'kind': 'theorem', 'title': 'Example', 'links': 'stacks'})
+        self.config['steps'].append({'id': '6.1-field', 'item': '6.1', 'targets': [{}]})
+        with self.assertRaisesRegex(ValueError, 'needs a step in the Stacks formalization'):
+            self.check()
+        self.config['steps'].append({'id': '6.1-ring', 'item': '6.1', 'targets': [{'package': 'stacks'}]})
+        self.assertEqual(self.check()['6.1'], 'theorem')
+        self.config['steps'][-1]['targets'].append({})
+        with self.assertRaisesRegex(ValueError, 'links to the Stacks formalization or to the library'):
             self.check()
 
     def library_lemma(self):

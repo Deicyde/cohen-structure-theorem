@@ -127,6 +127,12 @@ The cards of Section 6 show code of the formalization of the Stacks project,
 which needs a build of its own. In a checkout of that library at its pinned
 commit, add the Verso package at the tag of the library's Lean toolchain, list
 the linked modules in a `literate.toml`, and run `lake build :literateHtml`.
+The linked modules are those that `informal/proofsteps.json` names with
+`"package": "stacks"`. One of them,
+`StacksFrontier.RingTheory.SerreIntersection.MixedCharacteristic`, imports much
+of the library: with Mathlib from its cache, the build compiles about 2,250
+modules of the library, which took 14 minutes on 16 threads, and the workspace
+grows to about 16 GB.
 Then merge the hovers of those cards into the same file:
 
 ```sh

@@ -1,5 +1,4 @@
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
-\textup{\cite[Tags~00TI, 00UN]{reference}}
 Let $R$ be a ring and $A$ an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with
 $I^2=0$, composition with the quotient map $B\longrightarrow B/I$ is a map
 \[
@@ -12,7 +11,7 @@ smooth}} over $R$ if this map is surjective for all such $B$ and $I$, and
 unramified}} over $R$ if it is injective for all such $B$ and $I$. Thus every
 $f:A\longrightarrow B/I$ has a lift $g:A\longrightarrow B$ in the first case, and at most one in the
 second:
-\begin{center}
+\begin{diagram}
 \begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};
   \node (B) at (1,1) {$B$};
@@ -21,7 +20,7 @@ second:
   \draw[->] (B) -- (Q);
   \draw[->,dashed] (A) -- node[above left] {$\scriptstyle g$} (B);
 \end{tikzpicture}
-\end{center}
+\end{diagram}
 \end{textresult}
 
 \begin{mathlibresult}{example}{1.2}{Polynomial algebras}
@@ -53,8 +52,7 @@ algebraic extension of $E=k(S)$, then $L$ is formally smooth over $k$.}
 \end{mathlibresult}
 
 \begin{proofpassage}{1.4-newton}{Sketch of proof}{Newton's method}
-Let $f:L\longrightarrow B/I$ be a $k$-algebra homomorphism, for a $k$-algebra $B$ and an ideal
-$I\subseteq B$ with $I^2=0$.
+Let $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$.
 \proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{k[S]}$ has
 a lift $k[S]\longrightarrow B$,}
 \proofstep{1.4-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
@@ -134,13 +132,22 @@ Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
 $k=k^p\subseteq L^p$.}
 A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The Frobenius map
-$L\longrightarrow L^p$ is an isomorphism, so
+$a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, so there is a ring homomorphism $\psi$ with
 \proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
-  \psi:L^p\longrightarrow B,\qquad \psi(a^p)=\Phi(f(a))
+  \begin{tikzpicture}[x=3cm,y=0.95cm,>=stealth,baseline=(current bounding box.center)]
+    \node (L)  at (0,1) {$L$};
+    \node (Q)  at (1,1) {$B/I$};
+    \node (Lp) at (0,0) {$L^p$};
+    \node (B)  at (1,0) {$B$};
+    \draw[->] (L) -- node[above] {$\scriptstyle f$} (Q);
+    \draw[->] (L) -- node[left] {$\scriptstyle a\,\mapsto\,a^p$} (Lp);
+    \draw[->] (Q) -- node[right] {$\scriptstyle\Phi$} (B);
+    \draw[->,dashed] (Lp) -- node[above] {$\scriptstyle\psi$} (B);
+  \end{tikzpicture}
+  \qquad\qquad \psi(a^p)=\Phi(f(a)).
 }
-is a ring homomorphism.
-\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{It is $k$-linear, since an
-element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
+\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{The map $\psi$ is $k$-linear,
+since an element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
 \proofstep{1.7-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 
@@ -151,10 +158,10 @@ $f|_M$ extending $\psi$, and order them by extension.}
 of them.}
 \proofstep{1.7-s11-chain}{Chains of partial lifts have upper bounds}{The union of a nonempty chain of
 such pairs is again such a pair,}
-\proofstep{1.7-s12-zorn}{Choose a maximal partial lift}{so by Zorn's lemma there is a maximal pair
+\proofstep{1.7-s12-zorn}{Choose a maximal partial lift}{so Zorn's lemma gives a maximal pair
 $(M,g)$.}
 
-Suppose that there is an element $a\in L\setminus M$.
+Suppose that $a\in L\setminus M$.
 \proofstep{1.7-s13-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
 \proofstep{1.7-s14-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
 \proofstep{1.7-s15-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.7-psi},
@@ -163,8 +170,8 @@ $g(a^p)=\psi(a^p)=\Phi(f(a))=b^p$.}
 $g':M(a)\longrightarrow B$ with $g'(a)=b$, by \itemref{1.6}.}
 \proofstep{1.7-s17-lifts}{The extension still lifts the given map}{The reduction of $g'$
 modulo $I$ agrees with $f$ on $M$ and at $a$, hence on $M(a)$.}
-\proofstep{1.7-s18-contradiction}{Contradict maximality}{Thus $(M(a),g')$ is one
-of the pairs, contradicting the maximality of $(M,g)$.}
+\proofstep{1.7-s18-contradiction}{Contradict maximality}{Thus $(M(a),g')$ is a larger pair,
+which contradicts maximality.}
 \proofstep{1.7-s19-total}{The maximal lift is defined everywhere}{Therefore $M=L$, and $g$ is a lift
 of $f$.}
 \end{proofpassage}

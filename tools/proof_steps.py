@@ -129,8 +129,9 @@ def mathlib_results(config, item_ids):
     the steps that link them. A result with `"links": "mathlib"` is one that Mathlib
     proves: it has a linked step, and all its steps point into Mathlib. A result with
     `"links": "stacks"` is a statement of the Stacks project that the formalization of
-    the Stacks project by Axiom Math states under its tag: it has a linked step, and all
-    its steps point into that library. A result with `"links": "library"` is a lemma that
+    the Stacks project by Axiom Math states: it has a step that points into that
+    library, and each of its other steps points into that library or, for a part that
+    TauCeti proves, into TauCeti. A result with `"links": "library"` is a lemma that
     TauCeti proves in a private declaration: it has a linked step, and its first step,
     its statement, points into TauCeti. A result with `"links": "none"` is the text's
     own, a definition, an example or a result that no linked library states, and it owns
@@ -150,7 +151,7 @@ def mathlib_results(config, item_ids):
         results[rid] = row['kind']
         if row['links'] != 'none':
             linked[rid] = row['links']
-    used = set()
+    used, in_stacks = set(), set()
     for step in config['steps']:
         item = step['item']
         if not step['id'].startswith(item + '-'):
@@ -159,8 +160,11 @@ def mathlib_results(config, item_ids):
             packages = {target.get('package') for target in step['targets']}
             if linked[item] == 'mathlib' and packages != {'mathlib'}:
                 raise ValueError(f'{step["id"]}: a Mathlib result must link to Mathlib')
-            if linked[item] == 'stacks' and packages != {'stacks'}:
-                raise ValueError(f'{step["id"]}: a Stacks result must link to the Stacks formalization')
+            if linked[item] == 'stacks' and packages not in ({'stacks'}, {None}):
+                raise ValueError(f'{step["id"]}: a step of a Stacks result links to the Stacks '
+                                 'formalization or to the library')
+            if packages == {'stacks'}:
+                in_stacks.add(item)
             if linked[item] == 'library' and item not in used and packages != {None}:
                 raise ValueError(f'{step["id"]}: the statement of a library result must link to the library')
             used.add(item)
@@ -170,6 +174,9 @@ def mathlib_results(config, item_ids):
             raise ValueError(f'{step["id"]}: step refers to an unknown item')
     if used != set(linked):
         raise ValueError('a result that links to Lean has no linked step')
+    for rid, links in linked.items():
+        if links == 'stacks' and rid not in in_stacks:
+            raise ValueError(f'{rid}: a Stacks result needs a step in the Stacks formalization')
     return results
 
 

@@ -7,7 +7,7 @@
 % Each standing hypothesis of hypotheses.json gets one \fcdefhyp here, with
 % the macro and the key hypotheses.json names, and the words the text prints.
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{notation}[2026/12/16 v1.5 notation]
+\ProvidesPackage{notation}[2026/12/16 v1.6 notation]
 
 \RequirePackage{amsmath}
 \RequirePackage{amssymb}
@@ -20,6 +20,12 @@
 \providecommand\Q{\mathbb{Q}}
 \providecommand\Fp{\mathbb{F}_p}
 \providecommand\Zp{\mathbb{Z}_p}
+
+% A centred commutative diagram, set closer to the text than a center environment.
+% Diagrams are drawn with TikZ, with the options [>=stealth]; a dashed arrow is one
+% whose existence the surrounding sentence asserts.
+\newenvironment{diagram}{\setlength\topsep{4pt plus 2pt minus 1pt}\setlength\partopsep{0pt}%
+  \trivlist\centering\item\relax}{\endtrivlist}
 
 % Sets of algebra homomorphisms.
 \DeclareMathOperator\Hom{Hom}

@@ -10,7 +10,7 @@ The text is an expository paper of at most ten pages, for a reader who has
 taken a first graduate course in commutative algebra: field extensions, local
 rings, completions, tensor products. Assume nothing else. Define formal
 smoothness, formal unramifiedness, perfect fields and rings, complete local
-rings, coefficient fields, coefficient rings and $p$-bases where
+rings, coefficient fields, coefficient rings and regular local rings where
 they are first used. Completeness for an ideal is course material, so the text does not
 define it. It says only that a complete local ring is one that is complete
 for its maximal ideal.
@@ -22,9 +22,11 @@ is a sketch. In Sections 5 and 6 a sketch is enough, and a result may be stated
 without proof if the text says so. Put an example after the result or
 definition it illustrates, as a numbered example, and compute something in it.
 
+The title is "The Cohen Structure Theorem", with no mention of a library.
+
 The paper is about the mathematics. It names Mathlib once, in the introduction,
-as the library that TauCeti builds on, and it says there and at the head of
-Section 6 that the links of that section lead to another library. Elsewhere,
+as the library that TauCeti builds on, and it says there that most links of
+Section 6 lead to another library. Elsewhere,
 do not say which library has a statement or how a library defines a notion:
 the viewer shows that beside the text. In particular the text does not give Mathlib's definition of a formally
 smooth algebra, by differentials and the naive cotangent complex. The lifting
@@ -106,31 +108,41 @@ could be a fourth lemma, at the cost of about four lines.
    in the language of Hochster's notes: the definition of a coefficient ring
    of $R$ with its three cases (6.1); examples, among them a ring of mixed
    characteristic with two coefficient rings (6.2); existence (6.3);
-   $p$-bases and the choice of a coefficient ring, in the running text; the
-   structure theorem (6.4), proved from 6.3 and 3.1; complete regular local
-   rings (6.5), stated without proof; and finiteness over a power series ring
-   (6.6), stated without proof. The sketch of 6.3 is the proof in the Stacks
+   uniqueness of the ring $C$, and of the coefficient ring when $K$ is perfect,
+   in the running text; the structure theorem (6.4), proved from 4.1, 6.3 and
+   3.1; complete regular local rings (6.5), with its argument sketched in the
+   paragraph after it; and finiteness over a power series ring (6.6), stated
+   without proof. Each sentence of the statements of 6.4 and 6.5 is a linked
+   step, so that the whole statement is boxed in the viewer. The sketch of 6.3 is the proof in the Stacks
    project: a complete discrete valuation ring $C$ with maximal ideal $(p)$
    and residue field $K$ exists, $C/p^nC$ is formally smooth over
    $\Z/p^n\Z$, and the successive lifting of 2.2 gives a homomorphism
    $C\to R$ whose image is a coefficient ring. The first two facts are cited
-   and not proved. Hochster's proof, by $p$-bases, is described after it,
-   because it explains what the coefficient ring depends on. The text does
+   and not proved. The text does
    not use the term "Cohen ring", the name of the Stacks project for the
    rings $C$: it says "complete discrete valuation ring with maximal ideal
    $(p)$". The cards explain Lean's `IsCohenRing`.
 
-TauCeti and Mathlib have none of Section 6. Its statements are linked to the
-formalization of the Stacks project by Axiom Math, at a pinned commit, by the
-tag that each statement cites: Tag 0326 for 6.1, Tag 032A for 6.3 and 6.4,
-Tags 0328 and 0329 in the sketch of 6.3, Tag 0C0S for the first case of 6.5,
-and Tag 032D for 6.6. The steps of the sketch of 6.3 and of the proof of 6.4
-are linked to the proof of Tag 032A in that library. All the linked files are
-in `StacksFrontier`, the part of that library which was written by AI agents
-and which people have not yet reviewed. Lean has checked the proofs. The
-introduction says so; keep that sentence when the links change. The two
-mixed characteristic cases of 6.5 are not part of Tag 0C0S and are cited to
-Hochster's notes only.
+TauCeti and Mathlib have almost none of Section 6. Its statements are linked to
+the formalization of the Stacks project by Axiom Math, at a pinned commit: to
+Tag 0326 for 6.1, Tag 032A for 6.3 and 6.4, Tags 0328 and 0329 in the sketch
+of 6.3, Tag 0C0S for the first sentence of 6.5, and Tag 032D for 6.6. The steps
+of the sketch of 6.3 and of the proof of 6.4 are linked to the proof of Tag
+032A in that library. Two sentences are linked elsewhere:
+
+- The first sentence of 6.4, on a ring that contains a field, is Theorem 4.1,
+  and it is linked to TauCeti's theorem.
+- The second sentence of 6.5, on a regular ring that contains no field, is
+  linked to `Stacks.SerreIntersection.exists_surjective_mvPowerSeries_ker_eq_span`,
+  in the file of that library that proves Serre's inequality on the dimensions
+  of intersections. The theorem carries no Stacks tag. It gives the quotient
+  by one nonzero power series $g$; the paragraph after 6.5 gives the form of
+  $g$ and the case $p\notin\fm^2$, after Hochster's notes, without a link.
+
+All the linked files of that library are in `StacksFrontier`, the part which
+was written by AI agents and which people have not yet reviewed. Lean has
+checked the proofs. The introduction says so; keep that sentence when the
+links change.
 
 TauCeti exports no statement for the results of Sections 5 and 6, for the
 numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and
@@ -138,8 +150,9 @@ numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and
 and results of Section 5) uses the `mathlibresult` environment, and each of
 its linked steps points into Mathlib. A statement of Section 6 that the
 formalization of the Stacks project states under its tag (6.1, 6.3 to 6.6)
-uses the `stacksresult` environment, and each of its linked steps points into
-that library. A lemma that TauCeti proves in a private
+uses the `stacksresult` environment. Each of its linked steps points into
+that library, or into TauCeti for a part that TauCeti proves, and at least one
+points into that library. A lemma that TauCeti proves in a private
 declaration (1.6) uses the `libraryresult` environment: its statement is its
 first linked step, and that step points into TauCeti. A definition, an
 example, or a result that no linked library states (1.1, 1.3, 2.1, 5.3, 5.4,
@@ -153,8 +166,30 @@ numbered results have the same title. All four kinds are listed under
 longer and may break across pages.
 
 The introduction has two paragraphs: what the theorem says and where the proof
-comes from, then the plan of the sections. Introduce each letter where it is
-needed, without a section that only collects notation.
+comes from, then the plan of the sections, which opens with the diagram of
+the whole proof. Introduce each letter where it is needed, without a section
+that only collects notation.
+
+## Diagrams
+
+The proof is told with diagrams, one for each idea that a reader should
+remember. A diagram replaces prose: when one is added, cut the sentences that
+it makes unnecessary, and keep the paper within ten pages.
+
+| Where | Diagram |
+| --- | --- |
+| Introduction | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$: the two parts of the proof are its two arrows into $R$ |
+| Definition 1.1 | The lifting triangle |
+| Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
+| Proof of 2.2 | The tower $R\to\dots\to R/\fm^2\to R/\fm$ with the lifts $s_n$ of the identity of $K$ |
+| Theorem 5.7 | The square that states the universal property of $W(S)$ |
+| Sketch of 6.3 | One step of the same tower with $C/p^nC$ in place of $K$ |
+
+Draw a diagram with TikZ inside the `diagram` environment of `notation.sty`,
+with the options `>=stealth` and plain nodes. A dashed arrow is one whose
+existence the sentence asserts; a hooked arrow is an inclusion and a
+two-headed arrow a surjection. Label an arrow with `\scriptstyle`. The remark
+after 6.4 refers back to the diagram of the introduction and draws no new one.
 
 ## Notation
 
@@ -196,8 +231,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | $p$ | A prime; in Section 6, the characteristic of $K$, a prime or zero |
 | $V$ | A coefficient ring of $R$ |
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
-| $\Lambda$ | A $p$-base of $K$ |
-| $d$, $G$ | In 6.5, the dimension of $R$ and a power series |
+| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; after it, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts |
 
 ## Hypotheses and specialization
 
@@ -293,13 +327,27 @@ Mark a notion only where its definition helps the reader, at its first use.
 
 ## References
 
-The introduction cites Cohen, TauCeti, and Mathlib, which supplies much of the
-argument in 1.4, 2.2, and 3.1, Hochster's notes, which prove the theorem in
-all characteristics by other means, and the formalization of the Stacks
-project, to which Section 6 is linked.
+Cite a source in the text only where the reader needs it: for a fact that
+the text uses and does not prove, for an example taken from a source, and
+once for a source that a section follows. A statement that the text proves,
+or that the viewer links to Lean, carries no citation. The citations are:
 
-Cite Hochster's notes by page wherever the text overlaps them. The pages cited
-were read: the definitions of coefficient field and mixed characteristic, and
+- The introduction: Cohen, TauCeti, Mathlib, Hochster's notes, and the
+  formalization of the Stacks project, to which most of Section 6 is linked.
+- Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
+  of the title.
+- Example 2.4: Hochster's notes, p. 13, for the count of coefficient fields,
+  which the text does not prove.
+- Example 2.5: Hochster's notes, pp. 2--3, the source of the example.
+- The proof of 3.1: Tag 05GG, a fact about completions that the proof uses.
+- After 5.5: Rabinoff's notes, as a whole, for the construction of Witt
+  vectors, which the text omits.
+- The head of Section 6: Hochster's notes, pp. 8 and 18--26, for the proofs
+  that the section omits.
+- The sketch of 6.3: Tags 0328 and 0329, the two facts that it does not prove.
+
+The pages of Hochster's notes that the text follows were read: the
+definitions of coefficient field and mixed characteristic, and
 the reason that a local ring contains a field exactly when it has the
 characteristic of its residue field (1),
 the localization of $\mathbb R[x]$ at $(x^2+1)$, where the notes write $t$ (2--3), the coefficient field in
@@ -312,13 +360,11 @@ the lemma on $p$-power congruences (18), the existence of a complete discrete
 valuation ring with a given residue field (23--24), Cohen's theorem, with the
 unique coefficient ring that contains a lifted $p$-base (24), the corollaries
 on quotients of power series rings and on finiteness over them (25), and
-complete regular local rings (26). In those notes a local ring is Noetherian;
-say "compare" where the text's statement is more general.
+complete regular local rings (26). In those notes a local ring is Noetherian.
+The text does not describe the proofs of the notes by $p$-bases.
 
-Cite Serre's *Local Fields* by chapter and section only (Chapter II, §4 for
-multiplicative representatives, §5 for the universal property, §6 for the
-construction of Witt vectors). These sections were not checked against the
-book; check them before relying on them. Cite Rabinoff's notes as a whole.
+Serre's *Local Fields* is not cited: its section numbers were never checked
+against the book. Check them before citing it again.
 
 The entries for Mathlib, TauCeti and the formalization of the Stacks project
 print the first twelve digits of the pinned commit, linked to the full commit.
@@ -326,6 +372,8 @@ The last one names the authors that its repository lists.
 
 Cite the Stacks project by tag: through `\fcref` for a numbered statement, and
 with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
+These tags were read. Only 032A, 0328, 0329 and 05GG are cited in the text;
+the others are reached through the Lean formalization or are background.
 
 - [Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorems 4.2,
   6.3 and 6.4. Its proof is the successive lifting that the sketch of 6.3
@@ -339,8 +387,8 @@ with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
 - [Tag 0329](https://stacks.math.columbia.edu/tag/0329): such a ring modulo
   $p^n$ is formally smooth over $\Z/p^n\Z$. Cited in the sketch of 6.3, and
   not proved in the text.
-- [Tag 0C0S](https://stacks.math.columbia.edu/tag/0C0S), for the first case
-  of 6.5: a complete regular local ring containing a field.
+- [Tag 0C0S](https://stacks.math.columbia.edu/tag/0C0S), for the first
+  sentence of 6.5: a complete regular local ring containing a field.
 - [Tag 032D](https://stacks.math.columbia.edu/tag/032D), for 6.6: finiteness
   over a power series ring.
 - [Tag 00TI](https://stacks.math.columbia.edu/tag/00TI), the definition of a

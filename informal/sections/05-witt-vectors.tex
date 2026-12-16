@@ -1,5 +1,5 @@
 A local ring $(R,\fm,K)$ contains a field exactly when
-$R$ and $K$ have the same characteristic~\cite[p.~1]{hochster}. Indeed, a field $k\subseteq R$
+$R$ and $K$ have the same characteristic. Indeed, a field $k\subseteq R$
 embeds in $K$, because a ring homomorphism from a field to a nonzero ring is injective, so $R$
 and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
 then it contains $\Fp$. If $K$ has characteristic zero, then every nonzero integer $n$ has
@@ -8,7 +8,7 @@ case $R$ has \emph{mixed characteristic}: the
 characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for the ring $\Zp$ of $p$-adic
 integers. Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
 discrete valuation ring (a local principal ideal domain that is not a field) with maximal ideal $(p)$
-and residue field $K$~\cite{cohen}, \cite[pp.~24--25]{hochster}. When $K$ is perfect, this ring is the
+and residue field $K$. When $K$ is perfect, this ring is the
 ring $W(K)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
 general case.
 
@@ -17,7 +17,6 @@ $x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p
 $x^{1/p^n}$.
 
 \begin{mathlibresult}{lemma}{5.1}{Congruences between $p$-th powers}
-\textup{(compare~\cite[p.~18]{hochster})}
 Let $I$ be an ideal of a ring $B$ with $p\in I$, and let $a,b\in B$.
 \proofstep{5.1-s01-step}{Raising to the $p$-th power improves a congruence}{If
 $a\equiv b\pmod{I^m}$ for some $m\ge1$, then $a^p\equiv b^p\pmod{I^{m+1}}$.}
@@ -58,7 +57,7 @@ $p=0$ in $B$, by using the lifts $y_n+y'_n$, for which $(y_n+y'_n)^{p^n}=y_n^{p^
 
 Suppose moreover that $B/I$ is perfect. Then $x$ is determined by $a=x_0$, since $x_n=a^{1/p^n}$,
 and we write $[a]=x^\sharp$. The elements $[a]$ are the \emph{Teichmüller
-representatives}~\cite[Chapter~II, \S4]{serre}. The map $[\,\cdot\,]:B/I\longrightarrow B$ is
+representatives}. The map $[\,\cdot\,]:B/I\longrightarrow B$ is
 multiplicative, and $[a]$ reduces to $a$. Moreover $[a]$ is the only lift of $a$ that is a $p^n$-th
 power in $B$ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
 $z\equiv[a]\pmod{I^{n+1}}$; and $[a]=[a^{1/p^n}]^{p^n}$.
@@ -74,7 +73,6 @@ $-[2]$. The map $[\,\cdot\,]$ is not additive, since $[1]+[1]=2\ne[2]$.
 \end{textresult}
 
 \begin{textresult}{corollary}{5.4}{The coefficient field when the residue field is perfect}
-\textup{(compare~\cite[p.~5]{hochster})}
 Let $(R,\fm,K)$ be a complete local ring in which $p=0$, and suppose that $K$ is perfect. Then
 $[\,\cdot\,]:K\longrightarrow R$ is a ring homomorphism, and its image is the only coefficient
 field of $R$. It consists of the elements of $R$ that are $p^n$-th powers for every $n$.
@@ -103,9 +101,8 @@ $W(f):W(S)\longrightarrow W(S')$ with $W(f)([a])=[f(a)]$ for every $a\in S$.}
 \end{mathlibresult}
 
 Here $[a]\in W(S)$ is the Teichmüller representative of $a$, for $B=W(S)$ and $I=(p)$. We
-do not construct $W(S)$; see~\cite[Chapter~II, \S\S5--6]{serre} or~\cite{rabinoff}. In
-Witt's construction, its elements are sequences in $S$, which are added and multiplied by
-universal polynomials.
+do not construct $W(S)$; see~\cite{rabinoff}. In Witt's construction, its elements are sequences in
+$S$, which are added and multiplied by universal polynomials.
 \proofstep{5.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(S)$ is a sum
 $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$.}
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
@@ -131,8 +128,20 @@ Only the existence of $\theta$, which is known as Fontaine's map, is not routine
 \begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
 Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
 $I$ containing $p$. Then every ring homomorphism $f:S\longrightarrow B/I$ lifts uniquely to
-$W(S)$: there is exactly one ring homomorphism $g:W(S)\longrightarrow B$ such that $g(w)$
-reduces modulo $I$ to the image under $f$ of the class of $w$ modulo $p$, for every $w$.
+$W(S)$: there is exactly one ring homomorphism $g$ for which the square
+\begin{diagram}
+\begin{tikzpicture}[x=3.6cm,y=0.95cm,>=stealth]
+  \node (W) at (0,1) {$W(S)$};
+  \node (B) at (1,1) {$B$};
+  \node (S) at (0,0) {$S$};
+  \node (Q) at (1,0) {$B/I$};
+  \draw[->,dashed] (W) -- node[above] {$\scriptstyle g$} (B);
+  \draw[->] (S) -- node[above] {$\scriptstyle f$} (Q);
+  \draw[->] (W) -- (S);
+  \draw[->] (B) -- (Q);
+\end{tikzpicture}
+\end{diagram}
+commutes, where the vertical maps are the reductions modulo $p$ and modulo $I$.
 \end{textresult}
 
 \begin{proofpassage}{5.7-lift}{Sketch of proof}{Teichmüller expansions and Fontaine's map}
@@ -142,18 +151,15 @@ sequence $x_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g
 $\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, then $g=\theta\circ W(f^\flat)$ is a lift of $f$,
 with $\theta$ and $f^\flat$ as in \itemref{5.6}, because
 $g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. The general case
-follows by applying this one to the rings $B/I^m$, in which $p$ is nilpotent. By \itemref{5.2} for
-the ring $B_m=B/(I^m+pB)$, in which $p=0$, and the image of $I$, the map $a\mapsto x^\sharp$ with
-$x_n=f(a^{1/p^n})$ is a ring homomorphism $S\longrightarrow B_m$ that lifts $f$. The resulting
-maps $W(S)\longrightarrow B/I^m$ are compatible by uniqueness, and their limit is $g$.
+follows by applying this one to the rings $B/I^m$, in which $p$ is nilpotent, after lifting $f$ to
+$B/(I^m+pB)$ by \itemref{5.2}. The resulting maps $W(S)\longrightarrow B/I^m$ are compatible by
+uniqueness, and their limit is $g$.
 \end{proofpassage}
 
-When $B/I$ is perfect, \itemref{5.7} is classical~\cite[Chapter~II, \S5]{serre}. It implies that the
+\itemref{5.7} implies that the
 first three properties of \itemref{5.5} determine $W(S)$ up to isomorphism: the lift of
 $\id_S$ to another ring with these properties preserves Teichmüller expansions, so it is
-bijective. For $I=(p)$, the theorem and \itemref{5.6} give a bijection between the ring homomorphisms
-$W(S)\longrightarrow B$ and $S\longrightarrow B^\flat$. In the language of categories, $W$
-is left adjoint to tilting, and $\theta$ corresponds to the identity of $B^\flat$.
+bijective.
 
 \begin{mathlibresult}{example}{5.8}{The $p$-adic integers}
 The ring $\Zp$ is complete for $(p)$, the prime $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.

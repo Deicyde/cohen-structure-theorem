@@ -1,8 +1,8 @@
 Let $(R,\fm,K)$ be a complete local ring, and let $p$ be the characteristic of $K$, a prime number
-or zero. The Lean code linked in this section is that of~\cite{axiom}.
+or zero. For the proofs that this section omits, see Hochster's
+notes~\cite[pp.~8, 18--26]{hochster}.
 
 \begin{stacksresult}{definition}{6.1}{Coefficient rings}
-\textup{\cite[p.~18]{hochster}, \cite[Tag~0326]{reference}}
 \proofstep{6.1-s01-definition}{The definition of a coefficient ring}{A \emph{coefficient ring} of
 $R$ is a subring $V\subseteq R$ that is a complete local ring with maximal ideal $V\cap\fm=pV$ and
 that the residue map sends onto $K$.}
@@ -12,7 +12,7 @@ Since $V$ is complete, every nonzero element of $V$ is a unit times a power of $
 that is, if $R$ contains a field, then $V$ is a field, so the coefficient rings of $R$ are its
 coefficient fields (\itemref{2.1}). If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
 valuation ring with maximal ideal $(p)$, like $\Zp$. Otherwise the only ideals of $V$ are the
-$(p^i)$, as in $\Z/p^n\Z$~\cite[p.~18]{hochster}.
+$(p^i)$, as in $\Z/p^n\Z$.
 
 \begin{textresult}{example}{6.2}{Some coefficient rings}
 The ring $\Zp$ is a coefficient ring of $\ps\Zp X$ and of $\Zp[\sqrt p]$, and $\Z/p^2\Z$ is a
@@ -30,86 +30,94 @@ $X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.
 \end{textresult}
 
 \begin{stacksresult}{theorem}{6.3}{Existence of coefficient rings}
-\textup{(Cohen; \cite[p.~24]{hochster}, \cite[Tag~032A]{reference})}
 \proofstep{6.3-s01-statement}{Every complete local ring has a coefficient ring}{Every complete
-local ring $(R,\fm,K)$ has a coefficient ring.}
+local ring has a coefficient ring.}
 \end{stacksresult}
 
 \begin{proofpassage}{6.3-lift}{Sketch of proof}{Lifting a discrete valuation ring}
 If $p=0$, then $R$ contains $\Q$, and \itemref{2.3} gives a coefficient field. Let $p>0$.
 \proofstep{6.3-s02-dvr}{A discrete valuation ring with the given residue field}{There is a complete
-discrete valuation ring $C$ with maximal ideal $(p)$ and residue field
-$K$~\cite[pp.~23--24]{hochster}, \cite[Tag~0328]{reference},}
+discrete valuation ring $C$ with maximal ideal $(p)$ and residue field $K$,}
 \proofstep{6.3-s03-smooth}{Formal smoothness modulo powers of the prime}{and $C/p^nC$ is formally
-smooth over $\Z/p^n\Z$ for every $n\ge1$~\cite[Tag~0329]{reference}.}
-We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now argue as
-in the proof of \itemref{2.2}, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$.
+smooth over $\Z/p^n\Z$ for every $n\ge1$~\cite[Tags~0328, 0329]{reference}.}
+We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now climb
+the tower of \itemref{2.2} again, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
+with $C/p^nC$ in place of $K$ at the $n$-th step:
+\begin{diagram}
+\begin{tikzpicture}[x=4.4cm,y=0.95cm,>=stealth]
+  \node (A1) at (0,1) {$C/p^{n+1}C$};
+  \node (B1) at (1,1) {$R/\fm^{n+1}$};
+  \node (A0) at (0,0) {$C/p^nC$};
+  \node (B0) at (1,0) {$R/\fm^n$};
+  \draw[->,dashed] (A1) -- node[above] {$\scriptstyle s_{n+1}$} (B1);
+  \draw[->] (A0) -- node[above] {$\scriptstyle s_n$} (B0);
+  \draw[->] (A1) -- (A0);
+  \draw[->] (B1) -- (B0);
+\end{tikzpicture}
+\end{diagram}
 \proofstep{6.3-s04-lift}{Lift through the powers of the maximal ideal}{Since $p\in\fm$, the ring
-$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, so the composite of
-$C/p^{n+1}C\longrightarrow C/p^nC$ with a ring homomorphism $s_n:C/p^nC\longrightarrow R/\fm^n$
-lifts to $s_{n+1}:C/p^{n+1}C\longrightarrow R/\fm^{n+1}$. The $s_n$ define a ring homomorphism
+$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and the kernel of the map on the right has square
+zero, so formal smoothness provides the dashed arrow. The $s_n$ define a ring homomorphism
 $s:C\longrightarrow R$ that induces the identity of $K$.}
 \proofstep{6.3-s05-image}{The image is a coefficient ring}{Its kernel is $0$ or $(p^n)$, and its
 image, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
 \end{proofpassage}
 
 The ring $C$ is determined by $K$ up to isomorphism: if $R$ is another such ring, then $s$ is
-injective, and it is surjective because $R=s(C)+pR$ and $C$ is complete. For $K=\Fp(t)$, it is the
-ring $C$ of \itemref{6.2}. Hochster's proof shows how a coefficient ring depends on choices. A
-\emph{$p$-base} of $K$ is a
-subset $\Lambda$ such that the monomials in the elements of $\Lambda$ with all exponents less than
-$p$ form a basis of $K$ over the subfield $K^p$ of $p$-th powers. For every choice of elements of $R$
-lifting the elements of $\Lambda$, a Noetherian $R$ has exactly one coefficient ring that contains
-them~\cite[p.~24]{hochster}. If $K$ is perfect, then $\Lambda$ is empty, and the coefficient ring is
-unique. For $K=\Fp(t)$ we can take $\Lambda=\{t\}$. The two coefficient fields of \itemref{2.4}
-are those that contain the lifts $t$ and $t+x$, and the two coefficient rings of \itemref{6.2} are
-those that contain $t$ and $t+X$.
+injective, and it is surjective because $R=s(C)+pR$ and $C$ is complete. A coefficient ring of $R$
+need not be unique (\itemref{6.2}). It is unique if $K$ is perfect and $p>0$: by the same argument
+it is the image of the homomorphism $s$ of \itemref{5.9}, which is unique.
 
 \begin{stacksresult}{theorem}{6.4}{The structure theorem for complete local rings}
-\textup{(Cohen; \cite[pp.~24--25]{hochster}, \cite[Tag~032A]{reference})}
-Let $(R,\fm,K)$ be a complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a
+\proofstep{6.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
+complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a
 field, then there is a surjective ring homomorphism $\pow K\longrightarrow R$ with $X_i\mapsto x_i$
-for every $i$. Otherwise $p>0$, and there is a surjective ring homomorphism
+for every $i$.}
+\proofstep{6.4-s02-ring}{The surjection from power series over a discrete valuation ring}{Otherwise
+$p>0$, and there is a surjective ring homomorphism
 $\pow C\longrightarrow R$ with $X_i\mapsto x_i$ for every $i$ that maps $C$ onto a coefficient ring
 of $R$, where $C$ is the complete discrete valuation ring with maximal ideal $(p)$ and residue
-field $K$.
-\proofstep{6.4-s01-quotient}{A quotient of a power series ring}{Thus $R$ is a quotient of a power
+field $K$.}
+\proofstep{6.4-s03-quotient}{A quotient of a power series ring}{Thus $R$ is a quotient of a power
 series ring over a field or over such a discrete valuation ring.}
 \end{stacksresult}
 
 \begin{proofpassage}{6.4-present}{Proof}{Evaluation at the generators}
 The first statement is \itemref{4.1}. For the second, let $s:C\longrightarrow R$ be as in the proof
 of \itemref{6.3}.
-\proofstep{6.4-s02-evaluate}{Evaluate power series at the generators}{Its composite with the
+\proofstep{6.4-s04-evaluate}{Evaluate power series at the generators}{Its composite with the
 residue map is the reduction $C\longrightarrow K$, which is surjective, so \itemref{3.1} with $A=C$
 and $I=\fm$ gives the surjection.}
 \end{proofpassage}
 
-If $p$ is one of the generators, its variable can be omitted~\cite[p.~25]{hochster}. For
-$R=\Z/p^2\Z$ and $x_1=p$, the theorem gives the surjection $\ps\Zp X\longrightarrow\Z/p^2\Z$ with
-$X\mapsto p$, whose kernel is $(X-p,p^2)$. For perfect $K$ and $C=W(K)$, it is the surjection of
-\itemref{5.9}.
+In \itemref{6.4}, the diagram of the introduction has $C\subseteq\pow C$ in place of
+$K\subseteq\pow K$, and $s$ need not be injective. For $R=\Z/p^2\Z$, the theorem gives
+$\ps\Zp X\longrightarrow\Z/p^2\Z$ with $X\mapsto p$ and kernel $(X-p,p^2)$. If $p$ is one of the
+$x_i$, its variable can be omitted.
+
+A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is
+then a domain.
 
 \begin{stacksresult}{theorem}{6.5}{Complete regular local rings}
-\textup{\cite[p.~26]{hochster}; for the first case, \cite[Tag~0C0S]{reference}}
-Let $(R,\fm,K)$ be a complete Noetherian local ring that is regular: $\fm$ is generated by
-$d=\dim R$ elements.
-\proofstep{6.5-s01-equal}{A regular ring containing a field}{If $R$ contains a field, then
-$R\cong\ps K{X_1,\dots,X_d}$.}
-Otherwise, let $C$ be as in \itemref{6.4}. If $p\notin\fm^2$, then
-$R\cong\ps C{X_1,\dots,X_{d-1}}$. If $p\in\fm^2$, then $R\cong\ps C{X_1,\dots,X_d}/(p-G)$ for a
-power series $G$ in the square of the maximal ideal $(p,X_1,\dots,X_d)$ that is not divisible by
-$p$.
+\proofstep{6.5-s01-equal}{A regular ring containing a field}{Let $(R,\fm,K)$ be a complete regular
+local ring of dimension $d$. If $R$ contains a field, then $R\cong\ps K{X_1,\dots,X_d}$.}
+\proofstep{6.5-s02-mixed}{A regular ring containing no field}{Otherwise
+$R\cong\ps C{X_1,\dots,X_d}/(g)$ for a nonzero power series $g$, where $C$ is as in \itemref{6.4}.}
 \end{stacksresult}
 
-In the first two cases the surjection of \itemref{6.4}, without the variable of $p$ in the second,
-is injective: its source is a domain of dimension $d$, and a proper quotient of it has smaller
-dimension. For example, $p\notin\fm^2$ in $\ps\Zp X$, while $p=(\sqrt p)^2\in\fm^2$ in
+To see this, apply \itemref{6.4} to $d$ generators $x_i$ of $\fm$. A proper quotient of a Noetherian
+local domain has smaller dimension, and $\ps K{X_1,\dots,X_d}$ is a domain of dimension $d=\dim R$,
+so in the first case the surjection is injective. In the second, write $p=\sum_ia_ix_i$ in $R$, and
+let the power series $t_i$ map to $a_i$. Then $g=p-\sum_it_iX_i$ maps to zero, and the quotient by
+$g$ is again a regular local ring of dimension $d$, so the same argument applies to it. If
+$p\in\fm^2$, the $a_i$ can be chosen in $\fm$ and the $t_i$ in the maximal ideal
+$(p,X_1,\dots,X_d)$, so that $p-g$ lies in its square. If $p\notin\fm^2$, then some $a_i$ is a unit, so $p$ and the $x_j$ with $j\ne i$ generate
+$\fm$, and omitting the variable of $p$ gives $R\cong\ps C{X_1,\dots,X_{d-1}}$ in the same way. For
+example, $p\notin\fm^2$ in $\ps\Zp X$, while $p=(\sqrt p)^2\in\fm^2$ in
 $\Zp[\sqrt p]\cong\ps\Zp X/(p-X^2)$, and $p=XY\in\fm^2$ in the two-dimensional ring
 $\ps\Zp{X,Y}/(p-XY)$.
 
 \begin{stacksresult}{theorem}{6.6}{Power series subrings}
-\textup{\cite[pp.~8, 25]{hochster}, \cite[Tag~032D]{reference}}
 \proofstep{6.6-s01-finite}{Finite over a power series ring}{A complete Noetherian local domain is a
 finitely generated module over a subring isomorphic to a power series ring over a field or over a
 complete discrete valuation ring whose maximal ideal is generated by a prime number.}
