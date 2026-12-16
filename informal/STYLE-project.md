@@ -169,10 +169,12 @@ results and proofs"). All four kinds are listed under
 longer and may break across pages.
 
 The paper opens with one paragraph under the title, with no heading and no
-diagram. Keep it short. It states the theorem in general: a complete
-Noetherian local ring is a quotient of a power series ring, over its residue
-field if it contains a field and over a complete discrete valuation ring
-otherwise. Then come the two parts of the proof for rings that contain a
+diagram. Keep it short. Its first sentence states the theorem in general and
+in one clause: a complete Noetherian local ring is a quotient of a ring of
+formal power series. It does not say over which ring: the author had the
+clause "over $K$ if $R$ contains a field, and over a complete discrete
+valuation ring otherwise" cut in version 16. Do not put it back; Theorems 4.2
+and 6.4 say it. Then come the two parts of the proof for rings that contain a
 field, with the sections that prove them, the source of the proof, the
 sentence that Sections 5 and 6 sketch the general case, and the viewer.
 Do not present the paper as an account of the equal characteristic case only.
