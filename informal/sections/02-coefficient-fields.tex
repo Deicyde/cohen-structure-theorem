@@ -23,30 +23,24 @@ is also formally unramified over $k$, then $s$ is unique.
 \end{theorem}
 
 \begin{proofpassage}{2.2-successive}{Proof}{Successive lifting}
-Let $A$ and $B$ be $k$-algebras, let $I\subseteq B$ be a nilpotent ideal, and let
-$h:A\longrightarrow B/I$ be a $k$-algebra homomorphism.
-\proofstep{2.2-s01-nilpotent}{Lift along nilpotent ideals}{For $j\ge1$, the kernel of
-$B/I^{2j}\longrightarrow B/I^j$ has square zero, and $I^j=0$ for large $j$. Lifting $h$ successively to
-$B/I^2,B/I^4,B/I^8,\dots$, we find that $h$ has a lift $A\longrightarrow B$ if $A$ is formally smooth
-over $k$, and at most one lift if $A$ is formally unramified over $k$.}
-
-\proofstep{2.2-s02-start}{Start from the identity}{Let $s_1:\kappa\longrightarrow R/\fm$ be the identity.}
-\proofstep{2.2-s03-kernel}{The kernel at each stage is nilpotent}{For $n\ge1$, the kernel
-$\fm^n/\fm^{n+1}$ of $R/\fm^{n+1}\longrightarrow R/\fm^n$ is nilpotent,}
-\proofstep{2.2-s04-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
+\proofstep{2.2-s01-start}{Start from the identity}{Let $s_1:\kappa\longrightarrow R/\fm$ be the identity.}
+\proofstep{2.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the kernel
+$\fm^n/\fm^{n+1}$ of $R/\fm^{n+1}\longrightarrow R/\fm^n$ has square zero, because $2n\ge n+1$,}
+\proofstep{2.2-s03-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
 homomorphism $s_{n+1}:\kappa\longrightarrow R/\fm^{n+1}$.}
-\proofstep{2.2-s05-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
+\proofstep{2.2-s04-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
 $s:\kappa\longrightarrow\invlim R/\fm^n=R$,}
-\proofstep{2.2-s06-section}{The limit is a section of the reduction map}{and $\pi\circ s=s_1=\id_\kappa$.}
+\proofstep{2.2-s05-section}{The limit is a section of the reduction map}{and $\pi\circ s=s_1=\id_\kappa$.}
 
 Suppose that $\kappa$ is formally unramified over $k$, and let
 $s,t:\kappa\longrightarrow R$ be $k$-algebra homomorphisms with $\pi\circ s=\pi\circ t=\id_\kappa$.
-\proofstep{2.2-s07-agree}{Two sections agree modulo every power}{For $n\ge1$, the maps
-$\kappa\longrightarrow R/\fm^n$ induced by $s$ and $t$ agree modulo the nilpotent ideal $\fm/\fm^n$,
-so they are equal.}
-\proofstep{2.2-s08-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
+\proofstep{2.2-s06-agree}{Two sections agree modulo every power}{If $s$ and $t$ induce the same map
+$\kappa\longrightarrow R/\fm^n$, then the maps $\kappa\longrightarrow R/\fm^{n+1}$ that they induce
+are two lifts of it, so they are equal, since $\fm^n/\fm^{n+1}$ has square zero. By induction on $n$, the maps $s$
+and $t$ agree modulo $\fm^n$ for every $n$.}
+\proofstep{2.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
 complete, $\bigcap_n\fm^n=0$,}
-\proofstep{2.2-s09-equal}{Conclude that the sections agree}{and therefore $s=t$.}
+\proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=t$.}
 \end{proofpassage}
 
 \begin{theorem}[id=2.3]{Existence of a coefficient field}
@@ -59,7 +53,7 @@ $s:\kappa\longrightarrow R$ with $\pi\circ s=\id_\kappa$.
 \begin{proofpassage}{2.3-perfect}{Proof}{Reduction to a perfect field}
 Let $k\subseteq R$ be a field.
 \proofstep{2.3-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic zero,
-then $k$ is perfect, so $\kappa$ is formally smooth over $k$ by \itemref{1.5}, and
+then $k$ is perfect, so $\kappa$ is formally smooth over $k$ by \itemref{1.7}, and
 \itemref{2.2} gives $s$.}
 \proofstep{2.3-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, it
 need not be perfect, but $R$ is also an algebra over the prime field $\Fp\subseteq k$.}
@@ -68,8 +62,8 @@ argument over $\Fp$ gives $s$.}
 \end{proofpassage}
 
 For Noetherian $R$, two other proofs of \itemref{2.3} are given in~\cite{hochster}: by Hensel's lemma
-when $R$ contains a field of characteristic zero (p.~4), and by lifting a $p$-base of $\kappa$ when
-$R$ has characteristic $p$ (p.~12).
+when $R$ contains a field of characteristic zero (p.~4), and by lifting a $p$-base of $\kappa$, as in
+Section~\ref{sec:6}, when $R$ has characteristic $p$ (p.~12).
 
 \begin{textresult}{example}{2.4}{Two coefficient fields}
 Let $\kappa=\Fp(t)$ and $R=\ps\kappa x$, a complete local ring with maximal ideal $(x)$ and residue
@@ -110,6 +104,6 @@ constant term, so it is a unit of $R$. The image of $t$ in $\kappa$ is $\tau^p$.
 $s:\kappa\longrightarrow R$ is a $k$-algebra homomorphism with $\pi\circ s=\id_\kappa$, then
 $s(\tau)=\tau+w$ for some $w\in(u)$, and $\tau^p-u=s(\tau^p)=s(\tau)^p=\tau^p+w^p$. So
 $u=-w^p\in(u^p)$, which is false. By \itemref{2.2}, the extension $\kappa/k$ is therefore not
-formally smooth: the hypothesis that $K$ is perfect cannot be dropped from \itemref{1.5}, and this
+formally smooth: the hypothesis that $K$ is perfect cannot be dropped from \itemref{1.7}, and this
 is why the proof of \itemref{2.3} replaces $k$ by $\Fp$.
 \end{textresult}

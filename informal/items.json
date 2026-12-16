@@ -34,13 +34,13 @@
     },
     {
       "number": "6",
-      "title": "Differentials and the uniqueness of lifts",
-      "slug": "differentials"
+      "title": "Cohen rings and the general structure theorem",
+      "slug": "cohen-rings"
     }
   ],
   "items": [
     {
-      "id": "1.4",
+      "id": "1.5",
       "section": "1",
       "kind": "lemma",
       "title": "Lifting $p$-th powers",
@@ -83,7 +83,7 @@
       ]
     },
     {
-      "id": "1.5",
+      "id": "1.7",
       "section": "1",
       "kind": "theorem",
       "title": "Extensions of perfect fields",
@@ -91,7 +91,7 @@
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The text verifies the infinitesimal lifting property in both characteristics. In characteristic zero the library instead combines Mathlib's theorems on formally smooth algebras, whose proofs use that property.",
+      "departures": "In characteristic zero the library cites Mathlib's theorem on separably generated extensions, which the text states as a lemma and sketches. In characteristic p the text follows the library's proof; the step that adjoins a p-th root is a private lemma of the library, which the text states as a lemma of its own.",
       "declarations": [
         {
           "name": "TauCeti.formallySmooth_of_perfectField",

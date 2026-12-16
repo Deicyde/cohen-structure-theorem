@@ -31,6 +31,18 @@
       "links": "none"
     },
     {
+      "id": "1.4",
+      "kind": "lemma",
+      "title": "Separably generated extensions",
+      "links": "mathlib"
+    },
+    {
+      "id": "1.6",
+      "kind": "lemma",
+      "title": "Adjoining a $p$-th root",
+      "links": "library"
+    },
+    {
       "id": "2.1",
       "kind": "definition",
       "title": "Coefficient fields",
@@ -122,27 +134,39 @@
     },
     {
       "id": "6.1",
-      "kind": "lemma",
-      "title": "The universal derivation",
-      "links": "mathlib"
+      "kind": "definition",
+      "title": "Cohen rings",
+      "links": "none"
     },
     {
       "id": "6.2",
       "kind": "example",
-      "title": "Differentials of polynomial algebras and fields",
-      "links": "mathlib"
+      "title": "Three Cohen rings",
+      "links": "none"
     },
     {
       "id": "6.3",
-      "kind": "lemma",
-      "title": "Lifts and derivations",
-      "links": "mathlib"
+      "kind": "theorem",
+      "title": "Existence of Cohen rings",
+      "links": "none"
     },
     {
       "id": "6.4",
-      "kind": "proposition",
-      "title": "Vanishing of differentials",
-      "links": "mathlib"
+      "kind": "theorem",
+      "title": "Maps from a Cohen ring",
+      "links": "none"
+    },
+    {
+      "id": "6.5",
+      "kind": "theorem",
+      "title": "The structure theorem for complete local rings",
+      "links": "none"
+    },
+    {
+      "id": "6.6",
+      "kind": "theorem",
+      "title": "Complete regular local rings",
+      "links": "none"
     }
   ],
   "steps": [
@@ -196,164 +220,50 @@
       }
     },
     {
-      "id": "1.4-s01-frobenius",
+      "id": "1.4-s01-statement",
       "item": "1.4",
       "label": "Step",
-      "title": "The $p$-th power map is a ring endomorphism",
+      "title": "Separably generated extensions are formally smooth",
       "span": "inline",
       "targets": [
         {
-          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.Field",
+          "declaration": "Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable",
           "lines": [
-            36,
-            41
+            44,
+            47
           ],
-          "sha256": "ebd711c895ceb9871918674b4aa724edf2259c082bfec2051a0eed367b89b422",
-          "title": "The $p$-th power map is a ring endomorphism",
+          "sha256": "d2bfe304ab7e18872d4661be5a164e7c45e9f8de6e4087aa8bcdcc7a9764b639",
+          "title": "Separably generated extensions are formally smooth",
           "role": "key",
           "context": {
-            "declaration": "Ideal.Quotient.powLift",
+            "declaration": "Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable",
             "lines": [
-              34,
-              44
+              44,
+              51
             ],
-            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
-            "conclusion": "When $p=0$ in $B$, the $p$-th power map preserves sums as well as products.",
-            "notation": [
-              {
-                "math": "$b\\mapsto b^p$",
-                "lean": "(· ^ p)"
-              },
-              {
-                "math": "The hypothesis $p=0$ in $B$",
-                "lean": "hpB"
-              }
-            ],
-            "bookkeeping": "`add_pow_prime_eq'` writes $(x+y)^p$ as $x^p+y^p$ plus a multiple of $p$, and `hpB` makes that multiple zero."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "1.4-s02-vanish",
-      "item": "1.4",
-      "label": "Step",
-      "title": "The endomorphism vanishes on the ideal",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
-          "lines": [
-            42,
-            44
-          ],
-          "sha256": "a05abfb1f80f755114dbe04b1b7f98a4ef0e4bc0f86c848750bc4204eac982d4",
-          "title": "The endomorphism vanishes on the ideal",
-          "role": "key",
-          "context": {
-            "declaration": "Ideal.Quotient.powLift",
-            "lines": [
-              34,
-              44
-            ],
-            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
-            "conclusion": "Every element of $I$ has $p$-th power zero.",
-            "notation": [
-              {
-                "math": "$i\\in I$",
-                "lean": "hi"
-              },
-              {
-                "math": "$i^2=0$",
-                "lean": "hi2"
-              }
-            ],
-            "bookkeeping": "This is the condition that `lift I` needs to factor the homomorphism through $B/I$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "1.5-s01-basis",
-      "item": "1.5",
-      "label": "Step",
-      "title": "Choose a transcendence basis",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.Smooth.Field",
-          "lines": [
-            257,
-            257
-          ],
-          "sha256": "2cf97966038b15ea9dd2a14573e348efbbcaee53a7da0868cf6d336ec214884a",
-          "title": "Choose a transcendence basis",
-          "role": "key",
-          "context": {
-            "declaration": "formallySmooth_of_perfectField",
-            "lines": [
-              253,
-              265
-            ],
-            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
-            "conclusion": "The extension $L/K$ has a transcendence basis $S$.",
+            "sha256": "509d0d229e5595c546de0f947f6b5b7b3f7d65fac9b4076c0c2aa1266acb45ac",
+            "conclusion": "If $L$ is separable over the field generated over $K$ by an algebraically independent family, then $L$ is formally smooth over $K$.",
             "notation": [
               {
                 "math": "$S$",
-                "lean": "s"
+                "lean": "Set.range v"
               },
               {
-                "math": "$S$ is a transcendence basis",
-                "lean": "hs"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "1.5-s02-separable",
-      "item": "1.5",
-      "label": "Step",
-      "title": "The remaining algebraic extension is separable",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.Smooth.Field",
-          "lines": [
-            258,
-            261
-          ],
-          "sha256": "c78166ce24357afbd570d8c1cff15ebbc05af38429b536f1aafbe17307b64d10",
-          "title": "The remaining algebraic extension is separable",
-          "role": "key",
-          "context": {
-            "declaration": "formallySmooth_of_perfectField",
-            "lines": [
-              253,
-              265
-            ],
-            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
-            "conclusion": "The extension $L/E$ is algebraic, and $E$ is perfect because it has characteristic zero, so $L/E$ is separable.",
-            "notation": [
+                "math": "$S$ is algebraically independent over $K$",
+                "lean": "hb"
+              },
               {
                 "math": "$E=K(S)$",
-                "lean": "IntermediateField.adjoin K (Set.range ((↑) : s → L))"
+                "lean": "IntermediateField.adjoin K (Set.range v)"
+              },
+              {
+                "math": "$L$ is a separable algebraic extension of $E$",
+                "lean": "Algebra.IsSeparable (IntermediateField.adjoin K (Set.range v)) L"
               }
             ],
-            "bookkeeping": "Lean derives that $L$ has characteristic zero; the same property of the subfield $E$ is found automatically."
+            "bookkeeping": "The proof has three lines: $E$ is formally smooth over $K$, the separable extension $L/E$ is formally smooth and formally unramified, and formally smooth algebras compose. The sketch in the text follows the proofs of these three facts."
           }
         }
       ],
@@ -363,8 +273,8 @@
       }
     },
     {
-      "id": "1.5-s03-polynomial",
-      "item": "1.5",
+      "id": "1.4-s02-polynomial",
+      "item": "1.4",
       "label": "Step",
       "title": "Lift on the polynomial algebra",
       "span": "inline",
@@ -408,8 +318,8 @@
       }
     },
     {
-      "id": "1.5-s04-fractions",
-      "item": "1.5",
+      "id": "1.4-s03-fractions",
+      "item": "1.4",
       "label": "Step",
       "title": "Extend the lift to the fraction field",
       "span": "inline",
@@ -465,8 +375,8 @@
       }
     },
     {
-      "id": "1.5-s05-algebra",
-      "item": "1.5",
+      "id": "1.4-s04-algebra",
+      "item": "1.4",
       "label": "Step",
       "title": "Reduce to the extension over the intermediate field",
       "span": "inline",
@@ -518,8 +428,8 @@
       }
     },
     {
-      "id": "1.5-s06-approximate",
-      "item": "1.5",
+      "id": "1.4-s05-approximate",
+      "item": "1.4",
       "label": "Step",
       "title": "The chosen lift is a root modulo the ideal",
       "span": "inline",
@@ -570,8 +480,8 @@
       }
     },
     {
-      "id": "1.5-s07-derivative",
-      "item": "1.5",
+      "id": "1.4-s06-derivative",
+      "item": "1.4",
       "label": "Step",
       "title": "Separability makes the derivative a unit",
       "span": "inline",
@@ -594,7 +504,7 @@
               95
             ],
             "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
-            "conclusion": "The value $P'(b)$ is invertible modulo $I$, so some $u$ satisfies $1+P'(b)u\\in I$.",
+            "conclusion": "The value $P'(b)$ is invertible modulo $I$, so it is a unit of $B$.",
             "notation": [
               {
                 "math": "$E$",
@@ -609,11 +519,11 @@
                 "lean": "(aeval x) (derivative (minpoly K pb.gen))"
               },
               {
-                "math": "$1+P'(b)u\\in I$",
-                "lean": "hu"
+                "math": "An element $u$ with $1+P'(b)u\\in I$",
+                "lean": "u, hu"
               }
             ],
-            "bookkeeping": "Lean chooses $u$ as a lift of the negative of the inverse of $f(P'(\\alpha))$."
+            "bookkeeping": "Lean chooses $u$ as a lift of the negative of the inverse of $f(P'(\\alpha))$. It differs from $-1/P'(b)$ by an element of $I$."
           }
         }
       ],
@@ -623,11 +533,11 @@
       }
     },
     {
-      "id": "1.5-s08-newton",
-      "item": "1.5",
+      "id": "1.4-s07-newton",
+      "item": "1.4",
       "label": "Step",
       "title": "Correct the lift to a root",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",
@@ -647,14 +557,14 @@
               95
             ],
             "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
-            "conclusion": "The element $b+uP(b)$ is a root of $P$.",
+            "conclusion": "The element $b+uP(b)$, which is $b-P(b)/P'(b)$, is a root of $P$.",
             "notation": [
               {
                 "math": "$E$",
                 "lean": "K"
               },
               {
-                "math": "$b+uP(b)$",
+                "math": "$b-P(b)/P'(b)$, written as $b+uP(b)$",
                 "lean": "x + u * aeval x (minpoly K pb.gen)"
               },
               {
@@ -662,7 +572,7 @@
                 "lean": "h"
               }
             ],
-            "bookkeeping": "`Polynomial.eval_add_of_sq_eq_zero` is the expansion $P(b+\\varepsilon)=P(b)+P'(b)\\varepsilon$ for $\\varepsilon^2=0$. The result is a product of two elements of $I$."
+            "bookkeeping": "`Polynomial.eval_add_of_sq_eq_zero` is the expansion $P(b+\\varepsilon)=P(b)+P'(b)\\varepsilon$ for $\\varepsilon^2=0$, here with $\\varepsilon=uP(b)$. The elements $uP(b)$ and $-P(b)/P'(b)$ are equal, because $u+1/P'(b)$ and $P(b)$ lie in $I$ and $I^2=0$."
           }
         }
       ],
@@ -672,59 +582,10 @@
       }
     },
     {
-      "id": "1.5-s09-simple",
-      "item": "1.5",
+      "id": "1.4-s08-unique",
+      "item": "1.4",
       "label": "Step",
-      "title": "Define the lift on a simple extension",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Etale.Field",
-          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
-          "lines": [
-            86,
-            88
-          ],
-          "sha256": "b19136dcd56b6d4dd837ba2b64a91f525a98f9510df8c5c513e1a903bae3109d",
-          "title": "Define the lift on a simple extension",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
-            "lines": [
-              56,
-              95
-            ],
-            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
-            "conclusion": "Sending $\\alpha$ to the root $b+uP(b)$ defines an algebra homomorphism that lifts $f$.",
-            "notation": [
-              {
-                "math": "$E$",
-                "lean": "K"
-              },
-              {
-                "math": "$b$",
-                "lean": "x"
-              },
-              {
-                "math": "The homomorphism determined by a root",
-                "lean": "pb.liftEquiv.symm"
-              }
-            ],
-            "bookkeeping": "Mathlib applies this to a finite separable extension, generated by a primitive element. The text needs it only for $E(\\alpha)$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "1.5-s10-unique",
-      "item": "1.5",
-      "label": "Step",
-      "title": "The lift on a simple extension is unique",
+      "title": "The root is unique",
       "span": "inline",
       "targets": [
         {
@@ -736,7 +597,7 @@
             56
           ],
           "sha256": "bd0cf5f3b608b616777703c3011aa30b83707b10f14ebe9556d457b23d6f29a9",
-          "title": "The lift on a simple extension is unique",
+          "title": "The root is unique",
           "role": "key",
           "context": {
             "declaration": "Algebra.FormallyUnramified.of_isSeparable",
@@ -745,7 +606,7 @@
               56
             ],
             "sha256": "d255c8ff28017b546d11afb9f1408d1dd41f0700d71628814c0f80b866be0d98",
-            "conclusion": "Two $E$-algebra lifts send $\\alpha$ to roots of $P$ that differ by some $\\varepsilon\\in I$ with $P'(b')\\varepsilon=0$, so they are equal.",
+            "conclusion": "Two $E$-algebra lifts send $\\alpha$ to roots $b'$ and $b'+\\varepsilon$ of $P$ with $\\varepsilon\\in I$ and $P'(b')\\varepsilon=0$, so they are equal.",
             "notation": [
               {
                 "math": "$E$",
@@ -778,8 +639,57 @@
       }
     },
     {
-      "id": "1.5-s11-overlap",
-      "item": "1.5",
+      "id": "1.4-s09-simple",
+      "item": "1.4",
+      "label": "Step",
+      "title": "Define the lift on a simple extension",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Etale.Field",
+          "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+          "lines": [
+            86,
+            88
+          ],
+          "sha256": "b19136dcd56b6d4dd837ba2b64a91f525a98f9510df8c5c513e1a903bae3109d",
+          "title": "Define the lift on a simple extension",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyEtale.of_isSeparable_aux",
+            "lines": [
+              56,
+              95
+            ],
+            "sha256": "6e5833728ffb9e12c26beea64d3f180dd3a50963c64adbfefd37574791157087",
+            "conclusion": "Sending $\\alpha$ to the root defines an $E$-algebra homomorphism $E(\\alpha)\\to B$ that lifts $f$.",
+            "notation": [
+              {
+                "math": "$E$",
+                "lean": "K"
+              },
+              {
+                "math": "$b$",
+                "lean": "x"
+              },
+              {
+                "math": "The homomorphism determined by a root",
+                "lean": "pb.liftEquiv.symm"
+              }
+            ],
+            "bookkeeping": "Mathlib applies this to a finite separable extension, generated by a primitive element. The text needs it only for $E(\\alpha)$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.4-s10-overlap",
+      "item": "1.4",
       "label": "Step",
       "title": "The lifts are compatible",
       "span": "inline",
@@ -834,8 +744,8 @@
       }
     },
     {
-      "id": "1.5-s12-primitive",
-      "item": "1.5",
+      "id": "1.4-s11-primitive",
+      "item": "1.4",
       "label": "Step",
       "title": "Any two elements lie in a simple extension",
       "span": "inline",
@@ -879,8 +789,8 @@
       }
     },
     {
-      "id": "1.5-s13-glue",
-      "item": "1.5",
+      "id": "1.4-s12-glue",
+      "item": "1.4",
       "label": "Step",
       "title": "Glue the lifts",
       "span": "inline",
@@ -924,8 +834,355 @@
       }
     },
     {
-      "id": "1.5-s14-charp",
+      "id": "1.5-s01-frobenius",
       "item": "1.5",
+      "label": "Step",
+      "title": "The $p$-th power map is a ring endomorphism",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "lines": [
+            36,
+            41
+          ],
+          "sha256": "ebd711c895ceb9871918674b4aa724edf2259c082bfec2051a0eed367b89b422",
+          "title": "The $p$-th power map is a ring endomorphism",
+          "role": "key",
+          "context": {
+            "declaration": "Ideal.Quotient.powLift",
+            "lines": [
+              34,
+              44
+            ],
+            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
+            "conclusion": "When $p=0$ in $B$, the $p$-th power map preserves sums as well as products.",
+            "notation": [
+              {
+                "math": "$b\\mapsto b^p$",
+                "lean": "(· ^ p)"
+              },
+              {
+                "math": "The hypothesis $p=0$ in $B$",
+                "lean": "hpB"
+              }
+            ],
+            "bookkeeping": "`add_pow_prime_eq'` writes $(x+y)^p$ as $x^p+y^p$ plus a multiple of $p$, and `hpB` makes that multiple zero."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.5-s02-vanish",
+      "item": "1.5",
+      "label": "Step",
+      "title": "The endomorphism vanishes on the ideal",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "lines": [
+            42,
+            44
+          ],
+          "sha256": "a05abfb1f80f755114dbe04b1b7f98a4ef0e4bc0f86c848750bc4204eac982d4",
+          "title": "The endomorphism vanishes on the ideal",
+          "role": "key",
+          "context": {
+            "declaration": "Ideal.Quotient.powLift",
+            "lines": [
+              34,
+              44
+            ],
+            "sha256": "ac6ebf04bce5d966a85e3ec8c85f162bd87944128109a872113ce7a2598839bd",
+            "conclusion": "Every element of $I$ has $p$-th power zero.",
+            "notation": [
+              {
+                "math": "$i\\in I$",
+                "lean": "hi"
+              },
+              {
+                "math": "$i^2=0$",
+                "lean": "hi2"
+              }
+            ],
+            "bookkeeping": "This is the condition that `lift I` needs to factor the homomorphism through $B/I$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.6-s01-statement",
+      "item": "1.6",
+      "label": "Step",
+      "title": "A homomorphism extends to a $p$-th root",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            122,
+            126
+          ],
+          "sha256": "3a9f45eee05ab4094fd03a532cb5b5c58081962b8c4ab141bcaed9286b668fbd",
+          "title": "A homomorphism extends to a $p$-th root",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [
+              122,
+              152
+            ],
+            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
+            "conclusion": "A partial lift defined at $a^p$ but not at $a$ extends to $M(a)$, with any value $b$ at $a$ whose $p$-th power is its value at $a^p$.",
+            "notation": [
+              {
+                "math": "$M$ and $g$",
+                "lean": "φ.carrier, φ.emb"
+              },
+              {
+                "math": "$M(a)$ and $g'$",
+                "lean": "φ'.carrier, φ'.emb"
+              },
+              {
+                "math": "$g'$ extends $g$",
+                "lean": "φ ≤ φ'"
+              },
+              {
+                "math": "$b^p=g(a^p)$",
+                "lean": "hb"
+              }
+            ],
+            "bookkeeping": "In Lean, $M$ is an intermediate field of an extension $L/K$ and the homomorphisms are $K$-linear. The text does not mention $K$, because a ring homomorphism that extends a $K$-linear one is $K$-linear. The theorem is private to its file."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.6-s02-irreducible",
+      "item": "1.6",
+      "label": "Step",
+      "title": "The minimal polynomial of the new element",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            129,
+            139
+          ],
+          "sha256": "5bdd5f70b8a159323325d07ac690ce6fac8f85e620ca5b0819d361dafac95cd6",
+          "title": "The minimal polynomial of the new element",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [
+              122,
+              152
+            ],
+            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
+            "conclusion": "The polynomial $X^p-a^p$ is irreducible over $M$, so it is the minimal polynomial of $a$.",
+            "notation": [
+              {
+                "math": "$a^p$ as an element of $M$",
+                "lean": "⟨a ^ p, hap⟩"
+              },
+              {
+                "math": "A supposed $p$-th root in $M$",
+                "lean": "c"
+              }
+            ],
+            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text argues directly, because in characteristic $p$ the polynomial is $(X-a)^p$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.6-s03-extend",
+      "item": "1.6",
+      "label": "Step",
+      "title": "Extend to the simple extension",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            140,
+            152
+          ],
+          "sha256": "eb6b39d2228e17e6e0726d42b0d76f80fa4c63ba46e600a6e1a06b3e781df526",
+          "title": "Extend to the simple extension",
+          "role": "key",
+          "context": {
+            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "lines": [
+              122,
+              152
+            ],
+            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
+            "conclusion": "The element $b$ is a root of $X^p-g(a^p)$, so $a\\mapsto b$ defines an extension of $g$ to $M(a)$.",
+            "notation": [
+              {
+                "math": "$M(a)$",
+                "lean": "carrier"
+              },
+              {
+                "math": "$g'$ on $M(a)$",
+                "lean": "σ"
+              },
+              {
+                "math": "$b$ is a root of the minimal polynomial",
+                "lean": "hb'"
+              }
+            ],
+            "bookkeeping": "The map $g$ makes $B$ an $M$-algebra, and the powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.7-s01-basis",
+      "item": "1.7",
+      "label": "Step",
+      "title": "Choose a transcendence basis",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            257,
+            257
+          ],
+          "sha256": "2cf97966038b15ea9dd2a14573e348efbbcaee53a7da0868cf6d336ec214884a",
+          "title": "Choose a transcendence basis",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The extension $L/K$ has a transcendence basis $S$.",
+            "notation": [
+              {
+                "math": "$S$",
+                "lean": "s"
+              },
+              {
+                "math": "$S$ is a transcendence basis",
+                "lean": "hs"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.7-s02-separable",
+      "item": "1.7",
+      "label": "Step",
+      "title": "The remaining algebraic extension is separable",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            258,
+            261
+          ],
+          "sha256": "c78166ce24357afbd570d8c1cff15ebbc05af38429b536f1aafbe17307b64d10",
+          "title": "The remaining algebraic extension is separable",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The extension $L/E$ is algebraic, and $E$ is perfect because it has characteristic zero, so $L/E$ is separable.",
+            "notation": [
+              {
+                "math": "$E=K(S)$",
+                "lean": "IntermediateField.adjoin K (Set.range ((↑) : s → L))"
+              }
+            ],
+            "bookkeeping": "Lean derives that $L$ has characteristic zero; the same property of the subfield $E$ is found automatically."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.7-s03-apply",
+      "item": "1.7",
+      "label": "Step",
+      "title": "Apply the lemma on separably generated extensions",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "lines": [
+            262,
+            262
+          ],
+          "sha256": "6a12ed8812e1fefe1a6026dcbd5a700112572ccb89f44c2f873745836fd01069",
+          "title": "Apply the lemma on separably generated extensions",
+          "role": "key",
+          "context": {
+            "declaration": "formallySmooth_of_perfectField",
+            "lines": [
+              253,
+              265
+            ],
+            "sha256": "1be84533cbf396ede31c4850d96f02b99aa5fb464af6c10f1ed457578d14e2ed",
+            "conclusion": "The extension $L/K$ is separably generated, so it is formally smooth.",
+            "notation": [
+              {
+                "math": "$S$ is algebraically independent over $K$",
+                "lean": "hs.1"
+              }
+            ],
+            "bookkeeping": "`of_algebraicIndependent_of_isSeparable` is Mathlib's theorem on separably generated extensions. The separability of $L/E$ from the previous step is found by instance search."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.7-s04-charp",
+      "item": "1.7",
       "label": "Step",
       "title": "The prime $p$ is zero in $B$",
       "span": "inline",
@@ -962,8 +1219,8 @@
       }
     },
     {
-      "id": "1.5-s15-powers",
-      "item": "1.5",
+      "id": "1.7-s05-powers",
+      "item": "1.7",
       "label": "Step",
       "title": "The $p$-th powers form an intermediate field",
       "span": "inline",
@@ -1005,8 +1262,8 @@
       }
     },
     {
-      "id": "1.5-s16-psi",
-      "item": "1.5",
+      "id": "1.7-s06-psi",
+      "item": "1.7",
       "label": "Step",
       "title": "Define the lift on $p$-th powers",
       "span": "display",
@@ -1080,8 +1337,8 @@
       }
     },
     {
-      "id": "1.5-s17-linear",
-      "item": "1.5",
+      "id": "1.7-s07-linear",
+      "item": "1.7",
       "label": "Step",
       "title": "The lift is linear over the perfect field",
       "span": "inline",
@@ -1123,8 +1380,8 @@
       }
     },
     {
-      "id": "1.5-s18-reduce",
-      "item": "1.5",
+      "id": "1.7-s08-reduce",
+      "item": "1.7",
       "label": "Step",
       "title": "The map on $p$-th powers lifts the given map",
       "span": "inline",
@@ -1166,8 +1423,8 @@
       }
     },
     {
-      "id": "1.5-s19-family",
-      "item": "1.5",
+      "id": "1.7-s09-family",
+      "item": "1.7",
       "label": "Step",
       "title": "Order the partial lifts by extension",
       "span": "inline",
@@ -1213,8 +1470,8 @@
       }
     },
     {
-      "id": "1.5-s20-base",
-      "item": "1.5",
+      "id": "1.7-s10-base",
+      "item": "1.7",
       "label": "Step",
       "title": "The lift on $p$-th powers is a partial lift",
       "span": "inline",
@@ -1289,8 +1546,8 @@
       }
     },
     {
-      "id": "1.5-s21-chain",
-      "item": "1.5",
+      "id": "1.7-s11-chain",
+      "item": "1.7",
       "label": "Step",
       "title": "Chains of partial lifts have upper bounds",
       "span": "inline",
@@ -1365,8 +1622,8 @@
       }
     },
     {
-      "id": "1.5-s22-zorn",
-      "item": "1.5",
+      "id": "1.7-s12-zorn",
+      "item": "1.7",
       "label": "Step",
       "title": "Choose a maximal partial lift",
       "span": "inline",
@@ -1408,8 +1665,8 @@
       }
     },
     {
-      "id": "1.5-s23-power",
-      "item": "1.5",
+      "id": "1.7-s13-power",
+      "item": "1.7",
       "label": "Step",
       "title": "The $p$-th power lies in the domain",
       "span": "inline",
@@ -1450,51 +1707,8 @@
       }
     },
     {
-      "id": "1.5-s24-irreducible",
-      "item": "1.5",
-      "label": "Step",
-      "title": "The minimal polynomial of the new element",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.Smooth.Field",
-          "lines": [
-            129,
-            139
-          ],
-          "sha256": "5bdd5f70b8a159323325d07ac690ce6fac8f85e620ca5b0819d361dafac95cd6",
-          "title": "The minimal polynomial of the new element",
-          "role": "key",
-          "context": {
-            "declaration": "PartialLift.exists_le_of_pow_mem",
-            "lines": [
-              122,
-              152
-            ],
-            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
-            "conclusion": "The polynomial $X^p-a^p$ is irreducible over $M$, so it is the minimal polynomial of $a$.",
-            "notation": [
-              {
-                "math": "$a^p$ as an element of $M$",
-                "lean": "⟨a ^ p, hap⟩"
-              },
-              {
-                "math": "A supposed $p$-th root in $M$",
-                "lean": "c"
-              }
-            ],
-            "bookkeeping": "`irreducible_X_pow_sub_C_of_prime` is Mathlib's theorem that $X^p-c$ is irreducible over a field in which $c$ has no $p$-th root, in every characteristic. By `frobenius_inj` a $p$-th root of $a^p$ in $M$ would equal $a$. The text argues directly, because in characteristic $p$ the polynomial is $(X-a)^p$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "1.5-s25-choose",
-      "item": "1.5",
+      "id": "1.7-s14-choose",
+      "item": "1.7",
       "label": "Step",
       "title": "Lift the value at the new element",
       "span": "inline",
@@ -1531,8 +1745,8 @@
       }
     },
     {
-      "id": "1.5-s26-value",
-      "item": "1.5",
+      "id": "1.7-s15-value",
+      "item": "1.7",
       "label": "Step",
       "title": "The chosen lift has the required $p$-th power",
       "span": "inline",
@@ -1578,44 +1792,48 @@
       }
     },
     {
-      "id": "1.5-s27-extend",
-      "item": "1.5",
+      "id": "1.7-s16-extend",
+      "item": "1.7",
       "label": "Step",
-      "title": "Extend to the simple extension",
+      "title": "Adjoin the new element",
       "span": "inline",
       "targets": [
         {
           "module": "TauCeti.RingTheory.Smooth.Field",
           "lines": [
-            140,
-            152
+            241,
+            241
           ],
-          "sha256": "eb6b39d2228e17e6e0726d42b0d76f80fa4c63ba46e600a6e1a06b3e781df526",
-          "title": "Extend to the simple extension",
+          "sha256": "9df0c6bb11003e8747dfb7f781a9a4ee7b97a7e3550d26f2ccb3a6a874420e86",
+          "title": "Adjoin the new element",
           "role": "key",
           "context": {
-            "declaration": "PartialLift.exists_le_of_pow_mem",
+            "declaration": "exists_comp_eq_of_charP",
             "lines": [
-              122,
-              152
+              219,
+              246
             ],
-            "sha256": "87ea6c12585fb5ae64bc4ec69bb2053b5d09ee189bd9928ef7633f39402ff878",
-            "conclusion": "The element $b$ is a root of $X^p-g(a^p)$, so $a\\mapsto b$ defines an extension of $g$ to $M(a)$.",
+            "sha256": "36db0499adc2b41de5156543c53cb0df28d45d861653055c42252fdb466b7c06",
+            "conclusion": "The partial lift $g$ extends to $M(a)$, with value $b$ at $a$.",
             "notation": [
               {
-                "math": "$M(a)$",
-                "lean": "carrier"
+                "math": "$(M,g)$",
+                "lean": "φ"
               },
               {
-                "math": "$g'$ on $M(a)$",
-                "lean": "σ"
+                "math": "$(M(a),g')$",
+                "lean": "φ'"
               },
               {
-                "math": "$b$ is a root of the minimal polynomial",
-                "lean": "hb'"
+                "math": "$g(a^p)=b^p$",
+                "lean": "hbp"
+              },
+              {
+                "math": "$g'(a)=b$",
+                "lean": "hφ'a"
               }
             ],
-            "bookkeeping": "The map $g$ makes $B$ an $M$-algebra, and the powers of $a$ form a basis of $M(a)$ over $M$. `PowerBasis.lift` defines a homomorphism from a root of the minimal polynomial."
+            "bookkeeping": "`PartialLift.exists_le_of_pow_mem` is the lemma on adjoining a $p$-th root."
           }
         }
       ],
@@ -1625,8 +1843,8 @@
       }
     },
     {
-      "id": "1.5-s28-lifts",
-      "item": "1.5",
+      "id": "1.7-s17-lifts",
+      "item": "1.7",
       "label": "Step",
       "title": "The extension still lifts the given map",
       "span": "inline",
@@ -1667,8 +1885,8 @@
       }
     },
     {
-      "id": "1.5-s29-contradiction",
-      "item": "1.5",
+      "id": "1.7-s18-contradiction",
+      "item": "1.7",
       "label": "Step",
       "title": "Contradict maximality",
       "span": "inline",
@@ -1713,8 +1931,8 @@
       }
     },
     {
-      "id": "1.5-s30-total",
-      "item": "1.5",
+      "id": "1.7-s19-total",
+      "item": "1.7",
       "label": "Step",
       "title": "The maximal lift is defined everywhere",
       "span": "inline",
@@ -1785,91 +2003,7 @@
       }
     },
     {
-      "id": "2.2-s01-nilpotent",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Lift along nilpotent ideals",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.Basic",
-          "declaration": "Algebra.FormallySmooth.exists_lift",
-          "lines": [
-            131,
-            143
-          ],
-          "sha256": "50e788b5560e1b069b79d485a55537d18ddaa1a65e4f7e4e3a7ca2173e13834c",
-          "title": "Existence of lifts along a nilpotent ideal",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.exists_lift",
-            "lines": [
-              125,
-              143
-            ],
-            "sha256": "bcfbfdbd7d6983746edc155c6e70e4cece1072aaf04e1eea25f3e0d6048a0279",
-            "conclusion": "Lifts along square-zero ideals compose to lifts along a nilpotent ideal.",
-            "notation": [
-              {
-                "math": "$k$, $A$",
-                "lean": "R, A"
-              },
-              {
-                "math": "The smaller ideal, such as $I^2$",
-                "lean": "I"
-              },
-              {
-                "math": "The nilpotent ideal",
-                "lean": "J"
-              }
-            ],
-            "bookkeeping": "`Ideal.IsNilpotent.induction_on` reduces a nilpotent ideal $I$ to $I^2$ and to the square-zero ideal $I/I^2$ of $B/I^2$."
-          }
-        },
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.lift_unique",
-          "lines": [
-            128,
-            136
-          ],
-          "sha256": "8c2ed497dfa579291e8da2ba3ba61b04732ced6fcc50683fe61840489536e89d",
-          "title": "Uniqueness of lifts along a nilpotent ideal",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.lift_unique",
-            "lines": [
-              122,
-              136
-            ],
-            "sha256": "7831475d7ece3e2f2eff86236911061e921b72c257f2a1cca38ef602243fc6a8",
-            "conclusion": "Uniqueness along square-zero ideals gives uniqueness along a nilpotent ideal.",
-            "notation": [
-              {
-                "math": "$k$, $A$",
-                "lean": "R, A"
-              },
-              {
-                "math": "The smaller ideal, such as $I^2$",
-                "lean": "I"
-              },
-              {
-                "math": "The nilpotent ideal",
-                "lean": "J"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "chain",
-        "summary": "Existence and uniqueness follow by the same induction on the ideal."
-      }
-    },
-    {
-      "id": "2.2-s02-start",
+      "id": "2.2-s01-start",
       "item": "2.2",
       "label": "Step",
       "title": "Start from the identity",
@@ -1947,10 +2081,10 @@
       }
     },
     {
-      "id": "2.2-s03-kernel",
+      "id": "2.2-s02-kernel",
       "item": "2.2",
       "label": "Step",
-      "title": "The kernel at each stage is nilpotent",
+      "title": "The kernel at each stage has square zero",
       "span": "inline",
       "targets": [
         {
@@ -1962,7 +2096,7 @@
             51
           ],
           "sha256": "e6e4963560607a506738839a4b7053b56c0041dd76e3ee88ee70292486ee3ba6",
-          "title": "The kernel at each stage is nilpotent",
+          "title": "The kernel at each stage has square zero",
           "role": "key",
           "context": {
             "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
@@ -1986,7 +2120,7 @@
                 "lean": "J"
               }
             ],
-            "bookkeeping": "Lean proves that $J^{n+1}=0$."
+            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly."
           }
         }
       ],
@@ -1996,7 +2130,7 @@
       }
     },
     {
-      "id": "2.2-s04-lift",
+      "id": "2.2-s03-lift",
       "item": "2.2",
       "label": "Step",
       "title": "Lift to the next quotient",
@@ -2031,7 +2165,7 @@
                 "lean": "FormallySmooth.lift J ⟨m + 1 + 1, this⟩ q"
               }
             ],
-            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$."
+            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$. `FormallySmooth.lift` lifts along any nilpotent ideal; Mathlib reduces this to ideals of square zero by induction. Here $J$ itself has square zero."
           }
         }
       ],
@@ -2041,7 +2175,7 @@
       }
     },
     {
-      "id": "2.2-s05-limit",
+      "id": "2.2-s04-limit",
       "item": "2.2",
       "label": "Step",
       "title": "Pass to the limit",
@@ -2125,7 +2259,7 @@
       }
     },
     {
-      "id": "2.2-s06-section",
+      "id": "2.2-s05-section",
       "item": "2.2",
       "label": "Step",
       "title": "The limit is a section of the reduction map",
@@ -2168,7 +2302,7 @@
       }
     },
     {
-      "id": "2.2-s07-agree",
+      "id": "2.2-s06-agree",
       "item": "2.2",
       "label": "Step",
       "title": "Two sections agree modulo every power",
@@ -2207,7 +2341,7 @@
                 "lean": "i"
               }
             ],
-            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$."
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from ideals of square zero. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$."
           }
         }
       ],
@@ -2217,7 +2351,7 @@
       }
     },
     {
-      "id": "2.2-s08-intersection",
+      "id": "2.2-s07-intersection",
       "item": "2.2",
       "label": "Step",
       "title": "The powers of the maximal ideal intersect in zero",
@@ -2256,7 +2390,7 @@
       }
     },
     {
-      "id": "2.2-s09-equal",
+      "id": "2.2-s08-equal",
       "item": "2.2",
       "label": "Step",
       "title": "Conclude that the sections agree",
@@ -2333,7 +2467,7 @@
                 "lean": "residueFieldSection k R"
               }
             ],
-            "bookkeeping": "Theorem 1.5 is a typeclass instance, so Lean uses it without naming it."
+            "bookkeeping": "Theorem 1.7 is a typeclass instance, so Lean uses it without naming it."
           }
         }
       ],
@@ -2410,7 +2544,7 @@
                 "lean": "residueFieldSection (ZMod p) R"
               }
             ],
-            "bookkeeping": "Finite fields are perfect, and Theorem 1.5 is used as a typeclass instance."
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.7 is used as a typeclass instance."
           }
         }
       ],
@@ -4273,705 +4407,6 @@
               }
             ],
             "bookkeeping": "Mathlib defines the Frobenius map of $W(R)$ for every ring $R$ by polynomials. In characteristic $p$ it is the map induced by $x\\mapsto x^p$, by `frobenius_eq_map_frobenius`."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s01-generate",
-      "item": "6.1",
-      "label": "Step",
-      "title": "The differentials generate the module",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.span_range_derivation",
-          "lines": [
-            251,
-            252
-          ],
-          "sha256": "434f6056d6f8d78d4439e90baf1018eb511759cdd95d1db0b59a41cd59064375",
-          "title": "The differentials generate the module",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.span_range_derivation",
-            "lines": [
-              251,
-              271
-            ],
-            "sha256": "86abd950fb4999e3419d5ca2048d374b02ab60b23aaf0c3291399fdf45a35825",
-            "conclusion": "The elements $da$ span $\\Omega_{A/k}$ over $A$.",
-            "notation": [
-              {
-                "math": "$k$, $A$",
-                "lean": "R, S"
-              },
-              {
-                "math": "$da$",
-                "lean": "KaehlerDifferential.D R S a"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s02-universal",
-      "item": "6.1",
-      "label": "Step",
-      "title": "Derivations are linear maps on differentials",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.linearMapEquivDerivation",
-          "lines": [
-            355,
-            360
-          ],
-          "sha256": "b9532e5c3513c5ec2b2d98c25d1856d3a93947a6299a2be37d286a8e66900f8c",
-          "title": "Derivations are linear maps on differentials",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.linearMapEquivDerivation",
-            "lines": [
-              355,
-              360
-            ],
-            "sha256": "b9532e5c3513c5ec2b2d98c25d1856d3a93947a6299a2be37d286a8e66900f8c",
-            "conclusion": "Composition with $d$ is an $A$-linear equivalence $\\operatorname{Hom}_A(\\Omega_{A/k},M)\\cong\\operatorname{Der}_k(A,M)$.",
-            "notation": [
-              {
-                "math": "$k$, $A$",
-                "lean": "R, S"
-              },
-              {
-                "math": "$\\varphi\\mapsto\\varphi\\circ d$",
-                "lean": "Derivation.llcomp.flip (KaehlerDifferential.D R S)"
-              },
-              {
-                "math": "Its inverse",
-                "lean": "Derivation.liftKaehlerDifferential"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s03-leibniz",
-      "item": "6.1",
-      "label": "Step",
-      "title": "The Leibniz rule holds modulo $J^2$",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.D",
-          "lines": [
-            232,
-            244
-          ],
-          "sha256": "c19bae06ca273e3b45c1daae892124fe2ac34d95a63f2a12e3779f8bf6608920",
-          "title": "The Leibniz rule holds modulo $J^2$",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.D",
-            "lines": [
-              226,
-              244
-            ],
-            "sha256": "b589e2aa7b84f1837f9adf3411f26a9c522f38d5e90df8d64ade1112dc8d7c9b",
-            "conclusion": "The two sides of the Leibniz rule differ by a product of two elements of $J$.",
-            "notation": [
-              {
-                "math": "$J$",
-                "lean": "ideal R S"
-              },
-              {
-                "math": "$1\\otimes a-a\\otimes1\\in J$",
-                "lean": "one_smul_sub_smul_one_mem_ideal R a"
-              }
-            ],
-            "bookkeeping": "The first lines move scalars inside the quotient map `toCotangent`; `ring_nf` then checks the displayed identity."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s04-span",
-      "item": "6.1",
-      "label": "Step",
-      "title": "The kernel of multiplication is generated by differences",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "KaehlerDifferential.submodule_span_range_eq_ideal",
-          "lines": [
-            111,
-            126
-          ],
-          "sha256": "606d91da2478e6f0363fbf0e2ac830442a653fcf7a2ad9b75d3efacb9d36d67a",
-          "title": "The kernel of multiplication is generated by differences",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.submodule_span_range_eq_ideal",
-            "lines": [
-              104,
-              126
-            ],
-            "sha256": "ded40849a4f067fb1d2f3c6e0b1f56702670de6c2b15e4b049208ac57450362a",
-            "conclusion": "Every element of $J$ is an $A$-linear combination of the elements $1\\otimes y-y\\otimes1$.",
-            "notation": [
-              {
-                "math": "$k$, $A$",
-                "lean": "R, S"
-              },
-              {
-                "math": "$\\mu$",
-                "lean": "TensorProduct.lmul' R"
-              }
-            ],
-            "bookkeeping": "Lean subtracts $\\mu(x)\\otimes1=0$ from $x\\in J$ and then proves the claim by induction on the tensor $x$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s05-injective",
-      "item": "6.1",
-      "label": "Step",
-      "title": "A linear map is determined on differentials",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "Derivation.liftKaehlerDifferential_unique",
-          "lines": [
-            317,
-            319
-          ],
-          "sha256": "ed5c190ae3f29e6ff979a5af906bb05fc310a00028f3f9d4275c8a35cd674625",
-          "title": "A linear map is determined on differentials",
-          "role": "key",
-          "context": {
-            "declaration": "Derivation.liftKaehlerDifferential_unique",
-            "lines": [
-              317,
-              328
-            ],
-            "sha256": "9e5deadada50de4f86794db26b070b59fba86085be290d96d7e13872e4d86d5c",
-            "conclusion": "Two $A$-linear maps on $\\Omega_{A/k}$ that agree after composition with $d$ are equal.",
-            "notation": [
-              {
-                "math": "$\\varphi\\circ d$",
-                "lean": "f.compDer (KaehlerDifferential.D R S)"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s06-extend",
-      "item": "6.1",
-      "label": "Step",
-      "title": "Extend the derivation to the tensor square",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "Derivation.tensorProductTo",
-          "lines": [
-            74,
-            75
-          ],
-          "sha256": "9e7d82ce6ee47a0d9c4b3823ebe07d95309c6f001137118701bc9c0f8b0160c9",
-          "title": "Extend the derivation to the tensor square",
-          "role": "key",
-          "context": {
-            "declaration": "Derivation.tensorProductTo",
-            "lines": [
-              74,
-              75
-            ],
-            "sha256": "9e7d82ce6ee47a0d9c4b3823ebe07d95309c6f001137118701bc9c0f8b0160c9",
-            "conclusion": "A derivation $D$ defines the $A$-linear map $\\widetilde D$ with $\\widetilde D(x\\otimes y)=xD(y)$.",
-            "notation": [
-              {
-                "math": "$\\widetilde D$",
-                "lean": "D.tensorProductTo"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s07-descend",
-      "item": "6.1",
-      "label": "Step",
-      "title": "The extension vanishes on $J^2$",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "Derivation.liftKaehlerDifferential",
-          "lines": [
-            285,
-            297
-          ],
-          "sha256": "733942850bf95a8a2b88a2cf13b7c9de2911f5a6b928ccfeb66709ab5a65288a",
-          "title": "The extension vanishes on $J^2$",
-          "role": "key",
-          "context": {
-            "declaration": "Derivation.liftKaehlerDifferential",
-            "lines": [
-              285,
-              297
-            ],
-            "sha256": "733942850bf95a8a2b88a2cf13b7c9de2911f5a6b928ccfeb66709ab5a65288a",
-            "conclusion": "The map $\\widetilde D$ restricted to $J$ factors through $J/J^2=\\Omega_{A/k}$.",
-            "notation": [
-              {
-                "math": "$\\varphi$",
-                "lean": "D.liftKaehlerDifferential"
-              },
-              {
-                "math": "$J^2$ as a submodule of $J$",
-                "lean": "KaehlerDifferential.ideal R S • ⊤"
-              }
-            ],
-            "bookkeeping": "That $\\widetilde D$ vanishes on $J^2$ comes from `tensorProductTo_mul`, the formula $\\widetilde D(uv)=\\mu(u)\\widetilde D(v)+\\mu(v)\\widetilde D(u)$, since $\\mu$ vanishes on $J$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.1-s08-value",
-      "item": "6.1",
-      "label": "Step",
-      "title": "Recover the derivation",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Basic",
-          "declaration": "Derivation.liftKaehlerDifferential_comp",
-          "lines": [
-            303,
-            309
-          ],
-          "sha256": "59d409612f69bf50a53211afbc6e8517e75ee83c39823670fbeb33c5940667e2",
-          "title": "Recover the derivation",
-          "role": "key",
-          "context": {
-            "declaration": "Derivation.liftKaehlerDifferential_comp",
-            "lines": [
-              303,
-              309
-            ],
-            "sha256": "59d409612f69bf50a53211afbc6e8517e75ee83c39823670fbeb33c5940667e2",
-            "conclusion": "The induced map $\\varphi$ satisfies $\\varphi\\circ d=D$.",
-            "notation": [
-              {
-                "math": "$\\varphi$",
-                "lean": "D.liftKaehlerDifferential"
-              },
-              {
-                "math": "$D(1)=0$",
-                "lean": "D.map_one_eq_zero"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.2-s01-basis",
-      "item": "6.2",
-      "label": "Step",
-      "title": "Differentials of a polynomial algebra",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Kaehler.Polynomial",
-          "declaration": "KaehlerDifferential.mvPolynomialBasis",
-          "lines": [
-            63,
-            65
-          ],
-          "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-          "title": "Differentials of a polynomial algebra",
-          "role": "key",
-          "context": {
-            "declaration": "KaehlerDifferential.mvPolynomialBasis",
-            "lines": [
-              63,
-              65
-            ],
-            "sha256": "78801da88af90b996912439a36087d5c99ee6dc7604855ff4db4180876db7300",
-            "conclusion": "The module $\\Omega_{P/k}$ has a basis indexed by the variables.",
-            "notation": [
-              {
-                "math": "$P=k[X_s:s\\in S]$",
-                "lean": "MvPolynomial σ R"
-              }
-            ],
-            "bookkeeping": "The lemma `mvPolynomialBasis_apply` says that the basis vector at $s$ is $dX_s$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.3-s01-bijection",
-      "item": "6.3",
-      "label": "Step",
-      "title": "Lifts correspond to derivations",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
-          "declaration": "derivationToSquareZeroEquivLift",
-          "lines": [
-            116,
-            122
-          ],
-          "sha256": "36d54996c53b2a901f2b0224a6b18542695de0849a256c1f3becf6c584f25000",
-          "title": "Lifts correspond to derivations",
-          "role": "key",
-          "context": {
-            "declaration": "derivationToSquareZeroEquivLift",
-            "lines": [
-              116,
-              122
-            ],
-            "sha256": "36d54996c53b2a901f2b0224a6b18542695de0849a256c1f3becf6c584f25000",
-            "conclusion": "Derivations $A\\to I$ correspond bijectively to lifts of $f$.",
-            "notation": [
-              {
-                "math": "$k$, $A$, $B$",
-                "lean": "R, A, B"
-              },
-              {
-                "math": "$g$",
-                "lean": "IsScalarTower.toAlgHom R A B"
-              },
-              {
-                "math": "$I^2=0$",
-                "lean": "hI"
-              }
-            ],
-            "bookkeeping": "The given lift $g$ is recorded as an $A$-algebra structure on $B$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.3-s02-product",
-      "item": "6.3",
-      "label": "Step",
-      "title": "Multiply two values of the sum",
-      "span": "display",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
-          "declaration": "liftOfDerivationToSquareZero",
-          "lines": [
-            88,
-            94
-          ],
-          "sha256": "1060976d68ed8adda9d865e89e77e321e2e67c11a7e997a8c2cac187f4d4dbef",
-          "title": "Multiply two values of the sum",
-          "role": "key",
-          "context": {
-            "declaration": "liftOfDerivationToSquareZero",
-            "lines": [
-              81,
-              99
-            ],
-            "sha256": "7e6559f53a2ef22472617594ab1c3cb2256a09f6143df506f507681989a8057b",
-            "conclusion": "If $D$ is a derivation, then $g+D$ is multiplicative.",
-            "notation": [
-              {
-                "math": "$D$",
-                "lean": "f"
-              },
-              {
-                "math": "$g$",
-                "lean": "algebraMap A B"
-              },
-              {
-                "math": "$D(a)D(b)=0$",
-                "lean": "this"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.3-s03-leibniz",
-      "item": "6.3",
-      "label": "Step",
-      "title": "Multiplicativity is the Leibniz rule",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Derivation.ToSquareZero",
-          "declaration": "derivationToSquareZeroOfLift",
-          "lines": [
-            57,
-            69
-          ],
-          "sha256": "af3335e9f30a44487387bea01d463549c93725095dc6ac7495e2d5dff7687ce4",
-          "title": "Multiplicativity is the Leibniz rule",
-          "role": "key",
-          "context": {
-            "declaration": "derivationToSquareZeroOfLift",
-            "lines": [
-              48,
-              69
-            ],
-            "sha256": "da5aee3d89dee19d69228b06e216ba2b7c30ef6e162930b9800e1f31db9d3420",
-            "conclusion": "Conversely, the difference of two lifts satisfies the Leibniz rule.",
-            "notation": [
-              {
-                "math": "The second lift",
-                "lean": "f"
-              },
-              {
-                "math": "$D$",
-                "lean": "F"
-              }
-            ],
-            "bookkeeping": "The other direction is in `liftOfDerivationToSquareZero`, linked at the display above."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.4-s01-statement",
-      "item": "6.4",
-      "label": "Step",
-      "title": "Vanishing of differentials and uniqueness of lifts",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.iff_comp_injective",
-          "lines": [
-            115,
-            120
-          ],
-          "sha256": "c32c41d15fca984eaaa92f91739ca27dc74daba35289c2734add9e4659297c78",
-          "title": "Vanishing of differentials and uniqueness of lifts",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.iff_comp_injective",
-            "lines": [
-              115,
-              120
-            ],
-            "sha256": "c32c41d15fca984eaaa92f91739ca27dc74daba35289c2734add9e4659297c78",
-            "conclusion": "The module of differentials vanishes if and only if infinitesimal lifts are unique.",
-            "notation": [
-              {
-                "math": "$\\Omega_{A/k}=0$",
-                "lean": "FormallyUnramified R A"
-              },
-              {
-                "math": "Reduction of maps modulo $I$",
-                "lean": "(Ideal.Quotient.mkₐ R I).comp"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.4-s02-unique",
-      "item": "6.4",
-      "label": "Step",
-      "title": "No differentials, no second lift",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.comp_injective",
-          "lines": [
-            74,
-            80
-          ],
-          "sha256": "1404883a38008ed33628492edfd1aaae591f3679abb8a91e5a595ff11a0cb1d9",
-          "title": "No differentials, no second lift",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.comp_injective",
-            "lines": [
-              72,
-              80
-            ],
-            "sha256": "e9078d166a0c6a5e59e40a55b8e3ca3994d921c305935bb8fd33a28f181eb08d",
-            "conclusion": "The set of lifts is in bijection with $\\operatorname{Hom}_A(\\Omega_{A/k},I)$, which has one element.",
-            "notation": [
-              {
-                "math": "The two lifts",
-                "lean": "f₁, f₂"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.4-s03-two",
-      "item": "6.4",
-      "label": "Step",
-      "title": "Two lifts of the identity",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
-          "lines": [
-            105,
-            112
-          ],
-          "sha256": "f4e8fbdd366de35df890ff8c54c52d84def037593ccfb98a0535104b24a548e8",
-          "title": "Two lifts of the identity",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
-            "lines": [
-              83,
-              112
-            ],
-            "sha256": "ab859669dcf47760772c1cf96db8eae1518c5f6a714b3a2014968245f33a9b6f",
-            "conclusion": "Two lifts of $\\operatorname{id}_A$ to $(A\\otimes_kA)/J^2$ are equal.",
-            "notation": [
-              {
-                "math": "$(A\\otimes_kA)/J^2\\to A$",
-                "lean": "(TensorProduct.lmul' R (S := A)).kerSquareLift"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "6.4-s04-vanish",
-      "item": "6.4",
-      "label": "Step",
-      "title": "All differentials vanish",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
-          "lines": [
-            101,
-            104
-          ],
-          "sha256": "9837e88f7713d503b027de1966a7b94b765170fe4fe753bfe944dd483df2f75f",
-          "title": "All differentials vanish",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.iff_comp_injective_of_small",
-            "lines": [
-              83,
-              112
-            ],
-            "sha256": "ab859669dcf47760772c1cf96db8eae1518c5f6a714b3a2014968245f33a9b6f",
-            "conclusion": "If $\\Omega_{A/k}\\ne0$, then $\\operatorname{id}_A$ has two different lifts to $(A\\otimes_kA)/J^2$.",
-            "notation": [
-              {
-                "math": "Endomorphisms of $\\Omega_{A/k}$ as lifts of $\\operatorname{id}_A$",
-                "lean": "KaehlerDifferential.endEquiv R A"
-              }
-            ],
-            "bookkeeping": "Lean argues by contradiction. A nonzero module has two endomorphisms, zero and the identity; they correspond to the two lifts in the text."
           }
         }
       ],

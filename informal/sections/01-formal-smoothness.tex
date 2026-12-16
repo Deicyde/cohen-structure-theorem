@@ -42,9 +42,42 @@ class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$, and it is not zero in $B$.
 
 A field $K$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $K$ is separable.
 This holds in characteristic zero; in characteristic $p>0$ it means that every element is a
-$p$-th power.
+$p$-th power. We now prove that every field extension of a perfect field is formally smooth
+(\itemref{1.7}). The proof uses \itemref{1.4} in characteristic zero, and \itemref{1.5} and
+\itemref{1.6} in characteristic $p$.
 
-\begin{lemma}[id=1.4]{Lifting $p$-th powers}
+\begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
+\proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/K$ be a
+field extension, and let $S\subseteq L$ be algebraically independent over $K$. If $L$ is a separable
+algebraic extension of $E=K(S)$, then $L$ is formally smooth over $K$.}
+\end{mathlibresult}
+
+\begin{proofpassage}{1.4-newton}{Sketch of proof}{Newton's method}
+Let $f:L\longrightarrow B/I$ be a $K$-algebra homomorphism, for a $K$-algebra $B$ and an ideal
+$I\subseteq B$ with $I^2=0$.
+\proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{K[S]}$ has
+a lift $K[S]\longrightarrow B$,}
+\proofstep{1.4-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
+field $E$ of $K[S]$, because an element of $B$ that is a unit modulo $I$ is a unit.}
+\proofstep{1.4-s04-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
+$E$-algebra through it.}
+Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and let $b\in B$ lift $f(\alpha)$.
+\proofstep{1.4-s05-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$,}
+\proofstep{1.4-s06-derivative}{Separability makes the derivative a unit}{and $P'(b)$ is a unit
+because $P'(\alpha)\ne0$.}
+\proofstep{1.4-s07-newton}{Correct the lift to a root}{Since $I^2=0$, the element $b-P(b)/P'(b)$
+is a root of $P$, by one step of Newton's method,}
+\proofstep{1.4-s08-unique}{The root is unique}{and it is the only root of $P$ that lifts
+$f(\alpha)$.}
+\proofstep{1.4-s09-simple}{Define the lift on a simple extension}{So $f|_{E(\alpha)}$ has exactly
+one lift that is an $E$-algebra homomorphism.}
+\proofstep{1.4-s10-overlap}{The lifts are compatible}{These lifts are compatible by uniqueness,}
+\proofstep{1.4-s11-primitive}{Any two elements lie in a simple extension}{and any two elements of
+$L$ lie in some $E(\alpha)$ by the primitive element theorem,}
+\proofstep{1.4-s12-glue}{Glue the lifts}{so they glue to a lift of $f$.}
+\end{proofpassage}
+
+\begin{lemma}[id=1.5]{Lifting $p$-th powers}
 Let $p$ be a prime, let $B$ be a ring in which $p=0$, and let $I\subseteq B$ be an
 ideal with $I^2=0$. Then $\Phi(b+I)=b^p$ defines a ring homomorphism
 $\Phi:B/I\longrightarrow B$.
@@ -52,120 +85,86 @@ $\Phi:B/I\longrightarrow B$.
 \leanref{Ideal.Quotient.powLift_mk}
 \end{lemma}
 
-\begin{proofpassage}{1.4-descend}{Proof}{The Frobenius endomorphism}
-\proofstep{1.4-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
+\begin{proofpassage}{1.5-descend}{Proof}{The Frobenius endomorphism}
+\proofstep{1.5-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
 the map $b\mapsto b^p$ is a ring endomorphism of $B$.}
-\proofstep{1.4-s02-vanish}{The endomorphism vanishes on the ideal}{If $i\in I$, then $i^2=0$ and
+\proofstep{1.5-s02-vanish}{The endomorphism vanishes on the ideal}{If $i\in I$, then $i^2=0$ and
 hence $i^p=0$.}
 The endomorphism therefore factors through $B/I$.
 \end{proofpassage}
 
-\begin{theorem}[id=1.5]{Extensions of perfect fields}
+\begin{libraryresult}{lemma}{1.6}{Adjoining a $p$-th root}
+\proofstep{1.6-s01-statement}{A homomorphism extends to a $p$-th root}{Let $M\subseteq L$ be
+fields of characteristic $p>0$, let $B$ be a ring, and let $g:M\longrightarrow B$ be a ring
+homomorphism. Let $a\in L\setminus M$ with $a^p\in M$, and let $b\in B$ satisfy $b^p=g(a^p)$. Then $g$ extends to a
+ring homomorphism $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
+\end{libraryresult}
+
+\begin{proofpassage}{1.6-minimal}{Proof}{The minimal polynomial}
+\proofstep{1.6-s02-irreducible}{The minimal polynomial of the new element}{Over $L$, a monic factor
+of $X^p-a^p=(X-a)^p$ of degree $j$ with $0<j<p$ is $(X-a)^j$, and its coefficient $-ja$ of $X^{j-1}$
+is not in $M$, since $j$ is a unit of $M$ and $a\notin M$. So $X^p-a^p$ is irreducible over $M$,
+and it is the minimal polynomial of $a$.}
+\proofstep{1.6-s03-extend}{Extend to the simple extension}{Hence $M(a)\cong M[X]/(X^p-a^p)$, and
+$X\mapsto b$ defines $g'$, because $b^p=g(a^p)$.}
+\end{proofpassage}
+
+\begin{theorem}[id=1.7]{Extensions of perfect fields}
 Every field extension $L$ of a perfect field $K$ is formally smooth over $K$.
 \leanref{TauCeti.formallySmooth_of_perfectField}
 \end{theorem}
 
-\begin{proofpassage}{1.5-lift}{Proof}{Separability and Frobenius}
-Let $B$ be a $K$-algebra, let $I\subseteq B$ be an ideal with $I^2=0$, and let
-$f:L\longrightarrow B/I$ be a $K$-algebra homomorphism. We construct a lift $L\longrightarrow B$ of
-$f$.
-
+\begin{proofpassage}{1.7-lift}{Proof}{Separability and Frobenius}
 Suppose first that $K$ has characteristic zero.
-\proofstep{1.5-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
+\proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
 over $K$:} a subset that is algebraically independent over $K$ and such that $L$ is algebraic over
 $E=K(S)$.
-\proofstep{1.5-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
-characteristic zero, the algebraic extension $L/E$ is separable.}
-\proofstep{1.5-s03-polynomial}{Lift on the polynomial algebra}{The $K$-algebra $K[S]$ is a
-polynomial algebra, so $f|_{K[S]}$ has a lift $K[S]\longrightarrow B$ by \itemref{1.2}.}
-\proofstep{1.5-s04-fractions}{Extend the lift to the fraction field}{A nonzero element of $K[S]$
-is a unit in $L$, so its image in $B$ is a unit modulo $I$, hence a unit since $I$ is nilpotent.
-The lift therefore extends to a lift $E\longrightarrow B$ of $f|_E$.}
-\proofstep{1.5-s05-algebra}{Reduce to the extension over the intermediate field}{Regard $B$ as an
-$E$-algebra through this lift, which reduces to $f|_E$ modulo $I$. Then $f$ is an $E$-algebra
-homomorphism, and it suffices to lift it to an $E$-algebra homomorphism $L\longrightarrow B$.}
-
-Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and choose $b\in B$ lifting
-$f(\alpha)$.
-\proofstep{1.5-s06-approximate}{The chosen lift is a root modulo the ideal}{The class of $P(b)$ in
-$B/I$ is $P(f(\alpha))=f(P(\alpha))=0$, so $P(b)\in I$.}
-\proofstep{1.5-s07-derivative}{Separability makes the derivative a unit}{Since $P$ is separable,
-$P'(\alpha)\ne0$, so the class $f(P'(\alpha))$ of $P'(b)$ is a unit in $B/I$, and there is $u\in B$
-with $1+P'(b)u\in I$.}
-As $I^2=0$,
-\proofequation{1.5-s08-newton}{Correct the lift to a root}{
-  P\bigl(b+uP(b)\bigr)=P(b)+P'(b)uP(b)=\bigl(1+P'(b)u\bigr)P(b)=0.
-}
-\proofstep{1.5-s09-simple}{Define the lift on a simple extension}{Thus $\alpha\mapsto b+uP(b)$
-defines an $E$-algebra homomorphism $E(\alpha)\longrightarrow B$ lifting $f|_{E(\alpha)}$.}
-\proofstep{1.5-s10-unique}{The lift on a simple extension is unique}{It is the only such
-homomorphism: if $b'$ and $b'+\varepsilon$ are roots of $P$ lifting $f(\alpha)$, then
-$\varepsilon\in I$ and $0=P(b'+\varepsilon)=P'(b')\varepsilon$, so $\varepsilon=0$ because $P'(b')$
-is a unit.}
-\proofstep{1.5-s11-overlap}{The lifts are compatible}{By uniqueness, the lift on $E(\alpha)$
-restricts to the lift on $E(\beta)$ for every $\beta\in E(\alpha)$.}
-\proofstep{1.5-s12-primitive}{Any two elements lie in a simple extension}{Any two elements of $L$
-lie in some $E(\alpha)$ by the primitive element theorem,}
-\proofstep{1.5-s13-glue}{Glue the lifts}{so these lifts together define an
-$E$-algebra homomorphism $L\longrightarrow B$ lifting $f$.}
+\proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{Since $E$ has
+characteristic zero, the algebraic extension $L/E$ is separable,}
+\proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so $L$ is formally
+smooth over $K$ by \itemref{1.4}.}
 
 Now suppose that $K$ has characteristic $p>0$. The extension $L/K(S)$ may then be inseparable for every
-transcendence basis $S$, so we use the Frobenius map instead.
-\proofstep{1.5-s14-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
-\itemref{1.4} provides $\Phi:B/I\longrightarrow B$.
+transcendence basis $S$, so we use the Frobenius map instead. Let $B$ be a $K$-algebra, let
+$I\subseteq B$ be an ideal with $I^2=0$, and let $f:L\longrightarrow B/I$ be a $K$-algebra
+homomorphism. We construct a lift of $f$.
+\proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
+\itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
-\proofstep{1.5-s15-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
+\proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $K$ is perfect,
 $K=K^p\subseteq L^p$.}
-The Frobenius map $L\longrightarrow L^p$ is an isomorphism, so
-\proofequation[eq:1.5-psi]{1.5-s16-psi}{Define the lift on $p$-th powers}{
+A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The Frobenius map
+$L\longrightarrow L^p$ is an isomorphism, so
+\proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
   \psi:L^p\longrightarrow B,\qquad \psi(a^p)=\Phi(f(a))
 }
 is a ring homomorphism.
-\proofstep{1.5-s17-linear}{The lift is linear over the perfect field}{It is $K$-linear, since an
+\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{It is $K$-linear, since an
 element of $K$ has the form $c^p$ with $c\in K$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
-\proofstep{1.5-s18-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
+\proofstep{1.7-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 
-\proofstep{1.5-s19-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$,
+\proofstep{1.7-s09-family}{Order the partial lifts by extension}{Consider the pairs $(M,g)$,
 where $M$ is a field with $L^p\subseteq M\subseteq L$ and $g:M\longrightarrow B$ is a lift of
 $f|_M$ extending $\psi$, and order them by extension.}
-\proofstep{1.5-s20-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one
+\proofstep{1.7-s10-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one
 of them.}
-\proofstep{1.5-s21-chain}{Chains of partial lifts have upper bounds}{The union of a nonempty chain of
+\proofstep{1.7-s11-chain}{Chains of partial lifts have upper bounds}{The union of a nonempty chain of
 such pairs is again such a pair,}
-\proofstep{1.5-s22-zorn}{Choose a maximal partial lift}{so by Zorn's lemma there is a maximal pair
+\proofstep{1.7-s12-zorn}{Choose a maximal partial lift}{so by Zorn's lemma there is a maximal pair
 $(M,g)$.}
 
 Suppose that there is an element $a\in L\setminus M$.
-\proofstep{1.5-s23-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
-\proofstep{1.5-s24-irreducible}{The minimal polynomial of the new element}{Over $L$ we have
-$X^p-a^p=(X-a)^p$, so a monic factor of degree $j$ with $0<j<p$ is $(X-a)^j$. Its coefficient $-ja$
-of $X^{j-1}$ is not in $M$, because $j$ is a unit in $M$ and $a\notin M$. Hence $X^p-a^p$ is
-irreducible over $M$, and it is the minimal polynomial of $a$ over $M$.}
-\proofstep{1.5-s25-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
-\proofstep{1.5-s26-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.5-psi},
+\proofstep{1.7-s13-power}{The $p$-th power lies in the domain}{Then $a^p\in L^p\subseteq M$.}
+\proofstep{1.7-s14-choose}{Lift the value at the new element}{Choose $b\in B$ lifting $f(a)$.}
+\proofstep{1.7-s15-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.7-psi},
 $g(a^p)=\psi(a^p)=\Phi(f(a))=b^p$.}
-\proofstep{1.5-s27-extend}{Extend to the simple extension}{Hence $g$ extends to a homomorphism
-$g':M(a)\longrightarrow B$ with $g'(a)=b$.}
-\begin{center}
-\begin{tikzpicture}[x=2.7cm,y=1.1cm,>=stealth]
-  \node (M) at (0,1) {$M$};
-  \node (N) at (1,1) {$M(a)$};
-  \node (L) at (2,1) {$L$};
-  \node (B) at (1,0) {$B$};
-  \node (Q) at (2,0) {$B/I$};
-  \draw[{Hooks[right]}->] (M) -- (N);
-  \draw[{Hooks[right]}->] (N) -- (L);
-  \draw[->] (M) -- node[below left] {$\scriptstyle g$} (B);
-  \draw[->] (N) -- node[right] {$\scriptstyle g'$} (B);
-  \draw[->] (L) -- node[right] {$\scriptstyle f$} (Q);
-  \draw[->] (B) -- (Q);
-\end{tikzpicture}
-\end{center}
-\proofstep{1.5-s28-lifts}{The extension still lifts the given map}{The two composites
-$M(a)\longrightarrow B/I$ agree on $M$ and at $a$, so they are equal.}
-\proofstep{1.5-s29-contradiction}{Contradict maximality}{Thus $(M(a),g')$ is one
+\proofstep{1.7-s16-extend}{Adjoin the new element}{Hence $g$ extends to a homomorphism
+$g':M(a)\longrightarrow B$ with $g'(a)=b$, by \itemref{1.6}.}
+\proofstep{1.7-s17-lifts}{The extension still lifts the given map}{The reduction of $g'$
+modulo $I$ agrees with $f$ on $M$ and at $a$, hence on $M(a)$.}
+\proofstep{1.7-s18-contradiction}{Contradict maximality}{Thus $(M(a),g')$ is one
 of the pairs, contradicting the maximality of $(M,g)$.}
-\proofstep{1.5-s30-total}{The maximal lift is defined everywhere}{Therefore $M=L$, and $g$ is a lift
+\proofstep{1.7-s19-total}{The maximal lift is defined everywhere}{Therefore $M=L$, and $g$ is a lift
 of $f$.}
 \end{proofpassage}

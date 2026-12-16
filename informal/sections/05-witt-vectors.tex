@@ -9,8 +9,8 @@ characteristic of $\kappa$ is a prime $p$, and $p\ne0$ in $R$, as for the ring $
 integers. Such a ring has no coefficient field. Cohen's theorem replaces $\kappa$ by a complete
 discrete valuation ring (a local principal ideal domain that is not a field) with maximal ideal $(p)$
 and residue field $\kappa$~\cite{cohen}, \cite[pp.~24--25]{hochster}. When $\kappa$ is perfect, this ring is the
-ring $W(\kappa)$ of Witt vectors, the subject of this section. TauCeti does not treat mixed
-characteristic.
+ring $W(\kappa)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
+general case. TauCeti does not treat mixed characteristic.
 
 Fix a prime $p$. A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if the map
 $x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p^n$-th root
@@ -187,10 +187,3 @@ $R\longrightarrow R/\fm$ is the reduction $W(\kappa)\longrightarrow\kappa$, whic
 If $p=0$ in $R$, then $s$ factors through $W(\kappa)/pW(\kappa)=\kappa$, and we recover
 \itemref{4.1} with the coefficient field of \itemref{5.4}. For $R=\Zp[\sqrt p]$ and $x_1=\sqrt p$,
 the map $\varphi:\ps\Zp X\longrightarrow R$ has kernel $(X^2-p)$.
-
-If $\kappa$ is not perfect, $W(\kappa)$ is replaced by a \emph{Cohen ring}: a complete discrete
-valuation ring with maximal ideal $(p)$ and residue field $\kappa$. It exists, and it maps to every
-complete local ring with residue field $\kappa$, but the map depends on choices, as the coefficient
-field does in \itemref{2.4}. With a Cohen ring in place of $W(\kappa)$, and without the uniqueness
-of $s$, \itemref{5.9} holds for every residue field of
-characteristic $p$~\cite[pp.~23--25]{hochster}, \cite[Tag~032A]{reference}.
