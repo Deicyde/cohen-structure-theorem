@@ -68,12 +68,12 @@
 \section*{Introduction}
 
 Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient
-of a ring of formal power series over a field or a discrete valuation ring. We prove
-it when $R$ contains a field, following the proof formalized in the Lean library
-TauCeti~\cite{library}, and sketch the general case. The
-\href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer} connects statements and
-proof steps to Lean code~\cite{axiom,mathlib,library}, and every example is proved in
-Lean~\cite{examples}.
+of a ring of formal power series over a field or a discrete valuation ring. We prove it; when $R$
+contains no field, the proof cites two facts about discrete valuation rings. This PDF is meant to
+be read with the \href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, which
+shows the Lean formalizations of its statements and proofs. We follow the code in
+TauCeti~\cite{library} for the case where $R$ contains a field, Axiom's formalization of the Stacks
+project~\cite{axiom} for the general case, and our own repository~\cite{examples} for the examples.
 
 \begin{introremark}
 The theorem is a local analogue of the fact that a finitely generated algebra over a field $k$ is a
@@ -102,10 +102,10 @@ quotients $R/\fm^n$, one power of $\fm$ at a time, and so finds a coefficient fi
 
 A ring such as $\Zp$ contains no field, since $p\ne0$ in $\Zp$ but $p=0$ in its residue field
 $\Fp$. Cohen's theorem then takes its coefficients from a complete discrete valuation ring with
-maximal ideal $(p)$ and residue field $K$, such as $\Zp$ when $K=\Fp$. Section~\ref{sec:5}
-constructs this ring when $K$ is perfect, as the ring $W(K)$ of Witt vectors, and
-Section~\ref{sec:6} sketches the general case (\itemref{6.4}) and its consequences for regular
-rings (\itemref{6.5}) and domains (\itemref{6.6}).
+maximal ideal $(p)$ and residue field $K$, such as $\Zp$ when $K=\Fp$. When $K$ is perfect, this is
+the ring $W(K)$ of Witt vectors, and Section~\ref{sec:5} maps it to $R$. Section~\ref{sec:6}
+proves the general case (\itemref{6.4}) and sketches its consequences for regular rings
+(\itemref{6.5}) and domains (\itemref{6.6}).
 
 \input{sections}
 

@@ -25,9 +25,9 @@ definition it illustrates, as a numbered example, and compute something in it.
 
 The title is "The Cohen Structure Theorem", with no mention of a library.
 
-The paper is about the mathematics. The introduction names TauCeti as the source
-of the proof and cites, by number only, the three libraries that the links
-lead to. Elsewhere,
+The paper is about the mathematics. The introduction names the sources of the
+Lean code: TauCeti for rings that contain a field, the formalization of the
+Stacks project for the general case, and the examples repository. Elsewhere,
 do not say which library has a statement or how a library defines a notion:
 the viewer shows that beside the text. In particular the text does not give Mathlib's definition of a formally
 smooth algebra, by differentials and the naive cotangent complex. The lifting
@@ -354,9 +354,18 @@ had the longer clause "over $K$ if $R$ contains a field, and over a complete
 discrete valuation ring otherwise" cut in version 16, and in version 18
 accepted the words "over a field or a discrete valuation ring" in its place:
 without them the sentence holds for every ring, since $R=R[[X]]/(X)$. Do not
-lengthen it; Theorems 4.2 and 6.4 give the details. Then come the source of the proof, the sentence that Sections 5
-and 6 sketch the general case, the viewer, and the clause that every example
-is proved in Lean, which cites the examples repository. The Remark that follows holds
+lengthen it; Theorems 4.2 and 6.4 give the details. Then comes "We prove it; when $R$ contains no
+field, the proof cites two facts about discrete valuation rings". Version 24
+said that the paper sketches the general case, and the author asked "don't we
+prove the more general case too?": Theorem 6.4 has a proof, and only the two
+facts in the sketch of 6.3 are cited. In version 26 the author replaced the
+sentence on the viewer, which they called slop, with their own two sentences:
+the PDF is meant to be read with the Literature Links viewer, which shows the
+Lean formalizations of its statements and proofs, and the paper follows the
+code in TauCeti for rings that contain a field, the formalization of the
+Stacks project for the general case, and its own repository for the examples.
+The viewer sentence does not say "each statement", since 1.1, 2.1, 5.4, 5.7
+and 5.9 have no Lean statement. The Remark that follows holds
 the analogies; the rest of the introduction gives the organization of the
 paper: the coefficient field as the gap in the analogy (2.5, 2.6), what
 Sections 1 to 4 do for rings that contain a field, and Sections 5 and 6 for
@@ -539,8 +548,8 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   $L/k$ and $k$-algebra homomorphisms. The text leaves $k$ out: a ring
   homomorphism that extends a $k$-linear one is $k$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
-  introduction says that the paper follows TauCeti's proof for rings that contain
-  a field and sketches the general case.
+  introduction says that the paper follows TauCeti's code for rings that contain
+  a field and the formalization of the Stacks project for the general case.
   Section 5 links to Mathlib, and Section 6 to the formalization of the
   Stacks project.
 - In Section 6, $p$ is the characteristic of $K$, a prime or zero, so that
@@ -611,16 +620,17 @@ the text uses and does not prove, for an example taken from a source, and
 once for a source that a section follows. A statement that the text proves,
 or that the viewer links to Lean, carries no citation. The citations are:
 
-- The introduction: Cohen for the theorem, TauCeti for the proof, and one citation
-  of the three libraries that the links lead to: TauCeti, Mathlib, and the
-  formalization of the Stacks project, to which most of Section 6 is linked.
+- The introduction: Cohen for the theorem, and the sources of the Lean code:
+  TauCeti, the formalization of the Stacks project, to which most of Section 6
+  is linked, and the examples repository.
 - Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
   of the title.
 - Example 2.4 no longer cites Hochster's notes, p. 13: since version 22 the
   remark after it says when the coefficient field is unique.
 - Example 2.5: Hochster's notes, pp. 2--3, the source of the example.
-- After 5.5: Rabinoff's notes, as a whole, for the construction of Witt
-  vectors, which the text omits.
+- After 5.5: Mathlib and Rabinoff's notes, as a whole, for the construction of
+  Witt vectors, which the text omits. This is the only citation of Mathlib, which
+  the author asked the text not to name.
 - The head of Section 6: Hochster's notes, pp. 8 and 18--26, for the proofs
   that the section omits.
 - The sketch of 6.3: Tags 0328 and 0329, the two facts that it does not prove.

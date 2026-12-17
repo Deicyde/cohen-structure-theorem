@@ -2,8 +2,8 @@
 
 An expository paper on Cohen's structure theorem for complete local rings.
 For rings that contain a field, it follows the proof formalized in
-[TauCeti](https://github.com/TauCetiProject/TauCeti); the general case is
-sketched. Statements and selected proof steps link directly to their Lean
+[TauCeti](https://github.com/TauCetiProject/TauCeti); the proof of the general
+case cites two facts about discrete valuation rings. Statements and selected proof steps link directly to their Lean
 counterparts through [Literature Links](https://mathlib-initiative.github.io/literature-links/).
 
 TauCeti does not cover rings that contain no field, so most statements of
@@ -14,7 +14,7 @@ by Axiom Math. Every worked example is proved in Lean in
 sentences links to the proof.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v25/cohen-tauceti.pdf) ·
+[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v26/cohen-tauceti.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |
