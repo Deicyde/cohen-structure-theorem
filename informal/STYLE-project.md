@@ -25,7 +25,7 @@ definition it illustrates, as a numbered example, and compute something in it.
 
 The title is "The Cohen Structure Theorem", with no mention of a library.
 
-The paper is about the mathematics. The opening names TauCeti as the source
+The paper is about the mathematics. The introduction names TauCeti as the source
 of the proof and cites, by number only, the three libraries that the links
 lead to. Elsewhere,
 do not say which library has a statement or how a library defines a notion:
@@ -159,6 +159,30 @@ variable sent to $p$ can be omitted, which the remark after 6.5 repeats. The
 definition of a regular local ring stays before 6.5, because the course may
 not have covered regular rings.
 
+In version 24 the author asked for an introduction and for the text to be
+humanized, with the analogy to polynomial rings "best left as a remark for
+the intro". The paper now opens with an unnumbered section, Introduction
+(`\section*`, so that no number of a section or result changes). Its first
+paragraph is the old opening. An unnumbered Remark (`introremark`, defined in
+`main.tex` in the style of the numbered remarks) holds the analogy with
+polynomial rings, the analogy of 6.6 with Noether normalization, and the
+geometric meaning of 6.5, with 4.4 as its instance; the last two closed
+Section 6 until version 23. Three paragraphs then give the organization: the
+gap in the analogy, the coefficient field, with 2.5 and 2.6; Sections 1 to 4
+for rings that contain a field, with what each section does; and mixed
+characteristic, with Sections 5 and 6. The prose of the sections was rewritten
+to say why each step comes, with fewer asides in parentheses. Section 1 opens
+with one Newton step in the completion of the ring of 2.5, to show why square
+zero makes lifting work, and 2.6 refers back to it; the paragraph on perfect
+fields says how 1.4 to 1.7 fit together; Sections 3 and 4 open with what they
+add. To keep ten pages, the remark after 2.4 keeps only the case of uniqueness
+(its construction of infinitely many coefficient fields was cut), Section 6
+has no closing paragraph, and many sentences were shortened. Section headings
+have less space around them, close to amsart; a proof passage has 6pt above
+it, the amsthm default, instead of $.8$ of a line; and the references print
+their URLs without `https://`. Tighter spacing around statements was tried and
+gained nothing, since the pages already use the full shrink of that glue.
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
@@ -174,6 +198,8 @@ could be a fourth lemma, at the cost of about four lines.
 
 1. Open with how Sections 1 and 2 serve the theorem: the identity of $K$ is
    lifted along the ideals $\fm^n/\fm^{n+1}$ of square zero, one at a time.
+   One Newton step in the completion of the ring of 2.5 shows why square
+   zero makes lifting work.
    Define formal smoothness and formal unramifiedness in one numbered
    definition (1.1), as above, and end it with the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
@@ -202,8 +228,9 @@ could be a fourth lemma, at the cost of about four lines.
    Examples 2.5 and 2.6 were one example until version 19, when the author
    asked for it to be split in two. Do not merge them. Each example makes
    one point. Example 2.4 also identifies its two sections, modulo $x^2$,
-   with the lifts of 1.8, and the remark after it says when a coefficient
-   field is unique.
+   with the lifts of 1.8, and the remark after it says that a complete $R$
+   has at most one coefficient field when $K$ is algebraic over $\Q$ or
+   perfect of characteristic $p$.
 3. Say first how the theorem will be used. Evaluate power series at
    generators of an ideal, and prove surjectivity by successive
    approximation, one degree at a time. The proof uses congruences modulo
@@ -212,7 +239,7 @@ could be a fourth lemma, at the cost of about four lines.
 4. The title is "The structure theorem for rings containing a field"; until
    version 22 it was "The Cohen structure theorem", the name of 6.4.
    Open with what Sections 2 and 3 contribute; the analogy with polynomial
-   rings is in the opening sentence of the paper. Combine the two
+   rings is in the remark of the introduction. Combine the two
    constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
    Noetherian ones, give $n$ by Nakayama's lemma, and deduce
    $\ker\varphi\subseteq(X_1,\dots,X_n)^2$.
@@ -251,9 +278,10 @@ could be a fourth lemma, at the cost of about four lines.
    the sketch, with $\ps\Zp X/(pX)$ to show why "domain" matters only in mixed
    characteristic. The section opens with
    the reason that Section 5 is not enough, since $W(K)$ needs a perfect
-   $K$, and closes with the cusp as a module over $\ps K{t^2}$, the analogy
-   of 6.6 with Noether normalization, and the geometric meaning of 6.5, of
-   which 4.4 is the case $d=1$. The
+   $K$, and closes with the examples after the sketch of 6.6, among them the
+   cusp as a module over $\ps K{t^2}$. The analogy of 6.6 with Noether
+   normalization, and the geometric meaning of 6.5, of which 4.4 is the case
+   $d=1$, are in the remark of the introduction. The
    uniqueness of the coefficient ring for perfect $K$ goes through 5.7, which
    holds for every complete local ring; 5.9 needs generators of $\fm$.
    Each sentence of the statements of 6.4 and 6.5 is a linked
@@ -313,18 +341,20 @@ results and proofs"). All four kinds are listed under
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
 
-The paper opens with one paragraph under the title, with no heading and no
-diagram. Keep it short. Its first sentence states the theorem in general and
+The paper opens with an unnumbered Introduction, with no diagram. Keep its
+first paragraph short. Its first sentence states the theorem in general and
 in one clause: a complete Noetherian local ring is a quotient of a ring of
 formal power series over a field or a discrete valuation ring. The author
 had the longer clause "over $K$ if $R$ contains a field, and over a complete
 discrete valuation ring otherwise" cut in version 16, and in version 18
 accepted the words "over a field or a discrete valuation ring" in its place:
 without them the sentence holds for every ring, since $R=R[[X]]/(X)$. Do not
-lengthen it; Theorems 4.2 and 6.4 give the details. Then come the two parts of the proof for rings that contain a
-field, with the sections that prove them, the source of the proof, the
-sentence that Sections 5 and 6 sketch the general case, and the viewer.
-Do not present the paper as an account of the equal characteristic case only.
+lengthen it; Theorems 4.2 and 6.4 give the details. Then come the source of the proof, the sentence that Sections 5
+and 6 sketch the general case, and the viewer. The Remark that follows holds
+the analogies; the rest of the introduction gives the organization of the
+paper: the coefficient field as the gap in the analogy (2.5, 2.6), what
+Sections 1 to 4 do for rings that contain a field, and Sections 5 and 6 for
+mixed characteristic. Do not present the paper as an account of the equal characteristic case only.
 Introduce each letter where it is needed, without a section that only
 collects notation.
 
@@ -374,7 +404,7 @@ existence the sentence asserts; a hooked arrow is an inclusion and a
 two-headed arrow a surjection. Label an arrow with `\scriptstyle`. The remark
 after 6.4 draws no diagram.
 The environment keeps a diagram on the page of the line that leads to it, and
-inside a statement it also keeps the lines after it there. The opening has no
+inside a statement it also keeps the lines after it there. The introduction has no
 diagram: the author had it moved into the text.
 
 Draw one step, not the whole construction. Versions 13 to 16 drew the tower
@@ -503,7 +533,7 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   $L/k$ and $k$-algebra homomorphisms. The text leaves $k$ out: a ring
   homomorphism that extends a $k$-linear one is $k$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
-  opening says that the paper follows TauCeti's proof for rings that contain
+  introduction says that the paper follows TauCeti's proof for rings that contain
   a field and sketches the general case.
   Section 5 links to Mathlib, and Section 6 to the formalization of the
   Stacks project.
@@ -575,13 +605,13 @@ the text uses and does not prove, for an example taken from a source, and
 once for a source that a section follows. A statement that the text proves,
 or that the viewer links to Lean, carries no citation. The citations are:
 
-- The opening: Cohen for the theorem, TauCeti for the proof, and one citation
+- The introduction: Cohen for the theorem, TauCeti for the proof, and one citation
   of the three libraries that the links lead to: TauCeti, Mathlib, and the
   formalization of the Stacks project, to which most of Section 6 is linked.
 - Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
   of the title.
 - Example 2.4 no longer cites Hochster's notes, p. 13: since version 22 the
-  remark after it proves when the coefficient field is unique.
+  remark after it says when the coefficient field is unique.
 - Example 2.5: Hochster's notes, pp. 2--3, the source of the example.
 - After 5.5: Rabinoff's notes, as a whole, for the construction of Witt
   vectors, which the text omits.

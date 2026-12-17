@@ -1,5 +1,5 @@
-A complete local ring containing a field is not given as an algebra over its residue field.
-Section~\ref{sec:2} makes it one, and Section~\ref{sec:3} then maps a power series ring onto it.
+Combining Sections~\ref{sec:2} and~\ref{sec:3}, we can now prove the theorem for rings that contain a
+field.
 
 \begin{theorem}[id=4.1]{A section and a surjective ring homomorphism}
 Suppose that \hypCompleteLocal, and let $x_1,\dots,x_n$ generate $\fm$. Then there are a section $s:K\longrightarrow R$ of the residue
@@ -46,11 +46,11 @@ of $\fm$,}
 $\varphi(X_i)=x_i$ generate $\fm$.}
 \end{proofpassage}
 
-In particular, $R$ is then Noetherian, as a quotient of $\pow K$; conversely, $\fm$ is finitely
-generated if $R$ is Noetherian. By Nakayama's lemma, $n=\dim_K\fm/\fm^2$, so the $x_i$ give a
-basis of $\fm/\fm^2$. Hence an element of $\ker\varphi$ has no constant or linear terms:
+In particular, $R$ is Noetherian, as a quotient of $\pow K$; conversely, $\fm$ is finitely
+generated if $R$ is Noetherian. By Nakayama's lemma, $n=\dim_K\fm/\fm^2$, so the $x_i$ reduce to a
+basis of $\fm/\fm^2$, and no element of $\ker\varphi$ has a constant or linear term:
 $\ker\varphi\subseteq(X_1,\dots,X_n)^2$. The kernel is zero exactly when $R$ is regular
-(\itemref{6.5}); in \itemref{4.3} it is $(Y^2-X^3)$.
+(\itemref{6.5}); in the next example it is $(Y^2-X^3)$.
 
 \named\begin{textresult}{example}{4.3}{A cusp}
 Let $K$ be a field, and let $R\subseteq\ps Kt$ be the ring of power series with no term of degree

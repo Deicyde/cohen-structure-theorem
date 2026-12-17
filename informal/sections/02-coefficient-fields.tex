@@ -78,15 +78,8 @@ field that does not contain $t$, because its only element with residue $t$ is $t
 $x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.
 \end{textresult}
 
-\itemref{2.4} is typical. Let $R$ contain a field but not be one. If $K$ is algebraic over $\Q$, or
-perfect of characteristic $p$, it is formally unramified over its prime field (sketch of
-\itemref{1.4} with $S=\emptyset$; proof of \itemref{1.7}), so $R$ has exactly one coefficient field
-(\itemref{2.2}). Otherwise it has infinitely many. Take a section $s$, some $a\in K$
-transcendental over $\Q$ or not a $p$-th power, and $y\in\fm\setminus\fm^2$ (if $\fm=\fm^2$, then
-$\fm=\bigcap_n\fm^n=0$). For each $c\in K$, lifting as in \itemref{2.2} gives a section $s_c$ with
-$s_c(a)\equiv s(a)+s(c)y\pmod{\fm^2}$: put $a$ in the set $S$ of \itemref{1.4}, or start the Zorn
-argument of \itemref{1.7} from $K^p(a)$ by \itemref{1.6}, as $y^p\in\fm^2$. The $s_c$ are
-distinct, and so are their images, as a section is determined by its image.
+If $K$ is algebraic over $\Q$ or perfect of characteristic $p$, then $K$ is formally unramified over its
+prime field (see \itemref{1.4} and \itemref{1.7}), so a complete $R$ has at most one coefficient field.
 
 \named\begin{textresult}{example}{2.5}{Completeness is needed}
 Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
@@ -104,21 +97,20 @@ $u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
 $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
 satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
-$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent $s_1(i),s_2(i),\dots$ for the
-lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, unique by the sketch of
-\itemref{1.4}. Each value comes from the one before by a step of Newton's method for $T^2+1$, as in
-that sketch; the first step is $x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.
+$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values $s_1(i),s_2(i),\dots$
+of the lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, and each comes from the one
+before by the Newton step at the start of Section~\ref{sec:1}; the first step is
+$x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.
 \end{textresult}
 
 \begin{textresult}{example}{2.7}{No coefficient field contains the given field}
-Every perfect subfield of a complete local ring lies in a coefficient field, by Theorems~\ref{item:1.7} and~\ref{item:2.2}; so in
-characteristic $0$, every subfield does. In characteristic $p$, an imperfect one need not.
-Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero,
-then the series $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a unit of $R$, and $R$ contains
-the field $k=\Fp(t)$. The residue
-of $t$ is $\tau^p$. A coefficient field that contains $t$ also contains an element $\tau+w$ with
-$w\in(u)$, the one with residue $\tau$. Then $(\tau+w)^p=\tau^p+w^p$ and $t$ have the same
-residue, so they are equal, and $u=-w^p\in(u^p)$, which is false. So no coefficient field contains
-$k$. By \itemref{2.2}, $K=\Fp(\tau)$ is therefore not formally smooth over $\Fp(\tau^p)$, the image of $k$: the hypothesis that $k$ is perfect cannot be dropped from \itemref{1.7}, and this
-is why the proof of \itemref{2.3} replaces $k$ by $\Fp$.
+By Theorems~\ref{item:1.7} and~\ref{item:2.2}, every perfect subfield of a complete local ring lies
+in a coefficient field. An imperfect one need not. Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
+$t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero, then $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a
+unit, and $R$ contains the field $k=\Fp(t)$. A coefficient field that contains $t$ also contains an
+element $\tau+w$ with $w\in(u)$. Then
+$(\tau+w)^p=\tau^p+w^p$ and $t$ both have residue $\tau^p$, so they are equal, and
+$u=-w^p\in(u^p)$, which is false. So no coefficient field contains $k$. By \itemref{2.2}, $K$ is
+not formally smooth over the image $\Fp(\tau^p)$ of $k$; \itemref{1.7} needs $k$ to be perfect,
+which is why the proof of \itemref{2.3} uses $\Fp$.
 \end{textresult}

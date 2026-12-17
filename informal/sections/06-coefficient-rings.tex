@@ -1,9 +1,9 @@
 Let $(R,\fm,K)$ be a complete local ring, and let $p$ be the characteristic of $K$, a prime number
 or zero. \itemref{5.9} needs $K$ to be perfect: Witt vectors exist for every $K$, but
-$W(K)/pW(K)\cong K$ only when $K$ is perfect. In
-general, for $p>0$, a complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$ takes the
-place of $W(K)$, and the successive lifting of \itemref{2.2} maps it to $R$. For the proofs that
-this section omits, see Hochster's notes~\cite[pp.~8, 18--26]{hochster}.
+$W(K)/pW(K)\cong K$ only when $K$ is perfect. In general, for $p>0$, a complete discrete valuation
+ring with maximal ideal $(p)$ and residue field $K$ takes the place of $W(K)$, and the successive
+lifting of \itemref{2.2} maps it to $R$. For the proofs that this section omits, see Hochster's
+notes~\cite[pp.~8, 18--26]{hochster}.
 
 \begin{stacksresult}{definition}{6.1}{Coefficient rings}
 \proofstep{6.1-s01-definition}{The definition of a coefficient ring}{A \emph{coefficient ring} of
@@ -11,9 +11,9 @@ $R$ is a subring $V\subseteq R$ that is a complete local ring with maximal ideal
 that the residue map sends onto $K$.}
 \end{stacksresult}
 
-Since $V$ is complete, every nonzero element of $V$ is a unit times a power of $p$. If $p=0$ in $R$,
-that is, if $R$ contains a field, then $V$ is a field, so the coefficient rings of $R$ are its
-coefficient fields (\itemref{2.1}). If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
+There are three kinds of coefficient rings. Since $V$ is complete, every nonzero element of $V$ is
+a unit times a power of $p$. If $p=0$ in $R$, that is, if $R$ contains a field, then $V$ is a field,
+and the coefficient rings of $R$ are its coefficient fields. If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
 valuation ring with maximal ideal $(p)$, like $\Zp$ in $\ps\Zp X$ or in $\Zp[\sqrt p]$. Otherwise the only
 ideals of $V$ are the $(p^i)$, as in $\Z/p^2\Z$, a coefficient ring of itself.
 
@@ -62,11 +62,10 @@ $s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.
 
 The ring $C$ is determined by $K$ up to isomorphism: if $C'$ is another such ring, the sketch
 gives ${s:C\longrightarrow C'}$, which is injective, and surjective because $C'=s(C)+pC'$ and $C$ is
-complete. A coefficient ring of $R$
-need not be unique (\itemref{6.2}). It is unique if $K$ is perfect and $p>0$, extending \itemref{5.4}:
-each coefficient ring $V$ is the image of the homomorphism $W(K)\longrightarrow V$ of \itemref{5.7}
-that induces the identity of $K$, surjective by the argument just given, and by \itemref{5.9} there
-is only one such homomorphism to $R$.
+complete. A coefficient ring need not be unique (\itemref{6.2}), but it is when $K$ is perfect and
+$p>0$: by the same argument, every coefficient ring $V$ is the image of the map
+$W(K)\longrightarrow V$ of \itemref{5.7} inducing the identity of $K$, and by \itemref{5.9}
+only one map $W(K)\longrightarrow R$ does so.
 
 \named\begin{stacksresult}{theorem}{6.4}{The Cohen structure theorem}
 \proofstep{6.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
@@ -87,7 +86,7 @@ residue map is the reduction $C\longrightarrow K$, which is surjective, so \item
 and $I=\fm$ gives the surjection $\varphi$.}
 \end{proofpassage}
 
-Here $s$ need not be injective: for $R=\Z/p^2\Z$ and $x_1=p$, we get $\ker\varphi=(X-p,p^2)$ in
+The map $s$ need not be injective. For $R=\Z/p^2\Z$ and $x_1=p$, we get $\ker\varphi=(X-p,p^2)$ in
 $\ps\Zp X$, since every series is congruent modulo $X-p$ to its value at $p$.
 
 A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is
@@ -133,9 +132,3 @@ $A$, $\dim A=d$, so the map onto $A$ is injective, as in \itemref{6.5}.
 For example, the ring of \itemref{4.3} is free on $1,t^3$ over $\ps K{t^2}$, and $\Zp[\sqrt p]$
 on $1,\sqrt p$ over $\Zp$. Only $x_1=p$ needs $R$ to be a domain: $\ps\Zp X/(pX)$ has
 dimension $1$ but is not finite over $\Zp$.
-
-Theorems~\ref{item:6.4} and~\ref{item:6.6} are local analogues of writing a finitely generated
-algebra as a quotient of a polynomial ring and of Noether normalization. Geometrically, the local
-ring of a variety at a nonsingular point is regular, so by \itemref{6.5} its completion is a power
-series ring over the residue field, as at the point $x^2+1=0$ of the affine line over $\mathbb R$,
-where it is $\ps{\mathbb C}X$ (\itemref{4.4}).

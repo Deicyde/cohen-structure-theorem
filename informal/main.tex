@@ -47,6 +47,15 @@
 \usepackage{fcmarkers}
 \usepackage{notation}
 \usepackage{proofsteps}
+% An unnumbered remark in the introduction, in the style of the numbered remarks.
+\theoremstyle{fcremark}
+\newtheorem*{introremark}{Remark}
+\theoremstyle{plain}
+% Section headings with less space around them than the article class gives, close to amsart.
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-2ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\normalfont\Large\bfseries}}
+\makeatother
 
 \title{The Cohen Structure Theorem}
 \author{Jack McCarthy}
@@ -56,16 +65,46 @@
 
 \maketitle
 
-Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ with residue
-field $K$ is a quotient of a ring of formal power series over a field or a discrete valuation
-ring, just as a finitely generated algebra over a field is a quotient of a polynomial ring. When $R$ contains a field, the proof has two parts: $R$ contains a field that maps
-isomorphically onto $K$ (Sections~\ref{sec:1} and~\ref{sec:2}), and every element of $R$ is the
-value of a power series over that field at generators $x_1,\dots,x_n$ of the maximal ideal
-(Sections~\ref{sec:3} and~\ref{sec:4}). We follow
-the proof formalized in the Lean library TauCeti~\cite{library}, and sketch the general case in
-Sections~\ref{sec:5} and~\ref{sec:6}. The
+\section*{Introduction}
+
+Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient
+of a ring of formal power series over a field or a discrete valuation ring. We prove
+it when $R$ contains a field, following the proof formalized in the Lean library
+TauCeti~\cite{library}, and sketch the general case. The
 \href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer} connects statements and
 proof steps to Lean code~\cite{axiom,mathlib,library}.
+
+\begin{introremark}
+The theorem is a local analogue of the fact that a finitely generated algebra over a field $k$ is a
+quotient of a polynomial ring over $k$. Power series take the place of polynomials because $R$ is
+complete, and \itemref{6.6} is likewise a local analogue of Noether normalization. Geometrically,
+the local ring of a variety at a nonsingular point is regular, so by \itemref{6.5} its completion is
+a power series ring over the residue field: at the point $x^2+1=0$ of the affine line over
+$\mathbb R$, it is $\ps{\mathbb C}X$ (\itemref{4.4}).
+\end{introremark}
+
+The analogy has one gap: an algebra over $k$ comes with its field of coefficients, but $R$ does
+not. If $R$ contains a \emph{coefficient field}, a subfield that maps isomorphically onto the residue
+field $K$ of $R$, then every element of $R$ is a power series in generators $x_1,\dots,x_n$ of the
+maximal ideal $\fm$, with coefficients in that field. But a local ring need not contain a copy of
+its residue field: the localization of $\mathbb R[x]$ at $x^2+1$ has residue field $\mathbb C$ and
+no square root of $-1$ (\itemref{2.5}). Its completion does have one, found by Newton's method
+(\itemref{2.6}).
+
+Sections~\ref{sec:1} to~\ref{sec:4} prove the theorem when $R$ contains a field.
+Section~\ref{sec:1} shows that homomorphisms from an extension of a perfect field lift along ideals
+of square zero (\itemref{1.7}), by Newton's method in characteristic zero and by the Frobenius map
+in characteristic $p$. Section~\ref{sec:2} uses this to lift the identity of $K$ through the
+quotients $R/\fm^n$, one power of $\fm$ at a time, and so finds a coefficient field
+(\itemref{2.3}). Sections~\ref{sec:3} and~\ref{sec:4} then evaluate power series at the $x_i$
+(\itemref{4.2}).
+
+A ring such as $\Zp$ contains no field, since $p\ne0$ in $\Zp$ but $p=0$ in its residue field
+$\Fp$. Cohen's theorem then takes its coefficients from a complete discrete valuation ring with
+maximal ideal $(p)$ and residue field $K$, such as $\Zp$ when $K=\Fp$. Section~\ref{sec:5}
+constructs this ring when $K$ is perfect, as the ring $W(K)$ of Witt vectors, and
+Section~\ref{sec:6} sketches the general case (\itemref{6.4}) and its consequences for regular
+rings (\itemref{6.5}) and domains (\itemref{6.6}).
 
 \input{sections}
 
@@ -76,21 +115,21 @@ proof steps to Lean code~\cite{axiom,mathlib,library}.
   rings, \emph{Trans. Amer. Math. Soc.} \textbf{59} (1946), 54--106.
 \bibitem{hochster} M. Hochster, \emph{The structure theory of complete local rings}, lecture notes,
   University of Michigan,
-  \url{https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2026/04/Structure.pdf}.
+  \href{https://sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2026/04/Structure.pdf}{\nolinkurl{sites.lsa.umich.edu/hochster/wp-content/uploads/sites/1337/2026/04/Structure.pdf}}.
 \bibitem{axiom} K. Lau, B. Nugent, A. A. Swaminathan and Y. Xie, \emph{The Stacks Project in
-  Lean}, Axiom Math, \url{https://github.com/AxiomMath/Stacks}, commit
+  Lean}, Axiom Math, \href{https://github.com/AxiomMath/Stacks}{\nolinkurl{github.com/AxiomMath/Stacks}}, commit
   \href{https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e}{\texttt{0fda22615cc6}}.
 \bibitem{mathlib}
-  The mathlib community, \emph{Mathlib}, the mathematical library of Lean~4,
-  \url{https://github.com/leanprover-community/mathlib4}, commit
+  The mathlib community, \emph{Mathlib},
+  \href{https://github.com/leanprover-community/mathlib4}{\nolinkurl{github.com/leanprover-community/mathlib4}}, commit
   \href{https://github.com/leanprover-community/mathlib4/tree/1b1ccf4b088b32fa3f23f2de1127433254a81e1e}{\texttt{1b1ccf4b088b}}.
 \bibitem{rabinoff} J. Rabinoff, The theory of Witt vectors,
   \href{https://arxiv.org/abs/1409.7445}{arXiv:1409.7445}, 2014.
 \bibitem{reference} The Stacks project authors, \emph{The Stacks project},
-  \url{https://stacks.math.columbia.edu}, 2026.
+  \href{https://stacks.math.columbia.edu}{\nolinkurl{stacks.math.columbia.edu}}, 2026.
 \bibitem{library}
-  The TauCeti contributors, \emph{TauCeti}, a library of
-  formal mathematics in Lean~4, \url{https://github.com/TauCetiProject/TauCeti}, commit
+  The TauCeti contributors, \emph{TauCeti},
+  \href{https://github.com/TauCetiProject/TauCeti}{\nolinkurl{github.com/TauCetiProject/TauCeti}}, commit
   \href{https://github.com/TauCetiProject/TauCeti/tree/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85}{\texttt{37f5e9dce5ac}}.
 \end{thebibliography}
 

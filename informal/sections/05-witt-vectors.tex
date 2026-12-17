@@ -1,14 +1,12 @@
-A local ring $(R,\fm,K)$ contains a field exactly when
-$R$ and $K$ have the same characteristic. Indeed, a field $k\subseteq R$
+When does a local ring $(R,\fm,K)$ contain a field? Exactly when $R$ and $K$ have the same
+characteristic. Indeed, a field $k\subseteq R$
 embeds in $K$, since $k\cap\fm=0$, so $R$ and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
-then it contains $\Fp$. If $K$ has characteristic zero, then every nonzero integer $n$ has
-nonzero image in $K$, so $n\notin\fm$ and $n$ is a unit of $R$; hence $R$ contains $\Q$. In the remaining
-case $R$ has \emph{mixed characteristic}: the
-characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p^2\Z$ (some authors also require characteristic zero). Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
-discrete valuation ring with maximal ideal $(p)$ and residue field $K$. When $K$ is perfect, this ring is the
-ring $W(K)$ of Witt vectors, the subject of this section, and exactly one homomorphism
-$W(K)\longrightarrow R$ induces the identity of $K$ (\itemref{5.9}); Section~\ref{sec:6} treats the
-general case. Fix a prime $p$.
+then it contains $\Fp$; and if $K$ has characteristic zero, then every nonzero integer has nonzero
+image in $K$, so it is a unit of $R$, and $R$ contains $\Q$. In the remaining case $R$ has \emph{mixed characteristic}: the
+characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p^2\Z$ (some authors
+also require characteristic zero). Such a ring has no coefficient field. When $K$ is perfect, the
+ring $W(K)$ of Witt vectors takes its place, and we map it to $R$ through canonical lifts of the
+elements of $K$, built from $p^n$-th powers. Fix a prime $p$.
 
 \begin{mathlibresult}{lemma}{5.1}{Congruences between $p$-th powers}
 Let $I$ be an ideal of a ring $B$ with $p\in I$, and $a,b\in B$.
@@ -24,8 +22,8 @@ $a^p-b^p=(a-b)\sum_{i=0}^{p-1}a^ib^{p-1-i}$. The first factor lies in $I^m$. Sin
 $a\equiv b\pmod I$, the second is congruent to $pb^{p-1}$ modulo $I$, so it lies in $I$.}
 \end{proofpassage}
 
-For $I^2=0$ and $m=1$, this says that $b^p$ depends only on $b+I$, as in \itemref{1.5}. Iterating
-it in a complete ring gives canonical lifts of elements.
+For $I^2=0$ and $m=1$, the lemma says that $b^p$ depends only on $b+I$, the fact behind
+\itemref{1.5}. Iterating it in a complete ring gives canonical lifts of elements.
 
 \begin{mathlibresult}{proposition}{5.2}{Limits of $p$-power lifts}
 Let $B$ be a ring that is complete for an ideal $I$ containing $p$. Let $c=(c_0,c_1,\dots)$ be a
@@ -52,11 +50,12 @@ sums $y_n+y'_n$, as $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
 \end{proofpassage}
 
 A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if $x\mapsto x^p$ is bijective; then
-each $x\in S$ has a unique $p^n$-th root $x^{1/p^n}$. If $B/I$ is perfect, each $a\in B/I$ is the first term of exactly one such
-sequence, $c_n=a^{1/p^n}$, and the \emph{Teichmüller representative} of $a$ is $[a]=c^\sharp$. The map $[\,\cdot\,]$ is
-multiplicative, and $[a]$ reduces to $a$. Moreover $[a]$ is the only lift of $a$ that is a $p^n$-th
-power in $B$ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
-$z\equiv[a]\pmod{I^{n+1}}$; and $[a]=[a^{1/p^n}]^{p^n}$.
+each $x\in S$ has a unique $p^n$-th root $x^{1/p^n}$. If $B/I$ is perfect, each $a\in B/I$ is the
+first term of exactly one sequence as in \itemref{5.2}, namely $c_n=a^{1/p^n}$, and the
+\emph{Teichmüller representative} of $a$ is $[a]=c^\sharp$. It reduces to $a$, and $[\,\cdot\,]$ is
+multiplicative. Moreover, $[a]=[a^{1/p^n}]^{p^n}$ is the only lift of $a$ that is a $p^n$-th power
+for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
+$z\equiv[a]\pmod{I^{n+1}}$.
 
 \begin{textresult}{example}{5.3}{Teichmüller representatives of the $5$-adic integers}
 Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$. Then $[a]$ is the limit of
@@ -103,7 +102,7 @@ $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmül
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
-\itemref{5.5} maps $W(S)$ only to Witt vectors; to reach a ring $B$, we use the tilt of $B$.
+To map $W(S)$ to a ring $B$ that is not a ring of Witt vectors, we use the tilt of $B$.
 
 \begin{mathlibresult}{proposition}{5.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
@@ -120,11 +119,11 @@ homomorphism $f^\flat:S\longrightarrow B^\flat$ with $f^\flat(a)_0=f(a)$,} namel
 $f^\flat(a)=(f(a^{1/p^n}))_n$.
 \end{mathlibresult}
 
-Every element of $W(B^\flat)$ is $[c]$ plus a multiple of $p$, and $\theta([c])=c^\sharp$ reduces to
-$c_0$, so $\theta$ lifts the map $c\mapsto c_0$ from $B^\flat$ to $B/pB$. As $f(a)=f^\flat(a)_0$,
-the map $\theta\circ W(f^\flat)$ then lifts $f$: this is the existence in \itemref{5.7} for
-$I=(p)$. For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence in $\Zp^\flat$
-constant. Only the existence of $\theta$, Fontaine's map, is not routine; we do not prove it.
+For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence constant. Only the existence
+of $\theta$, Fontaine's map, is not routine; we do not prove it. Every
+element of $W(B^\flat)$ is $[c]$ plus a multiple of $p$, and $\theta([c])=c^\sharp$ reduces to $c_0$,
+so $\theta$ lifts the map $c\mapsto c_0$ from $B^\flat$ to $B/pB$. As $f(a)=f^\flat(a)_0$, the
+composite $\theta\circ W(f^\flat)$ then lifts $f$, which is the existence in \itemref{5.7} for $I=(p)$.
 
 \named\begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
 Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
@@ -156,9 +155,8 @@ the case $I=(p)$ lifts this homomorphism to $W(S)\longrightarrow B/I^m$. These m
 by uniqueness, and their limit is $g$.
 \end{proofpassage}
 
-By \itemref{5.7}, the
-first three properties of \itemref{5.5} determine $W(S)$ up to isomorphism: the lift of
-$\id_S$ to another such ring preserves Teichmüller expansions, so it is bijective.
+By \itemref{5.7}, the first three properties in \itemref{5.5} determine $W(S)$ up to isomorphism:
+the lift of $\id_S$ to another such ring preserves Teichmüller expansions, so it is bijective.
 
 \begin{mathlibresult}{example}{5.8}{The $p$-adic integers}
 The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.
