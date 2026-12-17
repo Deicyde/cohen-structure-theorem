@@ -5,12 +5,24 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.315411, 0.707386, 0.134783, 0.019729]
+        "rect": [0.785628, 0.673611, 0.101627, 0.019255]
       },
       "title": "Power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:MvPowerSeries@p004"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.692866, 0.035878, 0.022096]
+      },
+      "title": "Power series ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:MvPowerSeries@p004#2"
         }
       }
     }

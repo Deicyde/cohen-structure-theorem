@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.354003, 0.121344, 0.291994, 0.027492]
+        "page": 6,
+        "rect": [0.354003, 0.890187, 0.291994, 0.027492]
       },
       "title": "Consecutive terms agree to higher order",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.354003, 0.121344, 0.645997, 0.121344, 0.645997, 0.148836, 0.354003, 0.148836]
+            [0.354003, 0.890187, 0.645997, 0.890187, 0.645997, 0.917679, 0.354003, 0.917679]
           ],
-          "region": "proof-5.2-s04-cauchy@p007"
+          "region": "proof-5.2-s04-cauchy@p006"
         }
       }
     }
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

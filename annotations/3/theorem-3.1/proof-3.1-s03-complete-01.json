@@ -6,30 +6,16 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.583755, 0.889994, 0.3035, 0.022885]
+        "rect": [0.112745, 0.826389, 0.77451, 0.03488]
       },
       "title": "Completeness defines the value of a power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.583755, 0.889994, 0.887255, 0.889994, 0.887255, 0.912879, 0.583755, 0.912879]
+            [0.205043, 0.826389, 0.887255, 0.826389, 0.887255, 0.842803, 0.205043, 0.842803],
+            [0.112745, 0.842803, 0.138249, 0.842803, 0.138249, 0.861269, 0.112745, 0.861269]
           ],
           "region": "proof-3.1-s03-complete@p004"
-        }
-      }
-    },
-    {
-      "location": {
-        "page": 5,
-        "rect": [0.112745, 0.089015, 0.44466, 0.020833]
-      },
-      "title": "Completeness defines the value of a power series",
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "quads": [
-            [0.112745, 0.089015, 0.557405, 0.089015, 0.557405, 0.109848, 0.112745, 0.109848]
-          ],
-          "region": "proof-3.1-s03-complete@p005"
         }
       }
     }
@@ -83,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4, 5],
-        "printed": [4, 5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "direct",

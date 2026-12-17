@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.115196, 0.849116, 0.767157, 0.019255]
+        "rect": [0.115196, 0.86048, 0.767157, 0.019255]
       },
       "title": "The lift is linear over the perfect field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.849116, 0.882353, 0.849116, 0.882353, 0.868371, 0.115196, 0.868371]
+            [0.115196, 0.86048, 0.882353, 0.86048, 0.882353, 0.879735, 0.115196, 0.879735]
           ],
           "region": "proof-1.7-s07-linear@p002"
         }

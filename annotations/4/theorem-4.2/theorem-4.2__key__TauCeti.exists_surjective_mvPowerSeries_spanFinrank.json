@@ -5,9 +5,9 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.843434, 0.77451, 0.072917]
+        "rect": [0.112745, 0.795455, 0.77451, 0.072917]
       },
-      "title": "Theorem 4.2 (The Cohen structure theorem)",
+      "title": "Theorem 4.2 (The Cohen structure theorem for rings containing a field)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "theorem-4.2@p005"
