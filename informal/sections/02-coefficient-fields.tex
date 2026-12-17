@@ -78,14 +78,15 @@ field that does not contain $t$, because its only element with residue $t$ is $t
 $x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.
 \end{textresult}
 
-Let $R$ be a complete local ring that contains a field but is not a field. If $K$ is algebraic over
-$\Q$, or perfect of characteristic $p$, it is formally unramified over the prime field (sketch of
-\itemref{1.4}, proof of \itemref{1.7}), so $R$ has only one coefficient field (\itemref{2.2}).
-Otherwise it has several. Take a section $s$, some $y\in\fm^j\setminus\fm^{j+1}$ with $j\ge1$, and
-$a\in K$ transcendental over $\Q$ or not a $p$-th power. Lifting as in \itemref{2.2} from $s$
-modulo $\fm^j$ gives another section, with $a\mapsto s(a)+y$ modulo $\fm^{j+1}$: in characteristic $0$ by putting $a$
-in the set $S$ of \itemref{1.4}, and in characteristic $p$ by starting the Zorn argument of
-\itemref{1.7} from $K^p(a)$ (\itemref{1.6}; $y^p\in\fm^{j+1}$).
+\itemref{2.4} is typical. Let $R$ contain a field but not be one. If $K$ is algebraic over $\Q$, or
+perfect of characteristic $p$, it is formally unramified over its prime field (sketch of
+\itemref{1.4} with $S=\emptyset$; proof of \itemref{1.7}), so $R$ has exactly one coefficient field
+(\itemref{2.2}). Otherwise it has infinitely many. Take a section $s$, some $a\in K$
+transcendental over $\Q$ or not a $p$-th power, and $y\in\fm\setminus\fm^2$ (if $\fm=\fm^2$, then
+$\fm=\bigcap_n\fm^n=0$). For each $c\in K$, lifting as in \itemref{2.2} gives a section $s_c$ with
+$s_c(a)\equiv s(a)+s(c)y\pmod{\fm^2}$: put $a$ in the set $S$ of \itemref{1.4}, or start the Zorn
+argument of \itemref{1.7} from $K^p(a)$ by \itemref{1.6}, as $y^p\in\fm^2$. The $s_c$ are
+distinct, and so are their images, as a section is determined by its image.
 
 \named\begin{textresult}{example}{2.5}{Completeness is needed}
 Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
@@ -106,11 +107,11 @@ satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficie
 $\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent $s_1(i),s_2(i),\dots$ for the
 lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, unique by the sketch of
 \itemref{1.4}. Each value comes from the one before by a step of Newton's method for $T^2+1$, as in
-that sketch; the first step is $x-\tfrac{x^2+1}{2x}=x+\tfrac{xu}{2(1-u)}\equiv x+\tfrac12xu\pmod{u^2}$.
+that sketch; the first step is $x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.
 \end{textresult}
 
 \begin{textresult}{example}{2.7}{No coefficient field contains the given field}
-Every perfect subfield of a complete local ring lies in a coefficient field, by \itemref{1.7} and \itemref{2.2}; so in
+Every perfect subfield of a complete local ring lies in a coefficient field, by Theorems~\ref{item:1.7} and~\ref{item:2.2}; so in
 characteristic $0$, every subfield does. In characteristic $p$, an imperfect one need not.
 Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero,
 then the series $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a unit of $R$, and $R$ contains

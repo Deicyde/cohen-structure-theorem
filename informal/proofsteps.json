@@ -2718,7 +2718,7 @@
                 "lean": "hI"
               }
             ],
-            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\varepsilon(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences."
+            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\eta(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences."
           }
         }
       ],

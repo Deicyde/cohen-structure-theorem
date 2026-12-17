@@ -12,7 +12,7 @@ the last section link to
 by Axiom Math.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v22/cohen-tauceti.pdf) ·
+[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v23/cohen-tauceti.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |

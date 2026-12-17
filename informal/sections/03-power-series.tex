@@ -14,37 +14,37 @@ $\varphi|_A=s$ and $\varphi(X_i)=x_i$.
 \end{theorem}
 
 \begin{proofpassage}{3.1-evaluate}{Proof}{Evaluation and successive approximation}
-Let $\varepsilon:\pol A\longrightarrow R$ be the ring homomorphism with $\varepsilon|_A=s$ and
-$\varepsilon(X_i)=x_i$, and for a power series $F=\sum_da_dX^d$ let $F_m=\sum_{|d|<m}a_dX^d$.
+Let $\eta:\pol A\longrightarrow R$ be the ring homomorphism with $\eta|_A=s$ and
+$\eta(X_i)=x_i$, and for a power series $F=\sum_da_dX^d$ let $F_m=\sum_{|d|<m}a_dX^d$.
 \proofstep{3.1-s01-monomials}{Monomials of high degree have values in high powers of the ideal}{Since
 $x^d\in I^{|d|}$,}
 \proofstep{3.1-s02-congruent}{Values depend only on the terms of low degree}{we have
-$\varepsilon(F_{m+1})\equiv\varepsilon(F_m)\pmod{I^m}$.}
+$\eta(F_{m+1})\equiv\eta(F_m)\pmod{I^m}$.}
 \proofstep{3.1-s03-complete}{Completeness defines the value of a power series}{As $R$ is complete,
-there is a unique $\varphi(F)\in R$ with $\varphi(F)\equiv\varepsilon(F_m)\pmod{I^m}$ for every $m$;}
+there is a unique $\varphi(F)\in R$ with $\varphi(F)\equiv\eta(F_m)\pmod{I^m}$ for every $m$;}
 \proofstep{3.1-s04-series}{Evaluate a power series as a convergent sum}{we write
 ${\varphi(F)=\sum_ds(a_d)x^d}$.}
 \proofstep{3.1-s05-homomorphism}{Evaluation is a ring homomorphism}{So $\varphi$ is a ring
 homomorphism, since $(F+G)_m=F_m+G_m$, and $(FG)_m$ and $F_mG_m$ agree in degrees less than $m$.}
 \proofstep{3.1-s06-values}{Determine the values on constants and variables}{It extends
-$\varepsilon$, so $\varphi|_A=s$ and $\varphi(X_i)=x_i$.}
+$\eta$, so $\varphi|_A=s$ and $\varphi(X_i)=x_i$.}
 
 To show that $\varphi$ is surjective, let $y\in R$. We choose $a_d\in A$ by induction on $|d|$ so
 that the polynomials $F_m=\sum_{|d|<m}a_dX^d$ satisfy
-\proofstep{3.1-s07-sequence}{Construct successive approximations}{$\varepsilon(F_m)\equiv
+\proofstep{3.1-s07-sequence}{Construct successive approximations}{$\eta(F_m)\equiv
 y\pmod{I^m}$ for every $m\ge0$.}
 For $m=0$ there is nothing to choose. Suppose that the $a_d$ with $|d|<m$ have been chosen.
 \proofstep{3.1-s08-generate}{The values of the monomials generate the powers of the ideal}{The
 monomials $x^d$ with $|d|=m$ generate $I^m$,}
-\proofstep{3.1-s09-expand}{Expand the error}{so $y-\varepsilon(F_m)=\sum_{|d|=m}r_dx^d$ for some
+\proofstep{3.1-s09-expand}{Expand the error}{so $y-\eta(F_m)=\sum_{|d|=m}r_dx^d$ for some
 $r_d\in R$.}
 \proofstep{3.1-s10-constants}{Approximate the coefficients by constants}{For $|d|=m$, choose
 $a_d\in A$ with $s(a_d)-r_d\in I$.} Then
-\proofstep{3.1-s11-correct}{Improve the approximation by one power}{${y-\varepsilon(F_{m+1})=\sum_{|d|=m}\bigl(r_d-s(a_d)\bigr)x^d}$
+\proofstep{3.1-s11-correct}{Improve the approximation by one power}{${y-\eta(F_{m+1})=\sum_{|d|=m}\bigl(r_d-s(a_d)\bigr)x^d}$
 lies in $I^{m+1}$.}
 \proofstep{3.1-s12-limit}{Pass to the limit}{Let $F=\sum_da_dX^d$.}
 \proofstep{3.1-s13-value}{The limit has the required value}{Then
-$y\equiv\varepsilon(F_m)\pmod{I^m}$ for every $m$, so $y=\varphi(F)$ by uniqueness.}
+$y\equiv\eta(F_m)\pmod{I^m}$ for every $m$, so $y=\varphi(F)$ by uniqueness.}
 \end{proofpassage}
 
 \begin{textresult}{example}{3.2}{Successive approximation by hand}
@@ -57,7 +57,7 @@ $1/3=2+3\cdot5+5^2+3\cdot5^3+5^4+\cdots$, and indeed $3\cdot(2+3\cdot5+5^2)=126\
 
 (b) Let $K$ be a field, and let $A=K$, $R=\ps Kt$ and $x_1=t+t^2$, which generates $I=(t)$. To
 write $y=t$ as $\varphi(F)$, the proof produces $F_2=X$, $F_3=X-X^2$ and $F_4=X-X^2+2X^3$, with
-errors $t-\varepsilon(F_m)$ equal to $-t^2$, $2t^3+t^4$ and $-5t^4-6t^5-2t^6$,
+errors $t-\eta(F_m)$ equal to $-t^2$, $2t^3+t^4$ and $-5t^4-6t^5-2t^6$,
 which lie in $I^2$, $I^3$ and $I^4$. The result is $F=X-X^2+2X^3-5X^4+14X^5-\cdots$, the
 solution of $F+F^2=X$ without constant term.
 \end{textresult}

@@ -1,9 +1,8 @@
 A local ring containing a field need not contain a copy of its residue field: the localization of
 $\mathbb R[x]$ at $x^2+1$ has residue field $\mathbb C$ but no square root of $-1$ (\itemref{2.5}).
-Its completion has one, found by Newton's method (\itemref{2.6}). In a complete local ring
-containing a field, Section~\ref{sec:2} finds a copy of the residue field $K$ by lifting the identity
-of $K$ along the ideals $\fm^n/\fm^{n+1}$ of square zero, one at a time, where $\fm$ is the maximal
-ideal (\itemref{2.2}).
+Its completion has one, found by Newton's method (\itemref{2.6}). In a complete local ring $R$
+containing a field, Section~\ref{sec:2} finds a copy of the residue field $K=R/\fm$ by lifting the
+identity of $K$ along the ideals $\fm^n/\fm^{n+1}$ of square zero, one at a time (\itemref{2.2}).
 This section studies such lifting problems.
 
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
@@ -133,7 +132,7 @@ characteristic zero, the algebraic extension $L/E$ is separable,}
 applies.}
 
 Now suppose that $k$ has characteristic $p>0$. The extension $L/k(S)$ may then be inseparable for every
-transcendence basis $S$, as for the perfect closure of $\Fp(t)$, so we use the Frobenius map instead. Let
+transcendence basis $S$, as for $\Fp(t,t^{1/p},t^{1/p^2},\dots)$, so we use the Frobenius map instead. Let
 $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$. We construct a lift of $f$.
 \proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
 \itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
@@ -188,7 +187,6 @@ of $f$.}
 Take $L=\Fp(t)$, $B=L[\varepsilon]$ with $\varepsilon^2=0$, $I=(\varepsilon)$ and $f=\id_L$ in
 the proof of \itemref{1.7}, with $k=\Fp$. Here $\Phi(a)=a^p$, so $\psi$ is the inclusion of
 $L^p=\Fp(t^p)$. As $(t+c\varepsilon)^p=t^p$, \itemref{1.6} extends $\psi$ to $L=L^p(t)$ by
-$t\mapsto t+c\varepsilon$, for any $c$, giving the lift $h\mapsto h+ch'\varepsilon$, where
-$h'=dh/dt$. So $L$ is not formally unramified over $\Fp$; the lifts of $\id_L$ match the
-derivations $c\,d/dt$.
+$t\mapsto t+c\varepsilon$, for any $c\in L$, giving the lift $h\mapsto h+ch'\varepsilon$, where
+$h'=dh/dt$. Different $c$ give different lifts, so $L$ is not formally unramified over $\Fp$.
 \end{textresult}

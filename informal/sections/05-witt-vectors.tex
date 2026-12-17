@@ -8,11 +8,7 @@ characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p
 discrete valuation ring with maximal ideal $(p)$ and residue field $K$. When $K$ is perfect, this ring is the
 ring $W(K)$ of Witt vectors, the subject of this section, and exactly one homomorphism
 $W(K)\longrightarrow R$ induces the identity of $K$ (\itemref{5.9}); Section~\ref{sec:6} treats the
-general case.
-
-Fix a prime $p$. A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if the map
-$x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p^n$-th root
-$x^{1/p^n}$.
+general case. Fix a prime $p$.
 
 \begin{mathlibresult}{lemma}{5.1}{Congruences between $p$-th powers}
 Let $I$ be an ideal of a ring $B$ with $p\in I$, and $a,b\in B$.
@@ -51,11 +47,12 @@ Since $B$ is complete, there is a unique $c^\sharp$ as stated.
 \proofstep{5.2-s05-independent}{Any lift may be used}{By \itemref{5.1}, if $z_n$ also reduces to $c_n$, then
 $z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$, so $c^\sharp$ does not depend on the
 choice.}
-The remaining statements follow by taking $n=0$, by using the lifts $y_ny'_n$ of $c_nc'_n$, and, if
-$p=0$ in $B$, by using the lifts $y_n+y'_n$, for which $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
+The rest follows by taking $n=0$ and the lifts $y_ny'_n$ of $c_nc'_n$ and, if $p=0$ in $B$, the
+sums $y_n+y'_n$, as $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
 \end{proofpassage}
 
-Suppose that $B/I$ is perfect. Then each $a\in B/I$ is the first term of exactly one such
+A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if $x\mapsto x^p$ is bijective; then
+each $x\in S$ has a unique $p^n$-th root $x^{1/p^n}$. If $B/I$ is perfect, each $a\in B/I$ is the first term of exactly one such
 sequence, $c_n=a^{1/p^n}$, and the \emph{Teichmüller representative} of $a$ is $[a]=c^\sharp$. The map $[\,\cdot\,]$ is
 multiplicative, and $[a]$ reduces to $a$. Moreover $[a]$ is the only lift of $a$ that is a $p^n$-th
 power in $B$ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
@@ -79,10 +76,9 @@ field of $R$. It consists of the elements of $R$ that are $p^n$-th powers for ev
 
 \begin{proofpassage}{5.4-unique}{Proof}{Roots of every order}
 By \itemref{5.2} with $B=R$ and $I=\fm$, the map $[\,\cdot\,]$ is multiplicative and additive, and
-$[a]$ has residue $a$. If $s$ is a section of the residue map, then
-$s(a)=s(a^{1/p^n})^{p^n}$ is a lift of $a$ that is a $p^n$-th power for every $n$, so $s(a)=[a]$.
-The last statement holds because an element that is a $p^n$-th power for every $n$ is the
-representative of its residue.
+$[a]$ has residue $a$. A section $s$ of the residue map has $s(a)=s(a^{1/p^n})^{p^n}$, a $p^n$-th
+power for every $n$, so $s(a)=[a]$ by the paragraph before \itemref{5.3}, which also gives the
+last statement.
 \end{proofpassage}
 
 \begin{mathlibresult}{theorem}{5.5}{Witt vectors}
@@ -107,7 +103,7 @@ $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmül
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
-To map $W(S)$ to a ring $B$, the proof of \itemref{5.7} below uses a perfect ring made from $B$.
+\itemref{5.5} maps $W(S)$ only to Witt vectors; to reach a ring $B$, we use the tilt of $B$.
 
 \begin{mathlibresult}{proposition}{5.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
@@ -124,10 +120,11 @@ homomorphism $f^\flat:S\longrightarrow B^\flat$ with $f^\flat(a)_0=f(a)$,} namel
 $f^\flat(a)=(f(a^{1/p^n}))_n$.
 \end{mathlibresult}
 
-As $\theta([c])=c^\sharp$ reduces to $c_0$, the map $\theta$ is the lift that \itemref{5.7} below gives for
-$S=B^\flat$, $I=(p)$ and $f(c)=c_0$, and $f^\flat$ reduces every case with $I=(p)$ to this universal
-one. For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence in $\Zp^\flat$
-constant, and $\theta$ is the isomorphism $W(\Fp)\cong\Zp$ of \itemref{5.8}. Only the existence of $\theta$, Fontaine's map, is not routine; we do not prove it.
+Every element of $W(B^\flat)$ is $[c]$ plus a multiple of $p$, and $\theta([c])=c^\sharp$ reduces to
+$c_0$, so $\theta$ lifts the map $c\mapsto c_0$ from $B^\flat$ to $B/pB$. As $f(a)=f^\flat(a)_0$,
+the map $\theta\circ W(f^\flat)$ then lifts $f$: this is the existence in \itemref{5.7} for
+$I=(p)$. For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence in $\Zp^\flat$
+constant. Only the existence of $\theta$, Fontaine's map, is not routine; we do not prove it.
 
 \named\begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
 Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
@@ -152,10 +149,8 @@ commute, where the vertical maps are the reductions modulo $p$ and modulo $I$.
 Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
 $f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{5.2}, $g([a])=c^\sharp$ for the
 sequence $c_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
-$\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, then $g=\theta\circ W(f^\flat)$ is a lift of $f$,
-with $\theta$ and $f^\flat$ as in \itemref{5.6}, because
-$g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. In general, fix
-$m$. In $B/(I^m+pB)$, where $p=0$, \itemref{5.2} makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$,
+$\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, the remark after \itemref{5.6} gives the lift
+$\theta\circ W(f^\flat)$. In general, fix $m$. In $B/(I^m+pB)$, where $p=0$, \itemref{5.2} makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$,
 a ring homomorphism that lifts $f$. As $p^m\in I^m$, the ring $B/I^m$ is complete for $(p)$, and
 the case $I=(p)$ lifts this homomorphism to $W(S)\longrightarrow B/I^m$. These maps are compatible
 by uniqueness, and their limit is $g$.
@@ -193,7 +188,7 @@ If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
 
 \begin{textresult}{example}{5.10}{A ramified extension of the $p$-adic integers}
 Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$, a complete local ring with maximal ideal $(\sqrt p)$ and residue field
-$\Fp$. As $W(\Fp)=\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
+$\Fp$. As $W(\Fp)\cong\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
 $\varphi:\ps\Zp X\longrightarrow R$. As in \itemref{4.3}, replacing $X^2$ by $p$ in every monomial
 changes a series $\sum_ja_jX^j$ by $(X^2-p)G$; the
 coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$. So every series is congruent modulo

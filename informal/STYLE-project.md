@@ -132,6 +132,33 @@ the node $y^2=x^2+x^3$, whose completion $\ps K{U,V}/(UV)$ is not a domain, and
 $W(\mathbb F_4)\cong\Z_2[\omega]$. The displays of 3.1 and 5.2 became
 inline steps for the same reason.
 
+In version 23 the author asked for every change of a critique of version 22
+and also for a sketch of 6.6 ("Also add the 6.6 sketch"). That pass said in
+the opening how Section 2 finds the residue field, by lifting along the
+square-zero ideals $\fm^n/\fm^{n+1}$; wrote $\Fp(t,t^{1/p},t^{1/p^2},\dots)$
+for the perfect closure of $\Fp(t)$; ended 1.8 with "Different $c$ give
+different lifts" instead of derivations; rewrote the remark after 2.4 so that
+it builds a section $s_c$ for each $c\in K$ and says why the $s_c$ and their
+images are distinct; renamed the evaluation map of 3.1 and 3.2(b) $\eta$,
+since $\varepsilon$ is the dual number of 1.8; retitled Section 4, so that
+"The Cohen structure theorem" names only 6.4; cut the proof of 4.2 to one
+line; defined perfect rings where Teichmüller representatives first use them;
+added a one-line bridge before 5.6; made the remark after 5.6 say that
+$\theta\circ W(f^\flat)$ is the lift of 5.7 for $I=(p)$, and the sketch of 5.7
+cite it, without the forward reference to 5.8; gave the reason in the opening
+of Section 6 ($W(K)/pW(K)\cong K$ only for perfect $K$); proved in the remark
+after 6.3 that the coefficient ring is unique for perfect $K$, from 5.7 and
+5.9; and replaced the remark after 6.6 by a sketch, two examples and the reason
+that "domain" matters only in mixed characteristic. No source was found that
+proves the existence of Fontaine's map $\theta$ for every ring complete for
+$(p)$: Rabinoff's notes do not treat it, and Scholze's paper treats perfectoid
+rings only. So the text says "we do not prove it" and cites nothing; the Lean
+box links the proof. To keep ten pages, two sentences were cut: the reason in
+2.6 that substituting $u$ is multiplicative, and the remark after 6.4 that a
+variable sent to $p$ can be omitted, which the remark after 6.5 repeats. The
+definition of a regular local ring stays before 6.5, because the course may
+not have covered regular rings.
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
@@ -182,7 +209,9 @@ could be a fourth lemma, at the cost of about four lines.
    approximation, one degree at a time. The proof uses congruences modulo
    the powers of $I$ and no topology. Example: the approximation carried out
    by hand.
-4. Open with what Sections 2 and 3 contribute; the analogy with polynomial
+4. The title is "The structure theorem for rings containing a field"; until
+   version 22 it was "The Cohen structure theorem", the name of 6.4.
+   Open with what Sections 2 and 3 contribute; the analogy with polynomial
    rings is in the opening sentence of the paper. Combine the two
    constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
    Noetherian ones, give $n$ by Nakayama's lemma, and deduce
@@ -202,7 +231,10 @@ could be a fourth lemma, at the cost of about four lines.
    was asked whether to cut them to a bare statement of 5.7, and answered
    "Keep it". Do not cut them, and do not ask again. The section ends with
    Example 5.10, the ramified ring $\Zp[\sqrt p]$, whose relation $X^2-p$ is
-   the $g$ of 6.5.
+   the $g$ of 6.5. The opening ends with "Fix a prime $p$", and perfect
+   rings are defined just before Teichmüller representatives, which use
+   them first. A one-line bridge before 5.6 says why tilting is needed: 5.5
+   maps $W(S)$ only to rings of Witt vectors.
 6. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
    of $R$ with its three cases and their examples (6.1, and the remark after
@@ -213,8 +245,11 @@ could be a fourth lemma, at the cost of about four lines.
    3.1; complete regular local rings (6.5), with a sketch of its argument and,
    after the sketch, the case $p\notin\fm^2$ and the corollary that every
    complete Noetherian local ring is a quotient of a complete regular one;
-   and finiteness over a power series ring (6.6), stated without proof, with
-   the number of variables in the remark after it. The section opens with
+   and finiteness over a power series ring (6.6), with a sketch: a system of
+   parameters, with $x_1=p$ when $R$ contains no field, the approximation of
+   3.1 with module generators, and injectivity by dimension. Examples follow
+   the sketch, with $\ps\Zp X/(pX)$ to show why "domain" matters only in mixed
+   characteristic. The section opens with
    the reason that Section 5 is not enough, since $W(K)$ needs a perfect
    $K$, and closes with the cusp as a module over $\ps K{t^2}$, the analogy
    of 6.6 with Noether normalization, and the geometric meaning of 6.5, of
@@ -374,15 +409,16 @@ Keep shared notation in [notation.sty](notation.sty).
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
 | $J$ | In 1.2, the index set of the variables |
 | $S$, $E$ | In 1.4, an algebraically independent subset of $L$ and the field $k(S)$; in 1.7, $S$ is a transcendence basis; in Section 5, $S$ is a perfect ring in which $p=0$ |
-| $\varepsilon$, $c$ | In 1.8, the class with $\varepsilon^2=0$ in $L[\varepsilon]$ and the coefficient of the derivation $c\,d/dt$; 2.4 sets $\varepsilon=x$ |
+| $\varepsilon$, $c$ | In 1.8, the class with $\varepsilon^2=0$ in $L[\varepsilon]$ and the coefficient in the lift $h\mapsto h+ch'\varepsilon$; 2.4 sets $\varepsilon=x$ |
 | $\alpha$, $P$, $b$ | In 1.4, an element of $L$, its minimal polynomial over $E$, and a lift of $f(\alpha)$ |
 | $(M,g)$ | In 1.6, a subfield of $L$ and a homomorphism on it; in 1.7, a partial lift |
 | $(R,\fm,K)$ | Local ring, its maximal ideal, the residue field $K=R/\fm$. The quotient map $R\to K$ is "the residue map" and has no letter |
 | $K$ | The residue field only; in 3.2(b) and 4.3, a field that is the residue field of the ring built from it |
 | $u$, $\iota$ | In 2.6 and 4.4, the element $x^2+1$ and the square root of $-1$ in $\widehat R$ |
+| $s_c$, $a$, $y$ | In the remark after 2.4, the section built from $c\in K$, an element of $K$ that is transcendental or not a $p$-th power, and an element of $\fm\setminus\fm^2$ |
 | $s$ | Section of the residue map; in 3.1, the map $A\to R$; in 5.9, the map $W(K)\to R$; in Section 6, the map $C\to R$ |
 | $\varphi$ | Evaluation homomorphism on power series |
-| $\varepsilon$, $F_m$ | In 3.1, evaluation of polynomials, and the sum of the terms of degree less than $m$ of a power series $F$ |
+| $\eta$, $F_m$ | In 3.1 and 3.2(b), evaluation of polynomials (until version 22 the letter was $\varepsilon$, which clashed with 1.8), and the sum of the terms of degree less than $m$ of a power series $F$ |
 | $I$ | In 3.1, the ideal generated by the $x_i$. The ideal generated by the variables has no letter; the reading notes call it "the ideal of the variables" |
 | $d$, $\lvert d\rvert$ | An exponent in $\N^n$ and its degree $d_1+\dots+d_n$ |
 | $c=(c_n)$, $c^\sharp$ | In Section 5, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 5.9 |
@@ -392,7 +428,7 @@ Keep shared notation in [notation.sty](notation.sty).
 | $p$ | A prime; in Section 6, the characteristic of $K$, a prime or zero |
 | $V$ | A coefficient ring of $R$ |
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
-| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; after 6.6, $d=\dim R$ again |
+| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; in the sketch of 6.6, $d=\dim R$ again, $x_1,\dots,x_d$ is a system of parameters and $A$ the image of the power series ring |
 
 The reading notes in `informal/proofsteps.json` use these letters too. The
 `math` column of a notation row is always in the letters of the text, and so
