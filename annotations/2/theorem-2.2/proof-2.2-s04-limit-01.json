@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.115196, 0.667614, 0.546256, 0.023043]
+        "page": 4,
+        "rect": [0.115196, 0.199179, 0.546256, 0.023201]
       },
       "title": "Pass to the limit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.667614, 0.661452, 0.667614, 0.661452, 0.690657, 0.115196, 0.690657]
+            [0.115196, 0.199179, 0.661452, 0.199179, 0.661452, 0.22238, 0.115196, 0.22238]
           ],
-          "region": "proof-2.2-s04-limit@p003"
+          "region": "proof-2.2-s04-limit@p004"
         }
       }
     }
@@ -121,8 +121,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",

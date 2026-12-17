@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.501711, 0.306345, 0.29565, 0.016888]
+        "rect": [0.501711, 0.69476, 0.29565, 0.016888]
       },
       "title": "Separability makes the derivative a unit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.501711, 0.306345, 0.797361, 0.306345, 0.797361, 0.323233, 0.501711, 0.323233]
+            [0.501711, 0.69476, 0.797361, 0.69476, 0.797361, 0.711648, 0.501711, 0.711648]
           ],
           "region": "proof-1.4-s06-derivative@p002"
         }

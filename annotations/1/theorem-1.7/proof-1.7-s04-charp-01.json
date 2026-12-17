@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.112745, 0.757891, 0.77451, 0.033775]
+        "page": 3,
+        "rect": [0.112745, 0.319287, 0.77451, 0.033932]
       },
       "title": "The prime $p$ is zero in $B$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.855144, 0.757891, 0.887255, 0.757891, 0.887255, 0.774621, 0.855144, 0.774621],
-            [0.112745, 0.774621, 0.245759, 0.774621, 0.245759, 0.791666, 0.112745, 0.791666]
+            [0.855144, 0.319287, 0.887255, 0.319287, 0.887255, 0.336017, 0.855144, 0.336017],
+            [0.112745, 0.336016, 0.245759, 0.336016, 0.245759, 0.353219, 0.112745, 0.353219]
           ],
-          "region": "proof-1.7-s04-charp@p002"
+          "region": "proof-1.7-s04-charp@p003"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "direct",

@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.16072, 0.791667, 0.246188, 0.017361]
+        "page": 3,
+        "rect": [0.16072, 0.35322, 0.246188, 0.017361]
       },
       "title": "The $p$-th powers form an intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.16072, 0.791667, 0.406908, 0.791667, 0.406908, 0.809028, 0.16072, 0.809028]
+            [0.16072, 0.35322, 0.406908, 0.35322, 0.406908, 0.370581, 0.16072, 0.370581]
           ],
-          "region": "proof-1.7-s05-powers@p002"
+          "region": "proof-1.7-s05-powers@p003"
         }
       }
     }
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "helper",

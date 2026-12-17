@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.276821, 0.577967, 0.514941, 0.018624]
+        "page": 4,
+        "rect": [0.276821, 0.110006, 0.514941, 0.018466]
       },
       "title": "Lift to the next quotient",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.276821, 0.577967, 0.791762, 0.577967, 0.791762, 0.596591, 0.276821, 0.596591]
+            [0.276821, 0.110006, 0.791762, 0.110006, 0.791762, 0.128472, 0.276821, 0.128472]
           ],
-          "region": "proof-2.2-s03-lift@p003"
+          "region": "proof-2.2-s03-lift@p004"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

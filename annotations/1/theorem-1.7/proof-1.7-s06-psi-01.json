@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.286284, 0.836162, 0.427433, 0.069253]
+        "page": 3,
+        "rect": [0.286284, 0.396551, 0.427433, 0.069253]
       },
       "title": "Define the lift on $p$-th powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.286284, 0.836162, 0.713717, 0.836162, 0.713717, 0.905415, 0.286284, 0.905415]
+            [0.286284, 0.396551, 0.713717, 0.396551, 0.713717, 0.465804, 0.286284, 0.465804]
           ],
-          "region": "proof-1.7-s06-psi@p002"
+          "region": "proof-1.7-s06-psi@p003"
         }
       }
     }
@@ -114,8 +114,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "chain",

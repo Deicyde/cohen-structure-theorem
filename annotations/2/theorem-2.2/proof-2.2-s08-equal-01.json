@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.517411, 0.758681, 0.161975, 0.020044]
+        "page": 4,
+        "rect": [0.517411, 0.290246, 0.161975, 0.020044]
       },
       "title": "Conclude that the sections agree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.517411, 0.758681, 0.679386, 0.758681, 0.679386, 0.778725, 0.517411, 0.778725]
+            [0.517411, 0.290246, 0.679386, 0.290246, 0.679386, 0.31029, 0.517411, 0.31029]
           ],
-          "region": "proof-2.2-s08-equal@p003"
+          "region": "proof-2.2-s08-equal@p004"
         }
       }
     }
@@ -72,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.112745, 0.605745, 0.77451, 0.037248]
+        "page": 3,
+        "rect": [0.112745, 0.171559, 0.77451, 0.037406]
       },
       "title": "Extend to the simple extension",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.832863, 0.605745, 0.887255, 0.605745, 0.887255, 0.62358, 0.832863, 0.62358],
-            [0.112745, 0.62358, 0.651521, 0.62358, 0.651521, 0.642993, 0.112745, 0.642993]
+            [0.832863, 0.171559, 0.887255, 0.171559, 0.887255, 0.189394, 0.832863, 0.189394],
+            [0.112745, 0.189394, 0.651521, 0.189394, 0.651521, 0.208965, 0.112745, 0.208965]
           ],
-          "region": "proof-1.6-s03-extend@p002"
+          "region": "proof-1.6-s03-extend@p003"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "direct",
