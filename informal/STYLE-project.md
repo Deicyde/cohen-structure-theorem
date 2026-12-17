@@ -394,6 +394,16 @@ Keep shared notation in [notation.sty](notation.sty).
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
 | $d$, $g$ | In 6.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; after 6.6, $d=\dim R$ again |
 
+The reading notes in `informal/proofsteps.json` use these letters too. The
+`math` column of a notation row is always in the letters of the text, and so
+is a conclusion written in the text's notation, such as one with $c^\sharp$.
+A conclusion may instead use Lean's own names, as in 5.1 ($x$, $y$, $m$),
+because its notation rows translate them. When a letter of the text changes,
+change the notes in the same commit. Version 22 renamed $x$ to $c$ in Section
+5 and $S$ to $J$ in 1.2 in the text only, and the notes of nine steps kept
+the old letters until a later fix (it also gave 5.5's expansion the $w$ of
+the text).
+
 Write a kernel with $\ker$, not in words:
 $\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)$ and
 $\ker\varphi=(X^2-p)$, not "the kernel $\fm^n/\fm^{n+1}$ of" and "has kernel".

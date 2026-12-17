@@ -230,11 +230,11 @@
                 "lean": "R"
               },
               {
-                "math": "$S$",
+                "math": "$J$",
                 "lean": "σ"
               },
               {
-                "math": "$R[X_s:s\\in S]$",
+                "math": "$R[X_j:j\\in J]$",
                 "lean": "MvPolynomial σ R"
               }
             ],
@@ -3726,26 +3726,26 @@
               113
             ],
             "sha256": "4ddb6641a9bfd851be20c520d55b8a587155c0e03b019de7987254f39745401f",
-            "conclusion": "For every $n$ and every $y$ that reduces to $x_n$, the element $x^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
+            "conclusion": "For every $n$ and every $y$ that reduces to $c_n$, the element $c^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
             "notation": [
               {
                 "math": "$B$",
                 "lean": "R"
               },
               {
-                "math": "The sequence $x$",
+                "math": "The sequence $c$",
                 "lean": "x : Perfection (R ⧸ I) p"
               },
               {
-                "math": "$x_n$",
+                "math": "$c_n$",
                 "lean": "coeff _ p n x"
               },
               {
-                "math": "$x^\\sharp$",
+                "math": "$c^\\sharp$",
                 "lean": "teichmuller p I x"
               }
             ],
-            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(x_n)$ in $R/I$ with $x_{n+1}^p=x_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`."
+            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`."
           }
         }
       ],
@@ -3779,10 +3779,10 @@
               169
             ],
             "sha256": "e580df5d2133acb3523aab367d944f4117debcdff7b4363e55431e52803c1a5e",
-            "conclusion": "The class of $x^\\sharp$ in $R/I$ is $x_0$.",
+            "conclusion": "The class of $c^\\sharp$ in $R/I$ is $c_0$.",
             "notation": [
               {
-                "math": "$x_0$",
+                "math": "$c_0$",
                 "lean": "coeff _ p 0 x"
               },
               {
@@ -3823,10 +3823,10 @@
               108
             ],
             "sha256": "8f23f1c2b02ba64166203a2959278fc394aea0aeb4055422329265e63acfd326",
-            "conclusion": "The map $x\\mapsto x^\\sharp$ sends the product of two sequences to the product of their images.",
+            "conclusion": "The map $c\\mapsto c^\\sharp$ sends the product of two sequences to the product of their images.",
             "notation": [
               {
-                "math": "$x'$",
+                "math": "$c'$",
                 "lean": "y"
               },
               {
@@ -3909,14 +3909,14 @@
               70
             ],
             "sha256": "d10d9dc5a127263eda817b7390a7d6de9d417f91673972d1d8b5dfc6a1d045e6",
-            "conclusion": "The limit is congruent to $y^{p^n}$ modulo $I^{n+1}$ for every $y$ that reduces to $x_n$, not only for the chosen lift.",
+            "conclusion": "The limit is congruent to $y^{p^n}$ modulo $I^{n+1}$ for every $y$ that reduces to $c_n$, not only for the chosen lift.",
             "notation": [
               {
                 "math": "$z_n$",
                 "lean": "y"
               },
               {
-                "math": "$x^\\sharp$",
+                "math": "$c^\\sharp$",
                 "lean": "teichmullerFun x"
               }
             ],
@@ -4138,7 +4138,7 @@
               110
             ],
             "sha256": "e03f47c9462bb6211fef638926c0d5dd6455b474ccdb5d625ca364b8a4a690ba",
-            "conclusion": "The element $x$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $x$.",
+            "conclusion": "The element $w$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $w$.",
             "notation": [
               {
                 "math": "$[a]$",
@@ -4149,7 +4149,7 @@
                 "lean": "((frobeniusEquiv R p).symm ^ i) a"
               },
               {
-                "math": "The $i$-th entry of $x$",
+                "math": "The $i$-th entry of $w$",
                 "lean": "x.coeff i"
               }
             ],
@@ -4187,7 +4187,7 @@
               624
             ],
             "sha256": "f54ad26f2919e6ea9ca70285ed06909497cc0b2e6eaf7491ce25d52f59ecafce",
-            "conclusion": "The tilt of $O$ is the set of sequences $(x_n)$ in $O/pO$ with $x_{n+1}^p=x_n$.",
+            "conclusion": "The tilt of $O$ is the set of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
             "notation": [
               {
                 "math": "$B$",
@@ -4289,14 +4289,14 @@
               189
             ],
             "sha256": "74972a967d51722183e833d76dc0d6796282c9511fb778a1a13ceeeb1aa3e68d",
-            "conclusion": "Fontaine's map sends the Teichmüller representative of $x$ to $x^\\sharp$.",
+            "conclusion": "Fontaine's map sends the Teichmüller representative of $c$ to $c^\\sharp$.",
             "notation": [
               {
-                "math": "$[x]$",
+                "math": "$[c]$",
                 "lean": "teichmuller p x"
               },
               {
-                "math": "$x^\\sharp$",
+                "math": "$c^\\sharp$",
                 "lean": "x.untilt"
               }
             ],
@@ -4353,7 +4353,7 @@
                 "lean": "toFun"
               },
               {
-                "math": "Composition with $x\\mapsto x_0$",
+                "math": "Composition with $c\\mapsto c_0$",
                 "lean": "invFun"
               }
             ],
