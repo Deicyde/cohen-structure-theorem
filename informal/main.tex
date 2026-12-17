@@ -47,10 +47,6 @@
 \usepackage{fcmarkers}
 \usepackage{notation}
 \usepackage{proofsteps}
-% An unnumbered remark in the introduction, in the style of the numbered remarks.
-\theoremstyle{fcremark}
-\newtheorem*{introremark}{Remark}
-\theoremstyle{plain}
 % Section headings with less space around them than the article class gives, close to amsart.
 \makeatletter
 \renewcommand\section{\@startsection{section}{1}{\z@}%
@@ -67,45 +63,25 @@
 
 \section*{Introduction}
 
+A finitely generated algebra over a field $k$ is a quotient of a polynomial ring over $k$.
 Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient
-of a ring of formal power series over a field or a discrete valuation ring. We prove it; when $R$
-contains no field, the proof cites two facts about discrete valuation rings. This PDF is meant to
-be read with the \href{https://deicyde.github.io/cohen-tauceti/}{Literature Links viewer}, which
-shows the Lean formalizations of its statements and proofs. We follow the code in
-TauCeti~\cite{library} for the case where $R$ contains a field, Axiom's formalization of the Stacks
-project~\cite{axiom} for the general case, and our own repository~\cite{examples} for the examples.
+of a ring of formal power series over a field or a discrete valuation ring. In this local analogue,
+power series take the place of polynomials because $R$ is complete. We prove the theorem; when $R$
+contains no field, the proof cites two facts about discrete valuation rings.
 
-\begin{introremark}
-The theorem is a local analogue of the fact that a finitely generated algebra over a field $k$ is a
-quotient of a polynomial ring over $k$. Power series take the place of polynomials because $R$ is
-complete, and \itemref{6.6} is likewise a local analogue of Noether normalization. Geometrically,
-the local ring of a variety at a nonsingular point is regular, so by \itemref{6.5} its completion is
-a power series ring over the residue field: at the point $x^2+1=0$ of the affine line over
-$\mathbb R$, it is $\ps{\mathbb C}X$ (\itemref{4.4}).
-\end{introremark}
+This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-tauceti/}{Literature
+Links viewer}, which shows the Lean formalizations of its statements and proofs. We follow the code
+in TauCeti~\cite{library} for the case where $R$ contains a field, Axiom's formalization of the
+Stacks project~\cite{axiom} for the general case, and our own repository~\cite{examples} for the
+examples.
 
-The analogy has one gap: an algebra over $k$ comes with its field of coefficients, but $R$ does
-not. If $R$ contains a \emph{coefficient field}, a subfield that maps isomorphically onto the residue
-field $K$ of $R$, then every element of $R$ is a power series in generators $x_1,\dots,x_n$ of the
-maximal ideal $\fm$, with coefficients in that field. But a local ring need not contain a copy of
-its residue field: the localization of $\mathbb R[x]$ at $x^2+1$ has residue field $\mathbb C$ and
-no square root of $-1$ (\itemref{2.5}). Its completion does have one, found by Newton's method
-(\itemref{2.6}).
-
-Sections~\ref{sec:1} to~\ref{sec:4} prove the theorem when $R$ contains a field.
-Section~\ref{sec:1} shows that homomorphisms from an extension of a perfect field lift along ideals
-of square zero (\itemref{1.7}), by Newton's method in characteristic zero and by the Frobenius map
-in characteristic $p$. Section~\ref{sec:2} uses this to lift the identity of $K$ through the
-quotients $R/\fm^n$, one power of $\fm$ at a time, and so finds a coefficient field
-(\itemref{2.3}). Sections~\ref{sec:3} and~\ref{sec:4} then evaluate power series at the $x_i$
-(\itemref{4.2}).
-
-A ring such as $\Zp$ contains no field, since $p\ne0$ in $\Zp$ but $p=0$ in its residue field
-$\Fp$. Cohen's theorem then takes its coefficients from a complete discrete valuation ring with
-maximal ideal $(p)$ and residue field $K$, such as $\Zp$ when $K=\Fp$. When $K$ is perfect, this is
-the ring $W(K)$ of Witt vectors, and Section~\ref{sec:5} maps it to $R$. Section~\ref{sec:6}
-proves the general case (\itemref{6.4}) and sketches its consequences for regular rings
-(\itemref{6.5}) and domains (\itemref{6.6}).
+Section~\ref{sec:1} studies formally smooth field extensions. Section~\ref{sec:2} uses them to find
+a coefficient field, a subfield of $R$ that maps isomorphically onto its residue field.
+Section~\ref{sec:3} evaluates power series in complete rings, and Section~\ref{sec:4} combines
+Sections~\ref{sec:2} and~\ref{sec:3} to prove the theorem when $R$ contains a field.
+Section~\ref{sec:5} introduces the ring of Witt vectors, which takes the place of a coefficient
+field when $R$ contains no field and its residue field is perfect. Section~\ref{sec:6} proves the
+theorem in general and gives its consequences for regular rings and domains.
 
 \input{sections}
 

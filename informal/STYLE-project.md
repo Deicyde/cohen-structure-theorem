@@ -36,7 +36,8 @@ definition is the standard one and is all the proofs use.
 Definition 1.1 introduces formal smoothness and formal unramifiedness
 together, over a base ring $R$. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with $I^2=0$,
 composition with $B\to B/I$ is a map $\Hom_R(A,B)\to\Hom_R(A,B/I)$, which the
-definition displays. The algebra $A$ is formally smooth if this map is always
+definition gives inline since version 26, when the author asked for it "to be
+more concise". The algebra $A$ is formally smooth if this map is always
 surjective, and formally unramified if it is always injective. Mathlib defines
 both notions by differentials, so each term in the definition is marked with
 the Lean theorem that proves the two forms equivalent, and the card beside it
@@ -100,7 +101,9 @@ opens with the argument on characteristics), carried the running example of
 2.5 and 2.6 to its end in 4.4, where the completion is $\ps{\mathbb C}X$, and
 closed Section 6 with the analogy to polynomial rings and Noether
 normalization. Keep them; version 22 moved the analogy with polynomial rings
-into the opening sentence. Two proposals of that pass were declined: merging
+into the opening sentence, version 24 into a remark of the introduction, and
+version 26 to the first sentence of the introduction, with the analogy with
+Noether normalization just before 6.6. Two proposals of that pass were declined: merging
 4.1 into 4.2, because they are two TauCeti theorems with links of their own,
 and shortening the opening of Section 5, because the author asked for its
 argument.
@@ -163,17 +166,17 @@ In version 24 the author asked for an introduction and for the text to be
 humanized, with the analogy to polynomial rings "best left as a remark for
 the intro". The paper now opens with an unnumbered section, Introduction
 (`\section*`, so that no number of a section or result changes). Its first
-paragraph is the old opening. An unnumbered Remark (`introremark`, defined in
-`main.tex` in the style of the numbered remarks) holds the analogy with
+paragraph was the old opening. An unnumbered Remark (`introremark`, defined in
+`main.tex` in the style of the numbered remarks) held the analogy with
 polynomial rings, the analogy of 6.6 with Noether normalization, and the
 geometric meaning of 6.5, with 4.4 as its instance; the last two closed
-Section 6 until version 23. Three paragraphs then give the organization: the
+Section 6 until version 23. Three paragraphs then gave the organization: the
 gap in the analogy, the coefficient field, with 2.5 and 2.6; Sections 1 to 4
 for rings that contain a field, with what each section does; and mixed
 characteristic, with Sections 5 and 6. The prose of the sections was rewritten
-to say why each step comes, with fewer asides in parentheses. Section 1 opens
+to say why each step comes, with fewer asides in parentheses. Section 1 opened
 with one Newton step in the completion of the ring of 2.5, to show why square
-zero makes lifting work, and 2.6 refers back to it; the paragraph on perfect
+zero makes lifting work, and 2.6 referred back to it; the paragraph on perfect
 fields says how 1.4 to 1.7 fit together; Sections 3 and 4 open with what they
 add. To keep ten pages, the remark after 2.4 keeps only the case of uniqueness
 (its construction of infinitely many coefficient fields was cut), Section 6
@@ -182,6 +185,21 @@ have less space around them, close to amsart; a proof passage has 6pt above
 it, the amsthm default, instead of $.8$ of a line; and the references print
 their URLs without `https://`. Tighter spacing around statements was tried and
 gained nothing, since the pages already use the full shrink of that glue.
+
+In version 26 the author rewrote the introduction and the opening of Section 1
+through these requests, which stand. The Remark is gone: its geometric part
+was cut ("cut the last part entirely"), the analogy with finitely generated
+algebras goes "right before the discussion of the Cohen theorem", that is,
+just before the statement of the theorem at the start of the introduction,
+and the analogy with Noether normalization goes before 6.6. The paragraph on
+the gap in the analogy (the coefficient field, with 2.5 and 2.6) was cut. The
+organization reads like a table of contents: "Don't mix examples with the
+overview. This should just be like a Table of contents, don't go into
+specifics." The opening of Section 1 had to stop pre-empting Section 2 ("don't
+pre-empt section 2") and become "shorter and just give a basic motivation of
+the section": one Newton step along an ideal of square zero, and the question
+of the section. Example 2.6 therefore names its Newton step,
+$b\mapsto b-(b^2+1)/(2b)$, instead of pointing to the start of Section 1.
 
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
@@ -239,7 +257,7 @@ could be a fourth lemma, at the cost of about four lines.
 4. The title is "The structure theorem for rings containing a field"; until
    version 22 it was "The Cohen structure theorem", the name of 6.4.
    Open with what Sections 2 and 3 contribute; the analogy with polynomial
-   rings is in the remark of the introduction. Combine the two
+   rings opens the introduction. Combine the two
    constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
    Noetherian ones, give $n$ by Nakayama's lemma, and deduce
    $\ker\varphi\subseteq(X_1,\dots,X_n)^2$.
@@ -280,8 +298,8 @@ could be a fourth lemma, at the cost of about four lines.
    the reason that Section 5 is not enough, since $W(K)$ needs a perfect
    $K$, and closes with the examples after the sketch of 6.6, among them the
    cusp as a module over $\ps K{t^2}$. The analogy of 6.6 with Noether
-   normalization, and the geometric meaning of 6.5, of which 4.4 is the case
-   $d=1$, are in the remark of the introduction. The
+   normalization is the paragraph before it; the geometric meaning of 6.5 was
+   cut in version 26. The
    uniqueness of the coefficient ring for perfect $K$ goes through 5.7, which
    holds for every complete local ring; 5.9 needs generators of $\fm$.
    Each sentence of the statements of 6.4 and 6.5 is a linked
@@ -346,30 +364,32 @@ results and proofs"). All five kinds are listed under `results` in
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
 
-The paper opens with an unnumbered Introduction, with no diagram. Keep its
-first paragraph short. Its first sentence states the theorem in general and
-in one clause: a complete Noetherian local ring is a quotient of a ring of
-formal power series over a field or a discrete valuation ring. The author
-had the longer clause "over $K$ if $R$ contains a field, and over a complete
-discrete valuation ring otherwise" cut in version 16, and in version 18
-accepted the words "over a field or a discrete valuation ring" in its place:
-without them the sentence holds for every ring, since $R=R[[X]]/(X)$. Do not
-lengthen it; Theorems 4.2 and 6.4 give the details. Then comes "We prove it; when $R$ contains no
-field, the proof cites two facts about discrete valuation rings". Version 24
-said that the paper sketches the general case, and the author asked "don't we
-prove the more general case too?": Theorem 6.4 has a proof, and only the two
-facts in the sketch of 6.3 are cited. In version 26 the author replaced the
-sentence on the viewer, which they called slop, with their own two sentences:
-the PDF is meant to be read with the Literature Links viewer, which shows the
-Lean formalizations of its statements and proofs, and the paper follows the
-code in TauCeti for rings that contain a field, the formalization of the
-Stacks project for the general case, and its own repository for the examples.
-The viewer sentence does not say "each statement", since 1.1, 2.1, 5.4, 5.7
-and 5.9 have no Lean statement. The Remark that follows holds
-the analogies; the rest of the introduction gives the organization of the
-paper: the coefficient field as the gap in the analogy (2.5, 2.6), what
-Sections 1 to 4 do for rings that contain a field, and Sections 5 and 6 for
-mixed characteristic. Do not present the paper as an account of the equal characteristic case only.
+The paper opens with an unnumbered Introduction, with no diagram, in three short
+paragraphs. The first opens with the analogy: a finitely generated algebra
+over a field $k$ is a quotient of a polynomial ring over $k$. Then comes the
+statement of the theorem in general and in one clause: a complete Noetherian
+local ring is a quotient of a ring of formal power series over a field or a
+discrete valuation ring. The author had the longer clause "over $K$ if $R$
+contains a field, and over a complete discrete valuation ring otherwise" cut
+in version 16, and in version 18 accepted the words "over a field or a
+discrete valuation ring" in its place: without them the sentence holds for
+every ring, since $R=R[[X]]/(X)$. Do not lengthen it; Theorems 4.2 and 6.4
+give the details. Then: power series take the place of polynomials because
+$R$ is complete, and "We prove the theorem; when $R$ contains no field, the
+proof cites two facts about discrete valuation rings". Version 24 said that
+the paper sketches the general case, and the author asked "don't we prove the
+more general case too?": Theorem 6.4 has a proof, and only the two facts in
+the sketch of 6.3 are cited. The second paragraph is the author's own two
+sentences on the viewer, which replaced one they called slop: the PDF is meant
+to be read with the Literature Links viewer, which shows the Lean
+formalizations of its statements and proofs, and the paper follows the code in
+TauCeti for rings that contain a field, the formalization of the Stacks
+project for the general case, and its own repository for the examples. It
+does not say "each statement", since 1.1, 2.1, 5.4, 5.7 and 5.9 have no Lean
+statement. The third paragraph is the organization, like a table of contents:
+one sentence for what each section does, with no examples and no numbers of
+results. Do not present the paper as an account of the equal characteristic
+case only.
 Introduce each letter where it is needed, without a section that only
 collects notation.
 

@@ -1,24 +1,16 @@
-Section~\ref{sec:2} will find a coefficient field by lifting the identity of $K=R/\fm$ along the
-ideals $\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)$, which have square zero. Square
-zero is what makes lifting work. In the completion of the ring of \itemref{2.5}, for instance,
-suppose that $b^2+1\in\fm^n$, and look for a square root of $-1$ modulo $\fm^{n+1}$ of the form
-$b+h$ with $h\in\fm^n$. As $h^2\in\fm^{n+1}$, we need $b^2+1+2bh\in\fm^{n+1}$; since $2b$ is a unit,
-$h=-(b^2+1)/(2b)$ works, and it is unique modulo $\fm^{n+1}$. This is one step of Newton's method.
-This section asks when such lifts exist in general, and when they are unique.
+If $I$ is an ideal of square zero in a ring $B$, one step of Newton's method lifts a root
+$\bar b$ of a polynomial $P$ in $B/I$ to a root in $B$, provided that $P'(\bar b)$ is a unit. This
+section asks when homomorphisms of algebras lift along such ideals, and when the lifts are unique.
 
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
-Let $R$ be a ring and $A$ an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with
-$I^2=0$, composition with the quotient map $B\longrightarrow B/I$ is a map
-\[
-  \Hom_R(A,B)\longrightarrow\Hom_R(A,B/I)
-\]
-between sets of $R$-algebra homomorphisms. The algebra $A$ is
+Let $A$ be an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with $I^2=0$,
+composition with $B\longrightarrow B/I$ gives a map $\Hom_R(A,B)\longrightarrow\Hom_R(A,B/I)$ on
+$R$-algebra homomorphisms. The algebra $A$ is
 \fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{\emph{formally
-smooth}} over $R$ if this map is surjective for all such $B$ and $I$, and
+smooth}} over $R$ if this map is always surjective, and
 \fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
-unramified}} over $R$ if it is injective for all such $B$ and $I$. Thus every
-$f:A\longrightarrow B/I$ has a lift $g:A\longrightarrow B$ in the first case, and at most one in the
-second:
+unramified}} if it is always injective. So in the first case every $f$ has a lift $g$, and in the
+second at most one:
 \begin{diagram}
 \begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};
