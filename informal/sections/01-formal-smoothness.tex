@@ -1,7 +1,10 @@
-Sections~\ref{sec:1} and~\ref{sec:2} show that a complete local ring containing a field contains a
-copy of its residue field $K$. The identity of $K$ is lifted along the ideals $\fm^n/\fm^{n+1}$ of
-square zero, one at a time, where $\fm$ is the maximal ideal (\itemref{2.2}). This section studies
-such lifting problems.
+A local ring containing a field need not contain a copy of its residue field: the localization of
+$\mathbb R[x]$ at $x^2+1$ has residue field $\mathbb C$ but no square root of $-1$ (\itemref{2.5}).
+Its completion has one, found by Newton's method (\itemref{2.6}). In a complete local ring
+containing a field, Section~\ref{sec:2} finds a copy of the residue field $K$ by lifting the identity
+of $K$ along the ideals $\fm^n/\fm^{n+1}$ of square zero, one at a time, where $\fm$ is the maximal
+ideal (\itemref{2.2}).
+This section studies such lifting problems.
 
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
 Let $R$ be a ring and $A$ an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with
@@ -30,11 +33,11 @@ second:
 
 \begin{mathlibresult}{example}{1.2}{Polynomial algebras}
 \proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
-$R[X_s:s\in S]$, in any set of variables, is formally smooth over $R$.} Indeed, given $f$ as in
-\itemref{1.1}, choose $b_s\in B$ lifting $f(X_s)$ for each $s\in S$. The $R$-algebra
-homomorphism $g$ with $g(X_s)=b_s$ lifts $f$, since its composite with $B\longrightarrow B/I$
-agrees with $f$ on every $X_s$. The hypothesis $I^2=0$ was not needed, and the lift is in general
-not unique, since each $b_s$ may be changed by any element of $I$.
+$R[X_j:j\in J]$, in any set of variables, is formally smooth over $R$.} Indeed, given $f$ as in
+\itemref{1.1}, choose $b_j\in B$ lifting $f(X_j)$ for each $j\in J$. The $R$-algebra
+homomorphism $g$ with $g(X_j)=b_j$ lifts $f$, since its composite with $B\longrightarrow B/I$
+agrees with $f$ on every $X_j$. The hypothesis $I^2=0$ was not needed, and the lift is in general
+not unique, since each $b_j$ may be changed by any element of $I$.
 \end{mathlibresult}
 
 \begin{textresult}{example}{1.3}{An algebra that is not formally smooth}
@@ -122,22 +125,22 @@ Every field extension $L$ of a perfect field $k$ is formally smooth over $k$.
 
 \begin{proofpassage}{1.7-lift}{Proof}{Separability and Frobenius}
 Suppose first that $k$ has characteristic zero.
-\proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of $L$
-over $k$.}
-\proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{Since $E=k(S)$ has
+\proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of
+$L/k$.}
+\proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{As $E=k(S)$ has
 characteristic zero, the algebraic extension $L/E$ is separable,}
-\proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so $L$ is formally
-smooth over $k$ by \itemref{1.4}.}
+\proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so \itemref{1.4}
+applies.}
 
 Now suppose that $k$ has characteristic $p>0$. The extension $L/k(S)$ may then be inseparable for every
-transcendence basis $S$, so we use the Frobenius map instead. Let
+transcendence basis $S$, as for the perfect closure of $\Fp(t)$, so we use the Frobenius map instead. Let
 $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$. We construct a lift of $f$.
 \proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
 \itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
 $k=k^p\subseteq L^p$.}
-A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The Frobenius map
+A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The map
 $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, so there is a ring homomorphism $\psi$ with
 \proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
   \begin{tikzpicture}[x=3cm,y=0.95cm,>=stealth,baseline=(current bounding box.center)]
@@ -180,3 +183,12 @@ since it does so on $M$ and at $a$.}
 \proofstep{1.7-s19-total}{The maximal lift is defined everywhere}{so $M=L$, and $g$ is a lift
 of $f$.}
 \end{proofpassage}
+
+\begin{textresult}{example}{1.8}{Lifts to the dual numbers}
+Take $L=\Fp(t)$, $B=L[\varepsilon]$ with $\varepsilon^2=0$, $I=(\varepsilon)$ and $f=\id_L$ in
+the proof of \itemref{1.7}, with $k=\Fp$. Here $\Phi(a)=a^p$, so $\psi$ is the inclusion of
+$L^p=\Fp(t^p)$. As $(t+c\varepsilon)^p=t^p$, \itemref{1.6} extends $\psi$ to $L=L^p(t)$ by
+$t\mapsto t+c\varepsilon$, for any $c$, giving the lift $h\mapsto h+ch'\varepsilon$, where
+$h'=dh/dt$. So $L$ is not formally unramified over $\Fp$; the lifts of $\id_L$ match the
+derivations $c\,d/dt$.
+\end{textresult}

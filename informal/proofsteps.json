@@ -47,6 +47,12 @@
       "links": "library"
     },
     {
+      "id": "1.8",
+      "kind": "example",
+      "title": "Lifts to the dual numbers",
+      "links": "none"
+    },
+    {
       "id": "2.1",
       "kind": "definition",
       "title": "Coefficient fields",
@@ -149,6 +155,12 @@
       "links": "none"
     },
     {
+      "id": "5.10",
+      "kind": "example",
+      "title": "A ramified extension of the $p$-adic integers",
+      "links": "none"
+    },
+    {
       "id": "6.1",
       "kind": "definition",
       "title": "Coefficient rings",
@@ -157,7 +169,7 @@
     {
       "id": "6.2",
       "kind": "example",
-      "title": "Some coefficient rings",
+      "title": "Two coefficient rings",
       "links": "none"
     },
     {
@@ -2861,7 +2873,7 @@
       "item": "3.1",
       "label": "Step",
       "title": "Construct successive approximations",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",
@@ -3101,7 +3113,7 @@
       "item": "3.1",
       "label": "Step",
       "title": "Improve the approximation by one power",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",
@@ -3836,7 +3848,7 @@
       "item": "5.2",
       "label": "Step",
       "title": "Consecutive terms agree to higher order",
-      "span": "display",
+      "span": "inline",
       "targets": [
         {
           "package": "mathlib",

@@ -76,14 +76,15 @@ them when the text around them changes:
   each characteristic. This is the plan of the proof of 1.7.
 - In the proof of 1.7, after the lift $\psi$ on $L^p$: if $L$ is perfect, then
   $\psi$ is the only lift, so $L$ is also formally unramified over $k$.
-  Example 2.4 uses this, with 2.2, for the uniqueness of the coefficient field
-  when the residue field is perfect, and leaves its description to 5.4.
+  The remark after Example 2.4 uses this, with 2.2 and the sketch of 1.4, for
+  the uniqueness of the coefficient field when the residue field is perfect of
+  characteristic $p$ or algebraic over $\Q$; 5.4 describes it in the first case.
 - At the end of Example 2.6: the lifts of 2.2 are unique here, by the sketch
   of 1.4, and the value of each at the class of $x$ comes from the one before
   by a step of Newton's method for $T^2+1$. The partial sums of the series
   represent these values; they are not themselves Newton iterates in
   $\widehat R$. The example thus shows the lifts of 2.2 and the step of 1.4 in
-  one computation.
+  one computation, and it writes out the first step modulo $u^2$.
 - At the head of Section 3: how 3.1 is used in every structure theorem, with
   $I=\fm$ and $A$ a field (Section 4) or a discrete valuation ring (Sections 5
   and 6).
@@ -98,10 +99,38 @@ says what the section does for the theorem (Section 3 had one, and Section 5
 opens with the argument on characteristics), carried the running example of
 2.5 and 2.6 to its end in 4.4, where the completion is $\ps{\mathbb C}X$, and
 closed Section 6 with the analogy to polynomial rings and Noether
-normalization. Keep them. Two proposals of that pass were declined: merging
+normalization. Keep them; version 22 moved the analogy with polynomial rings
+into the opening sentence. Two proposals of that pass were declined: merging
 4.1 into 4.2, because they are two TauCeti theorems with links of their own,
 and shortening the opening of Section 5, because the author asked for its
 argument.
+
+In version 22 the author asked for every change of a critique of version 21
+("Make all the changes"). That pass opened Section 1 with the ring of 2.5
+and its completion; added Example 1.8, which runs the proof of 1.7 on
+$\Fp(t)$ and the dual numbers, and which 2.4 now cites for its two sections
+modulo $x^2$; replaced the citation in 2.4 by a remark that proves when the
+coefficient field is unique (exactly when $K$ is perfect of characteristic
+$p$ or algebraic over $\Q$, if $R$ is not a field); opened 2.7 with what the
+proof of 2.3 shows (every perfect subfield lies in a coefficient field);
+wrote out one Newton step in 2.6 and the first two digits in 3.2(a); put the
+hypothesis of 4.1 and 4.2 into their statements; showed after 4.2 that
+$\ker\varphi\subseteq(X_1,\dots,X_n)^2$, with equality to zero exactly for
+regular rings; said after 5.6 that $\theta$ is the lift of 5.7 in one
+universal case, with $\Zp^\flat=\Fp$ as an instance; split the general case
+of the sketch of 5.7 into its steps; turned the claim after 5.9 into Example
+5.10, $\Zp[\sqrt p]\cong\ps\Zp X/(X^2-p)$, worked like 4.3; gave 6.2 one point,
+two coefficient rings, and moved its other points into the remark after 6.1;
+said after 6.5 that $g\equiv p$ modulo the variables and that every complete
+Noetherian local ring is a quotient of a complete regular local ring; gave
+the number of variables in 6.6 and the reason that "domain" matters only in
+mixed characteristic ($\ps\Zp x/(px)$); and closed with the geometric meaning
+of 6.5. To keep ten pages, three proposals of the critique were left out: a
+sketch of 6.6 (a system of parameters with $x_1=p$, the successive
+approximation of 3.1 with module generators, and injectivity by dimension),
+the node $y^2=x^2+x^3$, whose completion $\ps K{U,V}/(UV)$ is not a domain, and
+$W(\mathbb F_4)\cong\Z_2[\omega]$. The displays of 3.1 and 5.2 became
+inline steps for the same reason.
 
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
@@ -145,18 +174,19 @@ could be a fourth lemma, at the cost of about four lines.
    written down (2.6); a subfield that no coefficient field contains (2.7).
    Examples 2.5 and 2.6 were one example until version 19, when the author
    asked for it to be split in two. Do not merge them. Each example makes
-   one point. Example 2.4 also names the choice in the proof of 1.7 that
-   produces its two coefficient fields.
+   one point. Example 2.4 also identifies its two sections, modulo $x^2$,
+   with the lifts of 1.8, and the remark after it says when a coefficient
+   field is unique.
 3. Say first how the theorem will be used. Evaluate power series at
    generators of an ideal, and prove surjectivity by successive
    approximation, one degree at a time. The proof uses congruences modulo
    the powers of $I$ and no topology. Example: the approximation carried out
    by hand.
-4. Open with the analogy: a finitely generated algebra over a field is a
-   quotient of a polynomial ring, and Cohen's theorem says the same of a
-   complete Noetherian local ring containing a field, with power series.
-   Combine the two constructions (4.1, 4.2). After 4.2, say that the rings it
-   covers are the Noetherian ones, and give $n$ by Nakayama's lemma.
+4. Open with what Sections 2 and 3 contribute; the analogy with polynomial
+   rings is in the opening sentence of the paper. Combine the two
+   constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
+   Noetherian ones, give $n$ by Nakayama's lemma, and deduce
+   $\ker\varphi\subseteq(X_1,\dots,X_n)^2$.
    Examples: the cusp (4.3), and the completion of the ring of 2.5, which is
    $\ps{\mathbb C}X$ (4.4).
 5. Open with the reason that a local ring contains a field exactly when it
@@ -170,19 +200,25 @@ could be a fourth lemma, at the cost of about four lines.
    Tilting (5.6) and the sketch of 5.7 are the least elementary part of the
    paper, and they say why $W(K)$ maps to $R$. After version 20 the author
    was asked whether to cut them to a bare statement of 5.7, and answered
-   "Keep it". Do not cut them, and do not ask again.
+   "Keep it". Do not cut them, and do not ask again. The section ends with
+   Example 5.10, the ramified ring $\Zp[\sqrt p]$, whose relation $X^2-p$ is
+   the $g$ of 6.5.
 6. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
-   of $R$ with its three cases (6.1); examples, among them a ring of mixed
-   characteristic with two coefficient rings (6.2); existence (6.3);
+   of $R$ with its three cases and their examples (6.1, and the remark after
+   it); a ring of mixed characteristic with two coefficient rings (6.2);
+   existence (6.3);
    uniqueness of the ring $C$, and of the coefficient ring when $K$ is perfect,
    in the running text; the structure theorem (6.4), proved from 4.1, 6.3 and
    3.1; complete regular local rings (6.5), with a sketch of its argument and,
-   after the sketch, the case $p\notin\fm^2$; and finiteness over a power series ring (6.6), stated
-   without proof. The section opens with the reason that Section 5 is not
-   enough, since $W(K)$ needs a perfect $K$, and closes with the cusp as a
-   module over $\ps K{t^2}$ and the analogy: 6.4 is the analogue of a
-   presentation by a polynomial ring, 6.6 that of Noether normalization. The
+   after the sketch, the case $p\notin\fm^2$ and the corollary that every
+   complete Noetherian local ring is a quotient of a complete regular one;
+   and finiteness over a power series ring (6.6), stated without proof, with
+   the number of variables in the remark after it. The section opens with
+   the reason that Section 5 is not enough, since $W(K)$ needs a perfect
+   $K$, and closes with the cusp as a module over $\ps K{t^2}$, the analogy
+   of 6.6 with Noether normalization, and the geometric meaning of 6.5, of
+   which 4.4 is the case $d=1$. The
    uniqueness of the coefficient ring for perfect $K$ goes through 5.7, which
    holds for every complete local ring; 5.9 needs generators of $\fm$.
    Each sentence of the statements of 6.4 and 6.5 is a linked
@@ -336,7 +372,9 @@ Keep shared notation in [notation.sty](notation.sty).
 | $L/k$ | Field extension, with $k$ perfect in 1.7 |
 | $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.5 |
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
-| $S$, $E$ | In 1.2, the set of variables; in 1.4, an algebraically independent subset of $L$ and the field $k(S)$; in 1.7, $S$ is a transcendence basis; in Section 5, $S$ is a perfect ring in which $p=0$ |
+| $J$ | In 1.2, the index set of the variables |
+| $S$, $E$ | In 1.4, an algebraically independent subset of $L$ and the field $k(S)$; in 1.7, $S$ is a transcendence basis; in Section 5, $S$ is a perfect ring in which $p=0$ |
+| $\varepsilon$, $c$ | In 1.8, the class with $\varepsilon^2=0$ in $L[\varepsilon]$ and the coefficient of the derivation $c\,d/dt$; 2.4 sets $\varepsilon=x$ |
 | $\alpha$, $P$, $b$ | In 1.4, an element of $L$, its minimal polynomial over $E$, and a lift of $f(\alpha)$ |
 | $(M,g)$ | In 1.6, a subfield of $L$ and a homomorphism on it; in 1.7, a partial lift |
 | $(R,\fm,K)$ | Local ring, its maximal ideal, the residue field $K=R/\fm$. The quotient map $R\to K$ is "the residue map" and has no letter |
@@ -347,14 +385,14 @@ Keep shared notation in [notation.sty](notation.sty).
 | $\varepsilon$, $F_m$ | In 3.1, evaluation of polynomials, and the sum of the terms of degree less than $m$ of a power series $F$ |
 | $I$ | In 3.1, the ideal generated by the $x_i$. The ideal generated by the variables has no letter; the reading notes call it "the ideal of the variables" |
 | $d$, $\lvert d\rvert$ | An exponent in $\N^n$ and its degree $d_1+\dots+d_n$ |
-| $x=(x_n)$, $x^\sharp$ | In Section 5, a sequence with $x_{n+1}^p=x_n$ and its limit of $p$-power lifts |
+| $c=(c_n)$, $c^\sharp$ | In Section 5, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 5.9 |
 | $[a]$ | Teichmüller representative |
 | $W(S)$ | Ring of Witt vectors of a perfect ring $S$; $W(K)$ when the residue field is perfect |
 | $B^\flat$, $\theta$, $f^\flat$ | Tilt, Fontaine's map, and the map to the tilt induced by $f$ |
 | $p$ | A prime; in Section 6, the characteristic of $K$, a prime or zero |
 | $V$ | A coefficient ring of $R$ |
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
-| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; after it, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts |
+| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; after 6.6, $d=\dim R$ again |
 
 Write a kernel with $\ker$, not in words:
 $\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)$ and
@@ -376,8 +414,11 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
 
 - A statement about a local ring begins "Let $(R,\fm,K)$ be a complete local
   ring", which names the maximal ideal and the residue field in the statement
-  itself (2.2, 2.3, 5.4, 5.9, 6.3 to 6.5), or it stands under the standing
-  assumptions of the section (Section 4). The residue map is called by that
+  itself (2.2, 5.4, 5.9, 6.3 to 6.5), or, in the TauCeti statements 2.3, 4.1
+  and 4.2, "Suppose that `\hypCompleteLocal`". Until version 21 a block of
+  standing assumptions before 4.1 carried this hypothesis; version 22 put it
+  into 4.1 and 4.2, so that the named theorem 4.2 states all its
+  hypotheses. The residue map is called by that
   name and is not given a letter. Statement 2.2 also says that $K$ is a
   $k$-algebra through the residue map; this is the structure that Lean gives
   the residue field of a $k$-algebra.
@@ -493,9 +534,8 @@ or that the viewer links to Lean, carries no citation. The citations are:
   formalization of the Stacks project, to which most of Section 6 is linked.
 - Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
   of the title.
-- Example 2.4: Hochster's notes, p. 13, for the count of coefficient fields
-  when the residue field is not perfect, which the text does not prove. The
-  perfect case follows from 2.2, and the example says how.
+- Example 2.4 no longer cites Hochster's notes, p. 13: since version 22 the
+  remark after it proves when the coefficient field is unique.
 - Example 2.5: Hochster's notes, pp. 2--3, the source of the example.
 - After 5.5: Rabinoff's notes, as a whole, for the construction of Witt
   vectors, which the text omits.

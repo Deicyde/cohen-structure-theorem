@@ -40,14 +40,13 @@ homomorphism $s_{n+1}$:}
 $s:K\longrightarrow\invlim R/\fm^n=R$,}
 \proofstep{2.2-s05-section}{The limit is a section of the residue map}{and its composite with the
 residue map is $s_1=\id_K$.}
-So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is a $k$-algebra homomorphism.
+So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is $k$-linear.
 
-Suppose that $K$ is formally unramified over $k$. A coefficient field that contains $k$ is the image
-of a section that is a $k$-algebra homomorphism, so let $s$ and $s'$ be two such sections.
-\proofstep{2.2-s06-agree}{Two sections agree modulo every power}{If $s$ and $s'$ induce the same map
-$K\longrightarrow R/\fm^n$, then the maps $K\longrightarrow R/\fm^{n+1}$ that they induce
-are two lifts of it, so they are equal, since $\fm^n/\fm^{n+1}$ has square zero. By induction on $n$, the maps $s$
-and $s'$ agree modulo $\fm^n$ for every $n$.}
+Suppose that $K$ is formally unramified over $k$. Two coefficient fields that contain $k$ are the
+images of sections $s$ and $s'$ that are $k$-algebra homomorphisms.
+\proofstep{2.2-s06-agree}{Two sections agree modulo every power}{By induction on $n$, they agree
+modulo $\fm^n$ for every $n$: if they agree modulo $\fm^n$, then modulo $\fm^{n+1}$ they are two lifts
+of one map, so they are equal.}
 \proofstep{2.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
 complete, $\bigcap_n\fm^n=0$,}
 \proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=s'$.}
@@ -74,16 +73,19 @@ Let $K=\Fp(t)$ and $R=\ps Kx$, a complete local ring with maximal ideal $(x)$ an
 field $K$. The constants form a coefficient field. To find another, note that if $g\in\Fp[t]$
 is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$, so it is a unit of $R$. Hence
 $t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$, a section of the residue map. Its image $\Fp(t+x)$ is a coefficient
-field that does not contain $t$, because its only element with residue $t$ is $t+x$.
-
-By \itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$. The
-two coefficient fields come from the choices $b=t$ and $b=t+x$ for the lift of $t$ in the proof of
-\itemref{1.7}, where $K=K^p(t)$. Several coefficient fields are typical: a complete Noetherian local
-ring of characteristic $p$ that is not a field has more than one whenever its residue field is not
-perfect~\cite[p.~13]{hochster}. A perfect residue field is formally unramified over
-$\Fp$ (proof of \itemref{1.7}), so by \itemref{2.2} the coefficient field is then unique;
-\itemref{5.4} describes it.
+field that does not contain $t$, because its only element with residue $t$ is $t+x$. By
+\itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$; modulo
+$x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.
 \end{textresult}
+
+Let $R$ be a complete local ring that contains a field but is not a field. If $K$ is algebraic over
+$\Q$, or perfect of characteristic $p$, it is formally unramified over the prime field (sketch of
+\itemref{1.4}, proof of \itemref{1.7}), so $R$ has only one coefficient field (\itemref{2.2}).
+Otherwise it has several. Take a section $s$, some $y\in\fm^j\setminus\fm^{j+1}$ with $j\ge1$, and
+$a\in K$ transcendental over $\Q$ or not a $p$-th power. Lifting as in \itemref{2.2} from $s$
+modulo $\fm^j$ gives another section, with $a\mapsto s(a)+y$ modulo $\fm^{j+1}$: in characteristic $0$ by putting $a$
+in the set $S$ of \itemref{1.4}, and in characteristic $p$ by starting the Zorn argument of
+\itemref{1.7} from $K^p(a)$ (\itemref{1.6}; $y^p\in\fm^{j+1}$).
 
 \named\begin{textresult}{example}{2.5}{Completeness is needed}
 Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
@@ -102,19 +104,20 @@ $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
 satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
 $\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent $s_1(i),s_2(i),\dots$ for the
-lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, which are unique by
-the sketch of \itemref{1.4}. Each value comes from the one before by a step of Newton's method for
-$T^2+1$, as in that sketch.
+lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, unique by the sketch of
+\itemref{1.4}. Each value comes from the one before by a step of Newton's method for $T^2+1$, as in
+that sketch; the first step is $x-\tfrac{x^2+1}{2x}=x+\tfrac{xu}{2(1-u)}\equiv x+\tfrac12xu\pmod{u^2}$.
 \end{textresult}
 
 \begin{textresult}{example}{2.7}{No coefficient field contains the given field}
-In \itemref{2.3}, the coefficient field cannot always be chosen to contain a given subfield of $R$.
+Every perfect subfield of a complete local ring lies in a coefficient field, by \itemref{1.7} and \itemref{2.2}; so in
+characteristic $0$, every subfield does. In characteristic $p$, an imperfect one need not.
 Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero,
 then the series $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a unit of $R$, and $R$ contains
 the field $k=\Fp(t)$. The residue
 of $t$ is $\tau^p$. A coefficient field that contains $t$ also contains an element $\tau+w$ with
 $w\in(u)$, the one with residue $\tau$. Then $(\tau+w)^p=\tau^p+w^p$ and $t$ have the same
 residue, so they are equal, and $u=-w^p\in(u^p)$, which is false. So no coefficient field contains
-$k$. By \itemref{2.2}, the extension $K/k$ is therefore not formally smooth: the hypothesis that $k$ is perfect cannot be dropped from \itemref{1.7}, and this
+$k$. By \itemref{2.2}, $K=\Fp(\tau)$ is therefore not formally smooth over $\Fp(\tau^p)$, the image of $k$: the hypothesis that $k$ is perfect cannot be dropped from \itemref{1.7}, and this
 is why the proof of \itemref{2.3} replaces $k$ by $\Fp$.
 \end{textresult}

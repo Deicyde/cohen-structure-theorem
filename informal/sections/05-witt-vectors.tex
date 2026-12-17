@@ -4,9 +4,10 @@ embeds in $K$, since $k\cap\fm=0$, so $R$ and $K$ both have the characteristic o
 then it contains $\Fp$. If $K$ has characteristic zero, then every nonzero integer $n$ has
 nonzero image in $K$, so $n\notin\fm$ and $n$ is a unit of $R$; hence $R$ contains $\Q$. In the remaining
 case $R$ has \emph{mixed characteristic}: the
-characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$. Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
+characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p^2\Z$ (some authors also require characteristic zero). Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
 discrete valuation ring with maximal ideal $(p)$ and residue field $K$. When $K$ is perfect, this ring is the
-ring $W(K)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
+ring $W(K)$ of Witt vectors, the subject of this section, and exactly one homomorphism
+$W(K)\longrightarrow R$ induces the identity of $K$ (\itemref{5.9}); Section~\ref{sec:6} treats the
 general case.
 
 Fix a prime $p$. A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{perfect} if the map
@@ -31,32 +32,31 @@ For $I^2=0$ and $m=1$, this says that $b^p$ depends only on $b+I$, as in \itemre
 it in a complete ring gives canonical lifts of elements.
 
 \begin{mathlibresult}{proposition}{5.2}{Limits of $p$-power lifts}
-Let $B$ be a ring that is complete for an ideal $I$ containing $p$. Let $x=(x_0,x_1,\dots)$ be a
-sequence in $B/I$ with $x_{n+1}^p=x_n$ for every $n$, and choose $y_n\in B$ that reduces to $x_n$.
-\proofstep{5.2-s01-limit}{The powers of the lifts converge}{Then there is a unique $x^\sharp\in B$
-with $x^\sharp\equiv y_n^{p^n}\pmod{I^{n+1}}$ for every $n$, and it does not depend on the choice of
+Let $B$ be a ring that is complete for an ideal $I$ containing $p$. Let $c=(c_0,c_1,\dots)$ be a
+sequence in $B/I$ with $c_{n+1}^p=c_n$ for every $n$, and choose $y_n\in B$ that reduces to $c_n$.
+\proofstep{5.2-s01-limit}{The powers of the lifts converge}{Then there is a unique $c^\sharp\in B$
+with $c^\sharp\equiv y_n^{p^n}\pmod{I^{n+1}}$ for every $n$, and it does not depend on the choice of
 the $y_n$.}
-\proofstep{5.2-s02-reduce}{The limit lifts the first term}{It reduces to $x_0$ modulo $I$,}
-\proofstep{5.2-s03-multiplicative}{The limit is multiplicative}{and $(xx')^\sharp=x^\sharp x'^\sharp$
+\proofstep{5.2-s02-reduce}{The limit lifts the first term}{It reduces to $c_0$ modulo $I$,}
+\proofstep{5.2-s03-multiplicative}{The limit is multiplicative}{and $(cc')^\sharp=c^\sharp c'^\sharp$
 for two such sequences, multiplied term by term.}
-If $p=0$ in $B$, then also $(x+x')^\sharp=x^\sharp+x'^\sharp$.
+If $p=0$ in $B$, then also $(c+c')^\sharp=c^\sharp+c'^\sharp$.
 \end{mathlibresult}
 
 \begin{proofpassage}{5.2-limit}{Proof}{A sequence of $p$-power lifts}
-Both $y_{n+1}^p$ and $y_n$ reduce to $x_n$, so by \itemref{5.1}
-\proofequation{5.2-s04-cauchy}{Consecutive terms agree to higher order}{
-  y_{n+1}^{p^{n+1}}=(y_{n+1}^p)^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}.
-}
-Since $B$ is complete, there is a unique $x^\sharp$ as stated.
-\proofstep{5.2-s05-independent}{Any lift may be used}{By \itemref{5.1}, if $z_n$ also reduces to $x_n$, then
-$z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$, so $x^\sharp$ does not depend on the
+Both $y_{n+1}^p$ and $y_n$ reduce to $c_n$, so by \itemref{5.1},
+\proofstep{5.2-s04-cauchy}{Consecutive terms agree to higher order}{${y_{n+1}^{p^{n+1}}=(y_{n+1}^p)^{p^n}\equiv
+y_n^{p^n}}\pmod{I^{n+1}}$.}
+Since $B$ is complete, there is a unique $c^\sharp$ as stated.
+\proofstep{5.2-s05-independent}{Any lift may be used}{By \itemref{5.1}, if $z_n$ also reduces to $c_n$, then
+$z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$, so $c^\sharp$ does not depend on the
 choice.}
-The remaining statements follow by taking $n=0$, by using the lifts $y_ny'_n$ of $x_nx'_n$, and, if
+The remaining statements follow by taking $n=0$, by using the lifts $y_ny'_n$ of $c_nc'_n$, and, if
 $p=0$ in $B$, by using the lifts $y_n+y'_n$, for which $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
 \end{proofpassage}
 
-Suppose moreover that $B/I$ is perfect. Then each $a\in B/I$ is the first term of exactly one such
-sequence, $x_n=a^{1/p^n}$, and the \emph{Teichmüller representative} of $a$ is $[a]=x^\sharp$. The map $[\,\cdot\,]:B/I\longrightarrow B$ is
+Suppose that $B/I$ is perfect. Then each $a\in B/I$ is the first term of exactly one such
+sequence, $c_n=a^{1/p^n}$, and the \emph{Teichmüller representative} of $a$ is $[a]=c^\sharp$. The map $[\,\cdot\,]$ is
 multiplicative, and $[a]$ reduces to $a$. Moreover $[a]$ is the only lift of $a$ that is a $p^n$-th
 power in $B$ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
 $z\equiv[a]\pmod{I^{n+1}}$; and $[a]=[a^{1/p^n}]^{p^n}$.
@@ -107,24 +107,27 @@ $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmül
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
-\itemref{5.7} below builds homomorphisms out of $W(S)$ from the following perfect ring.
+To map $W(S)$ to a ring $B$, the proof of \itemref{5.7} below uses a perfect ring made from $B$.
 
 \begin{mathlibresult}{proposition}{5.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
-\proofstep{5.6-s01-tilt}{The tilt of a ring}{The sequences $x=(x_0,x_1,\dots)$ in $B/pB$ with
-$x_{n+1}^p=x_n$ for every $n$, added and multiplied term by term, form a perfect ring $B^\flat$ in
+\proofstep{5.6-s01-tilt}{The tilt of a ring}{The sequences $c=(c_0,c_1,\dots)$ in $B/pB$ with
+$c_{n+1}^p=c_n$ for every $n$, added and multiplied term by term, form a perfect ring $B^\flat$ in
 which $p=0$,} called the \emph{tilt} of $B$.
 \proofstep{5.6-s02-theta}{Fontaine's map}{There is a ring homomorphism
 $\theta:W(B^\flat)\longrightarrow B$}
-\proofstep{5.6-s03-value}{The value on a Teichmüller representative}{with $\theta([x])=x^\sharp$
-for every $x\in B^\flat$,} where $x^\sharp$ is as in \itemref{5.2} with $I=(p)$.
+\proofstep{5.6-s03-value}{The value on a Teichmüller representative}{with $\theta([c])=c^\sharp$
+for every $c\in B^\flat$,} where $c^\sharp$ is as in \itemref{5.2} with $I=(p)$.
 \proofstep{5.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $S$ is a perfect ring
 in which $p=0$, then for every ring homomorphism $f:S\longrightarrow B/pB$ there is a unique ring
 homomorphism $f^\flat:S\longrightarrow B^\flat$ with $f^\flat(a)_0=f(a)$,} namely
 $f^\flat(a)=(f(a^{1/p^n}))_n$.
 \end{mathlibresult}
 
-Only the existence of $\theta$, which is known as Fontaine's map, is not routine. We do not prove it.
+As $\theta([c])=c^\sharp$ reduces to $c_0$, the map $\theta$ is the lift that \itemref{5.7} below gives for
+$S=B^\flat$, $I=(p)$ and $f(c)=c_0$, and $f^\flat$ reduces every case with $I=(p)$ to this universal
+one. For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence in $\Zp^\flat$
+constant, and $\theta$ is the isomorphism $W(\Fp)\cong\Zp$ of \itemref{5.8}. Only the existence of $\theta$, Fontaine's map, is not routine; we do not prove it.
 
 \named\begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
 Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
@@ -147,14 +150,15 @@ commute, where the vertical maps are the reductions modulo $p$ and modulo $I$.
 
 \begin{proofpassage}{5.7-lift}{Sketch}{Teichmüller expansions and Fontaine's map}
 Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
-$f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{5.2}, $g([a])=x^\sharp$ for the
-sequence $x_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
+$f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{5.2}, $g([a])=c^\sharp$ for the
+sequence $c_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
 $\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, then $g=\theta\circ W(f^\flat)$ is a lift of $f$,
 with $\theta$ and $f^\flat$ as in \itemref{5.6}, because
-$g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. The general case
-follows by applying this one to the rings $B/I^m$, in which $p$ is nilpotent, after lifting $f$ to
-$B/(I^m+pB)$ by $a\mapsto x^\sharp$ with $x_n=f(a^{1/p^n})$ (\itemref{5.2}). The resulting maps $W(S)\longrightarrow B/I^m$ are compatible by
-uniqueness, and their limit is $g$.
+$g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. In general, fix
+$m$. In $B/(I^m+pB)$, where $p=0$, \itemref{5.2} makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$,
+a ring homomorphism that lifts $f$. As $p^m\in I^m$, the ring $B/I^m$ is complete for $(p)$, and
+the case $I=(p)$ lifts this homomorphism to $W(S)\longrightarrow B/I^m$. These maps are compatible
+by uniqueness, and their limit is $g$.
 \end{proofpassage}
 
 By \itemref{5.7}, the
@@ -185,5 +189,14 @@ with the residue map is the reduction $W(K)\longrightarrow K$, which is surjecti
 \end{proofpassage}
 
 If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
-\itemref{4.1} with the coefficient field of \itemref{5.4}. For $R=\Zp[\sqrt p]$ and $x_1=\sqrt p$,
-we get ${\varphi:\ps\Zp X\longrightarrow R}$ with $\ker\varphi=(X^2-p)$.
+\itemref{4.1} with the coefficient field of \itemref{5.4}.
+
+\begin{textresult}{example}{5.10}{A ramified extension of the $p$-adic integers}
+Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$, a complete local ring with maximal ideal $(\sqrt p)$ and residue field
+$\Fp$. As $W(\Fp)=\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
+$\varphi:\ps\Zp X\longrightarrow R$. As in \itemref{4.3}, replacing $X^2$ by $p$ in every monomial
+changes a series $\sum_ja_jX^j$ by $(X^2-p)G$; the
+coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$. So every series is congruent modulo
+$X^2-p$ to some $a+bX$ with $a,b\in\Zp$, which $\varphi$ sends to $a+b\sqrt p\ne0$ unless $a=b=0$.
+Hence $R\cong\ps\Zp X/(X^2-p)$.
+\end{textresult}
