@@ -1,0 +1,82 @@
+{
+  "id": "proof-2.6-s08-newton",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.784091, 0.77451, 0.032512]
+      },
+      "title": "Each is a Newton step",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.851184, 0.784091, 0.887255, 0.784091, 0.887255, 0.801136, 0.851184, 0.801136],
+            [0.112745, 0.801136, 0.750205, 0.801136, 0.750205, 0.816603, 0.112745, 0.816603]
+          ],
+          "region": "proof-2.6-s08-newton@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.approx_succ_sub_newton_mem",
+        "lines": [227, 235],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "Each is a Newton step",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.6-s08-newton-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L227-L235",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For $n\\ge1$, $b_{n+1}\\equiv b_n-(b_n^2+1)/(2b_n)$ modulo $\\mathfrak m^{n+1}$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.approx_succ_sub_newton_mem",
+            "lines": [227, 235],
+            "notation": [
+              {
+                "lean": "Ring.inverse (2 * approx n)",
+                "math": "$1/(2b_n)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 227,
+            "text": "theorem approx_succ_sub_newton_mem {n : ℕ} (hn : 1 ≤ n) :\n    approx (n + 1) - (approx n - (approx n ^ 2 + 1) * Ring.inverse (2 * approx n)) ∈\n      maximalIdeal LocalizationXSqAddOne ^ (n + 1) := by\n  have hu := isUnit_two_mul_approx hn\n  -- `h = b_{n+1} - bₙ ∈ 𝔪ⁿ`, so `h² ∈ 𝔪^{n+1}` and `bₙ² + 1 + 2bₙh ∈ 𝔪^{n+1}`.\n  have hsq := sq_mem_pow_succ hn (approx_succ_sub_mem n)\n  rw [← Ideal.unit_mul_mem_iff_mem _ hu]\n  convert sub_mem (approx_sq_add_one_mem (n + 1)) hsq using 1\n  linear_combination (approx n ^ 2 + 1) * Ring.mul_inverse_cancel _ hu"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

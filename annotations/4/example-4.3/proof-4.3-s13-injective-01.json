@@ -1,0 +1,113 @@
+{
+  "id": "proof-4.3-s13-injective",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.460859, 0.77451, 0.037878]
+      },
+      "title": "The remainder is determined",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.261387, 0.460859, 0.887255, 0.460859, 0.887255, 0.478536, 0.261387, 0.478536],
+            [0.112745, 0.478535, 0.462071, 0.478535, 0.462071, 0.498737, 0.112745, 0.498737]
+          ],
+          "region": "proof-4.3-s13-injective@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.phi_toX",
+        "lines": [390, 395],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "Series in $X$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s13-injective-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L390-L395",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Both sides are ring homomorphisms that agree on constants and at $X$, which they send into $\\mathfrak m$; as $R$ is complete, they are equal (`ringHom_ext_of_isHausdorff`).",
+            "conclusion": "$\\varphi(F(X))=F(t^2)$.",
+            "declaration": "CohenExamples.Cusp.phi_toX",
+            "lines": [390, 395],
+            "notation": []
+          },
+          "snippet": {
+            "line": 390,
+            "text": "theorem phi_toX (f : K⟦X⟧) : phi K (toX K f) = evalSq K f := by\n  have h := ringHom_ext_of_isHausdorff (J := maximalIdeal (cusp K))\n    (ψ₁ := (phi K).comp (toX K).toRingHom) (ψ₂ := (evalSq K).toRingHom)\n    (fun a ↦ by simp [toX_C, phi_C, evalSq_C]) (by simp [toX_X, phi_X, gens, evalSq_X])\n    (by simpa [toX_X, phi_X, gens] using tsq_mem K)\n  exact RingHom.congr_fun h f"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.eq_zero_of_phi_eq_zero",
+        "lines": [399, 414],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "Even and odd powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s13-injective-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L399-L414",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $\\varphi(F_0(X)+YF_1(X))=0$, then $F_0=F_1=0$, by the coefficients of the even and odd powers of $t$ in $F_0(t^2)+t^3F_1(t^2)$.",
+            "declaration": "CohenExamples.Cusp.eq_zero_of_phi_eq_zero",
+            "lines": [399, 414],
+            "notation": []
+          },
+          "snippet": {
+            "line": 399,
+            "text": "theorem eq_zero_of_phi_eq_zero {f₀ f₁ : K⟦X⟧}\n    (h : phi K (toX K f₀ + MvPowerSeries.X 1 * toX K f₁) = 0) : f₀ = 0 ∧ f₁ = 0 := by\n  rw [map_add, map_mul, phi_toX, phi_toX, phi_X] at h\n  have h' : expand 2 two_ne_zero f₀ + X ^ 3 * expand 2 two_ne_zero f₁ = 0 := by\n    simpa [evalSq_coe, gens, tcube] using congrArg Subtype.val h\n  refine ⟨ext fun i ↦ ?_, ext fun i ↦ ?_⟩\n  · have := congrArg (coeff (2 * i)) h'\n    rw [map_add, coeff_expand_mul, coeff_X_pow_mul', map_zero] at this\n    split_ifs at this with hi\n    · rwa [coeff_expand_of_not_dvd 2 two_ne_zero f₁ (by omega), add_zero] at this\n    · simpa using this\n  · have := congrArg (coeff (2 * i + 3)) h'\n    rw [map_add, coeff_expand_of_not_dvd 2 two_ne_zero f₀ (by omega), coeff_X_pow_mul',\n      ite_eq_left (by omega), show 2 * i + 3 - 3 = 2 * i by omega, coeff_expand_mul, zero_add,\n      map_zero] at this\n    simpa using this"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\varphi$ sends $F_0(X)+YF_1(X)$ to $F_0(t^2)+t^3F_1(t^2)$, which is zero only if $F_0=F_1=0$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

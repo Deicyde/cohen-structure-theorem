@@ -1,0 +1,76 @@
+{
+  "id": "proof-5.3-s05-square",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.675705, 0.406723, 0.206648, 0.01815]
+      },
+      "title": "The square of the representative of $2$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.675705, 0.406723, 0.882353, 0.406723, 0.882353, 0.424873, 0.675705, 0.424873]
+          ],
+          "region": "proof-5.3-s05-square@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_sq",
+        "lines": [193, 196],
+        "module": "CohenExamples.TeichmullerFive"
+      },
+      "title": "The square of the representative of $2$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s05-square-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L193-L196",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$[2]^2=[4]$, since the representatives are multiplicative.",
+            "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_sq",
+            "lines": [179, 208],
+            "notation": []
+          },
+          "snippet": {
+            "line": 193,
+            "text": "  -- `[2] ^ 2 = [2 ^ 2] = [4]`\n  have h24 : teichmullerRep 5 2 ^ 2 = teichmullerRep 5 4 := by\n    rw [← map_pow]\n    rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

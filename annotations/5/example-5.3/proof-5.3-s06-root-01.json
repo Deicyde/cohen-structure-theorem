@@ -1,0 +1,77 @@
+{
+  "id": "proof-5.3-s06-root",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.424874, 0.77451, 0.034564]
+      },
+      "title": "A square root of $-1$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.424874, 0.887255, 0.424874, 0.887255, 0.441446, 0.115196, 0.441446],
+            [0.112745, 0.441446, 0.34763, 0.441446, 0.34763, 0.459438, 0.112745, 0.459438]
+          ],
+          "region": "proof-5.3-s06-root@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_sq",
+        "lines": [197, 208],
+        "module": "CohenExamples.TeichmullerFive"
+      },
+      "title": "A square root of $-1$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s06-root-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L197-L208",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$[2]^2=-1$, and $[2]$ is the only square root of $-1$ in $\\mathbb Z_5$ that is congruent to $2$ modulo $5$; and $57^2=3249\\equiv-1\\pmod{125}$.",
+            "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_sq",
+            "lines": [179, 208],
+            "notation": []
+          },
+          "snippet": {
+            "line": 197,
+            "text": "  refine ⟨h4, h24, h24.trans h4, fun z ↦ ⟨fun ⟨hz, h5⟩ ↦ ?_, ?_⟩, by norm_num, by decide⟩\n  · -- `z ^ 2 = [2] ^ 2` gives `z = ± [2]`, and `-[2] ≢ 2` modulo `5`\n    rcases sq_eq_sq_iff_eq_or_eq_neg.1 (hz.trans (h24.trans h4).symm) with h | h\n    · exact h\n    · refine absurd ?_ not_five_dvd_four\n      have h2 := teichmullerRep_two_congr.2.1\n      rw [h] at h5\n      have := dvd_add h2 h5\n      rw [show teichmullerRep 5 2 - 2 + (-teichmullerRep 5 2 - 2) = -4 by ring] at this\n      exact (dvd_neg).1 this\n  · rintro rfl\n    exact ⟨h24.trans h4, teichmullerRep_two_congr.2.1⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

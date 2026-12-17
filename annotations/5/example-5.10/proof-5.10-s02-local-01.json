@@ -1,0 +1,182 @@
+{
+  "id": "proof-5.10-s02-local",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.742424, 0.77451, 0.037405]
+      },
+      "title": "A complete local ring with residue field of $p$ elements",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.4877, 0.742424, 0.887255, 0.742424, 0.887255, 0.762468, 0.4877, 0.762468],
+            [0.112745, 0.762468, 0.238005, 0.762468, 0.238005, 0.779829, 0.112745, 0.779829]
+          ],
+          "region": "proof-5.10-s02-local@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.isLocalRing",
+        "lines": [151, 154],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "A local ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s02-local-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L151-L154",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is local: an element $a+b\\sqrt p$ is a unit exactly when $a$ is, that is, when its residue is nonzero.",
+            "declaration": "CohenExamples.RamifiedExtension.isLocalRing",
+            "lines": [151, 154],
+            "notation": []
+          },
+          "snippet": {
+            "line": 151,
+            "text": "instance isLocalRing : IsLocalRing (PadicIntSqrt p) :=\n  IsLocalRing.of_nonunits_add fun a b ha hb ↦ by\n    simp only [mem_nonunits_iff, isUnit_iff_residue_ne_zero, not_not, map_add] at ha hb ⊢\n    rw [ha, hb, add_zero]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.isAdicComplete",
+        "lines": [198, 234],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "Complete for $(\\sqrt p)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s02-local-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L198-L234",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is complete for $(\\sqrt p)$: as $(\\sqrt p)^{2n}=(p^n)$, limits in $R$ are limits of both coordinates in $\\mathbb Z_p$.",
+            "declaration": "CohenExamples.RamifiedExtension.isAdicComplete",
+            "lines": [198, 234],
+            "notation": []
+          },
+          "snippet": {
+            "line": 198,
+            "text": "instance isAdicComplete : IsAdicComplete (Ideal.span {sqrtP p}) (PadicIntSqrt p) where\n  haus' x hx := by\n    obtain ⟨a, b, rfl⟩ := exists_eq_add_mul p x\n    have h (n : ℕ) := (mem_span_pow_iff p a b n).1 (by\n      simpa using (sModEq_iff_sub_mem _ _ _ _).1 (hx (2 * n)))\n    have ha : a = 0 := IsHausdorff.haus' (I := maximalIdeal ℤ_[p]) a fun n ↦\n      (padicInt_sModEq_iff p n a 0).2 (by simpa using (h n).1)\n    have hb : b = 0 := IsHausdorff.haus' (I := maximalIdeal ℤ_[p]) b fun n ↦\n      (padicInt_sModEq_iff p n b 0).2 (by simpa using (h n).2)\n    simp [ha, hb]\n  prec' f hf := by\n    -- the coordinates `a n, b n` of `f (2 n)` are `p`-adically Cauchy\n    choose a b hab using fun n ↦ exists_eq_add_mul p (f (2 * n))\n    have hc {m n : ℕ} (hmn : m ≤ n) :\n        (p : ℤ_[p]) ^ m ∣ a m - a n ∧ (p : ℤ_[p]) ^ m ∣ b m - b n := by\n      have h := (sModEq_iff_sub_mem _ _ _ _).1 (hf (Nat.mul_le_mul_left 2 hmn))\n      rw [hab, hab] at h\n      refine (mem_span_pow_iff p _ _ m).1 ?_\n      convert h using 1\n      simp only [map_sub]\n      ring\n    obtain ⟨A, hA⟩ := IsPrecomplete.prec' (I := maximalIdeal ℤ_[p]) a fun hmn ↦\n      (padicInt_sModEq_iff p _ _ _).2 (hc hmn).1\n    obtain ⟨B, hB⟩ := IsPrecomplete.prec' (I := maximalIdeal ℤ_[p]) b fun hmn ↦\n      (padicInt_sModEq_iff p _ _ _).2 (hc hmn).2\n    -- the limit is `A + B √p`: `f n ≡ f (2 n)` modulo `(√p) ^ n`, and `f (2 n) ≡ A + B √p`\n    -- modulo `(√p) ^ (2 n)`\n    refine ⟨ι A + ι B * sqrtP p, fun n ↦ ?_⟩\n    rw [sModEq_iff_sub_mem]\n    have h1 : f n - f (2 * n) ∈ Ideal.span {sqrtP p} ^ n :=\n      (sModEq_iff_sub_mem _ _ _ _).1 (hf (by omega))\n    have h2 : f (2 * n) - (ι A + ι B * sqrtP p) ∈ Ideal.span {sqrtP p} ^ (2 * n) := by\n      rw [hab, show ι (a n) + ι (b n) * sqrtP p - (ι A + ι B * sqrtP p) =\n        ι (a n - A) + ι (b n - B) * sqrtP p by simp only [map_sub]; ring]\n      exact (mem_span_pow_iff p _ _ n).2\n        ⟨(padicInt_sModEq_iff p _ _ _).1 (hA n), (padicInt_sModEq_iff p _ _ _).1 (hB n)⟩\n    simpa using add_mem h1 (Ideal.pow_le_pow_right (by omega : n ≤ 2 * n) h2)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.maximalIdeal_eq",
+        "lines": [157, 160],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "The maximal ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s02-local-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L157-L160",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The maximal ideal of $R$ is $(\\sqrt p)$.",
+            "declaration": "CohenExamples.RamifiedExtension.maximalIdeal_eq",
+            "lines": [157, 160],
+            "notation": []
+          },
+          "snippet": {
+            "line": 157,
+            "text": "theorem maximalIdeal_eq : maximalIdeal (PadicIntSqrt p) = Ideal.span {sqrtP p} := by\n  ext r\n  rw [IsLocalRing.mem_maximalIdeal, mem_nonunits_iff, isUnit_iff_residue_ne_zero, not_not,\n    mem_span_sqrtP_iff]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.residueFieldEquiv",
+        "lines": [163, 165],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "The residue field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s02-local-4",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L163-L165",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The residue field of $R$ is $\\mathbb F_p$.",
+            "declaration": "CohenExamples.RamifiedExtension.residueFieldEquiv",
+            "lines": [163, 165],
+            "notation": []
+          },
+          "snippet": {
+            "line": 163,
+            "text": "noncomputable def residueFieldEquiv : ResidueField (PadicIntSqrt p) ≃+* ZMod p :=\n  (Ideal.quotEquivOfEq (by ext r; rw [maximalIdeal_eq, mem_span_sqrtP_iff, RingHom.mem_ker])).trans\n    (RingHom.quotientKerEquivOfSurjective (ZMod.ringHom_surjective (residue p)))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R$ is local, complete for $(\\sqrt p)$, its maximal ideal is $(\\sqrt p)$, and its residue field is $\\mathbb F_p$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

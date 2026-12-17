@@ -1,0 +1,152 @@
+{
+  "id": "proof-2.7-s05-field",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.880208, 0.77451, 0.036775]
+      },
+      "title": "The subfield $k$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.695118, 0.880208, 0.887255, 0.880208, 0.887255, 0.897411, 0.695118, 0.897411],
+            [0.112745, 0.897412, 0.197359, 0.897412, 0.197359, 0.916983, 0.112745, 0.916983]
+          ],
+          "region": "proof-2.7-s05-field@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding",
+        "lines": [94, 97],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "The field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.7-s05-field-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L94-L97",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$T\\mapsto t$ extends to a ring homomorphism $\\mathbb F_p(T)\\to R$.",
+            "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding",
+            "lines": [94, 97],
+            "notation": [
+              {
+                "lean": "(fieldEmbedding p).range",
+                "math": "$k=\\mathbb F_p(t)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 94,
+            "text": "noncomputable def fieldEmbedding : RatFunc (ZMod p) →+* (RatFunc (ZMod p))⟦X⟧ :=\n  IsLocalization.lift (M := nonZeroDivisors (Polynomial (ZMod p)))\n    (g := (Polynomial.aeval (t p)).toRingHom) fun g ↦\n      isUnit_aeval_t p (nonZeroDivisors.ne_zero g.2)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_X",
+        "lines": [100, 102],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "The value at $T$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.7-s05-field-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L100-L102",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "It sends $T$ to $t$.",
+            "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_X",
+            "lines": [100, 102],
+            "notation": []
+          },
+          "snippet": {
+            "line": 100,
+            "text": "theorem fieldEmbedding_X : fieldEmbedding p RatFunc.X = t p := by\n  rw [fieldEmbedding, ← RatFunc.algebraMap_X, IsLocalization.lift_eq]\n  simp"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_injective",
+        "lines": [105, 106],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "It is injective",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.7-s05-field-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L105-L106",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "It is injective, so its image $k=\\mathbb F_p(t)$ is a subfield of $R$.",
+            "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_injective",
+            "lines": [105, 106],
+            "notation": []
+          },
+          "snippet": {
+            "line": 105,
+            "text": "theorem fieldEmbedding_injective : Function.Injective (fieldEmbedding p) :=\n  (fieldEmbedding p).injective"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R$ contains the field $k=\\mathbb F_p(t)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

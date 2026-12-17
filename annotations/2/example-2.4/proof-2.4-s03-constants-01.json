@@ -1,0 +1,121 @@
+{
+  "id": "proof-2.4-s03-constants",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.248785, 0.450126, 0.300948, 0.017045]
+      },
+      "title": "The constants form a coefficient field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.248785, 0.450126, 0.549733, 0.450126, 0.549733, 0.467171, 0.248785, 0.467171]
+          ],
+          "region": "proof-2.4-s03-constants@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.isCoefficientField_range_of_constantCoeff",
+        "lines": [85, 97],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "Images of sections",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.4-s03-constants-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L85-L97",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The image of a ring homomorphism $s:K\\to R$ with $s(a)(0)=a$ for every $a$ is a coefficient field.",
+            "declaration": "CohenExamples.TwoCoefficientFields.isCoefficientField_range_of_constantCoeff",
+            "lines": [85, 97],
+            "notation": [
+              {
+                "lean": "constantCoeff (s a)",
+                "math": "$s(a)(0)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 85,
+            "text": "theorem isCoefficientField_range_of_constantCoeff {s : K p →+* R p}\n    (hs : ∀ a, constantCoeff (s a) = a) : IsCoefficientField s.range := by\n  have h := isCoefficientField_range (s := s.comp (residueFieldEquiv p).toRingHom)\n    fun a ↦ (residueFieldEquiv p).injective (by simp [residueFieldEquiv_residue, hs])\n  have hrange : (s.comp (residueFieldEquiv p).toRingHom).range = s.range := by\n    ext y\n    simp only [RingHom.mem_range]\n    constructor\n    · rintro ⟨a, rfl⟩\n      exact ⟨_, rfl⟩\n    · rintro ⟨b, rfl⟩\n      exact ⟨(residueFieldEquiv p).symm b, by simp⟩\n  rwa [hrange] at h"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.isCoefficientField_range_C",
+        "lines": [100, 101],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The constants",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.4-s03-constants-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L100-L101",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The constants form a coefficient field of $R$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.isCoefficientField_range_C",
+            "lines": [100, 101],
+            "notation": [
+              {
+                "lean": "(C : K p →+* R p).range",
+                "math": "the constants"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 100,
+            "text": "theorem isCoefficientField_range_C : IsCoefficientField (C : K p →+* R p).range :=\n  isCoefficientField_range_of_constantCoeff constantCoeff_C"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The constants are the image of a section of $f\\mapsto f(0)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

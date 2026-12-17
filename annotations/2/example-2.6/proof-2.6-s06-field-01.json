@@ -1,0 +1,116 @@
+{
+  "id": "proof-2.6-s06-field",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.302149, 0.763573, 0.307058, 0.020518]
+      },
+      "title": "A coefficient field of the completion",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.302149, 0.763573, 0.609207, 0.763573, 0.609207, 0.784091, 0.302149, 0.784091]
+          ],
+          "region": "proof-2.6-s06-field@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.mem_coefficientField",
+        "lines": [439, 445],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The subring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.6-s06-field-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L439-L445",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The elements of the subring are the $a+b\\iota$ with $a,b\\in\\mathbb R$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.mem_coefficientField",
+            "lines": [439, 445],
+            "notation": [
+              {
+                "lean": "coefficientField",
+                "math": "$\\mathbb R+\\mathbb R\\iota$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 439,
+            "text": "theorem mem_coefficientField {z : CompletionXSqAddOne} :\n    z ∈ coefficientField ↔ ∃ a b : ℝ, z = algebraMap ℝ _ a + b • sqrtNegOne := by\n  constructor\n  · rintro ⟨c, rfl⟩\n    exact ⟨c.re, c.im, ofComplex_apply c⟩\n  · rintro ⟨a, b, rfl⟩\n    exact ⟨⟨a, b⟩, ofComplex_apply _⟩"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.isCoefficientField_coefficientField",
+        "lines": [478, 486],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "A coefficient field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.6-s06-field-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L478-L486",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb R+\\mathbb R\\iota$ is a coefficient field of $\\widehat R$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.isCoefficientField_coefficientField",
+            "lines": [478, 486],
+            "notation": []
+          },
+          "snippet": {
+            "line": 478,
+            "text": "theorem isCoefficientField_coefficientField : IsCoefficientField coefficientField := by\n  constructor\n  · rintro ⟨_, c, rfl⟩ ⟨_, d, rfl⟩ h\n    obtain rfl : c = d := ((residue CompletionXSqAddOne).comp ofComplex.toRingHom).injective h\n    rfl\n  · intro w\n    obtain ⟨z, rfl⟩ := residue_surjective w\n    obtain ⟨c, hc⟩ := exists_ofComplex_sub_mem z\n    exact ⟨⟨ofComplex c, c, rfl⟩, (Ideal.Quotient.eq.mpr hc).symm⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\mathbb R+\\mathbb R\\iota$ is a coefficient field."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

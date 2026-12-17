@@ -1,0 +1,76 @@
+{
+  "id": "proof-4.4-s07-conclusion",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.115196, 0.562184, 0.588475, 0.02178]
+      },
+      "title": "The completion is a power series ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.562184, 0.703671, 0.562184, 0.703671, 0.583964, 0.115196, 0.583964]
+          ],
+          "region": "proof-4.4-s07-conclusion@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.nonempty_ringEquiv_and_sq_ne_neg_one",
+        "lines": [140, 144],
+        "module": "CohenExamples.ComplexPowerSeries"
+      },
+      "title": "The completion is a power series ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.4-s07-conclusion-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L140-L144",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\widehat R\\cong\\mathbb C[[X]]$, while no element of $R$ squares to $-1$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.nonempty_ringEquiv_and_sq_ne_neg_one",
+            "lines": [140, 144],
+            "notation": []
+          },
+          "snippet": {
+            "line": 140,
+            "text": "theorem nonempty_ringEquiv_and_sq_ne_neg_one :\n    Nonempty (CompletionXSqAddOne ≃+* PowerSeries ℂ) ∧\n      ∀ z : LocalizationXSqAddOne, z ^ 2 ≠ -1 :=\n  ⟨⟨ringEquiv.symm⟩, fun z hz ↦ RatFunc.sq_ne_neg_one (LocalizationXSqAddOne.toRatFunc z)\n    (by rw [← map_pow, hz, map_neg, map_one])⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

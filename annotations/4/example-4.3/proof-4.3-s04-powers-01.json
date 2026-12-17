@@ -1,0 +1,146 @@
+{
+  "id": "proof-4.3-s04-powers",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.372733, 0.357323, 0.50962, 0.017045]
+      },
+      "title": "The powers of the maximal ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.372733, 0.357323, 0.882353, 0.357323, 0.882353, 0.374368, 0.372733, 0.374368]
+          ],
+          "region": "proof-4.3-s04-powers@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.X_pow_dvd_of_mem_pow",
+        "lines": [179, 189],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "One inclusion",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s04-powers-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L179-L189",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Every series in $\\mathfrak m^j$ is divisible by $t^{2j}$.",
+            "declaration": "CohenExamples.Cusp.X_pow_dvd_of_mem_pow",
+            "lines": [179, 189],
+            "notation": []
+          },
+          "snippet": {
+            "line": 179,
+            "text": "theorem X_pow_dvd_of_mem_pow (j : ℕ) {f : cusp K} (hf : f ∈ maximalIdeal (cusp K) ^ j) :\n    (X : K⟦X⟧) ^ (2 * j) ∣ f := by\n  induction j generalizing f with\n  | zero => simp\n  | succ j ih =>\n    rw [pow_succ] at hf\n    refine Submodule.mul_induction_on hf (fun a ha b hb ↦ ?_) (fun a b ha hb ↦ ?_)\n    · rw [Subalgebra.coe_mul, mul_add, mul_one, pow_add]\n      exact mul_dvd_mul (ih ha) (X_sq_dvd K hb)\n    · rw [Subalgebra.coe_add]\n      exact dvd_add ha hb"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.mem_pow_of_X_pow_dvd",
+        "lines": [193, 202],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The other inclusion",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s04-powers-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L193-L202",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "A series in $R$ divisible by $t^{2(i+1)}$ lies in $\\mathfrak m^{i+1}$.",
+            "declaration": "CohenExamples.Cusp.mem_pow_of_X_pow_dvd",
+            "lines": [193, 202],
+            "notation": []
+          },
+          "snippet": {
+            "line": 193,
+            "text": "theorem mem_pow_of_X_pow_dvd {i : ℕ} {f : cusp K} (hf : (X : K⟦X⟧) ^ (2 * (i + 1)) ∣ f) :\n    f ∈ maximalIdeal (cusp K) ^ (i + 1) := by\n  obtain ⟨h, hh⟩ := hf\n  let g : cusp K := ⟨X ^ 2 * h, by simp [mem_cusp, coeff_X_pow_mul']⟩\n  have hg : g ∈ maximalIdeal (cusp K) := by\n    rw [mem_maximalIdeal_iff]\n    simp [g]\n  have hfg : f = tsq K ^ i * g := Subtype.ext (by simp [g, tsq, hh]; ring)\n  rw [hfg, pow_succ]\n  exact Ideal.mul_mem_mul (Ideal.pow_mem_pow (tsq_mem K) i) hg"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.mem_maximalIdeal_pow_iff",
+        "lines": [205, 209],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s04-powers-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L205-L209",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For $j\\ge1$, $\\mathfrak m^j$ is the set of series of order at least $2j$.",
+            "declaration": "CohenExamples.Cusp.mem_maximalIdeal_pow_iff",
+            "lines": [205, 209],
+            "notation": []
+          },
+          "snippet": {
+            "line": 205,
+            "text": "theorem mem_maximalIdeal_pow_iff {j : ℕ} (hj : 1 ≤ j) {f : cusp K} :\n    f ∈ maximalIdeal (cusp K) ^ j ↔ ((2 * j : ℕ) : ℕ∞) ≤ (f : K⟦X⟧).order := by\n  rw [nat_le_order_iff, ← X_pow_dvd_iff]\n  obtain ⟨i, rfl⟩ := Nat.exists_eq_add_of_le' hj\n  exact ⟨X_pow_dvd_of_mem_pow K _, mem_pow_of_X_pow_dvd K⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Two inclusions give $\\mathfrak m^j$ for $j\\ge1$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "id": "proof-1.2-s05-not-unique",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.356534, 0.77451, 0.036459]
+      },
+      "title": "The lift is far from unique",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.411698, 0.356534, 0.887255, 0.356534, 0.887255, 0.375158, 0.411698, 0.375158],
+            [0.112745, 0.375158, 0.251658, 0.375158, 0.251658, 0.392993, 0.112745, 0.392993]
+          ],
+          "region": "proof-1.2-s05-not-unique@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.PolynomialLifts.lift_add",
+        "lines": [47, 50],
+        "module": "CohenExamples.PolynomialLifts"
+      },
+      "title": "Change the values by elements of the ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s05-not-unique-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L47-L50",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/PolynomialLifts.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $g$ lifts $f$ and $i_j\\in I$ for every $j$, then the homomorphism with $X_j\\mapsto g(X_j)+i_j$ lifts $f$ too.",
+            "declaration": "CohenExamples.PolynomialLifts.lift_add",
+            "lines": [47, 53],
+            "notation": [
+              {
+                "lean": "i j",
+                "math": "$i_j$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 47,
+            "text": "theorem lift_add {I : Ideal B} {f : MvPolynomial σ R →ₐ[R] B ⧸ I}\n    {g : MvPolynomial σ R →ₐ[R] B} (hg : (Ideal.Quotient.mkₐ R I).comp g = f)\n    (i : σ → B) (hi : ∀ j, i j ∈ I) :\n    (Ideal.Quotient.mkₐ R I).comp (aeval fun j ↦ g (X j) + i j) = f := by"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.PolynomialLifts.exists_lift_ne",
+        "lines": [57, 60],
+        "module": "CohenExamples.PolynomialLifts"
+      },
+      "title": "Two different lifts",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s05-not-unique-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L57-L60",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/PolynomialLifts.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $I\\ne0$ and there is at least one variable, then $f$ has two different lifts.",
+            "declaration": "CohenExamples.PolynomialLifts.exists_lift_ne",
+            "lines": [57, 70],
+            "notation": [
+              {
+                "lean": "hI : I ≠ ⊥",
+                "math": "$I\\ne0$"
+              },
+              {
+                "lean": "[Nonempty σ]",
+                "math": "there is a variable"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 57,
+            "text": "theorem exists_lift_ne {I : Ideal B} (hI : I ≠ ⊥) [Nonempty σ]\n    (f : MvPolynomial σ R →ₐ[R] B ⧸ I) :\n    ∃ g g' : MvPolynomial σ R →ₐ[R] B, g ≠ g' ∧\n      (Ideal.Quotient.mkₐ R I).comp g = f ∧ (Ideal.Quotient.mkₐ R I).comp g' = f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Changing each $b_j$ by an element of $I$ gives another lift, and when $I\\ne0$ this gives two different ones."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

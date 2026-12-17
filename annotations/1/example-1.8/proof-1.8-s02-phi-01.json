@@ -1,0 +1,116 @@
+{
+  "id": "proof-1.8-s02-phi",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.340057, 0.660985, 0.125743, 0.01815]
+      },
+      "title": "The map on residues",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.340057, 0.660985, 0.4658, 0.660985, 0.4658, 0.679135, 0.340057, 0.679135]
+          ],
+          "region": "proof-1.8-s02-phi@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.pow_eq_inl",
+        "lines": [76, 79],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "Powers in the dual numbers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s02-phi-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L76-L79",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$(a+r\\varepsilon)^p=a^p$ in $B$.",
+            "declaration": "CohenExamples.DualNumbers.pow_eq_inl",
+            "lines": [76, 79],
+            "notation": []
+          },
+          "snippet": {
+            "line": 76,
+            "text": "theorem pow_eq_inl (x : B p) : x ^ p = inl (x.fst ^ p) := by\n  ext\n  · simp\n  · simp [nsmul_eq_mul]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.powLift_mk",
+        "lines": [87, 90],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The map of Lemma 1.5",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s02-phi-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L87-L90",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The map $\\Phi:B/I\\to B$ of Lemma 1.5 sends the class of $a+r\\varepsilon$ to $a^p$.",
+            "declaration": "CohenExamples.DualNumbers.powLift_mk",
+            "lines": [87, 90],
+            "notation": [
+              {
+                "lean": "Ideal.Quotient.powLift p natCast_eq_zero sq_I",
+                "math": "$\\Phi$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 87,
+            "text": "theorem powLift_mk (x : B p) :\n    Ideal.Quotient.powLift p natCast_eq_zero sq_I (Ideal.Quotient.mk (I p) x) =\n      inl (x.fst ^ p) := by\n  rw [Ideal.Quotient.powLift_mk, pow_eq_inl]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$(a+r\\varepsilon)^p=a^p$, so $\\Phi(a)=a^p$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

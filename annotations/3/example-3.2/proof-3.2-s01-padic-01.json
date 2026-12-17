@@ -1,0 +1,86 @@
+{
+  "id": "proof-3.2-s01-padic",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.532828, 0.77451, 0.036774]
+      },
+      "title": "The $p$-adic integers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.266475, 0.532828, 0.887255, 0.532828, 0.887255, 0.552399, 0.266475, 0.552399],
+            [0.112745, 0.552399, 0.171618, 0.552399, 0.171618, 0.569602, 0.112745, 0.569602]
+          ],
+          "region": "proof-3.2-s01-padic@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.isAdicComplete_span_p",
+        "lines": [57, 59],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The $p$-adic integers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s01-padic-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L57-L59",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb Z_p$ is complete for $I=(p)$, its maximal ideal.",
+            "declaration": "CohenExamples.SuccessiveApproximation.isAdicComplete_span_p",
+            "lines": [57, 59],
+            "notation": [
+              {
+                "lean": "ℤ_[p]",
+                "math": "$\\mathbb Z_p$"
+              },
+              {
+                "lean": "Ideal.span {(p : ℤ_[p])}",
+                "math": "$I=(p)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 57,
+            "text": "theorem isAdicComplete_span_p : IsAdicComplete (Ideal.span {(p : ℤ_[p])}) ℤ_[p] := by\n  rw [← PadicInt.maximalIdeal_eq_span_p]\n  infer_instance"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

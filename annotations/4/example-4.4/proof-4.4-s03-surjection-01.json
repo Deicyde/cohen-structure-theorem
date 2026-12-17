@@ -1,0 +1,82 @@
+{
+  "id": "proof-4.4-s03-surjection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.525568, 0.77451, 0.036616]
+      },
+      "title": "A surjection from the power series ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.337677, 0.525568, 0.887255, 0.525568, 0.887255, 0.544823, 0.337677, 0.544823],
+            [0.112745, 0.544823, 0.198262, 0.544823, 0.198262, 0.562184, 0.112745, 0.562184]
+          ],
+          "region": "proof-4.4-s03-surjection@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.exists_surjective_ringHom",
+        "lines": [74, 89],
+        "module": "CohenExamples.ComplexPowerSeries"
+      },
+      "title": "A surjection from the power series ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.4-s03-surjection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L74-L89",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "By Theorem 3.1 there is a surjective ring homomorphism $\\varphi:\\mathbb C[[X]]\\to\\widehat R$ with $\\varphi(a+bi)=a+b\\iota$ and $\\varphi(X)=u$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.exists_surjective_ringHom",
+            "lines": [74, 89],
+            "notation": [
+              {
+                "lean": "ofComplex",
+                "math": "$a+bi\\mapsto a+b\\iota$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 74,
+            "text": "theorem exists_surjective_ringHom : ∃ φ : PowerSeries ℂ →+* CompletionXSqAddOne,\n    Function.Surjective φ ∧ (∀ c : ℂ, φ (PowerSeries.C c) = ofComplex c) ∧\n      φ (PowerSeries.C Complex.I) = sqrtNegOne ∧ φ PowerSeries.X = u := by\n  -- `ℂ → R̂ → R̂/𝔪̂` is onto, since `ℝ + ℝι` is a coefficient field.\n  have hs : Function.Surjective\n      ((Ideal.Quotient.mk (maximalIdeal CompletionXSqAddOne)).comp ofComplex.toRingHom) := by\n    intro w\n    obtain ⟨⟨_, c, rfl⟩, hc⟩ := isCoefficientField_coefficientField.2 w\n    exact ⟨c, hc⟩\n  -- `u` generates the maximal ideal.\n  have hx : Ideal.span (Set.range fun _ : Unit ↦ u) = maximalIdeal CompletionXSqAddOne := by\n    rw [Set.range_const, maximalIdeal_eq_span_u]\n  obtain ⟨φ, hφ, hC, hX⟩ :=\n    MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete ofComplex.toRingHom hs _ hx\n  have hC' (c : ℂ) : φ (PowerSeries.C c) = ofComplex c := congr($hC c)\n  exact ⟨φ, hφ, hC', by rw [hC', ofComplex_I], hX ()⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

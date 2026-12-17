@@ -1,0 +1,81 @@
+{
+  "id": "proof-6.2-s03-power-series",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.51457, 0.317866, 0.150144, 0.017203]
+      },
+      "title": "The power series ring over $C$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.51457, 0.317866, 0.664714, 0.317866, 0.664714, 0.335069, 0.51457, 0.335069]
+          ],
+          "region": "proof-6.2-s03-power-series@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.RingR",
+        "lines": [213, 214],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "The power series ring over $C$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s03-power-series-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L213-L214",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R=C[[X]]$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.RingR",
+            "lines": [213, 214],
+            "notation": [
+              {
+                "lean": "RingR p",
+                "math": "$R$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 213,
+            "text": "abbrev RingR : Type :=\n  (RingC p)⟦X⟧"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

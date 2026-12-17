@@ -1,0 +1,151 @@
+{
+  "id": "proof-3.2-s05-continuing",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.115196, 0.602904, 0.767157, 0.017361]
+      },
+      "title": "The expansion of $1/3$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.602904, 0.882353, 0.602904, 0.882353, 0.620265, 0.115196, 0.620265]
+          ],
+          "region": "proof-3.2-s05-continuing@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.oneThirdDigit",
+        "lines": [172, 174],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The digits",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s05-continuing-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L172-L174",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The digits of $1/3$ are $a_0=2$, then $3,1,3,1,\\dots$ alternately.",
+            "declaration": "CohenExamples.SuccessiveApproximation.oneThirdDigit",
+            "lines": [172, 174],
+            "notation": [
+              {
+                "lean": "oneThirdDigit n",
+                "math": "$a_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 172,
+            "text": "def oneThirdDigit : ℕ → ℕ\n  | 0 => 2\n  | n + 1 => if n % 2 = 0 then 3 else 1"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.three_mul_sum_oneThirdDigit",
+        "lines": [178, 191],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The partial sums",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s05-continuing-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L178-L191",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For the partial sums $S_{n+1}=\\sum_{k\\le n}a_k5^k$, $3S_{n+1}-1=c\\cdot5^{n+1}$, with $c=1$ for even $n$ and $c=2$ for odd $n$.",
+            "declaration": "CohenExamples.SuccessiveApproximation.three_mul_sum_oneThirdDigit",
+            "lines": [178, 191],
+            "notation": []
+          },
+          "snippet": {
+            "line": 178,
+            "text": "theorem three_mul_sum_oneThirdDigit (n : ℕ) :\n    3 * ∑ k ∈ Finset.range (n + 1), (oneThirdDigit k : ℤ) * 5 ^ k - 1 =\n      (if n % 2 = 0 then 1 else 2) * 5 ^ (n + 1) := by\n  induction n with\n  | zero => simp [oneThirdDigit]\n  | succ n ih =>\n    rw [Finset.sum_range_succ, mul_add, add_sub_right_comm, ih]\n    rcases Nat.mod_two_eq_zero_or_one n with hn | hn\n    · have hn' : (n + 1) % 2 = 1 := by omega\n      simp only [oneThirdDigit, hn, hn', ↓reduceIte, one_ne_zero]\n      ring\n    · have hn' : (n + 1) % 2 = 0 := by omega\n      simp only [oneThirdDigit, hn, hn', ↓reduceIte, one_ne_zero]\n      ring"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.hasSum_oneThird",
+        "lines": [196, 214],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The series converges to $1/3$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s05-continuing-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L196-L214",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The digits begin $2,3,1,3,1$ and lie in $\\{0,\\dots,4\\}$, the series $\\sum_na_n5^n$ converges to $1/3$ in $\\mathbb Z_5$, and $3\\cdot(2+3\\cdot5+5^2)=126\\equiv1\\pmod{5^3}$.",
+            "declaration": "CohenExamples.SuccessiveApproximation.hasSum_oneThird",
+            "lines": [196, 214],
+            "notation": []
+          },
+          "snippet": {
+            "line": 196,
+            "text": "theorem hasSum_oneThird :\n    (List.range 5).map oneThirdDigit = [2, 3, 1, 3, 1] ∧ (∀ n, oneThirdDigit n < 5) ∧\n      HasSum (fun n ↦ (oneThirdDigit n : ℤ_[5]) * 5 ^ n) oneThird ∧\n      3 * (2 + 3 * 5 + 5 ^ 2) = 126 ∧ 126 ≡ 1 [ZMOD 5 ^ 3] := by\n  refine ⟨rfl, fun n ↦ ?_, ?_, by norm_num, by decide⟩\n  · rcases n with _ | n\n    · simp [oneThirdDigit]\n    · simp only [oneThirdDigit]\n      split_ifs <;> norm_num\n  -- `y - S_n = -y (3 S_n - 1)` is divisible by `5 ^ n`\n  refine hasSum_of_pow_dvd 5 fun n ↦ ?_\n  rw [Nat.cast_ofNat]\n  rcases n with _ | n\n  · simp\n  have h := congrArg (fun z : ℤ ↦ (z : ℤ_[5])) (three_mul_sum_oneThirdDigit n)\n  push_cast at h\n  refine ⟨-oneThird * (if n % 2 = 0 then 1 else 2), ?_⟩\n  linear_combination (∑ k ∈ Finset.range (n + 1), (oneThirdDigit k : ℤ_[5]) * 5 ^ k) *\n    three_mul_oneThird - oneThird * h"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The partial sums satisfy $3S_n\\equiv1\\pmod{5^n}$, so $1/3-S_n$ is divisible by $5^n$ and the series converges to $1/3$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

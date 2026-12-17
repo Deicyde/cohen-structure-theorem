@@ -1,0 +1,129 @@
+{
+  "id": "proof-2.4-s01-ring",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.241005, 0.43024, 0.245635, 0.019886]
+      },
+      "title": "A power series ring over $K$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.241005, 0.43024, 0.48664, 0.43024, 0.48664, 0.450126, 0.241005, 0.450126]
+          ],
+          "region": "proof-2.4-s01-ring@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.K",
+        "lines": [53, 53],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The field $K$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.4-s01-ring-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L53-L53",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$K=\\mathbb F_p(t)$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.K",
+            "lines": [53, 53],
+            "notation": [
+              {
+                "lean": "K p",
+                "math": "$K$"
+              },
+              {
+                "lean": "RatFunc.X",
+                "math": "$t$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 53,
+            "text": "abbrev K (p : ℕ) : Type := RatFunc (ZMod p)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.R",
+        "lines": [56, 56],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The ring $R$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.4-s01-ring-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L56-L56",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R=K[[x]]$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.R",
+            "lines": [56, 56],
+            "notation": [
+              {
+                "lean": "R p",
+                "math": "$R$"
+              },
+              {
+                "lean": "X",
+                "math": "$x$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 56,
+            "text": "abbrev R (p : ℕ) : Type := PowerSeries (K p)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Define $K$ and $R$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

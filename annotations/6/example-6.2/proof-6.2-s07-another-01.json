@@ -1,0 +1,112 @@
+{
+  "id": "proof-6.2-s07-another",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.351326, 0.77451, 0.036931]
+      },
+      "title": "Another coefficient ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.75839, 0.351326, 0.887255, 0.351326, 0.887255, 0.369318, 0.75839, 0.369318],
+            [0.112745, 0.369318, 0.276446, 0.369318, 0.276446, 0.388257, 0.112745, 0.388257]
+          ],
+          "region": "proof-6.2-s07-another@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_sigma",
+        "lines": [354, 355],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "A coefficient ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s07-another-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L354-L355",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\sigma(C)$ is a coefficient ring of $R$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_sigma",
+            "lines": [354, 355],
+            "notation": []
+          },
+          "snippet": {
+            "line": 354,
+            "text": "theorem isCoefficientRing_range_sigma : IsCoefficientRing (sigma p).range :=\n  isCoefficientRing_range (maximalIdeal_ringC_eq_span_ringChar p) _ (constantCoeff_sigma p)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.range_sigma_ne_range_C",
+        "lines": [386, 388],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "A different one",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s07-another-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L386-L388",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\sigma(C)\\ne C$, since $C$ contains $t$ and $\\sigma(C)$ does not.",
+            "declaration": "CohenExamples.TwoCoefficientRings.range_sigma_ne_range_C",
+            "lines": [386, 388],
+            "notation": []
+          },
+          "snippet": {
+            "line": 386,
+            "text": "theorem range_sigma_ne_range_C :\n    (sigma p).range ≠ (PowerSeries.C : RingC p →+* RingR p).range := fun h ↦\n  C_t_notMem_range_sigma p (h ▸ ⟨t p, rfl⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\sigma(C)$ is a coefficient ring of $R$ other than $C$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

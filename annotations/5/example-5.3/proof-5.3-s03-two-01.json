@@ -1,0 +1,82 @@
+{
+  "id": "proof-5.3-s03-two",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.389047, 0.77451, 0.035826]
+      },
+      "title": "The representative of $2$ modulo $125$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.374386, 0.389047, 0.887255, 0.389047, 0.887255, 0.406724, 0.374386, 0.406724],
+            [0.112745, 0.406723, 0.423913, 0.406723, 0.423913, 0.424873, 0.112745, 0.424873]
+          ],
+          "region": "proof-5.3-s03-two@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_congr",
+        "lines": [160, 174],
+        "module": "CohenExamples.TeichmullerFive"
+      },
+      "title": "The representative of $2$ modulo $125$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s03-two-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L160-L174",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$2^5=32$, and $[2]$ is congruent to $2$, $7$ and $57$ modulo $5$, $25$ and $125$, because $[2]\\equiv2^{5^n}\\pmod{5^{n+1}}$.",
+            "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_congr",
+            "lines": [160, 174],
+            "notation": [
+              {
+                "lean": "teichmullerRep 5 a",
+                "math": "$[a]$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 160,
+            "text": "theorem teichmullerRep_two_congr :\n    (2 : ℤ) ^ 5 = 32 ∧ (5 : ℤ_[5]) ∣ teichmullerRep 5 2 - 2 ∧\n      (25 : ℤ_[5]) ∣ teichmullerRep 5 2 - 7 ∧ (125 : ℤ_[5]) ∣ teichmullerRep 5 2 - 57 := by\n  -- `[2] ≡ 2 ^ (5 ^ n)` modulo `5 ^ (n + 1)`, for `n = 0, 1, 2`\n  have h (n : ℕ) : (5 : ℤ_[5]) ^ (n + 1) ∣ teichmullerRep 5 2 - 2 ^ 5 ^ n := by\n    simpa using pow_dvd_teichmullerRep_sub 5 2 2 (by simp) n\n  have h0 := h 0\n  have h1 := h 1\n  have h2 := h 2\n  norm_num at h0 h1 h2\n  refine ⟨by norm_num, h0, ?_, ?_⟩\n  · -- `2 ^ 5 = 32 ≡ 7` modulo `25`\n    exact dvd_sub_of_dvd_sub 1 h1 (by norm_num)\n  · -- `2 ^ 25 = 33554432 ≡ 57` modulo `125`\n    exact dvd_sub_of_dvd_sub 268435 h2 (by norm_num)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

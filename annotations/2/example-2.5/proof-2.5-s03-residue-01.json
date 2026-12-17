@@ -1,0 +1,112 @@
+{
+  "id": "proof-2.5-s03-residue",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.624211, 0.77451, 0.035827]
+      },
+      "title": "The residue field is the complex numbers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.728358, 0.624211, 0.887255, 0.624211, 0.887255, 0.64173, 0.728358, 0.64173],
+            [0.112745, 0.64173, 0.283269, 0.64173, 0.283269, 0.660038, 0.112745, 0.660038]
+          ],
+          "region": "proof-2.5-s03-residue@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.quotientXSqAddOneEquiv",
+        "lines": [93, 100],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "The quotient by $x^2+1$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.5-s03-residue-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L93-L100",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb R[x]/(x^2+1)\\cong\\mathbb C$, with the class of $x$ going to $i$.",
+            "declaration": "CohenExamples.quotientXSqAddOneEquiv",
+            "lines": [93, 100],
+            "notation": []
+          },
+          "snippet": {
+            "line": 93,
+            "text": "noncomputable def quotientXSqAddOneEquiv : (ℝ[X] ⧸ idealXSqAddOne) ≃ₐ[ℝ] ℂ :=\n  AlgEquiv.ofAlgHom quotientXSqAddOneToComplex\n    (Complex.lift ⟨Ideal.Quotient.mk _ X, by\n      rw [← map_mul, ← sub_eq_zero, sub_neg_eq_add, ← map_one (Ideal.Quotient.mk _), ← map_add,\n        Ideal.Quotient.eq_zero_iff_mem, ← sq]\n      exact Ideal.subset_span rfl⟩)\n    (Complex.algHom_ext (by simp))\n    (Ideal.Quotient.algHom_ext _ (Polynomial.algHom_ext (by simp)))"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.residueFieldEquiv",
+        "lines": [111, 113],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "The residue field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.5-s03-residue-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L111-L113",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The residue field of $R$ is $\\mathbb R[x]/(x^2+1)\\cong\\mathbb C$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.residueFieldEquiv",
+            "lines": [111, 113],
+            "notation": []
+          },
+          "snippet": {
+            "line": 111,
+            "text": "noncomputable def residueFieldEquiv : ResidueField LocalizationXSqAddOne ≃+* ℂ :=\n  (IsLocalization.AtPrime.equivQuotMaximalIdeal idealXSqAddOne\n    LocalizationXSqAddOne).toRingEquiv.symm.trans quotientXSqAddOneEquiv.toRingEquiv"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The residue field of $R$ is $\\mathbb R[x]/(x^2+1)$, which is $\\mathbb C$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "proof-2.6-s02-u",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.298145, 0.725379, 0.418217, 0.017835]
+      },
+      "title": "The element $u$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.298145, 0.725379, 0.716362, 0.725379, 0.716362, 0.743214, 0.298145, 0.743214]
+          ],
+          "region": "proof-2.6-s02-u@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.u",
+        "lines": [156, 157],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The element $u$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.6-s02-u-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L156-L157",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$u=x^2+1$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.u",
+            "lines": [156, 157],
+            "notation": []
+          },
+          "snippet": {
+            "line": 156,
+            "text": "noncomputable def u : LocalizationXSqAddOne :=\n  x ^ 2 + 1"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.x_sq",
+        "lines": [361, 362],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The square of $x$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.6-s02-u-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L361-L362",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$x^2=-(1-u)$ in $\\widehat R$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.x_sq",
+            "lines": [361, 362],
+            "notation": []
+          },
+          "snippet": {
+            "line": 361,
+            "text": "theorem x_sq : x ^ 2 = -(1 - u) := by\n  rw [x, u, ← map_pow, LocalizationXSqAddOne.x_sq, map_neg, map_sub, map_one]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$u=x^2+1$, so $x^2=-(1-u)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

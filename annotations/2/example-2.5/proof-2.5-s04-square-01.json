@@ -1,0 +1,117 @@
+{
+  "id": "proof-2.5-s04-square",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.64173, 0.77451, 0.035038]
+      },
+      "title": "A square root of $-1$ in $R$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.289616, 0.64173, 0.887255, 0.64173, 0.887255, 0.660038, 0.289616, 0.660038],
+            [0.112745, 0.660038, 0.241942, 0.660038, 0.241942, 0.676768, 0.112745, 0.676768]
+          ],
+          "region": "proof-2.5-s04-square@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.toRatFunc_injective",
+        "lines": [133, 137],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "The inclusion in the rational functions",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.5-s04-square-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L133-L137",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R\\to\\mathbb R(x)$ is injective.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.toRatFunc_injective",
+            "lines": [133, 137],
+            "notation": [
+              {
+                "lean": "toRatFunc",
+                "math": "$R\\subseteq\\mathbb R(x)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 133,
+            "text": "theorem toRatFunc_injective : Function.Injective toRatFunc := by\n  refine (IsLocalization.lift_injective_iff _).mpr fun a b ↦ ?_\n  rw [(IsLocalization.injective LocalizationXSqAddOne\n      idealXSqAddOne.primeCompl_le_nonZeroDivisors).eq_iff,\n    (IsFractionRing.injective ℝ[X] (RatFunc ℝ)).eq_iff]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.sq_toRatFunc",
+        "lines": [141, 143],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "The image of $i$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.5-s04-square-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L141-L143",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For a ring homomorphism $s:\\mathbb C\\to R$, the image of $s(i)$ in $\\mathbb R(x)$ has square $-1$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.sq_toRatFunc",
+            "lines": [141, 143],
+            "notation": []
+          },
+          "snippet": {
+            "line": 141,
+            "text": "theorem sq_toRatFunc (s : ℂ →+* LocalizationXSqAddOne) :\n    toRatFunc (s Complex.I) ^ 2 = -1 := by\n  rw [← map_pow, ← map_pow, Complex.I_sq, map_neg, map_one, map_neg, map_one]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R$ lies in $\\mathbb R(x)$, and $s(i)^2=-1$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

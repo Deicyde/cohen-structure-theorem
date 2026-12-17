@@ -1,0 +1,155 @@
+{
+  "id": "proof-5.10-s01-ring",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.248883, 0.742424, 0.235828, 0.020044]
+      },
+      "title": "The ring $R$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.248883, 0.742424, 0.484711, 0.742424, 0.484711, 0.762468, 0.248883, 0.762468]
+          ],
+          "region": "proof-5.10-s01-ring@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.PadicIntSqrt",
+        "lines": [54, 55],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "The ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s01-ring-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L54-L55",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R=\\mathbb Z_p[X]/(X^2-p)$, and $\\sqrt p$ is the class of $X$.",
+            "declaration": "CohenExamples.RamifiedExtension.PadicIntSqrt",
+            "lines": [54, 55],
+            "notation": [
+              {
+                "lean": "PadicIntSqrt p",
+                "math": "$R$"
+              },
+              {
+                "lean": "sqrtP p",
+                "math": "$\\sqrt p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 54,
+            "text": "abbrev PadicIntSqrt : Type :=\n  AdjoinRoot (sqPoly p)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.exists_eq_add_mul",
+        "lines": [72, 85],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "Every element is $a+b\\sqrt p$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s01-ring-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L72-L85",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Every element of $R$ is $a+b\\sqrt p$ with $a,b\\in\\mathbb Z_p$: reduce a polynomial modulo $X^2-p$.",
+            "declaration": "CohenExamples.RamifiedExtension.exists_eq_add_mul",
+            "lines": [72, 85],
+            "notation": []
+          },
+          "snippet": {
+            "line": 72,
+            "text": "theorem exists_eq_add_mul (r : PadicIntSqrt p) : ∃ a b : ℤ_[p], r = ι a + ι b * sqrtP p := by\n  obtain ⟨f, rfl⟩ := AdjoinRoot.mk_surjective r\n  have hq : (f %ₘ sqPoly p).natDegree ≤ 1 := by\n    have h := Polynomial.natDegree_modByMonic_lt f (sqPoly_monic p) fun h ↦ by\n      simpa using congrArg Polynomial.natDegree h\n    rw [Polynomial.natDegree_X_pow_sub_C] at h\n    omega\n  have hf : AdjoinRoot.mk (sqPoly p) f = AdjoinRoot.mk (sqPoly p) (f %ₘ sqPoly p) := by\n    rw [AdjoinRoot.mk_eq_mk, Polynomial.modByMonic_eq_sub_mul_div, sub_sub_cancel]\n    exact dvd_mul_right _ _\n  refine ⟨(f %ₘ sqPoly p).coeff 0, (f %ₘ sqPoly p).coeff 1, ?_⟩\n  rw [hf]\n  conv_lhs => rw [Polynomial.eq_X_add_C_of_natDegree_le_one hq]\n  simp [sqrtP, AdjoinRoot.algebraMap_eq, add_comm]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.eq_zero_of_add_mul_eq_zero",
+        "lines": [89, 101],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "In only one way",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.10-s01-ring-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L89-L101",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $a+b\\sqrt p=0$, then $a=b=0$.",
+            "declaration": "CohenExamples.RamifiedExtension.eq_zero_of_add_mul_eq_zero",
+            "lines": [89, 101],
+            "notation": []
+          },
+          "snippet": {
+            "line": 89,
+            "text": "theorem eq_zero_of_add_mul_eq_zero {a b : ℤ_[p]} (h : ι a + ι b * sqrtP p = 0) :\n    a = 0 ∧ b = 0 := by\n  have h1 : AdjoinRoot.mk (sqPoly p) (Polynomial.C b * Polynomial.X + Polynomial.C a) = 0 := by\n    rw [← h]\n    simp [sqrtP, AdjoinRoot.algebraMap_eq, add_comm]\n  have h2 := congrArg (AdjoinRoot.modByMonicHom (sqPoly_monic p)) h1\n  rw [AdjoinRoot.modByMonicHom_mk, map_zero, (Polynomial.modByMonic_eq_self_iff (sqPoly_monic p)).2\n    (by rw [Polynomial.degree_X_pow_sub_C two_pos]; exact Polynomial.degree_linear_lt)] at h2\n  have ha := congrArg (Polynomial.coeff · 0) h2\n  have hb := congrArg (Polynomial.coeff · 1) h2\n  simp only [Polynomial.coeff_add, Polynomial.coeff_C_mul_X, Polynomial.coeff_C,\n    Polynomial.coeff_zero] at ha hb\n  simpa using And.intro ha hb"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R=\\mathbb Z_p[X]/(X^2-p)=\\mathbb Z_p\\oplus\\mathbb Z_p\\sqrt p$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

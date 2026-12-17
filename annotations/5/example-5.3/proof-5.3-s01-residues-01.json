@@ -1,0 +1,85 @@
+{
+  "id": "proof-5.3-s01-residues",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.237549, 0.368371, 0.435483, 0.020676]
+      },
+      "title": "The residue field of the $5$-adic integers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.237549, 0.368371, 0.673032, 0.368371, 0.673032, 0.389047, 0.237549, 0.389047]
+          ],
+          "region": "proof-5.3-s01-residues@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TeichmullerFive.quotient_five",
+        "lines": [147, 150],
+        "module": "CohenExamples.TeichmullerFive"
+      },
+      "title": "The residue field of the $5$-adic integers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s01-residues-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L147-L150",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb Z_5/(5)\\cong\\mathbb F_5$, and the only $b\\in\\mathbb F_5$ with $b^5=a$ is $a$ itself, so $a^{1/5}=a$.",
+            "declaration": "CohenExamples.TeichmullerFive.quotient_five",
+            "lines": [147, 150],
+            "notation": [
+              {
+                "lean": "ℤ_[5]",
+                "math": "$\\mathbb Z_5$"
+              },
+              {
+                "lean": "ZMod 5",
+                "math": "$\\mathbb F_5$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 147,
+            "text": "theorem quotient_five :\n    Nonempty (ℤ_[5] ⧸ Ideal.span {(5 : ℤ_[5])} ≃+* ZMod 5) ∧\n      ∀ a b : ZMod 5, b ^ 5 = a ↔ b = a :=\n  ⟨⟨quotientEquiv 5⟩, fun _ b ↦ by rw [ZMod.pow_card]⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "id": "proof-1.8-s01-setup",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.112745, 0.641414, 0.77451, 0.037721]
+      },
+      "title": "Dual numbers over the rational function field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.24095, 0.641414, 0.887255, 0.641414, 0.887255, 0.660985, 0.24095, 0.660985],
+            [0.112745, 0.660985, 0.334895, 0.660985, 0.334895, 0.679135, 0.112745, 0.679135]
+          ],
+          "region": "proof-1.8-s01-setup@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.L",
+        "lines": [50, 50],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The field $L$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s01-setup-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L50-L50",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "In Lean, $f=\\mathrm{id}_L$ is the map sending $a\\in L$ to the class of $a$ in $B/I$.",
+            "conclusion": "$L=\\mathbb F_p(t)$.",
+            "declaration": "CohenExamples.DualNumbers.L",
+            "lines": [50, 50],
+            "notation": [
+              {
+                "lean": "L p",
+                "math": "$L$"
+              },
+              {
+                "lean": "RatFunc.X",
+                "math": "$t$"
+              },
+              {
+                "lean": "ZMod p",
+                "math": "$k=\\mathbb F_p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 50,
+            "text": "abbrev L (p : ℕ) : Type := RatFunc (ZMod p)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.B",
+        "lines": [53, 53],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The ring $B$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s01-setup-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L53-L53",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$B=L[\\varepsilon]$ with $\\varepsilon^2=0$.",
+            "declaration": "CohenExamples.DualNumbers.B",
+            "lines": [53, 53],
+            "notation": [
+              {
+                "lean": "B p",
+                "math": "$B$"
+              },
+              {
+                "lean": "inl a + inr r",
+                "math": "$a+r\\varepsilon$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 53,
+            "text": "abbrev B (p : ℕ) : Type := DualNumber (L p)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.I",
+        "lines": [59, 59],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The ideal $I$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s01-setup-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L59-L59",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$I=(\\varepsilon)$.",
+            "declaration": "CohenExamples.DualNumbers.I",
+            "lines": [59, 59],
+            "notation": [
+              {
+                "lean": "I p",
+                "math": "$I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 59,
+            "text": "noncomputable abbrev I : Ideal (B p) := Ideal.span {ε}"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.sq_I",
+        "lines": [62, 63],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The ideal has square zero",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s01-setup-4",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L62-L63",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$I^2=0$, since $\\varepsilon^2=0$.",
+            "declaration": "CohenExamples.DualNumbers.sq_I",
+            "lines": [62, 63],
+            "notation": []
+          },
+          "snippet": {
+            "line": 62,
+            "text": "theorem sq_I : I p ^ 2 = ⊥ := by\n  rw [I, Ideal.span_singleton_pow, sq, DualNumber.eps_mul_eps, Ideal.span_singleton_eq_bot]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The field $L=\\mathbb F_p(t)$, the ring $B=L[\\varepsilon]$ and its ideal $I=(\\varepsilon)$, with $I^2=0$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

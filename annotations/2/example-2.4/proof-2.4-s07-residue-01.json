@@ -1,0 +1,77 @@
+{
+  "id": "proof-2.4-s07-residue",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.490967, 0.483902, 0.230387, 0.017835]
+      },
+      "title": "A section of the residue map",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.490967, 0.483902, 0.721354, 0.483902, 0.721354, 0.501737, 0.490967, 0.501737]
+          ],
+          "region": "proof-2.4-s07-residue@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.constantCoeff_shiftSection",
+        "lines": [131, 134],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "A section of the residue map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.4-s07-residue-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L131-L134",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Both $a\\mapsto s(a)(0)$ and the identity are ring homomorphisms out of $\\mathbb F_p(t)$ that send $t$ to $t$, so they are equal (`DualNumbers.ringHom_ext`).",
+            "conclusion": "$s(a)(0)=a$ for every $a\\in K$: $s$ is a section of the residue map $f\\mapsto f(0)$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.constantCoeff_shiftSection",
+            "lines": [131, 134],
+            "notation": []
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem constantCoeff_shiftSection (a : K p) : constantCoeff (shiftSection a) = a := by\n  have : constantCoeff.comp shiftSection = RingHom.id (K p) :=\n    DualNumbers.ringHom_ext (by simp [shiftSection_X])\n  exact DFunLike.congr_fun this a"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

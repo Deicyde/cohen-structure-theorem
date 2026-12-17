@@ -1,0 +1,76 @@
+{
+  "id": "proof-4.3-s05-complete",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.115196, 0.374369, 0.164679, 0.017519]
+      },
+      "title": "The ring is complete",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.374369, 0.279875, 0.374369, 0.279875, 0.391888, 0.115196, 0.391888]
+          ],
+          "region": "proof-4.3-s05-complete@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.isAdicComplete",
+        "lines": [231, 246],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The ring is complete",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s05-complete-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L231-L246",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is complete for $\\mathfrak m$: the coefficients of a Cauchy sequence are eventually constant in each degree, and the sequence converges to the series of these coefficients.",
+            "declaration": "CohenExamples.Cusp.isAdicComplete",
+            "lines": [231, 246],
+            "notation": []
+          },
+          "snippet": {
+            "line": 231,
+            "text": "instance isAdicComplete : IsAdicComplete (maximalIdeal (cusp K)) (cusp K) where\n  haus' x hx := Subtype.ext <| ext fun i ↦\n    coeff_eq_of_sub_mem K (k := i + 1) (by omega) ((sModEq_iff K).mp (hx (i + 1))) (by omega)\n  prec' f hf := by\n    refine ⟨⟨mk fun i ↦ coeff i (f (i + 1) : K⟦X⟧), by rw [mem_cusp, coeff_mk]; exact (f 2).2⟩,\n      fun n ↦ ?_⟩\n    rw [sModEq_iff]\n    rcases Nat.eq_zero_or_pos n with rfl | hn\n    · simp\n    rw [mem_maximalIdeal_pow_iff K hn, nat_le_order_iff]\n    intro i hi\n    have h1 := coeff_eq_of_sub_mem K (by omega) ((sModEq_iff K).mp (hf (min_le_left n (i + 1))))\n      (i := i) (by omega)\n    have h2 := coeff_eq_of_sub_mem K (by omega) ((sModEq_iff K).mp (hf (min_le_right n (i + 1))))\n      (i := i) (by omega)\n    simp [← h1, ← h2]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

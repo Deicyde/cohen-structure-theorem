@@ -1,0 +1,85 @@
+{
+  "id": "proof-5.8-s01-complete",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.24215, 0.493687, 0.640203, 0.019729]
+      },
+      "title": "The $p$-adic integers have the properties of Witt vectors",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.24215, 0.493687, 0.882353, 0.493687, 0.882353, 0.513416, 0.24215, 0.513416]
+          ],
+          "region": "proof-5.8-s01-complete@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.PadicWitt.complete_mem_nonZeroDivisors_quotient",
+        "lines": [40, 45],
+        "module": "CohenExamples.PadicWitt"
+      },
+      "title": "The $p$-adic integers have the properties of Witt vectors",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.8-s01-complete-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L40-L45",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/PadicWitt.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb Z_p$ is complete for $(p)$, $p$ is not a zero divisor in $\\mathbb Z_p$, and $\\mathbb Z_p/p\\mathbb Z_p\\cong\\mathbb F_p$.",
+            "declaration": "CohenExamples.PadicWitt.complete_mem_nonZeroDivisors_quotient",
+            "lines": [40, 45],
+            "notation": [
+              {
+                "lean": "ZMod p",
+                "math": "$\\mathbb F_p$"
+              },
+              {
+                "lean": "(p : ℤ_[p]) ∈ nonZeroDivisors ℤ_[p]",
+                "math": "$p$ is not a zero divisor"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 40,
+            "text": "theorem complete_mem_nonZeroDivisors_quotient :\n    IsAdicComplete (Ideal.span {(p : ℤ_[p])}) ℤ_[p] ∧ (p : ℤ_[p]) ∈ nonZeroDivisors ℤ_[p] ∧\n      Nonempty (ℤ_[p] ⧸ Ideal.span {(p : ℤ_[p])} ≃+* ZMod p) :=\n  ⟨inferInstance,\n    mem_nonZeroDivisors_of_ne_zero (Nat.cast_ne_zero.2 (Fact.out : p.Prime).ne_zero),\n    ⟨quotientEquiv p⟩⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

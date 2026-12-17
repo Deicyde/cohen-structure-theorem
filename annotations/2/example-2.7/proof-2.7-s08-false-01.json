@@ -1,0 +1,77 @@
+{
+  "id": "proof-2.7-s08-false",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.090278, 0.77451, 0.0363]
+      },
+      "title": "A contradiction",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.643781, 0.090278, 0.887255, 0.090278, 0.887255, 0.110007, 0.643781, 0.110007],
+            [0.112745, 0.110006, 0.156863, 0.110006, 0.156863, 0.126578, 0.112745, 0.126578]
+          ],
+          "region": "proof-2.7-s08-false@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.t_notMem",
+        "lines": [136, 143],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "A contradiction",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.7-s08-false-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L136-L143",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Then $u=-w^p$, and $w\\in(u)$ gives $u\\in(u^p)$, which is false as $p>1$.",
+            "declaration": "CohenExamples.ImperfectSubfield.t_notMem",
+            "lines": [119, 143],
+            "notation": []
+          },
+          "snippet": {
+            "line": 136,
+            "text": "  -- hence `u = -w ^ p`, and `w ∈ (u)` gives `u ∈ (u ^ p)`, which is false\n  have hu : (X : (RatFunc (ZMod p))⟦X⟧) = -w ^ p := by\n    rw [t] at heq\n    linear_combination heq\n  obtain ⟨v, rfl⟩ := Ideal.mem_span_singleton'.mp hw\n  have hdvd : (X : (RatFunc (ZMod p))⟦X⟧) ^ p ∣ X := ⟨-v ^ p, by linear_combination hu⟩\n  rw [X_pow_dvd_iff] at hdvd\n  simpa using hdvd 1 (Fact.out : p.Prime).one_lt"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

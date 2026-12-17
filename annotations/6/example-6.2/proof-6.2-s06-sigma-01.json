@@ -1,0 +1,152 @@
+{
+  "id": "proof-6.2-s06-sigma",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.335069, 0.77451, 0.034249]
+      },
+      "title": "The substitution on the completion",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.746604, 0.335069, 0.887255, 0.335069, 0.887255, 0.351325, 0.746604, 0.351325],
+            [0.112745, 0.351326, 0.755075, 0.351326, 0.755075, 0.369318, 0.112745, 0.369318]
+          ],
+          "region": "proof-6.2-s06-sigma@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.sigma",
+        "lines": [297, 299],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "The extension to the completion",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s06-sigma-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L297-L299",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "As $R$ is complete, the substitution extends to $\\sigma:C\\to R$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.sigma",
+            "lines": [297, 299],
+            "notation": [
+              {
+                "lean": "sigma p",
+                "math": "$\\sigma$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 297,
+            "text": "noncomputable def sigma : RingC p →+* RingR p :=\n  IsAdicComplete.liftRingHom (maximalIdeal (RingR p)) (substFamily p)\n    fun hle ↦ factorPow_comp_substFamily p hle"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.sigma_t",
+        "lines": [310, 314],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "The value at $t$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s06-sigma-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L310-L314",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\sigma(t)=t+X$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.sigma_t",
+            "lines": [310, 314],
+            "notation": []
+          },
+          "snippet": {
+            "line": 310,
+            "text": "theorem sigma_t : sigma p (t p) = PowerSeries.C (t p) + PowerSeries.X := by\n  have : sigma p (t p) = substPoly p Polynomial.X := by\n    rw [← substLoc_algebraMap, ← sigma_algebraMap]\n    rfl\n  rw [this, substPoly, Polynomial.coe_eval₂RingHom, Polynomial.eval₂_X]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.residue_sigma",
+        "lines": [347, 351],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "It induces the identity",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-6.2-s06-sigma-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L347-L351",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\sigma(c)$ and $c$ have the same residue in $R$, so $\\sigma$ induces the identity of $\\mathbb F_p(t)$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.residue_sigma",
+            "lines": [347, 351],
+            "notation": []
+          },
+          "snippet": {
+            "line": 347,
+            "text": "theorem residue_sigma (c : RingC p) :\n    residue (RingR p) (sigma p c) = residue (RingR p) (PowerSeries.C c) := by\n  rw [← sub_eq_zero, ← map_sub, residue_eq_zero_iff, mem_maximalIdeal_powerSeries_iff, map_sub,\n    constantCoeff_sigma, PowerSeries.constantCoeff_C, sub_self]\n  exact zero_mem _"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The substitution extends to $\\sigma:C\\to R$, which induces the identity of $\\mathbb F_p(t)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

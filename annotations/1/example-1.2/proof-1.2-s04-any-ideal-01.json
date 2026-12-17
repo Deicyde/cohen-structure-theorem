@@ -1,0 +1,85 @@
+{
+  "id": "proof-1.2-s04-any-ideal",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.200481, 0.356534, 0.206666, 0.018624]
+      },
+      "title": "No hypothesis on the ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.200481, 0.356534, 0.407147, 0.356534, 0.407147, 0.375158, 0.200481, 0.375158]
+          ],
+          "region": "proof-1.2-s04-any-ideal@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.PolynomialLifts.exists_lift",
+        "lines": [37, 38],
+        "module": "CohenExamples.PolynomialLifts"
+      },
+      "title": "No hypothesis on the ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s04-any-ideal-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L37-L38",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/PolynomialLifts.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Every $R$-algebra homomorphism from a polynomial algebra to $B/I$ lifts to $B$, for every ideal $I$ of $B$.",
+            "declaration": "CohenExamples.PolynomialLifts.exists_lift",
+            "lines": [37, 44],
+            "notation": [
+              {
+                "lean": "MvPolynomial σ R",
+                "math": "$R[X_j:j\\in J]$"
+              },
+              {
+                "lean": "I : Ideal B",
+                "math": "$I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 37,
+            "text": "theorem exists_lift (I : Ideal B) (f : MvPolynomial σ R →ₐ[R] B ⧸ I) :\n    ∃ g : MvPolynomial σ R →ₐ[R] B, (Ideal.Quotient.mkₐ R I).comp g = f := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

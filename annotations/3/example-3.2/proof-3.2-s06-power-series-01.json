@@ -1,0 +1,89 @@
+{
+  "id": "proof-3.2-s06-power-series",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.173126, 0.620265, 0.679362, 0.017361]
+      },
+      "title": "Power series in one variable",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.173126, 0.620265, 0.852488, 0.620265, 0.852488, 0.637626, 0.173126, 0.637626]
+          ],
+          "region": "proof-3.2-s06-power-series@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.complete_span_X_add_X_sq",
+        "lines": [224, 232],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "Power series in one variable",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s06-power-series-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L224-L232",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$K[[t]]$ is complete for $I=(t)$, and $x_1=t+t^2=t(1+t)$ generates $I$, as $1+t$ is a unit.",
+            "declaration": "CohenExamples.SuccessiveApproximation.complete_span_X_add_X_sq",
+            "lines": [224, 232],
+            "notation": [
+              {
+                "lean": "K⟦X⟧",
+                "math": "$K[[t]]$"
+              },
+              {
+                "lean": "X",
+                "math": "$t$"
+              },
+              {
+                "lean": "X + X ^ 2",
+                "math": "$x_1=t+t^2$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 224,
+            "text": "theorem complete_span_X_add_X_sq :\n    IsAdicComplete (Ideal.span {(X : K⟦X⟧)}) K⟦X⟧ ∧\n      Ideal.span {(X + X ^ 2 : K⟦X⟧)} = Ideal.span {X} := by\n  refine ⟨inferInstance, ?_⟩\n  have hu : IsUnit (1 + X : K⟦X⟧) := by\n    rw [isUnit_iff_constantCoeff]\n    simp\n  rw [show (X + X ^ 2 : K⟦X⟧) = X * (1 + X) by ring]\n  exact Ideal.span_singleton_mul_right_unit hu X"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

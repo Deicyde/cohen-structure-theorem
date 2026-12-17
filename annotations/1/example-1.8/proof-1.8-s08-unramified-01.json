@@ -1,0 +1,81 @@
+{
+  "id": "proof-1.8-s08-unramified",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.445787, 0.695865, 0.313358, 0.020044]
+      },
+      "title": "The field is not formally unramified",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.445787, 0.695865, 0.759145, 0.695865, 0.759145, 0.715909, 0.445787, 0.715909]
+          ],
+          "region": "proof-1.8-s08-unramified@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.not_formallyUnramified",
+        "lines": [236, 251],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The field is not formally unramified",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s08-unramified-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L236-L251",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$L=\\mathbb F_p(t)$ is not formally unramified over $\\mathbb F_p$: the lifts for $c=0$ and $c=1$ agree modulo $I$ but differ.",
+            "declaration": "CohenExamples.DualNumbers.not_formallyUnramified",
+            "lines": [236, 251],
+            "notation": [
+              {
+                "lean": "ZMod p",
+                "math": "$\\mathbb F_p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 236,
+            "text": "theorem not_formallyUnramified : ¬ Algebra.FormallyUnramified (ZMod p) (L p) := by\n  intro _\n  -- a ring homomorphism `L → B` is `F_p`-linear\n  let toAlgHom (g : L p →+* B p) : L p →ₐ[ZMod p] B p :=\n    { g with\n      commutes' := fun a ↦ DFunLike.congr_fun\n        (RingHom.ext_zmod (g.comp (algebraMap _ _)) (algebraMap _ _)) a }\n  -- the lifts `lift 1` and `lift 0` of `f = id_L` agree modulo `I`\n  have h : (Ideal.Quotient.mkₐ (ZMod p) (I p)).comp (toAlgHom (lift 1)) =\n      (Ideal.Quotient.mkₐ (ZMod p) (I p)).comp (toAlgHom (lift 0)) := by\n    refine AlgHom.ext fun h ↦ ?_\n    change Ideal.Quotient.mk (I p) (lift 1 h) = Ideal.Quotient.mk (I p) (lift 0 h)\n    rw [Ideal.Quotient.eq, mem_I_iff, TrivSqZeroExt.fst_sub, fst_lift, fst_lift, sub_self]\n  -- so they are equal, since `L` is formally unramified; but they differ\n  have h10 := Algebra.FormallyUnramified.comp_injective (I p) sq_I h\n  exact one_ne_zero (lift_injective (RingHom.ext fun x ↦ AlgHom.congr_fun h10 x) : (1 : L p) = 0)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

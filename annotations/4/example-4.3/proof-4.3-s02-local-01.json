@@ -1,0 +1,111 @@
+{
+  "id": "proof-4.3-s02-local",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.290117, 0.339804, 0.300869, 0.017519]
+      },
+      "title": "A local ring with residue field $K$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.290117, 0.339804, 0.590986, 0.339804, 0.590986, 0.357323, 0.290117, 0.357323]
+          ],
+          "region": "proof-4.3-s02-local@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.isLocalRing",
+        "lines": [112, 116],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "A local ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s02-local-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L112-L116",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is a local ring: for every $f$, either $f$ or $1-f$ has nonzero constant term, and so is a unit of $R$.",
+            "declaration": "CohenExamples.Cusp.isLocalRing",
+            "lines": [112, 116],
+            "notation": []
+          },
+          "snippet": {
+            "line": 112,
+            "text": "instance isLocalRing : IsLocalRing (cusp K) :=\n  .of_isUnit_or_isUnit_one_sub_self fun f ↦ by\n    by_cases hf : constantCoeff (f : K⟦X⟧) = 0\n    · exact .inr (isUnit_of_constantCoeff_ne_zero K (by simp [hf]))\n    · exact .inl (isUnit_of_constantCoeff_ne_zero K hf)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "location": {
+        "declaration": "CohenExamples.Cusp.residueFieldEquiv",
+        "lines": [146, 149],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The residue field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s02-local-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L146-L149",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$K\\to R$ induces an isomorphism from $K$ to the residue field of $R$.",
+            "declaration": "CohenExamples.Cusp.residueFieldEquiv",
+            "lines": [146, 149],
+            "notation": []
+          },
+          "snippet": {
+            "line": 146,
+            "text": "noncomputable def residueFieldEquiv : K ≃ₐ[K] ResidueField (cusp K) :=\n  AlgEquiv.ofBijective (Algebra.ofId K _) ⟨(algebraMap K _).injective, fun y ↦ by\n    obtain ⟨f, rfl⟩ := residue_surjective y\n    exact ⟨_, residue_algebraMap_constantCoeff K f⟩⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R$ is local with residue field $K$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
