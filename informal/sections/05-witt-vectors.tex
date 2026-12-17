@@ -1,14 +1,11 @@
 A local ring $(R,\fm,K)$ contains a field exactly when
 $R$ and $K$ have the same characteristic. Indeed, a field $k\subseteq R$
-embeds in $K$, because a ring homomorphism from a field to a nonzero ring is injective, so $R$
-and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
+embeds in $K$, since $k\cap\fm=0$, so $R$ and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
 then it contains $\Fp$. If $K$ has characteristic zero, then every nonzero integer $n$ has
 nonzero image in $K$, so $n\notin\fm$ and $n$ is a unit of $R$; hence $R$ contains $\Q$. In the remaining
 case $R$ has \emph{mixed characteristic}: the
-characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for the ring $\Zp$ of $p$-adic
-integers. Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
-discrete valuation ring (a local principal ideal domain that is not a field) with maximal ideal $(p)$
-and residue field $K$. When $K$ is perfect, this ring is the
+characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$. Such a ring has no coefficient field. Cohen's theorem replaces $K$ by a complete
+discrete valuation ring with maximal ideal $(p)$ and residue field $K$. When $K$ is perfect, this ring is the
 ring $W(K)$ of Witt vectors, the subject of this section; Section~\ref{sec:6} treats the
 general case.
 
@@ -17,11 +14,11 @@ $x\mapsto x^p$ from $S$ to $S$ is bijective. Every $x\in S$ then has a unique $p
 $x^{1/p^n}$.
 
 \begin{mathlibresult}{lemma}{5.1}{Congruences between $p$-th powers}
-Let $I$ be an ideal of a ring $B$ with $p\in I$, and let $a,b\in B$.
+Let $I$ be an ideal of a ring $B$ with $p\in I$, and $a,b\in B$.
 \proofstep{5.1-s01-step}{Raising to the $p$-th power improves a congruence}{If
-$a\equiv b\pmod{I^m}$ for some $m\ge1$, then $a^p\equiv b^p\pmod{I^{m+1}}$.}
+$a\equiv b\pmod{I^m}$ with $m\ge1$, then $a^p\equiv b^p\pmod{I^{m+1}}$.}
 \proofstep{5.1-s02-iterate}{Iterate the improvement}{Hence $a\equiv b\pmod I$ implies
-$a^{p^n}\equiv b^{p^n}\pmod{I^{n+1}}$ for every $n\ge0$.}
+$a^{p^n}\equiv b^{p^n}\pmod{I^{n+1}}$ for $n\ge0$.}
 \end{mathlibresult}
 
 \begin{proofpassage}{5.1-factor}{Proof}{Factoring the difference}
@@ -51,16 +48,15 @@ Both $y_{n+1}^p$ and $y_n$ reduce to $x_n$, so by \itemref{5.1}
   y_{n+1}^{p^{n+1}}=(y_{n+1}^p)^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}.
 }
 Since $B$ is complete, there is a unique $x^\sharp$ as stated.
-\proofstep{5.2-s05-independent}{Any lift may be used}{If $z_n$ also reduces to $x_n$, then
-$z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$ by \itemref{5.1}, so $x^\sharp$ does not depend on the
+\proofstep{5.2-s05-independent}{Any lift may be used}{By \itemref{5.1}, if $z_n$ also reduces to $x_n$, then
+$z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$, so $x^\sharp$ does not depend on the
 choice.}
 The remaining statements follow by taking $n=0$, by using the lifts $y_ny'_n$ of $x_nx'_n$, and, if
 $p=0$ in $B$, by using the lifts $y_n+y'_n$, for which $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
 \end{proofpassage}
 
-Suppose moreover that $B/I$ is perfect. Then $x$ is determined by $a=x_0$, since $x_n=a^{1/p^n}$,
-and we write $[a]=x^\sharp$. The elements $[a]$ are the \emph{Teichmüller
-representatives}. The map $[\,\cdot\,]:B/I\longrightarrow B$ is
+Suppose moreover that $B/I$ is perfect. Then each $a\in B/I$ is the first term of exactly one such
+sequence, $x_n=a^{1/p^n}$, and the \emph{Teichmüller representative} of $a$ is $[a]=x^\sharp$. The map $[\,\cdot\,]:B/I\longrightarrow B$ is
 multiplicative, and $[a]$ reduces to $a$. Moreover $[a]$ is the only lift of $a$ that is a $p^n$-th
 power in $B$ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
 $z\equiv[a]\pmod{I^{n+1}}$; and $[a]=[a^{1/p^n}]^{p^n}$.
@@ -107,9 +103,11 @@ Here $[a]\in W(S)$ is the Teichmüller representative of $a$, for $B=W(S)$ and $
 do not construct $W(S)$; see~\cite{rabinoff}. In Witt's construction, its elements are sequences in
 $S$, which are added and multiplied by universal polynomials.
 \proofstep{5.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(S)$ is a sum
-$\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$.}
+$\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmüller expansion}.}
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
+
+\itemref{5.7} below builds homomorphisms out of $W(S)$ from the following perfect ring.
 
 \begin{mathlibresult}{proposition}{5.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
@@ -121,8 +119,8 @@ $\theta:W(B^\flat)\longrightarrow B$}
 \proofstep{5.6-s03-value}{The value on a Teichmüller representative}{with $\theta([x])=x^\sharp$
 for every $x\in B^\flat$,} where $x^\sharp$ is as in \itemref{5.2} with $I=(p)$.
 \proofstep{5.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $S$ is a perfect ring
-in which $p=0$, then every ring homomorphism $f:S\longrightarrow B/pB$ is $x\mapsto x_0$ composed
-with a unique ring homomorphism $f^\flat:S\longrightarrow B^\flat$,} namely
+in which $p=0$, then for every ring homomorphism $f:S\longrightarrow B/pB$ there is a unique ring
+homomorphism $f^\flat:S\longrightarrow B^\flat$ with $f^\flat(a)_0=f(a)$,} namely
 $f^\flat(a)=(f(a^{1/p^n}))_n$.
 \end{mathlibresult}
 
@@ -131,7 +129,7 @@ Only the existence of $\theta$, which is known as Fontaine's map, is not routine
 \named\begin{textresult}{theorem}{5.7}{The universal property of Witt vectors}
 Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
 $I$ containing $p$. Then every ring homomorphism $f:S\longrightarrow B/I$ lifts uniquely to
-$W(S)$: there is exactly one ring homomorphism $g$ for which the square
+$W(S)$: exactly one ring homomorphism $g$ makes the square
 \begin{diagram}
 \begin{tikzpicture}[x=3.6cm,y=0.95cm,>=stealth]
   \node (W) at (0,1) {$W(S)$};
@@ -144,7 +142,7 @@ $W(S)$: there is exactly one ring homomorphism $g$ for which the square
   \draw[->] (B) -- (Q);
 \end{tikzpicture}
 \end{diagram}
-commutes, where the vertical maps are the reductions modulo $p$ and modulo $I$.
+commute, where the vertical maps are the reductions modulo $p$ and modulo $I$.
 \end{textresult}
 
 \begin{proofpassage}{5.7-lift}{Sketch}{Teichmüller expansions and Fontaine's map}
@@ -155,36 +153,29 @@ $\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, then $g=\theta\circ W(f^\flat)$ 
 with $\theta$ and $f^\flat$ as in \itemref{5.6}, because
 $g([a])=\theta([f^\flat(a)])=f^\flat(a)^\sharp$ reduces to $f(a)$ modulo $p$. The general case
 follows by applying this one to the rings $B/I^m$, in which $p$ is nilpotent, after lifting $f$ to
-$B/(I^m+pB)$ by \itemref{5.2}. The resulting maps $W(S)\longrightarrow B/I^m$ are compatible by
+$B/(I^m+pB)$ by $a\mapsto x^\sharp$ with $x_n=f(a^{1/p^n})$ (\itemref{5.2}). The resulting maps $W(S)\longrightarrow B/I^m$ are compatible by
 uniqueness, and their limit is $g$.
 \end{proofpassage}
 
-\itemref{5.7} implies that the
+By \itemref{5.7}, the
 first three properties of \itemref{5.5} determine $W(S)$ up to isomorphism: the lift of
-$\id_S$ to another ring with these properties preserves Teichmüller expansions, so it is
-bijective.
+$\id_S$ to another such ring preserves Teichmüller expansions, so it is bijective.
 
 \begin{mathlibresult}{example}{5.8}{The $p$-adic integers}
-The ring $\Zp$ is complete for $(p)$, the prime $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.
+The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.
 \proofstep{5.8-s01-padic}{Witt vectors of the prime field}{Hence $W(\Fp)\cong\Zp$.} For $p>2$, the
 Teichmüller expansion of a $p$-adic integer is usually not its expansion in the digits
 $0,\dots,p-1$. By \itemref{5.3},
 in $\Z_5$ we have $2-[2]\equiv-55\pmod{125}$, and continuing as in the proof of the expansion gives
 $2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.
-
-For a nonzero perfect ring $S$ in which $p=0$, the automorphism $a\mapsto a^p$ induces an automorphism $F$ of
-$W(S)$, with $F\bigl(\sum_n[a_n]p^n\bigr)=\sum_n[a_n^p]p^n$. It is not the map $w\mapsto w^p$,
-which is not additive, although $F(w)\equiv w^p\pmod p$.
-\proofstep{5.8-s02-frobenius}{Frobenius on the $p$-adic integers}{On $W(\Fp)=\Zp$ the automorphism
-$F$ is the identity.}
 \end{mathlibresult}
 
 \named\begin{textresult}{theorem}{5.9}{The structure theorem for a perfect residue field}
 Let $(R,\fm,K)$ be a complete local ring such that $K$ is perfect of characteristic $p$, and
 let $x_1,\dots,x_n$ generate $\fm$. Then there is a unique ring homomorphism
-$s:W(K)\longrightarrow R$ that induces the identity on residue fields, and there is a surjective
+$s:W(K)\longrightarrow R$ that induces the identity of $K$, and there is a surjective
 ring homomorphism $\varphi:\pow{W(K)}\longrightarrow R$ with $\varphi|_{W(K)}=s$ and
-$\varphi(X_i)=x_i$ for every $i$.
+$\varphi(X_i)=x_i$.
 \end{textresult}
 
 \begin{proofpassage}{5.9-present}{Proof}{The universal property and evaluation}

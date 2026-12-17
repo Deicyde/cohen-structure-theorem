@@ -259,7 +259,7 @@
       "id": "4.2",
       "section": "4",
       "kind": "theorem",
-      "title": "The Cohen structure theorem",
+      "title": "The Cohen structure theorem for rings containing a field",
       "gist": "A complete local ring containing a field whose maximal ideal is finitely generated is a quotient of the power series ring over its residue field in as many variables as the minimal number of generators, by a map that is a coefficient field on constants and sends the variables to generators of the maximal ideal.",
       "parts": [],
       "in_v1": true,

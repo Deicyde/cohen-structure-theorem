@@ -1,6 +1,6 @@
-In each structure theorem below, \itemref{3.1} is applied to the maximal ideal $I=\fm$ of a
-complete local ring $R$ and to a ring $A$ that maps onto the residue field of $R$: a field in
-Section~\ref{sec:4}, and a discrete valuation ring in Sections~\ref{sec:5} and~\ref{sec:6}.
+Below, \itemref{3.1} is applied with $I$ the maximal ideal of a complete local ring $R$, and with $A$
+a field (Section~\ref{sec:4}) or a discrete valuation ring (Sections~\ref{sec:5} and~\ref{sec:6})
+that maps onto the residue field of $R$.
 For $d=(d_1,\dots,d_n)\in\N^n$, write $|d|=d_1+\dots+d_n$ and $X^d=X_1^{d_1}\cdots X_n^{d_n}$ in the
 \fcnotion[Power series ring]{MvPowerSeries}{power series ring} $\pow A$ over a ring $A$, and
 $x^d=x_1^{d_1}\cdots x_n^{d_n}$ for elements $x_1,\dots,x_n$ of a ring.
@@ -8,30 +8,27 @@ $x^d=x_1^{d_1}\cdots x_n^{d_n}$ for elements $x_1,\dots,x_n$ of a ring.
 \begin{theorem}[id=3.1]{A surjective ring homomorphism to a complete ring}
 Let $R$ be a ring that is complete for an ideal $I=(x_1,\dots,x_n)$, and let
 $s:A\longrightarrow R$ be a ring homomorphism whose composite with $R\longrightarrow R/I$ is
-surjective. Then there is a ring homomorphism $\varphi:\pow A\longrightarrow R$ that is surjective
-and satisfies $\varphi|_A=s$ and $\varphi(X_i)=x_i$ for every $i$.
+surjective. Then there is a surjective ring homomorphism ${\varphi:\pow A\longrightarrow R}$ with
+$\varphi|_A=s$ and $\varphi(X_i)=x_i$.
 \leanref{MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete}
 \end{theorem}
 
 \begin{proofpassage}{3.1-evaluate}{Proof}{Evaluation and successive approximation}
 Let $\varepsilon:\pol A\longrightarrow R$ be the ring homomorphism with $\varepsilon|_A=s$ and
-$\varepsilon(X_i)=x_i$.
+$\varepsilon(X_i)=x_i$, and for a power series $F=\sum_da_dX^d$ let $F_m=\sum_{|d|<m}a_dX^d$.
 \proofstep{3.1-s01-monomials}{Monomials of high degree have values in high powers of the ideal}{Since
-$x_i\in I$, it maps every monomial $X^d$ with $|d|\ge m$ into $I^m$.}
-\proofstep{3.1-s02-congruent}{Values depend only on the terms of low degree}{So two polynomials
-with the same terms of degree less than $m$ have values that are congruent modulo $I^m$.}
-For a power series $F=\sum_da_dX^d$, let $F_m=\sum_{|d|<m}a_dX^d$. Then
-$\varepsilon(F_{m+1})\equiv\varepsilon(F_m)\pmod{I^m}$.
-\proofstep{3.1-s03-complete}{Completeness defines the value of a power series}{Since $R$ is
-complete, there is a unique $\varphi(F)\in R$ with $\varphi(F)\equiv\varepsilon(F_m)\pmod{I^m}$ for
-every $m$;}
+$x^d\in I^{|d|}$,}
+\proofstep{3.1-s02-congruent}{Values depend only on the terms of low degree}{we have
+$\varepsilon(F_{m+1})\equiv\varepsilon(F_m)\pmod{I^m}$.}
+\proofstep{3.1-s03-complete}{Completeness defines the value of a power series}{As $R$ is complete,
+there is a unique $\varphi(F)\in R$ with $\varphi(F)\equiv\varepsilon(F_m)\pmod{I^m}$ for every $m$;}
 \proofstep{3.1-s04-series}{Evaluate a power series as a convergent sum}{we write
 ${\varphi(F)=\sum_ds(a_d)x^d}$.}
-\proofstep{3.1-s05-homomorphism}{Evaluation is a ring homomorphism}{The map
-${\varphi:\pow A\longrightarrow R}$ is a ring homomorphism, because $(F+G)_m=F_m+G_m$, and $(FG)_m$
-and $F_mG_m$ have the same terms of degree less than $m$.}
+\proofstep{3.1-s05-homomorphism}{Evaluation is a ring homomorphism}{This defines a ring
+homomorphism $\varphi$, since $(F+G)_m=F_m+G_m$, and $(FG)_m$ and $F_mG_m$ have the same terms of
+degree less than $m$.}
 \proofstep{3.1-s06-values}{Determine the values on constants and variables}{It extends
-$\varepsilon$, so $\varphi|_A=s$ and $\varphi(X_i)=x_i$ for every $i$.}
+$\varepsilon$, so $\varphi|_A=s$ and $\varphi(X_i)=x_i$.}
 
 To show that $\varphi$ is surjective, let $y\in R$. We choose $a_d\in A$ by induction on $|d|$ so
 that the polynomials $F_m=\sum_{|d|<m}a_dX^d$ satisfy, for every $m\ge0$,
@@ -50,15 +47,14 @@ $a_d\in A$ with $s(a_d)-r_d\in I$.} Then
 }
 \proofstep{3.1-s12-limit}{Pass to the limit}{Let $F=\sum_da_dX^d$.}
 \proofstep{3.1-s13-value}{The limit has the required value}{By \eqref{eq:3.1-approximation},
-$\varphi(F)\equiv\varepsilon(F_m)\equiv y\pmod{I^m}$ for every $m$, and $\varphi(F)=y$ since
-$\bigcap_m I^m=0$.}
+$y\equiv\varepsilon(F_m)\pmod{I^m}$ for every $m$, so $y=\varphi(F)$ by uniqueness.}
 \end{proofpassage}
 
 \begin{textresult}{example}{3.2}{Successive approximation by hand}
-(a) Let $R=\Zp=\invlim\Z/p^n$ be the ring of $p$-adic integers, which is complete for $I=(p)$, and
+(a) Let $R=\Zp$ be the ring of $p$-adic integers, which is complete for $I=(p)$, and
 let $A=\Z$. The theorem gives a surjection $\ps\Z X\longrightarrow\Zp$ with $X\mapsto p$, so every
 $p$-adic integer is a sum $\sum_na_np^n$ with $a_n\in\Z$. The proof finds the $a_n$ one at a time. For
-$y=1/3$ in $\Z_5$ and $a_n\in\{0,\dots,4\}$ it gives $\tfrac13=2+3\cdot5+1\cdot5^2+3\cdot5^3+1\cdot5^4+\cdots$,
+$y=1/3$ in $\Z_5$ and $a_n\in\{0,\dots,4\}$ it gives $1/3=2+3\cdot5+5^2+3\cdot5^3+5^4+\cdots$,
 and indeed $3\cdot(2+3\cdot5+5^2)=126\equiv1\pmod{5^3}$.
 
 (b) Let $K$ be a field, and let $A=K$, $R=\ps Kt$ and $x_1=t+t^2$, which generates $I=(t)$. To

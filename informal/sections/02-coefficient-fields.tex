@@ -36,21 +36,21 @@ homomorphism $s_{n+1}$:}
   \draw[->,dashed] (K) -- node[above left] {$\scriptstyle s_{n+1}$} (B);
 \end{tikzpicture}
 \end{diagram}
-\proofstep{2.2-s04-limit}{Pass to the limit}{These compatible maps define a $k$-algebra homomorphism
+\proofstep{2.2-s04-limit}{Pass to the limit}{The $s_n$ define a $k$-algebra homomorphism
 $s:K\longrightarrow\invlim R/\fm^n=R$,}
 \proofstep{2.2-s05-section}{The limit is a section of the residue map}{and its composite with the
-residue map is $s_1$, the identity of $K$.}
+residue map is $s_1=\id_K$.}
 So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is a $k$-algebra homomorphism.
 
 Suppose that $K$ is formally unramified over $k$. A coefficient field that contains $k$ is the image
-of a section that is a $k$-algebra homomorphism, so let $s$ and $t$ be two such sections.
-\proofstep{2.2-s06-agree}{Two sections agree modulo every power}{If $s$ and $t$ induce the same map
+of a section that is a $k$-algebra homomorphism, so let $s$ and $s'$ be two such sections.
+\proofstep{2.2-s06-agree}{Two sections agree modulo every power}{If $s$ and $s'$ induce the same map
 $K\longrightarrow R/\fm^n$, then the maps $K\longrightarrow R/\fm^{n+1}$ that they induce
 are two lifts of it, so they are equal, since $\fm^n/\fm^{n+1}$ has square zero. By induction on $n$, the maps $s$
-and $t$ agree modulo $\fm^n$ for every $n$.}
+and $s'$ agree modulo $\fm^n$ for every $n$.}
 \proofstep{2.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
 complete, $\bigcap_n\fm^n=0$,}
-\proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=t$.}
+\proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=s'$.}
 \end{proofpassage}
 
 \begin{theorem}[id=2.3]{A complete local ring containing a field has a coefficient field}
@@ -64,24 +64,25 @@ Let $k\subseteq R$ be a field.
 then $k$ is perfect, so $K$ is formally smooth over $k$ by \itemref{1.7}, and
 \itemref{2.2} gives a coefficient field.}
 \proofstep{2.3-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, it
-need not be perfect, but $R$ also contains the prime field $\Fp\subseteq k$.}
-\proofstep{2.3-s03-charp}{Apply the argument over the prime field}{Since $\Fp$ is perfect, the same
-argument over $\Fp$ gives one.}
+need not be perfect, but its prime field $\Fp$ is.}
+\proofstep{2.3-s03-charp}{Apply the argument over the prime field}{The same argument over $\Fp$ gives
+one.}
 \end{proofpassage}
 
 \begin{textresult}{example}{2.4}{Two coefficient fields}
 Let $K=\Fp(t)$ and $R=\ps Kx$, a complete local ring with maximal ideal $(x)$ and residue
 field $K$. The constants form a coefficient field. To find another, note that if $g\in\Fp[t]$
 is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$, so it is a unit of $R$. Hence
-$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$, and $s$ is a section of the
-residue map. Its image $\Fp(t+x)$ is a coefficient field that does not contain $t$,
-because the only element of the image with residue $t$ is $s(t)=t+x$.
+$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$, a section of the residue map. Its image $\Fp(t+x)$ is a coefficient
+field that does not contain $t$, because its only element with residue $t$ is $t+x$.
 
-By \itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$.
-This is typical. A Noetherian complete local ring of characteristic $p$ that is not a field has more
-than one coefficient field whenever its residue field is not perfect~\cite[p.~13]{hochster}. When
-it is perfect, it is formally unramified over $\Fp$ (proof of \itemref{1.7}), so the coefficient
-field is unique (\itemref{5.4}).
+By \itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$. The
+two coefficient fields come from the choices $b=t$ and $b=t+x$ for the lift of $t$ in the proof of
+\itemref{1.7}, where $K=K^p(t)$. Several coefficient fields are typical: a complete Noetherian local
+ring of characteristic $p$ that is not a field has more than one whenever its residue field is not
+perfect~\cite[p.~13]{hochster}. A perfect residue field is formally unramified over
+$\Fp$ (proof of \itemref{1.7}), so by \itemref{2.2} the coefficient field is then unique;
+\itemref{5.4} describes it.
 \end{textresult}
 
 \named\begin{textresult}{example}{2.5}{Completeness is needed}
@@ -100,15 +101,17 @@ $u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
 $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
 satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
-$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values at the class of $x$
-of the lifts $s_1,s_2,\dots$ in the proof of \itemref{2.2} with $k=\mathbb R$; each comes from the
-one before by a step of Newton's method for $T^2+1$, as in the sketch of \itemref{1.4}.
+$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent $s_1(i),s_2(i),\dots$ for the
+lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, which are unique by
+the sketch of \itemref{1.4}. Each value comes from the one before by a step of Newton's method for
+$T^2+1$, as in that sketch.
 \end{textresult}
 
 \begin{textresult}{example}{2.7}{No coefficient field contains the given field}
 In \itemref{2.3}, the coefficient field cannot always be chosen to contain a given subfield of $R$.
-Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. A nonzero polynomial in $t$ over $\Fp$ has a
-nonzero constant term, so it is a unit of $R$, and $R$ contains the field $k=\Fp(t)$. The residue
+Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let $t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero,
+then the series $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a unit of $R$, and $R$ contains
+the field $k=\Fp(t)$. The residue
 of $t$ is $\tau^p$. A coefficient field that contains $t$ also contains an element $\tau+w$ with
 $w\in(u)$, the one with residue $\tau$. Then $(\tau+w)^p=\tau^p+w^p$ and $t$ have the same
 residue, so they are equal, and $u=-w^p\in(u^p)$, which is false. So no coefficient field contains

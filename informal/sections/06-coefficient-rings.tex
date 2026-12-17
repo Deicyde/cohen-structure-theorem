@@ -1,6 +1,8 @@
 Let $(R,\fm,K)$ be a complete local ring, and let $p$ be the characteristic of $K$, a prime number
-or zero. For the proofs that this section omits, see Hochster's
-notes~\cite[pp.~8, 18--26]{hochster}.
+or zero. \itemref{5.9} needs $K$ to be perfect, because \itemref{5.5} provides $W(K)$ only for perfect $K$. In
+general, a complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$ takes the
+place of $W(K)$, and the successive lifting of \itemref{2.2} maps it to $R$. For the proofs that
+this section omits, see Hochster's notes~\cite[pp.~8, 18--26]{hochster}.
 
 \begin{stacksresult}{definition}{6.1}{Coefficient rings}
 \proofstep{6.1-s01-definition}{The definition of a coefficient ring}{A \emph{coefficient ring} of
@@ -17,15 +19,16 @@ $(p^i)$, as in $\Z/p^n\Z$.
 \begin{textresult}{example}{6.2}{Some coefficient rings}
 The ring $\Zp$ is a coefficient ring of $\ps\Zp X$ and of $\Zp[\sqrt p]$, and $\Z/p^2\Z$ is a
 coefficient ring of itself. If $K$ is perfect and $p>0$, the image of the homomorphism
-$s:W(K)\longrightarrow R$ of \itemref{5.9} is a coefficient ring of $R$, because the ideals of
-$W(K)$ are $0$ and the $(p^n)$, by the Teichmüller expansions of \itemref{5.5}.
+$s:W(K)\longrightarrow R$ that induces the identity of $K$ (\itemref{5.7}) is a coefficient ring of
+$R$, because the ideals of
+$W(K)$ are $0$ and the $(p^n)$, by Teichmüller expansions.
 
-A ring can have several coefficient rings, as in \itemref{2.4}. For an example of mixed
+A ring can have several coefficient rings. For an example of mixed
 characteristic, let $C$ be the completion of the localization of $\Z[t]$ at the prime ideal $(p)$,
 a complete discrete valuation ring with maximal ideal $(p)$ and residue field $\Fp(t)$, and let
 $R=\ps CX$. Then $C$ is a coefficient ring of $R$. As in \itemref{2.4}, the substitution
-$t\mapsto t+X$ extends to a ring homomorphism $\sigma:C\longrightarrow R$ that induces the identity
-of $\Fp(t)$, and $\sigma(C)$ is another coefficient ring of $R$. It does not contain $t$, because
+$t\mapsto t+X$ extends to the localization, and then, as $R$ is complete, to a ring homomorphism
+$\sigma:C\longrightarrow R$ that induces the identity of $\Fp(t)$, and $\sigma(C)$ is another coefficient ring of $R$. It does not contain $t$, because
 $X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.
 \end{textresult}
 
@@ -63,23 +66,22 @@ ${s:C\longrightarrow R}$ that induces the identity of $K$.}
 $s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
 \end{proofpassage}
 
-The ring $C$ is determined by $K$ up to isomorphism: if $R$ is another such ring, then $s$ is
-injective, and it is surjective because $R=s(C)+pR$ and $C$ is complete. A coefficient ring of $R$
-need not be unique (\itemref{6.2}). It is unique if $K$ is perfect and $p>0$: by the same argument
-it is the image of the homomorphism $s$ of \itemref{5.9}, which is unique.
+The ring $C$ is determined by $K$ up to isomorphism: if $C'$ is another such ring, the map
+${s:C\longrightarrow C'}$ of the sketch is injective, and surjective because $C'=s(C)+pC'$ and $C$ is
+complete. A coefficient ring of $R$
+need not be unique (\itemref{6.2}). It is unique if $K$ is perfect and $p>0$: by \itemref{5.7} and the
+argument above, every coefficient ring is the image of a homomorphism ${W(K)\longrightarrow R}$
+that induces the identity of $K$, and there is only one.
 
-\named\begin{stacksresult}{theorem}{6.4}{The structure theorem for complete local rings}
+\named\begin{stacksresult}{theorem}{6.4}{The Cohen structure theorem}
 \proofstep{6.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
-complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a
-field, then there is a surjective ring homomorphism $\pow K\longrightarrow R$ with $X_i\mapsto x_i$
-for every $i$.}
+complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a field, some
+surjective homomorphism $\pow K\longrightarrow\nobreak R$ maps each $X_i$ to $x_i$.}
 \proofstep{6.4-s02-ring}{The surjection from power series over a discrete valuation ring}{Otherwise
-$p>0$, and there is a surjective ring homomorphism
-$\pow C\longrightarrow R$ with $X_i\mapsto x_i$ for every $i$ that maps $C$ onto a coefficient ring
-of $R$, where $C$ is the complete discrete valuation ring with maximal ideal $(p)$ and residue
-field $K$.}
+$p>0$; let $C$ be the complete discrete valuation ring with maximal ideal $(p)$ and residue field
+$K$. Then there is such a surjection from $\pow C$ that maps $C$ onto a coefficient ring of $R$.}
 \proofstep{6.4-s03-quotient}{A quotient of a power series ring}{Thus $R$ is a quotient of a power
-series ring over a field or over such a discrete valuation ring.}
+series ring over $K$ or over $C$.}
 \end{stacksresult}
 
 \begin{proofpassage}{6.4-present}{Proof}{Evaluation at the generators}
@@ -87,13 +89,11 @@ The first statement is \itemref{4.1}. For the second, let $s:C\longrightarrow R$
 of \itemref{6.3}.
 \proofstep{6.4-s04-evaluate}{Evaluate power series at the generators}{Its composite with the
 residue map is the reduction $C\longrightarrow K$, which is surjective, so \itemref{3.1} with $A=C$
-and $I=\fm$ gives the surjection.}
+and $I=\fm$ gives the surjection $\varphi$.}
 \end{proofpassage}
 
-In \itemref{6.4}, the diagram in the proof of \itemref{4.1} has ${C\subseteq\pow C}$ in place of
-${K\subseteq\pow K}$, and $s$ need not be injective. For $R=\Z/p^2\Z$, we get
-${\varphi:\ps\Zp X\longrightarrow R}$ with $\varphi(X)=p$ and $\ker\varphi=(X-p,p^2)$. If $p$ is one of the
-$x_i$, its variable can be omitted.
+Here $s$ need not be injective: for $R=\Z/p^2\Z$ and $x_1=p$, we get $\ker\varphi=(X-p,p^2)$ in
+$\ps\Zp X$. If $x_i=p$, then $\varphi$ factors through $X_i\mapsto p$, and $X_i$ can be omitted.
 
 A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is
 then a domain.
@@ -105,20 +105,26 @@ local ring of dimension $d$. If $R$ contains a field, then $R\cong\ps K{X_1,\dot
 $R\cong\ps C{X_1,\dots,X_d}/(g)$ for a nonzero power series $g$, where $C$ is as in \itemref{6.4}.}
 \end{stacksresult}
 
-To see this, apply \itemref{6.4} to $d$ generators $x_i$ of $\fm$. A proper quotient of a Noetherian
+\begin{proofpassage}{6.5-dimension}{Sketch}{Comparing dimensions}
+Apply \itemref{6.4} to $d$ generators $x_i$ of $\fm$. A proper quotient of a Noetherian
 local domain has smaller dimension, and $\ps K{X_1,\dots,X_d}$ is a domain of dimension $d=\dim R$,
 so in the first case the surjection is injective. In the second, write $p=\sum_ia_ix_i$ in $R$, and
-let the power series $t_i$ map to $a_i$. Then $g=p-\sum_it_iX_i$ maps to zero, and the quotient by
-$g$ is again a regular local ring of dimension $d$, so the same argument applies to it. If
-$p\in\fm^2$, the $a_i$ can be chosen in $\fm$ and the $t_i$ in the maximal ideal
-$(p,X_1,\dots,X_d)$, so that $p-g$ lies in its square. If $p\notin\fm^2$, then some $a_i$ is a unit, so $p$ and the $x_j$ with $j\ne i$ generate
-$\fm$, and omitting the variable of $p$ gives $R\cong\ps C{X_1,\dots,X_{d-1}}$ in the same way. For
-example, $p\notin\fm^2$ in $\ps\Zp X$, while $p=(\sqrt p)^2\in\fm^2$ in
-$\Zp[\sqrt p]\cong\ps\Zp X/(p-X^2)$, and $p=XY\in\fm^2$ in the two-dimensional ring
-$\ps\Zp{X,Y}/(p-XY)$.
+let power series $t_i$ map to the $a_i$. Then $g=p-\sum_it_iX_i$ maps to zero. The ring
+$\ps C{X_1,\dots,X_d}/(g)$ maps onto $R$ and is a proper quotient of a domain of dimension $d+1$,
+so it has dimension $d$; its maximal ideal is generated by the classes of the $X_i$, since
+$p\equiv\sum_it_iX_i$. So it is regular, and the same argument applies to it.
+\end{proofpassage}
+
+If $p\notin\fm^2$, then $p$ can
+be one of the $x_i$, and omitting its variable gives $R\cong\ps C{X_1,\dots,X_{d-1}}$, as for
+$R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$.
 
 \begin{stacksresult}{theorem}{6.6}{Power series subrings}
 \proofstep{6.6-s01-finite}{Finite over a power series ring}{A complete Noetherian local domain is a
 finitely generated module over a subring isomorphic to a power series ring over a field or over a
 complete discrete valuation ring whose maximal ideal is generated by a prime number.}
 \end{stacksresult}
+
+For example, the ring of \itemref{4.3} has basis $1,t^3$ over $\ps K{t^2}$. \itemref{6.6} is an
+analogue of Noether normalization, as \itemref{6.4} is of writing a finitely generated algebra as a
+quotient of a polynomial ring.

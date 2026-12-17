@@ -89,6 +89,12 @@
       "links": "none"
     },
     {
+      "id": "4.4",
+      "kind": "example",
+      "title": "A power series ring over the complex numbers",
+      "links": "none"
+    },
+    {
       "id": "5.1",
       "kind": "lemma",
       "title": "Congruences between $p$-th powers",
@@ -163,7 +169,7 @@
     {
       "id": "6.4",
       "kind": "theorem",
-      "title": "The structure theorem for complete local rings",
+      "title": "The Cohen structure theorem",
       "links": "stacks"
     },
     {
@@ -4385,47 +4391,6 @@
               }
             ],
             "bookkeeping": "Mathlib builds the isomorphism from the truncated Witt vectors, which form the rings $\\mathbb Z/p^n\\mathbb Z$. The text deduces it from the uniqueness of $W(\\mathbb F_p)$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "5.8-s02-frobenius",
-      "item": "5.8",
-      "label": "Step",
-      "title": "Frobenius on the $p$-adic integers",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.WittVector.Frobenius",
-          "declaration": "WittVector.frobenius_zmodp",
-          "lines": [
-            275,
-            277
-          ],
-          "sha256": "7866d9c5108b01323bac6761b60bdab86f46b090ffab575e73e0959f1fad91e6",
-          "title": "Frobenius on the $p$-adic integers",
-          "role": "key",
-          "context": {
-            "declaration": "WittVector.frobenius_zmodp",
-            "lines": [
-              275,
-              277
-            ],
-            "sha256": "7866d9c5108b01323bac6761b60bdab86f46b090ffab575e73e0959f1fad91e6",
-            "conclusion": "The Frobenius map of $W(\\mathbb Z/p\\mathbb Z)$ is the identity.",
-            "notation": [
-              {
-                "math": "$F$",
-                "lean": "frobenius"
-              }
-            ],
-            "bookkeeping": "Mathlib defines the Frobenius map of $W(R)$ for every ring $R$ by polynomials. In characteristic $p$ it is the map induced by $x\\mapsto x^p$, by `frobenius_eq_map_frobenius`."
           }
         }
       ],
