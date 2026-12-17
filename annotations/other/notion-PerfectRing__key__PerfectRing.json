@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.479451, 0.625158, 0.055977, 0.015941]
+        "page": 7,
+        "rect": [0.346662, 0.168087, 0.055977, 0.017677]
       },
       "title": "perfect",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:PerfectRing@p006"
+          "region": "notion:PerfectRing@p007"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       }
     }
   }

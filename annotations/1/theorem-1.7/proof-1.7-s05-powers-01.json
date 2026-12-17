@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.218802, 0.789457, 0.244918, 0.017361]
+        "rect": [0.16072, 0.791667, 0.246188, 0.017361]
       },
       "title": "The $p$-th powers form an intermediate field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.218802, 0.789457, 0.46372, 0.789457, 0.46372, 0.806818, 0.218802, 0.806818]
+            [0.16072, 0.791667, 0.406908, 0.791667, 0.406908, 0.809028, 0.16072, 0.809028]
           ],
           "region": "proof-1.7-s05-powers@p002"
         }

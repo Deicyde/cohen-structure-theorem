@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.130366, 0.77451, 0.03488]
+        "rect": [0.112745, 0.195391, 0.77451, 0.034723]
       },
       "title": "Completeness defines the value of a power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.205043, 0.130366, 0.887255, 0.130366, 0.887255, 0.14678, 0.205043, 0.14678],
-            [0.112745, 0.14678, 0.138249, 0.14678, 0.138249, 0.165246, 0.112745, 0.165246]
+            [0.204882, 0.195391, 0.887255, 0.195391, 0.887255, 0.211805, 0.204882, 0.211805],
+            [0.112745, 0.211806, 0.138249, 0.211806, 0.138249, 0.230114, 0.112745, 0.230114]
           ],
           "region": "proof-3.1-s03-complete@p005"
         }
@@ -43,7 +43,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\varepsilon(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences.",
+            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\eta(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences.",
             "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
             "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
             "lines": [336, 354],

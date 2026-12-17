@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "c33be8cb3e9c13befb5d9cd43ec93261ce6bc0df746b9be46eaaee8828114bec"
+      "sha256": "fe0303dd609d806d734abb3d8163f9748083e7e3c4cdc2683f6197feab6cf946"
     },
     "count": 120,
     "directory": "annotations",
     "export": {
-      "commit": "7550302e80bb6a48047d93d291f4a49926a857bd",
+      "commit": "80acaac179ef3a021e0c94b7b6b89ed648f12b00",
       "convention": "informal-markers",
       "source_id": "cohen-tauceti",
       "lean": {
@@ -169,15 +169,15 @@
       },
       {
         "path": "informal/items.json",
-        "sha256": "60f14a6fd044113298ba92459b92b09d88f696aea88e07e1ee420fb5cb8db1d6"
+        "sha256": "2048b8167d74296fc1aed0b7bd6e0840721a4c35eb8636727aa043eebb97eac2"
       },
       {
         "path": "informal/main.tex",
-        "sha256": "603525dd7b08c2b1635a4a463651c47966ac0bbd8314a01f96b66b5ad41f56a4"
+        "sha256": "a2d8680ea4aa47ad50ada3646fe22fa89ce90a3851657e5c0ffcb948be05932d"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "f88c7213779b59ab2b3def87ab493f085f9642371888685202543961d2a498ee"
+        "sha256": "b97ad51849664155df2e5ee323cd5a94a31f352e304fc251878dcac359dc1852"
       },
       {
         "path": "informal/notation.sty",
@@ -185,7 +185,7 @@
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "6f8b7c99e854cdd220b6a24d7952a129bb728f89193c0d6c08e8f0f36f306648"
+        "sha256": "e02135e16f487b02e39613baa6910267fffcdd47a566ad9c13a1b362e4f12d6d"
       },
       {
         "path": "informal/proofsteps.sty",
@@ -193,31 +193,31 @@
       },
       {
         "path": "informal/sections.tex",
-        "sha256": "9a76661619a72b43e91ca355760c0f58f422d98e2b2a372ede972529d12ed5a5"
+        "sha256": "5234867e5ffaf0168a1c5448a2767e9993d345a08bf787f0b4cce5e782251c20"
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "12728c925665beb541bc082dffc3f4389a3b1ee3a2cf1ed1a94250445332aef0"
+        "sha256": "bc96c734f41fd6f0931d84cbc9b9eb7b7e60a5ffe6071e861a3c86a00cdae721"
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "331d923b114b7cda46441aa259377ab99c3a24c8d4e42455a3438d2e344adf66"
+        "sha256": "fade1bbc14ca3085cd97a5b69d8d45c6eadc04ef96b5817e0f553a8c482a08b6"
       },
       {
         "path": "informal/sections/03-power-series.tex",
-        "sha256": "43f634a4983f8bc91d57b04345f6829f8511af0f89f4cfb7e9ced2217fa6405b"
+        "sha256": "df28e29cb8db75185e40555e9400a572aebaba7d1ae948209a24e8ec973df148"
       },
       {
         "path": "informal/sections/04-cohen-structure-theorem.tex",
-        "sha256": "c6e60299bec387510434448a6bfff738b7c1359fc4033777a061accde2645865"
+        "sha256": "ef851ba8a228eb9f23d05fd503e7435c6aab24811f8371b3c711ef4a6e4296d0"
       },
       {
         "path": "informal/sections/05-witt-vectors.tex",
-        "sha256": "ab0b3f5cc3a7d4fbeaff9c4f1545bbb56e2ea882e1fa2b6b26bddd6f63d827cd"
+        "sha256": "68b16b6f8bf53f710e061cb876ce291dfc21a62b14a7609f8496e4c4f4271bbe"
       },
       {
         "path": "informal/sections/06-coefficient-rings.tex",
-        "sha256": "bbc6e3a3c696778a2823ef6afca2965a31e9307a6afc7011b824333d8fb9731f"
+        "sha256": "37c9cb36b46718c5a77af89f023029b019bd000b81ca2f56c945ca86445fe861"
       },
       {
         "path": "tools/mathlib_hovers.py",
@@ -232,6 +232,6 @@
         "sha256": "62495258a46179abfcd3245234f38254cfb01a606f7f9743564f8a1f1f05a223"
       }
     ],
-    "manifest_sha256": "fffc7311b7e7dacf67000b6dfb998f063bfa95e3fd155598845a219187345af3"
+    "manifest_sha256": "a091d390838939a80a0417a2dd182260529886cbf53171cd8d83d7be34353e7b"
   }
 }
