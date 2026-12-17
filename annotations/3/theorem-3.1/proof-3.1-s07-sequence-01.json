@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.410613, 0.140613, 0.178775, 0.02135]
+        "rect": [0.425958, 0.198864, 0.302387, 0.020518]
       },
       "title": "Construct successive approximations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.410613, 0.140613, 0.589388, 0.140613, 0.589388, 0.161963, 0.410613, 0.161963]
+            [0.425958, 0.198864, 0.728345, 0.198864, 0.728345, 0.219382, 0.425958, 0.219382]
           ],
           "region": "proof-3.1-s07-sequence@p005"
         }

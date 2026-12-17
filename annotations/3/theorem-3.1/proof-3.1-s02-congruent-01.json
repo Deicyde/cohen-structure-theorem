@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.805398, 0.77451, 0.037405]
+        "page": 5,
+        "rect": [0.112745, 0.109217, 0.77451, 0.037563]
       },
       "title": "Values depend only on the terms of low degree",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.678115, 0.805398, 0.887255, 0.805398, 0.887255, 0.826389, 0.678115, 0.826389],
-            [0.112745, 0.826389, 0.198857, 0.826389, 0.198857, 0.842803, 0.112745, 0.842803]
+            [0.678115, 0.109217, 0.887255, 0.109217, 0.887255, 0.130366, 0.678115, 0.130366],
+            [0.112745, 0.130366, 0.198857, 0.130366, 0.198857, 0.14678, 0.112745, 0.14678]
           ],
-          "region": "proof-3.1-s02-congruent@p004"
+          "region": "proof-3.1-s02-congruent@p005"
         }
       }
     }
@@ -78,8 +78,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

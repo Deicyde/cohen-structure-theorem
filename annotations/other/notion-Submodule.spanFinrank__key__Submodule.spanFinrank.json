@@ -5,12 +5,24 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.43303, 0.815025, 0.240279, 0.016572]
+        "rect": [0.816127, 0.776989, 0.071128, 0.017519]
       },
       "title": "Minimal number of generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:Submodule.spanFinrank@p005"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.794508, 0.170276, 0.016414]
+      },
+      "title": "Minimal number of generators",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:Submodule.spanFinrank@p005#2"
         }
       }
     }

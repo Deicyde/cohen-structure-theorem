@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.212244, 0.179451, 0.237008, 0.017519]
+        "rect": [0.212244, 0.230903, 0.237008, 0.017519]
       },
       "title": "The maximal lift is defined everywhere",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.212244, 0.179451, 0.449252, 0.179451, 0.449252, 0.19697, 0.212244, 0.19697]
+            [0.212244, 0.230903, 0.449252, 0.230903, 0.449252, 0.248422, 0.212244, 0.248422]
           ],
           "region": "proof-1.7-s19-total@p003"
         }

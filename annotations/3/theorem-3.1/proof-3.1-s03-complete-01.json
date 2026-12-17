@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.826389, 0.77451, 0.03488]
+        "page": 5,
+        "rect": [0.112745, 0.130366, 0.77451, 0.03488]
       },
       "title": "Completeness defines the value of a power series",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.205043, 0.826389, 0.887255, 0.826389, 0.887255, 0.842803, 0.205043, 0.842803],
-            [0.112745, 0.842803, 0.138249, 0.842803, 0.138249, 0.861269, 0.112745, 0.861269]
+            [0.205043, 0.130366, 0.887255, 0.130366, 0.887255, 0.14678, 0.205043, 0.14678],
+            [0.112745, 0.14678, 0.138249, 0.14678, 0.138249, 0.165246, 0.112745, 0.165246]
           ],
-          "region": "proof-3.1-s03-complete@p004"
+          "region": "proof-3.1-s03-complete@p005"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",
