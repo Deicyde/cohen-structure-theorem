@@ -46,7 +46,7 @@
           },
           "proof_context": {
             "bookkeeping": "The instances after this definition make it a perfect ring in which $p=0$. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring.",
-            "conclusion": "The tilt of $O$ is the set of sequences $(x_n)$ in $O/pO$ with $x_{n+1}^p=x_n$.",
+            "conclusion": "The tilt of $O$ is the set of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
             "declaration": "PreTilt",
             "lines": [623, 624],
             "notation": [

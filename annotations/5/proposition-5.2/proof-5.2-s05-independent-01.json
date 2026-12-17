@@ -45,7 +45,7 @@
           },
           "proof_context": {
             "bookkeeping": "This lemma assumes only that such sequences have limits (`IsPrecomplete`). That limits are unique is used from `teichmullerFun_spec` on.",
-            "conclusion": "The limit is congruent to $y^{p^n}$ modulo $I^{n+1}$ for every $y$ that reduces to $x_n$, not only for the chosen lift.",
+            "conclusion": "The limit is congruent to $y^{p^n}$ modulo $I^{n+1}$ for every $y$ that reduces to $c_n$, not only for the chosen lift.",
             "declaration": "Perfection.teichmullerFun_sModEq",
             "lines": [64, 70],
             "notation": [
@@ -55,7 +55,7 @@
               },
               {
                 "lean": "teichmullerFun x",
-                "math": "$x^\\sharp$"
+                "math": "$c^\\sharp$"
               }
             ]
           },

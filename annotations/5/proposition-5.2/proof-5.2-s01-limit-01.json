@@ -45,8 +45,8 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(x_n)$ in $R/I$ with $x_{n+1}^p=x_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`.",
-            "conclusion": "For every $n$ and every $y$ that reduces to $x_n$, the element $x^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
+            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`.",
+            "conclusion": "For every $n$ and every $y$ that reduces to $c_n$, the element $c^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
             "declaration": "Perfection.teichmuller_sModEq",
             "lines": [110, 113],
             "notation": [
@@ -56,15 +56,15 @@
               },
               {
                 "lean": "x : Perfection (R ⧸ I) p",
-                "math": "The sequence $x$"
+                "math": "The sequence $c$"
               },
               {
                 "lean": "coeff _ p n x",
-                "math": "$x_n$"
+                "math": "$c_n$"
               },
               {
                 "lean": "teichmuller p I x",
-                "math": "$x^\\sharp$"
+                "math": "$c^\\sharp$"
               }
             ]
           },

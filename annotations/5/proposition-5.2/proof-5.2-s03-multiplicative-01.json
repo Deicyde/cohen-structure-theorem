@@ -45,13 +45,13 @@
           },
           "proof_context": {
             "bookkeeping": "Here `.out` chooses a lift to $R$ of a class in $R/I$, and `teichmullerFun_spec` says that an element congruent to the $p^n$-th powers of such lifts is the limit.",
-            "conclusion": "The map $x\\mapsto x^\\sharp$ sends the product of two sequences to the product of their images.",
+            "conclusion": "The map $c\\mapsto c^\\sharp$ sends the product of two sequences to the product of their images.",
             "declaration": "Perfection.teichmuller",
             "lines": [101, 108],
             "notation": [
               {
                 "lean": "y",
-                "math": "$x'$"
+                "math": "$c'$"
               },
               {
                 "lean": "(coeff _ p n x).out * (coeff _ p n y).out",

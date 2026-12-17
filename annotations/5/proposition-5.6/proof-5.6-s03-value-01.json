@@ -45,17 +45,17 @@
           },
           "proof_context": {
             "bookkeeping": "`PreTilt.untilt` is the limit of $p$-power lifts for the ideal $(p)$.",
-            "conclusion": "Fontaine's map sends the Teichmüller representative of $x$ to $x^\\sharp$.",
+            "conclusion": "Fontaine's map sends the Teichmüller representative of $c$ to $c^\\sharp$.",
             "declaration": "WittVector.fontaineTheta_teichmuller",
             "lines": [183, 189],
             "notation": [
               {
                 "lean": "teichmuller p x",
-                "math": "$[x]$"
+                "math": "$[c]$"
               },
               {
                 "lean": "x.untilt",
-                "math": "$x^\\sharp$"
+                "math": "$c^\\sharp$"
               }
             ]
           },

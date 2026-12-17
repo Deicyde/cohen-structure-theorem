@@ -43,13 +43,13 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "conclusion": "The class of $x^\\sharp$ in $R/I$ is $x_0$.",
+            "conclusion": "The class of $c^\\sharp$ in $R/I$ is $c_0$.",
             "declaration": "Perfection.mk_teichmuller",
             "lines": [165, 169],
             "notation": [
               {
                 "lean": "coeff _ p 0 x",
-                "math": "$x_0$"
+                "math": "$c_0$"
               },
               {
                 "lean": "Ideal.Quotient.mk I",

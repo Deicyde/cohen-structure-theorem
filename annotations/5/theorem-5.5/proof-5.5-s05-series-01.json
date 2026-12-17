@@ -46,7 +46,7 @@
           },
           "proof_context": {
             "bookkeeping": "This is the existence of the expansion. The entries of a Witt vector are the powers $a_i^{p^i}$ of the coefficients of its expansion.",
-            "conclusion": "The element $x$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $x$.",
+            "conclusion": "The element $w$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $w$.",
             "declaration": "WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff",
             "lines": [92, 110],
             "notation": [
@@ -60,7 +60,7 @@
               },
               {
                 "lean": "x.coeff i",
-                "math": "The $i$-th entry of $x$"
+                "math": "The $i$-th entry of $w$"
               }
             ]
           },

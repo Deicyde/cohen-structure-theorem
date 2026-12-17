@@ -68,7 +68,7 @@
               },
               {
                 "lean": "invFun",
-                "math": "Composition with $x\\mapsto x_0$"
+                "math": "Composition with $c\\mapsto c_0$"
               }
             ]
           },
