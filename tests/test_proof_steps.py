@@ -275,7 +275,7 @@ class MathlibResults(unittest.TestCase):
 
     def test_result_must_say_what_it_links_to(self):
         del self.config['results'][0]['links']
-        with self.assertRaisesRegex(ValueError, 'links to mathlib, to stacks, to library or to none'):
+        with self.assertRaisesRegex(ValueError, 'links to mathlib, to stacks, to examples, to library'):
             self.check()
 
     def test_stacks_result_links_to_the_stacks_formalization(self):
@@ -299,6 +299,27 @@ class MathlibResults(unittest.TestCase):
         self.config['steps'][-1]['targets'].append({})
         with self.assertRaisesRegex(ValueError, 'links to the Stacks formalization or to the library'):
             self.check()
+
+    def test_example_links_to_the_examples_repository(self):
+        self.config['results'].append({'id': '2.4', 'kind': 'example', 'title': 'Example', 'links': 'examples'})
+        self.config['steps'].append({'id': '2.4-unit', 'item': '2.4', 'targets': [{'package': 'examples'}]})
+        self.assertEqual(self.check()['2.4'], 'example')
+        self.config['steps'][-1]['targets'] = [{'package': 'stacks'}]
+        with self.assertRaisesRegex(ValueError, 'links to the examples repository, to Mathlib or to the library'):
+            self.check()
+        self.config['steps'][-1]['targets'] = [{'package': 'examples'}, {'package': 'mathlib'}]
+        with self.assertRaisesRegex(ValueError, 'links to the examples repository, to Mathlib or to the library'):
+            self.check()
+
+    def test_example_may_have_a_step_that_a_library_states(self):
+        self.config['results'].append({'id': '1.2', 'kind': 'example', 'title': 'Example', 'links': 'examples'})
+        self.config['steps'].append({'id': '1.2-statement', 'item': '1.2', 'targets': [{'package': 'mathlib'}]})
+        with self.assertRaisesRegex(ValueError, 'needs a step in the examples repository'):
+            self.check()
+        self.config['steps'].append({'id': '1.2-lift', 'item': '1.2', 'targets': [{'package': 'examples'}]})
+        self.assertEqual(self.check()['1.2'], 'example')
+        self.config['steps'].append({'id': '1.2-section', 'item': '1.2', 'targets': [{}]})
+        self.assertEqual(self.check()['1.2'], 'example')
 
     def library_lemma(self):
         self.config['results'].append({'id': '5.3', 'kind': 'lemma', 'title': 'Example', 'links': 'library'})

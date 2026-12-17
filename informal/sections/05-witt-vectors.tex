@@ -57,15 +57,15 @@ multiplicative. Moreover, $[a]=[a^{1/p^n}]^{p^n}$ is the only lift of $a$ that i
 for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
 $z\equiv[a]\pmod{I^{n+1}}$.
 
-\begin{textresult}{example}{5.3}{Teichmüller representatives of the $5$-adic integers}
-Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$. Then $[a]$ is the limit of
-$y^{5^n}$ for any integer $y$ with residue $a$. For $a=2$ the sequence begins $2$, $2^5=32$, $2^{25}$,
-so $[2]$ is congruent to $2$, $7$ and $57$ modulo $5$, $25$ and $125$.
-Since $[4]=\lim(-1)^{5^n}=-1$, we have $[2]^2=[4]=-1$: the representative $[2]$ is the square root
-of $-1$ in $\Z_5$ that is congruent to $2$ modulo $5$, and indeed $57^2=3249\equiv-1\pmod{125}$. The
+\begin{examplesresult}{example}{5.3}{Teichmüller representatives of the $5$-adic integers}
+\proofstep{5.3-s01-residues}{The residue field of the $5$-adic integers}{Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$.} \proofstep{5.3-s02-limit}{The representative is a limit of powers}{Then $[a]$ is the limit of
+$y^{5^n}$ for any integer $y$ with residue $a$.} \proofstep{5.3-s03-two}{The representative of $2$ modulo $125$}{For $a=2$ the sequence begins $2$, $2^5=32$, $2^{25}$,
+so $[2]$ is congruent to $2$, $7$ and $57$ modulo $5$, $25$ and $125$.}
+\proofstep{5.3-s04-four}{The representative of $4$}{Since $[4]=\lim(-1)^{5^n}=-1$,} \proofstep{5.3-s05-square}{The square of the representative of $2$}{we have $[2]^2=[4]=-1$:} \proofstep{5.3-s06-root}{A square root of $-1$}{the representative $[2]$ is the square root
+of $-1$ in $\Z_5$ that is congruent to $2$ modulo $5$, and indeed $57^2=3249\equiv-1\pmod{125}$.} \proofstep{5.3-s07-roots}{The fourth roots of unity}{The
 representatives of the nonzero residues are the fourth roots of unity $1$, $[2]$, $-1$,
-$-[2]$. The map $[\,\cdot\,]$ is not additive, since $[1]+[1]=2\ne[2]$.
-\end{textresult}
+$-[2]$.} \proofstep{5.3-s08-additive}{The representatives are not additive}{The map $[\,\cdot\,]$ is not additive, since $[1]+[1]=2\ne[2]$.}
+\end{examplesresult}
 
 \begin{textresult}{corollary}{5.4}{The coefficient field when the residue field is perfect}
 Let $(R,\fm,K)$ be a complete local ring in which $p=0$, and suppose that $K$ is perfect. Then
@@ -158,14 +158,14 @@ by uniqueness, and their limit is $g$.
 By \itemref{5.7}, the first three properties in \itemref{5.5} determine $W(S)$ up to isomorphism:
 the lift of $\id_S$ to another such ring preserves Teichmüller expansions, so it is bijective.
 
-\begin{mathlibresult}{example}{5.8}{The $p$-adic integers}
-The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.
-\proofstep{5.8-s01-padic}{Witt vectors of the prime field}{Hence $W(\Fp)\cong\Zp$.} For $p>2$, the
+\begin{examplesresult}{example}{5.8}{The $p$-adic integers}
+\proofstep{5.8-s01-complete}{The $p$-adic integers have the properties of Witt vectors}{The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.}
+\proofstep{5.8-s02-padic}{Witt vectors of the prime field}{Hence $W(\Fp)\cong\Zp$.} \proofstep{5.8-s03-digits}{The expansions differ from digit expansions}{For $p>2$, the
 Teichmüller expansion of a $p$-adic integer is usually not its expansion in the digits
-$0,\dots,p-1$. By \itemref{5.3},
+$0,\dots,p-1$.} \proofstep{5.8-s04-expansion}{The expansion of $2$ in the $5$-adic integers}{By \itemref{5.3},
 in $\Z_5$ we have $2-[2]\equiv-55\pmod{125}$, and continuing as in the proof of the expansion gives
-$2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.
-\end{mathlibresult}
+$2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.}
+\end{examplesresult}
 
 \named\begin{textresult}{theorem}{5.9}{The structure theorem for a perfect residue field}
 Let $(R,\fm,K)$ be a complete local ring such that $K$ is perfect of characteristic $p$, and
@@ -184,12 +184,12 @@ with the residue map is the reduction $W(K)\longrightarrow K$, which is surjecti
 If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
 \itemref{4.1} with the coefficient field of \itemref{5.4}.
 
-\begin{textresult}{example}{5.10}{A ramified extension of the $p$-adic integers}
-Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$, a complete local ring with maximal ideal $(\sqrt p)$ and residue field
-$\Fp$. As $W(\Fp)\cong\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
-$\varphi:\ps\Zp X\longrightarrow R$. As in \itemref{4.3}, replacing $X^2$ by $p$ in every monomial
-changes a series $\sum_ja_jX^j$ by $(X^2-p)G$; the
-coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$. So every series is congruent modulo
-$X^2-p$ to some $a+bX$ with $a,b\in\Zp$, which $\varphi$ sends to $a+b\sqrt p\ne0$ unless $a=b=0$.
-Hence $R\cong\ps\Zp X/(X^2-p)$.
-\end{textresult}
+\begin{examplesresult}{example}{5.10}{A ramified extension of the $p$-adic integers}
+\proofstep{5.10-s01-ring}{The ring $R$}{Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{5.10-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field
+$\Fp$.} \proofstep{5.10-s03-surjection}{A surjection from the power series ring}{As $W(\Fp)\cong\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
+$\varphi:\ps\Zp X\longrightarrow R$.} \proofstep{5.10-s04-replace}{Replace the square of the variable by $p$}{As in \itemref{4.3}, replacing $X^2$ by $p$ in every monomial
+changes a series $\sum_ja_jX^j$ by $(X^2-p)G$;} \proofstep{5.10-s05-coefficients}{The coefficients of $G$}{the
+coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$.} \proofstep{5.10-s06-remainder}{The remainder and its image}{So every series is congruent modulo
+$X^2-p$ to some $a+bX$ with $a,b\in\Zp$, which $\varphi$ sends to $a+b\sqrt p\ne0$ unless $a=b=0$.}
+\proofstep{5.10-s07-presentation}{The presentation of $R$}{Hence $R\cong\ps\Zp X/(X^2-p)$.}
+\end{examplesresult}

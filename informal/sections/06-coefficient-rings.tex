@@ -17,14 +17,14 @@ and the coefficient rings of $R$ are its coefficient fields. If $p$ is not nilpo
 valuation ring with maximal ideal $(p)$, like $\Zp$ in $\ps\Zp X$ or in $\Zp[\sqrt p]$. Otherwise the only
 ideals of $V$ are the $(p^i)$, as in $\Z/p^2\Z$, a coefficient ring of itself.
 
-\begin{textresult}{example}{6.2}{Two coefficient rings}
-Let $C$ be the completion of the localization $\Z[t]_{(p)}$,
-a complete discrete valuation ring with maximal ideal $(p)$ and residue field $\Fp(t)$, and let
-$R=\ps CX$. Then $C$ is a coefficient ring of $R$. As in \itemref{2.4}, the substitution
-$t\mapsto t+X$ extends to the localization, and then, as $R$ is complete, to a ring homomorphism
-$\sigma:C\longrightarrow R$ that induces the identity of $\Fp(t)$; $\sigma(C)$ is another coefficient ring of $R$. It does not contain $t$, as
-$X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.
-\end{textresult}
+\begin{examplesresult}{example}{6.2}{Two coefficient rings}
+\proofstep{6.2-s01-ring}{The completion of a localization}{Let $C$ be the completion of the localization $\Z[t]_{(p)}$,}
+\proofstep{6.2-s02-dvr}{A complete discrete valuation ring}{a complete discrete valuation ring with maximal ideal $(p)$ and residue field $\Fp(t)$,} \proofstep{6.2-s03-power-series}{The power series ring over $C$}{and let
+$R=\ps CX$.} \proofstep{6.2-s04-constants}{The constants are a coefficient ring}{Then $C$ is a coefficient ring of $R$.} \proofstep{6.2-s05-localization}{The substitution on the localization}{As in \itemref{2.4}, the substitution
+$t\mapsto t+X$ extends to the localization,} \proofstep{6.2-s06-sigma}{The substitution on the completion}{and then, as $R$ is complete, to a ring homomorphism
+$\sigma:C\longrightarrow R$ that induces the identity of $\Fp(t)$;} \proofstep{6.2-s07-another}{Another coefficient ring}{$\sigma(C)$ is another coefficient ring of $R$.} \proofstep{6.2-s08-not-t}{It does not contain $t$}{It does not contain $t$, as
+$X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.}
+\end{examplesresult}
 
 \begin{stacksresult}{theorem}{6.3}{Existence of coefficient rings}
 \proofstep{6.3-s01-statement}{Every complete local ring has a coefficient ring}{Every complete

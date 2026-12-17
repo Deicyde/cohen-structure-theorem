@@ -6,7 +6,7 @@ Only compiled rendering inputs under .lake/build are rewritten; Lean sources,
 dependency pins, and the PDF are unchanged.
 
 Cards that link to a pinned library outside TauCeti's build keep the hovers already
-committed for them; tools/stacks_hovers.py writes those.
+committed for them; tools/package_hovers.py writes those.
 """
 from __future__ import annotations
 
@@ -155,7 +155,7 @@ def main():
     verso.write_out(ROOT / "pdf-overlay/verso.json", verso.dumps_lines(value))
     print(json.dumps({"mathlib_cards": len(ends), "mathlib_modules": len(modules),
                       "hovers": len(value["hovers"]), **counts, "dropped": joined["dropped"],
-                      "left_for_stacks_hovers": len(bare) - len(missing)},
+                      "left_for_package_hovers": len(bare) - len(missing)},
                      indent=2))
 
 

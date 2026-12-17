@@ -36,6 +36,8 @@ PACKAGES = {
                 'modules': ('Mathlib',), 'inventory': True},
     'stacks': {'url': 'https://github.com/AxiomMath/Stacks',
                'modules': ('StacksCore', 'StacksFrontier'), 'inventory': False},
+    'examples': {'url': 'https://github.com/Deicyde/cohen-examples',
+                 'modules': ('CohenExamples',), 'inventory': False},
 }
 
 
@@ -131,11 +133,14 @@ def mathlib_results(config, item_ids):
     `"links": "stacks"` is a statement of the Stacks project that the formalization of
     the Stacks project by Axiom Math states: it has a step that points into that
     library, and each of its other steps points into that library or, for a part that
-    TauCeti proves, into TauCeti. A result with `"links": "library"` is a lemma that
-    TauCeti proves in a private declaration: it has a linked step, and its first step,
-    its statement, points into TauCeti. A result with `"links": "none"` is the text's
-    own, a definition, an example or a result that no linked library states, and it owns
-    no step. Every step belongs to an item or to a result.
+    TauCeti proves, into TauCeti. A result with `"links": "examples"` is an example that
+    the project's own repository of examples proves: it has a step that points into that
+    repository, and each of its other steps points into that repository or, for a part
+    that Mathlib or TauCeti states, into that library. A result with `"links": "library"`
+    is a lemma that TauCeti proves in a private declaration: it has a linked step, and its
+    first step, its statement, points into TauCeti. A result with `"links": "none"` is the
+    text's own, a definition, an example or a result that no linked library states, and it
+    owns no step. Every step belongs to an item or to a result.
     """
     results, linked = {}, {}
     for row in config.get('results', []):
@@ -147,11 +152,12 @@ def mathlib_results(config, item_ids):
         if row.get('kind') not in RESULT_KINDS or not row.get('title'):
             raise ValueError(f'{rid}: a result needs a kind and a title')
         if row.get('links') not in (*PACKAGES, 'library', 'none'):
-            raise ValueError(f'{rid}: a result links to mathlib, to stacks, to library or to none')
+            raise ValueError(f'{rid}: a result links to mathlib, to stacks, to examples, to library '
+                             'or to none')
         results[rid] = row['kind']
         if row['links'] != 'none':
             linked[rid] = row['links']
-    used, in_stacks = set(), set()
+    used, in_stacks, in_examples = set(), set(), set()
     for step in config['steps']:
         item = step['item']
         if not step['id'].startswith(item + '-'):
@@ -165,6 +171,11 @@ def mathlib_results(config, item_ids):
                                  'formalization or to the library')
             if packages == {'stacks'}:
                 in_stacks.add(item)
+            if linked[item] == 'examples' and packages not in ({'examples'}, {'mathlib'}, {None}):
+                raise ValueError(f'{step["id"]}: a step of an example links to the examples '
+                                 'repository, to Mathlib or to the library')
+            if packages == {'examples'}:
+                in_examples.add(item)
             if linked[item] == 'library' and item not in used and packages != {None}:
                 raise ValueError(f'{step["id"]}: the statement of a library result must link to the library')
             used.add(item)
@@ -177,6 +188,8 @@ def mathlib_results(config, item_ids):
     for rid, links in linked.items():
         if links == 'stacks' and rid not in in_stacks:
             raise ValueError(f'{rid}: a Stacks result needs a step in the Stacks formalization')
+        if links == 'examples' and rid not in in_examples:
+            raise ValueError(f'{rid}: an example needs a step in the examples repository')
     return results
 
 
@@ -597,10 +610,11 @@ def main():
     manifest['manifest_sha256'] = sync.manifest_sha256(found.files)
     inputs = {row['path']: row for row in manifest['inputs']}
     source_paths = list((ROOT / 'informal').rglob('*.tex')) + list((ROOT / 'informal').glob('*.sty'))
-    for rel in [CONFIG, 'tools/proof_steps.py', 'tools/mathlib_hovers.py', 'tools/stacks_hovers.py',
+    for rel in [CONFIG, 'tools/proof_steps.py', 'tools/mathlib_hovers.py', 'tools/package_hovers.py',
                 *[p.relative_to(ROOT).as_posix() for p in source_paths]]:
         inputs[rel] = {'path': rel, 'sha256': digest((ROOT / rel).read_bytes())}
-    manifest['inputs'] = [inputs[k] for k in sorted(inputs)]
+    # A curation input that was renamed or removed is no longer an input.
+    manifest['inputs'] = [inputs[k] for k in sorted(inputs) if (ROOT / k).is_file()]
     sync.record_annotations(ROOT, manifest)
     sync.sync(ROOT)
     cache = ROOT / '.lake/overlay-pdf'

@@ -320,23 +320,28 @@ Do not put it back.
 
 TauCeti exports no statement for the results of Sections 5 and 6, for the
 numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and
-1.6, so they are not in `items.json`. A result that Mathlib proves (1.2, 1.4,
-and results of Section 5) uses the `mathlibresult` environment, and each of
-its linked steps points into Mathlib. A statement of Section 6 that the
+1.6, so they are not in `items.json`. A result that Mathlib proves (1.4 and
+results of Section 5) uses the `mathlibresult` environment, and each of its
+linked steps points into Mathlib. A statement of Section 6 that the
 formalization of the Stacks project states under its tag (6.1, 6.3 to 6.6)
 uses the `stacksresult` environment. Each of its linked steps points into
 that library, or into TauCeti for a part that TauCeti proves, and at least one
-points into that library. A lemma that TauCeti proves in a private
-declaration (1.6) uses the `libraryresult` environment: its statement is its
-first linked step, and that step points into TauCeti. A definition, an
-example, or a result that no linked library states (1.1, 1.3, 2.1, 5.3, 5.4,
-5.7, 5.9, 6.2 and the other examples) uses the `textresult` environment and
-has no linked step. No two
+points into that library. Every example uses the `examplesresult`
+environment: each of its sentences is a linked step, which points into the
+repository of Lean proofs of the examples (`Deicyde/cohen-examples`), or into
+Mathlib or TauCeti for a statement or a proof that library gives (the first
+sentence of 1.2, the second of 5.8, and the sentence of 3.2 about the proof of
+3.1). A part label such as "(a)" stays outside the steps. At least one step of
+each example points into that repository. A lemma that TauCeti proves
+in a private declaration (1.6) uses the `libraryresult` environment: its
+statement is its first linked step, and that step points into TauCeti. A
+definition or a result that no linked library states (1.1, 2.1, 5.4, 5.7,
+5.9) uses the `textresult` environment and has no linked step. No two
 numbered results have the same title. A title is a label for the source and
 the viewer; whether the PDF prints it is a separate choice (see "Names of
-results and proofs"). All four kinds are listed under
-`results` in `proofsteps.json`, with `"links": "mathlib"`, `"links": "stacks"`,
-`"links": "library"` or `"links": "none"`.
+results and proofs"). All five kinds are listed under `results` in
+`proofsteps.json`, with `"links": "mathlib"`, `"links": "stacks"`,
+`"links": "examples"`, `"links": "library"` or `"links": "none"`.
 
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
@@ -350,7 +355,8 @@ discrete valuation ring otherwise" cut in version 16, and in version 18
 accepted the words "over a field or a discrete valuation ring" in its place:
 without them the sentence holds for every ring, since $R=R[[X]]/(X)$. Do not
 lengthen it; Theorems 4.2 and 6.4 give the details. Then come the source of the proof, the sentence that Sections 5
-and 6 sketch the general case, and the viewer. The Remark that follows holds
+and 6 sketch the general case, the viewer, and the clause that every example
+is proved in Lean, which cites the examples repository. The Remark that follows holds
 the analogies; the rest of the introduction gives the organization of the
 paper: the coefficient field as the gap in the analogy (2.5, 2.6), what
 Sections 1 to 4 do for rings that contain a field, and Sections 5 and 6 for

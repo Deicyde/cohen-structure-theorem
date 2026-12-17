@@ -1,20 +1,24 @@
 #!/usr/bin/env python3
-"""Add the token hovers of the cards that link to the formalization of the Stacks project.
+"""Add the token hovers of the cards that link to a pinned library outside TauCeti's build.
 
-The cards of Section 6 show excerpts of the formalization of the Stacks project by Axiom
-Math. That library is not a dependency of TauCeti: it has its own Lean toolchain and its
-own Mathlib. So its hovers are cut from a Verso build of that library itself, at the commit
-pinned in informal/proofsteps.json, and merged into pdf-overlay/verso.json beside the
-hovers of the TauCeti build, which tools/mathlib_hovers.py writes. Run that tool first when
-an excerpt of TauCeti or Mathlib has changed.
+Two such libraries have cards. The cards of Section 6 show excerpts of the formalization of
+the Stacks project by Axiom Math, which has its own Lean toolchain and its own Mathlib. The
+cards of the examples show excerpts of the project's own repository of Lean proofs of the
+examples, which depends on TauCeti but is not part of it. Neither is in the TauCeti build
+that tools/mathlib_hovers.py reads. So the hovers of each are cut from a Verso build of that
+library itself, at the commit pinned in informal/proofsteps.json, and merged into
+pdf-overlay/verso.json beside the hovers of the TauCeti build. Run tools/mathlib_hovers.py
+first when an excerpt of TauCeti or Mathlib has changed, then this tool once per library:
+
+    python3 tools/package_hovers.py --package stacks --project <workspace> --formal-companion <dir>
 
 Nothing is built here. The workspace must already hold the literate pages of the linked
 modules (`lake build :literateHtml`, with those modules listed in its literate.toml).
 
-The Verso release of that library's toolchain writes a hover's docstring as rendered HTML,
-where the release that TauCeti uses writes the docstring's own text. The viewer expects the
-text, so this tool reads those hover entries itself and turns the HTML back into the plain
-Markdown that the viewer shows.
+The Verso release of the Stacks formalization's toolchain writes a hover's docstring as
+rendered HTML, where the release that TauCeti and the examples use writes the docstring's
+own text. The viewer expects the text, so for that library this tool reads those hover
+entries itself and turns the HTML back into the plain Markdown that the viewer shows.
 """
 from __future__ import annotations
 
@@ -30,7 +34,12 @@ import tempfile
 
 sys.dont_write_bytecode = True
 ROOT = Path(__file__).resolve().parents[1]
-PACKAGE = "stacks"
+# Each library outside TauCeti's build that cards link to: how the text names it, and whether
+# its Verso release writes hover docstrings as rendered HTML.
+PACKAGES = {
+    "stacks": {"title": "the Stacks formalization", "html_docstrings": True},
+    "examples": {"title": "the examples repository", "html_docstrings": False},
+}
 VOID_TAGS = frozenset({"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta",
                        "source", "track", "wbr"})
 HEADINGS = frozenset({"h1", "h2", "h3", "h4", "h5", "h6"})
@@ -149,16 +158,16 @@ def uncovered(verso, value, entries):
     return rows
 
 
-def checked_workspace(work, pin, modules):
+def checked_workspace(work, pin, modules, title="the library"):
     """Refuse a workspace that is not the pinned revision, or whose linked sources were edited."""
     head = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=work, text=True).strip()
     if head != pin["commit"]:
-        raise ValueError("the Stacks workspace is not at the pinned revision")
+        raise ValueError(f"the workspace of {title} is not at the pinned revision")
     for module in modules:
         relative = module.replace(".", "/") + ".lean"
         pinned = subprocess.check_output(["git", "show", pin["commit"] + ":" + relative], cwd=work)
         if (work / relative).read_bytes() != pinned:
-            raise ValueError("Stacks source changed: " + module)
+            raise ValueError(f"source of {title} changed: " + module)
 
 
 def merged(verso, value, extra, pin):
@@ -173,41 +182,47 @@ def merged(verso, value, extra, pin):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__.splitlines()[0])
+    parser.add_argument("--package", required=True, choices=sorted(PACKAGES))
     parser.add_argument("--formal-companion", required=True, type=Path)
-    parser.add_argument("--stacks-project", required=True, type=Path,
+    parser.add_argument("--project", required=True, type=Path,
                         help="a checkout of the pinned revision with its literate pages built")
     args = parser.parse_args()
     producer = args.formal_companion.resolve()
-    work = args.stacks_project.resolve()
+    work = args.project.resolve()
     sys.path.insert(0, str(producer / "templates/overlay/runtime/tools"))
     import verso_extract as verso
 
-    pin = json.loads((ROOT / "informal/proofsteps.json").read_text())["dependencies"][PACKAGE]
+    package = PACKAGES[args.package]
+    title = package["title"]
+    pin = json.loads((ROOT / "informal/proofsteps.json").read_text())["dependencies"][args.package]
     entries = verso.bundle_entries(ROOT / "pdf-overlay/annotations.bundle.json")
     selected = [(path, dict(annotation, object=[end for end in annotation.get("object", [])
                                                 if isinstance(end, dict) and end.get("uri") == pin["url"]]))
                 for path, annotation in entries]
     ends = [end for _, annotation in selected for end in annotation["object"] if verso.snippet_text(end)]
     if not ends:
-        raise ValueError("no card links to the Stacks formalization")
+        raise ValueError(f"no card links to {title}")
     if any(end.get("version") != pin["commit"] for end in ends):
-        raise ValueError("a card pins another revision of the Stacks formalization")
+        raise ValueError(f"a card pins another revision of {title}")
     modules = sorted({end["location"]["module"] for end in ends})
-    checked_workspace(work, pin, modules)
+    checked_workspace(work, pin, modules, title)
     pages = work / ".lake/build/literate-html"
     absent = [module for module in modules if not (pages / verso.module_page(module)).is_file()]
     if absent:
         raise ValueError("no literate page for " + ", ".join(absent))
 
-    extra = reread_hovers(verso, verso.extract_pages(pages, selected)[0], pages)
+    def read(value):
+        return reread_hovers(verso, value, pages) if package["html_docstrings"] else value
+
+    extra = read(verso.extract_pages(pages, selected)[0])
     # Without the build's line metadata the extractor matches an excerpt by its text, which
     # must then be unique on the page. It is the fallback for a range that the metadata
     # gives to no single declaration.
-    with tempfile.TemporaryDirectory(prefix="cohen-stacks-hovers-") as scratch:
+    with tempfile.TemporaryDirectory(prefix="cohen-package-hovers-") as scratch:
         plain = Path(scratch) / "pages"
         shutil.copytree(pages, plain)
         fallback = verso.extract_pages(plain, uncovered(verso, extra, selected))[0]
-        verso.merge_statements(extra, reread_hovers(verso, fallback, pages))
+        verso.merge_statements(extra, read(fallback))
     value = merged(verso, json.loads((ROOT / "pdf-overlay/verso.json").read_text()), extra, pin)
 
     problems = verso.committed_problems(value)
@@ -220,7 +235,7 @@ def main():
     if missing or joined["dropped"]:
         raise ValueError("missing or stale hover statements: " + ", ".join(missing))
     verso.write_out(ROOT / "pdf-overlay/verso.json", verso.dumps_lines(value))
-    print(json.dumps({"stacks_cards": len(ends), "stacks_modules": len(modules),
+    print(json.dumps({"package": args.package, "cards": len(ends), "modules": len(modules),
                       "statements": sum(map(len, value["statements"].values())),
                       "hovers": len(value["hovers"]), "dropped": joined["dropped"]}, indent=2))
 

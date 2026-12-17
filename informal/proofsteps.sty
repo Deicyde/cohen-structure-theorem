@@ -1,7 +1,7 @@
 % Project-authored markers for individual proof sentences and equations.
 % Adapted from the Seifert--van Kampen companion (Apache License, Version 2.0).
 \NeedsTeXFormat{LaTeX2e}
-\ProvidesPackage{proofsteps}[2026/12/16 Sentence and equation proof links, optional names]
+\ProvidesPackage{proofsteps}[2026/12/17 Sentence and equation proof links, optional names]
 \RequirePackage{fcmarkers}
 \makeatletter
 \def\cst@auxstep#1#2#3{}
@@ -39,8 +39,11 @@
 %     A statement that is linked to the Lean formalization of the Stacks project by Axiom
 %     Math.  Its linked parts are marked by \proofstep; a part that TauCeti proves may link
 %     to TauCeti instead.
-%   \begin{textresult}{example}{2.3}{Title} ... \end{textresult}
-%     A definition, an example, or a result that no linked library states.  It has no linked step.
+%   \begin{examplesresult}{example}{2.4}{Title} ... \end{examplesresult}
+%     An example that the project's own Lean repository of examples proves.  Its linked parts
+%     are marked by \proofstep; a part that Mathlib or TauCeti states may link there instead.
+%   \begin{textresult}{theorem}{5.9}{Title} ... \end{textresult}
+%     A definition or a result that no linked library states.  It has no linked step.
 \def\cst@auxresult#1#2#3#4{}
 \@namedef{cst@kind@definition}{Definition}
 \@namedef{cst@kind@lemma}{Lemma}
@@ -64,6 +67,7 @@
 \newenvironment{mathlibresult}[3]{\cst@beginresult{#1}{#2}{#3}{mathlib}}{\cst@endresult}
 \newenvironment{libraryresult}[3]{\cst@beginresult{#1}{#2}{#3}{library}}{\cst@endresult}
 \newenvironment{stacksresult}[3]{\cst@beginresult{#1}{#2}{#3}{stacks}}{\cst@endresult}
+\newenvironment{examplesresult}[3]{\cst@beginresult{#1}{#2}{#3}{examples}}{\cst@endresult}
 \newenvironment{textresult}[3]{\cst@beginresult{#1}{#2}{#3}{none}}{\cst@endresult}
 % Save horizontal positions without adding text, spacing, or paragraph breaks.
 \newcommand{\proofstep}[3]{%

@@ -9,10 +9,12 @@ counterparts through [Literature Links](https://mathlib-initiative.github.io/lit
 TauCeti does not cover rings that contain no field, so most statements of
 the last section link to
 [the formalization of the Stacks project](https://github.com/AxiomMath/Stacks)
-by Axiom Math.
+by Axiom Math. Every worked example is proved in Lean in
+[cohen-examples](https://github.com/Deicyde/cohen-examples), and each of its
+sentences links to the proof.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v24/cohen-tauceti.pdf) ·
+[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v25/cohen-tauceti.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |

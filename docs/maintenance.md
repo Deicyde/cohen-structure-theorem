@@ -23,15 +23,26 @@ informal/ source and curation
 or equation. Its hashes protect the excerpts and their enclosing declarations.
 `tools/proof_steps.py` exports these links beside the statement links.
 
-The links lead to three libraries, each at a pinned commit: TauCeti, its
-Mathlib dependency, and the formalization of the Stacks project by Axiom Math
-(`AxiomMath/Stacks`), which Section 6 uses. The last one is not a dependency
-of TauCeti. It has its own Lean toolchain and its own Mathlib, and its pin is
-recorded only in `informal/proofsteps.json`, under `dependencies.stacks`. All
-of its files linked here are in `StacksFrontier`, the part of that library
-written by AI agents and not yet reviewed by people. If a link moves to
-another part of that library, or the files are reviewed, update this note.
-Neither the paper nor the README says this, by the author's choice.
+The links lead to four libraries, each at a pinned commit: TauCeti, its
+Mathlib dependency, the formalization of the Stacks project by Axiom Math
+(`AxiomMath/Stacks`), which Section 6 uses, and the repository of Lean proofs
+of the paper's examples (`Deicyde/cohen-examples`). The last two are not part
+of TauCeti's build, and their pins are recorded only in
+`informal/proofsteps.json`, under `dependencies.stacks` and
+`dependencies.examples`.
+
+The formalization of the Stacks project has its own Lean toolchain and its
+own Mathlib. All of its files linked here are in `StacksFrontier`, the part of
+that library written by AI agents and not yet reviewed by people. If a link
+moves to another part of that library, or the files are reviewed, update this
+note. Neither the paper nor the README says this, by the author's choice.
+
+The examples repository depends on TauCeti at the commit linked here, and so
+uses the same toolchain and Mathlib. Each example of the paper is an
+`examplesresult`: each sentence links to the declaration of that repository
+which proves it, or, for a statement that Mathlib or TauCeti makes, to that
+library. When an example changes, change its proof there first, tag the new
+commit, and update the pin and the affected steps here.
 
 The root documents, Makefile, tools, and tests are project-owned. Files listed
 in a `GENERATED.json` are producer-owned. The overlay command also manages
@@ -78,11 +89,11 @@ Rebuild if any other file under `informal/` changes before the export.
 
 ## Export statements and proof steps
 
-Prepare checkouts of TauCeti, of its Mathlib dependency and of the
-formalization of the Stacks project at the commits in
-`informal/informalize.json` and `informal/proofsteps.json`. Put Mathlib in
-`mathlib/` and the formalization of the Stacks project in `stacks/` under one
-packages directory. Only the source files are read, so sparse checkouts of the
+Prepare checkouts of TauCeti, of its Mathlib dependency, of the
+formalization of the Stacks project and of the examples repository at the
+commits in `informal/informalize.json` and `informal/proofsteps.json`. Put
+Mathlib in `mathlib/`, the formalization of the Stacks project in `stacks/`
+and the examples repository in `examples/` under one packages directory. Only the source files are read, so sparse checkouts of the
 linked files are enough, and nothing is compiled. Choose a new, versioned URL
 for the PDF.
 
@@ -120,33 +131,43 @@ make check
 
 The workspace must contain the matching Verso package. The command refuses
 missing or stale snippets. It uses the Linux `nice` and `ionice` commands.
-It keeps the statements already committed for the cards of Section 6, which
-it cannot build.
+It keeps the statements already committed for the cards of Section 6 and of
+the examples, which it cannot build.
 
-The cards of Section 6 show code of the formalization of the Stacks project,
-which needs a build of its own. In a checkout of that library at its pinned
-commit, add the Verso package at the tag of the library's Lean toolchain, list
-the linked modules in a `literate.toml`, and run `lake build :literateHtml`.
-The linked modules are those that `informal/proofsteps.json` names with
-`"package": "stacks"`. One of them,
+The cards of Section 6 and of the examples show code of libraries outside
+TauCeti's build, and each needs a Verso build of its own. In a checkout of
+the library at its pinned commit, add the Verso package at the tag of the
+library's Lean toolchain, list the linked modules in a `literate.toml`, and
+run `lake build :literateHtml`. The linked modules are those that
+`informal/proofsteps.json` names with `"package": "stacks"` or
+`"package": "examples"`.
+
+For the formalization of the Stacks project, one of them,
 `StacksFrontier.RingTheory.SerreIntersection.MixedCharacteristic`, imports much
 of the library: with Mathlib from its cache, the build compiles about 2,250
 modules of the library, which took 14 minutes on 16 threads, and the workspace
-grows to about 16 GB.
-Then merge the hovers of those cards into the same file:
+grows to about 16 GB. The examples repository is small, but its build also
+compiles the TauCeti modules it imports.
+
+Then merge the hovers of each library's cards into the same file:
 
 ```sh
-python3 tools/stacks_hovers.py \
+python3 tools/package_hovers.py --package stacks \
   --formal-companion "$PRODUCER" \
-  --stacks-project /path/to/prepared/verso/Stacks
+  --project /path/to/prepared/verso/Stacks
+python3 tools/package_hovers.py --package examples \
+  --formal-companion "$PRODUCER" \
+  --project /path/to/prepared/verso/cohen-examples
 make check
 ```
 
 This command builds nothing. It refuses a workspace at another commit, an
-edited source file, and any card left without hovers. The `build` record of
+edited source file, and any card left without hovers. It replaces only the
+statements of the library it is given. The `build` record of
 `pdf-overlay/verso.json` names the Verso revision of the TauCeti build only.
-The pages of the other library were rendered with the Verso release of its own
-toolchain, `v4.37.0-rc1` at the current pin.
+The pages of the formalization of the Stacks project were rendered with the
+Verso release of its own toolchain, `v4.37.0-rc1` at the current pin; those of
+the examples, with the same release as TauCeti's.
 
 ## Publish
 

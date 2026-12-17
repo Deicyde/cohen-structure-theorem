@@ -1,8 +1,10 @@
-"""Check that the two hover tools keep each other's statements in pdf-overlay/verso.json.
+"""Check that the hover tools keep each other's statements in pdf-overlay/verso.json.
 
-The cards link to two builds: TauCeti with Mathlib, and the formalization of the Stacks
-project, which has its own toolchain. Each tool writes the statements of its own build.
-These tests use the committed bundle and hover file, without Lean.
+The cards link to three builds: TauCeti with Mathlib, the formalization of the Stacks
+project, which has its own toolchain, and the repository of Lean proofs of the examples.
+tools/mathlib_hovers.py writes the statements of the first, and tools/package_hovers.py
+those of each of the others. These tests use the committed bundle and hover file, without
+Lean.
 """
 from __future__ import annotations
 
@@ -40,36 +42,42 @@ class HoverTools(unittest.TestCase):
         import verso_extract
         cls.verso = verso_extract
         cls.tauceti = load("cohen_mathlib_hovers", "tools/mathlib_hovers.py")
-        cls.stacks = load("cohen_stacks_hovers", "tools/stacks_hovers.py")
+        cls.stacks = load("cohen_package_hovers", "tools/package_hovers.py")
         cls.entries = verso_extract.bundle_entries(ROOT / "pdf-overlay/annotations.bundle.json")
         cls.committed = json.loads((ROOT / "pdf-overlay/verso.json").read_text(encoding="utf-8"))
-        cls.pin = json.loads((ROOT / "informal/proofsteps.json").read_text(encoding="utf-8"))["dependencies"]["stacks"]
-        cls.prefix = cls.pin["url"] + "/blob/"
+        dependencies = json.loads((ROOT / "informal/proofsteps.json").read_text(encoding="utf-8"))["dependencies"]
+        cls.pins = {name: dependencies[name] for name in ("stacks", "examples")}
+        cls.prefixes = {name: pin["url"] + "/blob/" for name, pin in cls.pins.items()}
 
-    def without_stacks(self):
+    def without_packages(self):
+        """The committed file without the statements that the package runs write."""
         value = copy.deepcopy(self.committed)
         value["statements"] = {target: runs for target, runs in value["statements"].items()
-                               if not target.startswith(self.prefix)}
-        del value["build"]["dependencies"][self.pin["url"]]
+                               if not target.startswith(tuple(self.prefixes.values()))}
+        for pin in self.pins.values():
+            del value["build"]["dependencies"][pin["url"]]
         return value
 
-    def stacks_statements(self):
+    def own_statements(self, name):
         return {target: runs for target, runs in self.committed["statements"].items()
-                if target.startswith(self.prefix)}
+                if target.startswith(self.prefixes[name])}
 
-    def test_committed_file_has_statements_of_both_builds(self):
-        own = self.stacks_statements()
-        self.assertTrue(own)
-        self.assertLess(len(own), len(self.committed["statements"]))
-        self.assertEqual(self.committed["build"]["dependencies"][self.pin["url"]], self.pin["commit"])
-        self.assertEqual(self.tauceti.foreign_pins(), {self.pin["url"]: self.pin["commit"]})
+    def test_committed_file_has_statements_of_each_build(self):
+        for name, pin in self.pins.items():
+            with self.subTest(name):
+                own = self.own_statements(name)
+                self.assertTrue(own)
+                self.assertLess(len(own), len(self.committed["statements"]))
+                self.assertEqual(self.committed["build"]["dependencies"][pin["url"]], pin["commit"])
+        self.assertEqual(self.tauceti.foreign_pins(),
+                         {pin["url"]: pin["commit"] for pin in self.pins.values()})
 
     def test_every_lean_excerpt_has_hovers(self):
         bare = self.stacks.uncovered(self.verso, self.committed, self.entries)
         self.assertEqual([path for path, _ in bare], [])
 
-    def test_tauceti_run_keeps_the_stacks_statements(self):
-        value = self.without_stacks()
+    def test_tauceti_run_keeps_the_package_statements(self):
+        value = self.without_packages()
         self.tauceti.keep_foreign(self.verso, value, self.entries, self.tauceti.foreign_pins(), self.committed)
         value, counts = self.verso.joined(value, self.entries)
         self.assertEqual(counts["dropped"], 0)
@@ -78,23 +86,29 @@ class HoverTools(unittest.TestCase):
         self.assertEqual(self.verso.committed_problems(value), [])
 
     def test_tauceti_run_drops_statements_of_another_revision(self):
-        stale = copy.deepcopy(self.committed)
-        stale["build"]["dependencies"][self.pin["url"]] = "0" * 40
-        value = self.without_stacks()
-        self.tauceti.keep_foreign(self.verso, value, self.entries, self.tauceti.foreign_pins(), stale)
-        self.assertFalse(any(target.startswith(self.prefix) for target in value["statements"]))
-        self.assertNotIn(self.pin["url"], value["build"]["dependencies"])
+        for name, pin in self.pins.items():
+            with self.subTest(name):
+                stale = copy.deepcopy(self.committed)
+                stale["build"]["dependencies"][pin["url"]] = "0" * 40
+                value = self.without_packages()
+                self.tauceti.keep_foreign(self.verso, value, self.entries, self.tauceti.foreign_pins(), stale)
+                self.assertFalse(any(target.startswith(self.prefixes[name]) for target in value["statements"]))
+                self.assertNotIn(pin["url"], value["build"]["dependencies"])
+                other = next(p for n, p in self.pins.items() if n != name)
+                self.assertEqual(value["build"]["dependencies"][other["url"]], other["commit"])
 
-    def test_stacks_run_replaces_only_its_own_statements(self):
-        own = self.stacks_statements()
-        used = {str(run[2]) for alternatives in own.values() for runs in alternatives for run in runs
-                if len(run) > 2 and run[2] is not None}
-        extra = {"hovers": {key: self.committed["hovers"][key] for key in used}, "statements": own}
-        value = self.stacks.merged(self.verso, copy.deepcopy(self.committed), extra, self.pin)
-        value, counts = self.verso.joined(value, self.entries)
-        self.assertEqual(counts["dropped"], 0)
-        self.assertEqual(value["build"], self.committed["build"])
-        self.assertEqual(resolved(value), resolved(self.committed))
+    def test_package_run_replaces_only_its_own_statements(self):
+        for name, pin in self.pins.items():
+            with self.subTest(name):
+                own = self.own_statements(name)
+                used = {str(run[2]) for alternatives in own.values() for runs in alternatives for run in runs
+                        if len(run) > 2 and run[2] is not None}
+                extra = {"hovers": {key: self.committed["hovers"][key] for key in used}, "statements": own}
+                value = self.stacks.merged(self.verso, copy.deepcopy(self.committed), extra, pin)
+                value, counts = self.verso.joined(value, self.entries)
+                self.assertEqual(counts["dropped"], 0)
+                self.assertEqual(value["build"], self.committed["build"])
+                self.assertEqual(resolved(value), resolved(self.committed))
 
 
 class NewerHoverEntries(unittest.TestCase):
@@ -102,7 +116,7 @@ class NewerHoverEntries(unittest.TestCase):
 
     @classmethod
     def setUpClass(cls):
-        cls.stacks = load("cohen_stacks_hovers_entries", "tools/stacks_hovers.py")
+        cls.stacks = load("cohen_package_hovers_entries", "tools/package_hovers.py")
 
     def test_docstring_is_kept_apart_from_the_signature(self):
         entry = self.stacks.hover_entry(

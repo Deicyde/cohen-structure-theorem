@@ -68,49 +68,49 @@ need not be perfect, but its prime field $\Fp$ is.}
 one.}
 \end{proofpassage}
 
-\begin{textresult}{example}{2.4}{Two coefficient fields}
-Let $K=\Fp(t)$ and $R=\ps Kx$, a complete local ring with maximal ideal $(x)$ and residue
-field $K$. The constants form a coefficient field. To find another, note that if $g\in\Fp[t]$
-is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$, so it is a unit of $R$. Hence
-$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$, a section of the residue map. Its image $\Fp(t+x)$ is a coefficient
-field that does not contain $t$, because its only element with residue $t$ is $t+x$. By
-\itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$; modulo
-$x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.
-\end{textresult}
+\begin{examplesresult}{example}{2.4}{Two coefficient fields}
+\proofstep{2.4-s01-ring}{A power series ring over $K$}{Let $K=\Fp(t)$ and $R=\ps Kx$,} \proofstep{2.4-s02-local}{A complete local ring with residue field $K$}{a complete local ring with maximal ideal $(x)$ and residue
+field $K$.} \proofstep{2.4-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{2.4-s04-constant-term}{The constant term of $g(t+x)$}{To find another, note that if $g\in\Fp[t]$
+is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$,} \proofstep{2.4-s05-unit}{So $g(t+x)$ is a unit}{so it is a unit of $R$.} \proofstep{2.4-s06-section}{Extend to a ring homomorphism}{Hence
+$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$,} \proofstep{2.4-s07-residue}{A section of the residue map}{a section of the residue map.} \proofstep{2.4-s08-image}{The image is a coefficient field}{Its image $\Fp(t+x)$ is a coefficient
+field} \proofstep{2.4-s09-not-t}{The image does not contain $t$}{that does not contain $t$, because its only element with residue $t$ is $t+x$.} \proofstep{2.4-s10-unramified}{The field is not formally unramified}{By
+\itemref{2.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$;} \proofstep{2.4-s11-dual}{The two sections modulo $x^2$}{modulo
+$x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.}
+\end{examplesresult}
 
 If $K$ is algebraic over $\Q$ or perfect of characteristic $p$, then $K$ is formally unramified over its
 prime field (see \itemref{1.4} and \itemref{1.7}), so a complete $R$ has at most one coefficient field.
 
-\named\begin{textresult}{example}{2.5}{Completeness is needed}
-Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
-from~\cite[pp.~2--3]{hochster}. It is a local ring containing the field $\mathbb R$, and its residue
-field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$. A ring homomorphism $s:\mathbb C\longrightarrow R$
-would give an element $s(i)$ of $R\subseteq\mathbb R(x)$ with square $-1$. There is none, since the
-square of a rational function is nonnegative at every real number where it is defined. So $R$ has no
-coefficient field.
-\end{textresult}
+\named\begin{examplesresult}{example}{2.5}{Completeness is needed}
+\proofstep{2.5-s01-ring}{The localization at $x^2+1$}{Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
+from~\cite[pp.~2--3]{hochster}.} \proofstep{2.5-s02-local}{A local ring containing the real numbers}{It is a local ring containing the field $\mathbb R$,} \proofstep{2.5-s03-residue}{The residue field is the complex numbers}{and its residue
+field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$.} \proofstep{2.5-s04-square}{A square root of $-1$ in $R$}{A ring homomorphism $s:\mathbb C\longrightarrow R$
+would give an element $s(i)$ of $R\subseteq\mathbb R(x)$ with square $-1$.} \proofstep{2.5-s05-none}{No rational function squares to $-1$}{There is none, since the
+square of a rational function is nonnegative at every real number where it is defined.} \proofstep{2.5-s06-conclusion}{No coefficient field}{So $R$ has no
+coefficient field.}
+\end{examplesresult}
 
-\begin{textresult}{example}{2.6}{A coefficient field of the completion}
-By \itemref{2.3}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{2.5} has
-a coefficient field. To find one, let
-$u=x^2+1$, so that $x^2=-(1-u)$. The binomial series
-$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$, and
-$\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$
-satisfies $\iota^2=x^2/(1-u)=-1$. Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
-$\widehat R$. The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values $s_1(i),s_2(i),\dots$
-of the lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$, and each comes from the one
-before by the Newton step at the start of Section~\ref{sec:1}; the first step is
-$x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.
-\end{textresult}
+\begin{examplesresult}{example}{2.6}{A coefficient field of the completion}
+\proofstep{2.6-s01-exists}{The completion has a coefficient field}{By \itemref{2.3}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{2.5} has
+a coefficient field.} \proofstep{2.6-s02-u}{The element $u$}{To find one, let
+$u=x^2+1$, so that $x^2=-(1-u)$.} \proofstep{2.6-s03-series}{The binomial series converges}{The binomial series
+$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$,} \proofstep{2.6-s04-iota}{A square root of $-1$}{and
+$\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$}
+\proofstep{2.6-s05-square}{Its square is $-1$}{satisfies $\iota^2=x^2/(1-u)=-1$.} \proofstep{2.6-s06-field}{A coefficient field of the completion}{Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
+$\widehat R$.} \proofstep{2.6-s07-partial}{The partial sums are the lifts}{The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values $s_1(i),s_2(i),\dots$
+of the lifts $s_n$ in the proof of \itemref{2.2} with $k=\mathbb R$,} \proofstep{2.6-s08-newton}{Each is a Newton step}{and each comes from the one
+before by the Newton step at the start of Section~\ref{sec:1};} \proofstep{2.6-s09-first}{The first Newton step}{the first step is
+$x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.}
+\end{examplesresult}
 
-\begin{textresult}{example}{2.7}{No coefficient field contains the given field}
-By Theorems~\ref{item:1.7} and~\ref{item:2.2}, every perfect subfield of a complete local ring lies
-in a coefficient field. An imperfect one need not. Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
-$t=\tau^p-u$. If $g\in\Fp[T]$ is nonzero, then $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a
-unit, and $R$ contains the field $k=\Fp(t)$. A coefficient field that contains $t$ also contains an
-element $\tau+w$ with $w\in(u)$. Then
-$(\tau+w)^p=\tau^p+w^p$ and $t$ both have residue $\tau^p$, so they are equal, and
-$u=-w^p\in(u^p)$, which is false. So no coefficient field contains $k$. By \itemref{2.2}, $K$ is
-not formally smooth over the image $\Fp(\tau^p)$ of $k$; \itemref{1.7} needs $k$ to be perfect,
-which is why the proof of \itemref{2.3} uses $\Fp$.
-\end{textresult}
+\begin{examplesresult}{example}{2.7}{No coefficient field contains the given field}
+\proofstep{2.7-s01-perfect}{A perfect subfield lies in a coefficient field}{By Theorems~\ref{item:1.7} and~\ref{item:2.2}, every perfect subfield of a complete local ring lies
+in a coefficient field.} \proofstep{2.7-s02-imperfect}{An imperfect one need not}{An imperfect one need not.} \proofstep{2.7-s03-setup}{The element $t$}{Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
+$t=\tau^p-u$.} \proofstep{2.7-s04-unit}{A unit}{If $g\in\Fp[T]$ is nonzero, then $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a
+unit,} \proofstep{2.7-s05-field}{The subfield $k$}{and $R$ contains the field $k=\Fp(t)$.} \proofstep{2.7-s06-element}{A lift of the variable of $K$}{A coefficient field that contains $t$ also contains an
+element $\tau+w$ with $w\in(u)$.} \proofstep{2.7-s07-equal}{Two elements with the same residue}{Then
+$(\tau+w)^p=\tau^p+w^p$ and $t$ both have residue $\tau^p$, so they are equal,} \proofstep{2.7-s08-false}{A contradiction}{and
+$u=-w^p\in(u^p)$, which is false.} \proofstep{2.7-s09-none}{No coefficient field contains $k$}{So no coefficient field contains $k$.} \proofstep{2.7-s10-smooth}{Not formally smooth}{By \itemref{2.2}, $K$ is
+not formally smooth over the image $\Fp(\tau^p)$ of $k$;} \proofstep{2.7-s11-imperfect}{The field $k$ is not perfect}{\itemref{1.7} needs $k$ to be perfect,
+which is why the proof of \itemref{2.3} uses $\Fp$.}
+\end{examplesresult}
