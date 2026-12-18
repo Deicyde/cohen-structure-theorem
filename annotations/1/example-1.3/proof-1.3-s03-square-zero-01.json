@@ -5,15 +5,29 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.112745, 0.109059, 0.774509, 0.034565]
+        "page": 1,
+        "rect": [0.721435, 0.895991, 0.165819, 0.02036]
       },
       "title": "The ideal has square zero and quotient $A$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.721435, 0.109059, 0.887254, 0.109059, 0.887254, 0.127209, 0.721435, 0.127209],
-            [0.112745, 0.12721, 0.193407, 0.12721, 0.193407, 0.143624, 0.112745, 0.143624]
+            [0.721435, 0.895991, 0.887254, 0.895991, 0.887254, 0.916351, 0.721435, 0.916351]
+          ],
+          "region": "proof-1.3-s03-square-zero@p001"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.090278, 0.080662, 0.018782]
+      },
+      "title": "The ideal has square zero and quotient $A$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.090278, 0.193407, 0.090278, 0.193407, 0.10906, 0.112745, 0.10906]
           ],
           "region": "proof-1.3-s03-square-zero@p002"
         }
@@ -95,8 +109,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [1, 2],
+        "printed": [1, 2]
       },
       "proof": {
         "kind": "chain",
