@@ -140,14 +140,14 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "08c4b99bd99c3dfc8ab9d49f854d1ed7106bd994a6a60ee2da94f014b80ac228"
+      "sha256": "0761f4478859ad54f6f36c7644d02d41e083636496cdf64d4f397a4b42da9a52"
     },
     "count": 236,
     "directory": "annotations",
     "export": {
-      "commit": "6c498057181a24459855e7557bbeb1660e5891e4",
+      "commit": "f5247d4dd1edb53d4bc40664ffa4643ddaf8fadd",
       "convention": "informal-markers",
-      "source_id": "cohen-tauceti",
+      "source_id": "cohen-structure-theorem",
       "lean": {
         "repo": "github.com/TauCetiProject/TauCeti",
         "commit": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85"
@@ -165,7 +165,7 @@
       },
       {
         "path": "informal/informalize.json",
-        "sha256": "dde1a299515a60519a4bf8b59825dece190bd489e9f212a015630728cda8e84d"
+        "sha256": "d9f651a51aef11a649df5c32b1a18f66f81797b8ce746bec6bba18e468a1f62a"
       },
       {
         "path": "informal/items.json",
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "6fadaa0f05ea482bbbc79c9e4e91b043d3fff193c9b50d7bda7dd5d3aee47020"
+        "sha256": "f80dad320f0501d8a4e81ae2aef99543bddb3c6bce2ff93f28f7c81b36bafa5a"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "c5e0425921c1d83fec9d04b9052cdc4ffcec0f6980a21db5a22f0fc603d16d4b"
+        "sha256": "e604b362bf3fe0818bf7e79e46c587445d456361114558165e2419559a13438d"
       },
       {
         "path": "informal/notation.sty",
@@ -185,7 +185,7 @@
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "d25b121a9c54ce61fbd66c6ea6bf3f81e3cb4341698a592524e3ceef6c708b75"
+        "sha256": "7b6f2eee07ab3fcb2c4a365c0068c1745b07c0d67739775b4e3374182d5d2e8e"
       },
       {
         "path": "informal/proofsteps.sty",
@@ -229,9 +229,9 @@
       },
       {
         "path": "tools/proof_steps.py",
-        "sha256": "e23cdb8e5deba87c8b8aa32a735c1a35d205a0af713109922595b241e2570f1e"
+        "sha256": "0f3ba61ca9f7d7b529cb12889871b4c3887ee811141296c9fbbf4bd7f794c3f0"
       }
     ],
-    "manifest_sha256": "aea2449767efa4b23d0ba374024f304d57e88eec9c5590c442283ba9432ce377"
+    "manifest_sha256": "caa74d32d27a589f322b05e3cb41680bf533dc982556385d17bf0d4242d02c5c"
   }
 }
