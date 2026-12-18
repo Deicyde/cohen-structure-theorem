@@ -256,6 +256,33 @@ version 30 prints the title and the author with less space around them and no
 date line (the `\@maketitle` of `main.tex`), and drops a few redundant words and
 clauses.
 
+In version 31 the author said that opening the examples with "power series over
+a field and their quotients" "leads the question", and suggested "other examples
+like polynomial rings, convergent power series, etc. (which are of course
+quotients of power series, but that is the point I suppose)". Those two are not
+complete local rings: a polynomial ring is not local, and the ring of convergent
+power series is local but not complete (its completion is the ring of formal
+power series). Both are subrings of power series rings, not quotients. The list
+now names complete local rings whose description does not present them as
+quotients of power series rings, and the paper works out each one: $\Zp$, its
+quotients $\Z/p^n\Z$ and its extension $\Zp[\sqrt p]$ (5.10); completions of
+polynomial rings at maximal ideals, such as that of $\mathbb R[x]$ at $(x^2+1)$
+(2.5, 2.6 and 4.4); and the power series in $t$ with no term of degree 1 (4.3).
+Do not put power series rings and their quotients back at the head of the list.
+In the same version the author asked:
+- to call $0\to\fm\to R\to K\to0$ a "short exact sequence" and to keep it on one
+  line of text. It sits in an `\mbox`, and the sentence calls it a sequence of
+  $k$-vector spaces, so that the line breaks before it;
+- to say "if $\fm=(x_1,\dots,x_n)$ is finitely generated";
+- to say "In particular, Theorem 3.1 gives a surjective homomorphism";
+- to state the lemma of the introduction for a complete local ring with finitely
+  generated maximal ideal, instead of the sentence "As $\fm$ is finitely
+  generated when $R$ is Noetherian, we get:", which they called awkward.
+
+Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
+TeXShop and VS Code typeset the whole paper from a section file. It was added in
+version 31 for editing offline; keep it.
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
@@ -417,12 +444,15 @@ results and proofs"). All five kinds are listed under `results` in
 longer and may break across pages.
 
 The paper opens with an unnumbered Introduction, with no diagram. Its first
-paragraph lists examples of complete local rings ($\pow k$ and its quotients,
-$\Zp$ and the $\Z/p^n\Z$, the completion of $\mathbb R[x]$ at $(x^2+1)$),
-defines a coefficient field with the display
-$k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits $R=k\oplus\fm$ and gets
-the surjection from \itemref{3.1}, and ends with an unnumbered Lemma
-(`introlemma`, in the style `fcplain` of the numbered statements). The second
+paragraph lists examples of complete local rings ($\Zp$, the $\Z/p^n\Z$ and
+$\Zp[\sqrt p]$; completions of polynomial rings at maximal ideals, such as that
+of $\mathbb R[x]$ at $(x^2+1)$; the power series in $t$ with no term of degree
+1), defines a coefficient field with the display
+$k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
+to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
+finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
+style `fcplain` of the numbered statements) for a complete local ring with
+finitely generated maximal ideal. The second
 asks when $R$ has a coefficient field (exactly when it contains a field, 2.3;
 the square root of $-1$ of 2.6), says what takes the place of $k$ when $R$
 contains no field, and ends with the statement of the theorem in general and

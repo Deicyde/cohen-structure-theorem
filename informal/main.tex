@@ -80,28 +80,29 @@
 
 \section*{Introduction}
 
-Consider some examples of complete local rings: the power series rings $\pow k$ over a field $k$
-and their quotients, the ring $\Zp$ of $p$-adic integers and its quotients $\Z/p^n\Z$, and the completion of
-$\mathbb R[x]$ at the maximal ideal $(x^2+1)$. Let $(R,\fm,K)$ be a complete local ring, and
+Consider some examples of complete local rings: the ring $\Zp$ of $p$-adic integers, its quotients
+$\Z/p^n\Z$ and its extension $\Zp[\sqrt p]$; completions of polynomial rings at maximal ideals, such
+as that of $\mathbb R[x]$ at $(x^2+1)$; and the ring of power series in $t$ over a field
+$k$ with no term of degree~$1$. Let $(R,\fm,K)$ be a complete local ring, and
 let us assume that $R$ contains a field $k$ such that the composite
 \[k\hookrightarrow R\twoheadrightarrow R/\fm=K\]
-is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the exact sequence
-$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$ splits, and we get $R=k\oplus\fm$ as $k$-vector spaces. Hence, if
-$\fm=(x_1,\dots,x_n)$, every element of $R$ is a power series in the $x_i$ with coefficients in
-$k$, because $R$ is complete, and \itemref{3.1} gives a surjective ring homomorphism
-$\pow k\longrightarrow R$ with $X_i\mapsto x_i$. As $\fm$ is finitely generated when $R$ is
-Noetherian, we get:
+is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the short exact sequence of
+$k$-vector spaces \mbox{$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$} splits, and we get
+$R=k\oplus\fm$. Hence, if
+$\fm=(x_1,\dots,x_n)$ is finitely generated, every element of $R$ is a power series in the $x_i$ over $k$, because $R$
+is complete. In particular, \itemref{3.1} gives a surjective homomorphism
+$\pow k\longrightarrow R$ with $X_i\mapsto x_i$.
 
 \begin{introlemma}
-If a complete Noetherian local ring $R$ has a coefficient field $k$, then $R\cong\pow k/I$ for some
-$n$ and some ideal $I$.
+If a complete local ring $R$ with finitely generated maximal ideal has a coefficient field $k$, then
+$R\cong\pow k/I$ for some $n$ and some ideal $I$.
 \end{introlemma}
 
 This is the simplest form of Cohen's structure theorem. In order to get the sharp statement, we must
 determine when $R$ has a coefficient field. It has one exactly when it contains a field (\itemref{2.3}), though
 not always an obvious one: the completion of $\mathbb R[x]$ at $(x^2+1)$ has residue field
 $\mathbb C$, and its coefficient fields need a square root of $-1$, which \itemref{2.6} finds. When
-$R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, the characteristic of $K$ is a
+$R$ contains no field, as for $\Zp$, $\Zp[\sqrt p]$ and $\Z/p^n\Z$ with $n\ge2$, the characteristic of $K$ is a
 prime $p$, and a complete discrete valuation ring $V$ with maximal ideal $(p)$ and residue field $K$
 takes the place of $k$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}. Cohen's structure
 theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient of a ring of
