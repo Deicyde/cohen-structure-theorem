@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.421299, 0.498264, 0.303891, 0.017519]
+        "rect": [0.421299, 0.44697, 0.303891, 0.017361]
       },
       "title": "A local ring containing the real numbers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.421299, 0.498264, 0.72519, 0.498264, 0.72519, 0.515783, 0.421299, 0.515783]
+            [0.421299, 0.44697, 0.72519, 0.44697, 0.72519, 0.464331, 0.421299, 0.464331]
           ],
           "region": "proof-2.5-s02-local@p004"
         }

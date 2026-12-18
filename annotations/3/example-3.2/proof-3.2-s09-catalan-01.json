@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.301024, 0.566919, 0.4055, 0.018624]
+        "rect": [0.301024, 0.527462, 0.4055, 0.018624]
       },
       "title": "Its coefficients are Catalan numbers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.301024, 0.566919, 0.706524, 0.566919, 0.706524, 0.585543, 0.301024, 0.585543]
+            [0.301024, 0.527462, 0.706524, 0.527462, 0.706524, 0.546086, 0.301024, 0.546086]
           ],
           "region": "proof-3.2-s09-catalan@p005"
         }

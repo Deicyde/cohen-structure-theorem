@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.472475, 0.309975, 0.391498, 0.020833]
+        "rect": [0.472475, 0.161932, 0.391498, 0.020833]
       },
       "title": "A nonzero ideal of square zero",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.472475, 0.309975, 0.863973, 0.309975, 0.863973, 0.330808, 0.472475, 0.330808]
+            [0.472475, 0.161932, 0.863973, 0.161932, 0.863973, 0.182765, 0.472475, 0.182765]
           ],
           "region": "proof-1.2-s07-dual-numbers@p002"
         }

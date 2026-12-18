@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.554789, 0.214489, 0.118284, 0.020991]
+        "rect": [0.554789, 0.172033, 0.118284, 0.020833]
       },
       "title": "Monomials of high degree have values in high powers of the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.554789, 0.214489, 0.673073, 0.214489, 0.673073, 0.23548, 0.554789, 0.23548]
+            [0.554789, 0.172033, 0.673073, 0.172033, 0.673073, 0.192866, 0.554789, 0.192866]
           ],
           "region": "proof-3.1-s01-monomials@p005"
         }

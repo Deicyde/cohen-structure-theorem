@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.269037, 0.431818, 0.471868, 0.02178]
+        "rect": [0.269037, 0.412247, 0.471868, 0.02178]
       },
       "title": "The completion is a power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.269037, 0.431818, 0.740905, 0.431818, 0.740905, 0.453598, 0.269037, 0.453598]
+            [0.269037, 0.412247, 0.740905, 0.412247, 0.740905, 0.434027, 0.269037, 0.434027]
           ],
           "region": "proof-4.4-s07-conclusion@p006"
         }
