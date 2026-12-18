@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.517045, 0.77451, 0.036932]
+        "rect": [0.112745, 0.142835, 0.77451, 0.036773]
       },
       "title": "The two sections modulo $x^2$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.762927, 0.517045, 0.887255, 0.517045, 0.887255, 0.535984, 0.762927, 0.535984],
-            [0.112745, 0.535985, 0.684006, 0.535985, 0.684006, 0.553977, 0.112745, 0.553977]
+            [0.762927, 0.142835, 0.887255, 0.142835, 0.887255, 0.161617, 0.762927, 0.161617],
+            [0.112745, 0.161616, 0.684006, 0.161616, 0.684006, 0.179608, 0.112745, 0.179608]
           ],
           "region": "proof-2.4-s11-dual@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.ker_mod2",
         "lines": [197, 208],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L197-L208",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.mod2_X",
         "lines": [211, 212],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L211-L212",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_C",
         "lines": [215, 216],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L215-L216",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -134,7 +134,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_shiftSection",
         "lines": [219, 220],
@@ -150,7 +150,7 @@
           },
           "destination": {
             "fragment": "L219-L220",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {

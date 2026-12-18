@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.605429, 0.77451, 0.036301]
+        "rect": [0.112745, 0.232639, 0.77451, 0.0363]
       },
       "title": "The localization at $x^2+1$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.448488, 0.605429, 0.887255, 0.605429, 0.887255, 0.624211, 0.448488, 0.624211],
-            [0.112745, 0.624211, 0.415962, 0.624211, 0.415962, 0.64173, 0.112745, 0.64173]
+            [0.448488, 0.232639, 0.887255, 0.232639, 0.887255, 0.251421, 0.448488, 0.251421],
+            [0.112745, 0.25142, 0.415962, 0.25142, 0.415962, 0.268939, 0.112745, 0.268939]
           ],
           "region": "proof-2.5-s01-ring@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.isMaximal_idealXSqAddOne",
         "lines": [51, 57],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L51-L57",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne",
         "lines": [64, 65],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L64-L65",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

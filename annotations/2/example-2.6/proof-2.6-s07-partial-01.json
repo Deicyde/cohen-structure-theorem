@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.763573, 0.77451, 0.037563]
+        "rect": [0.112745, 0.391572, 0.77451, 0.036458]
       },
       "title": "The partial sums are the lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.616895, 0.763573, 0.887255, 0.763573, 0.887255, 0.784091, 0.616895, 0.784091],
-            [0.112745, 0.784091, 0.845946, 0.784091, 0.845946, 0.801136, 0.112745, 0.801136]
+            [0.616895, 0.391572, 0.887255, 0.391572, 0.887255, 0.411932, 0.616895, 0.411932],
+            [0.112745, 0.411932, 0.808951, 0.411932, 0.808951, 0.42803, 0.112745, 0.42803]
           ],
           "region": "proof-2.6-s07-partial@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.approx",
         "lines": [187, 188],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L187-L188",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.approx_one_two",
         "lines": [191, 193],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L191-L193",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.liftMod",
         "lines": [259, 264],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L259-L264",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -139,7 +139,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.eq_liftMod",
         "lines": [287, 298],
@@ -155,7 +155,7 @@
           },
           "destination": {
             "fragment": "L287-L298",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

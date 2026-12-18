@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.340057, 0.660985, 0.125743, 0.01815]
+        "rect": [0.340057, 0.277936, 0.125743, 0.018308]
       },
       "title": "The map on residues",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.340057, 0.660985, 0.4658, 0.660985, 0.4658, 0.679135, 0.340057, 0.679135]
+            [0.340057, 0.277936, 0.4658, 0.277936, 0.4658, 0.296244, 0.340057, 0.296244]
           ],
           "region": "proof-1.8-s02-phi@p003"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.pow_eq_inl",
         "lines": [76, 79],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L76-L79",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.powLift_mk",
         "lines": [87, 90],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L87-L90",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

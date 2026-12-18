@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.445787, 0.695865, 0.313358, 0.020044]
+        "rect": [0.445787, 0.312816, 0.313358, 0.020202]
       },
       "title": "The field is not formally unramified",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.445787, 0.695865, 0.759145, 0.695865, 0.759145, 0.715909, 0.445787, 0.715909]
+            [0.445787, 0.312816, 0.759145, 0.312816, 0.759145, 0.333018, 0.445787, 0.333018]
           ],
           "region": "proof-1.8-s08-unramified@p003"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.not_formallyUnramified",
         "lines": [236, 251],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L236-L251",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

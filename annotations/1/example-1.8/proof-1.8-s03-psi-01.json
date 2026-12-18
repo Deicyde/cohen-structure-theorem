@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.46855, 0.660985, 0.27565, 0.01815]
+        "rect": [0.46855, 0.277936, 0.27565, 0.018308]
       },
       "title": "The inclusion of the $p$-th powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.46855, 0.660985, 0.7442, 0.660985, 0.7442, 0.679135, 0.46855, 0.679135]
+            [0.46855, 0.277936, 0.7442, 0.277936, 0.7442, 0.296244, 0.46855, 0.296244]
           ],
           "region": "proof-1.8-s03-psi@p003"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.powLift_mk_inl",
         "lines": [94, 97],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L94-L97",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.range_pow",
         "lines": [100, 124],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L100-L124",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

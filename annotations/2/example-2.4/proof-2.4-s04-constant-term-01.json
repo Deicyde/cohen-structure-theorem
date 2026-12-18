@@ -5,15 +5,29 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.450126, 0.77451, 0.033776]
+        "page": 3,
+        "rect": [0.558278, 0.897412, 0.328977, 0.019571]
       },
       "title": "The constant term of $g(t+x)$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.558278, 0.450126, 0.887255, 0.450126, 0.887255, 0.467171, 0.558278, 0.467171],
-            [0.112745, 0.467172, 0.591095, 0.467172, 0.591095, 0.483902, 0.112745, 0.483902]
+            [0.558278, 0.897412, 0.887255, 0.897412, 0.887255, 0.916983, 0.558278, 0.916983]
+          ],
+          "region": "proof-2.4-s04-constant-term@p003"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.090278, 0.47835, 0.019413]
+      },
+      "title": "The constant term of $g(t+x)$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.090278, 0.591095, 0.090278, 0.591095, 0.109691, 0.112745, 0.109691]
           ],
           "region": "proof-2.4-s04-constant-term@p004"
         }
@@ -24,7 +38,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.polyMap",
         "lines": [104, 105],
@@ -40,7 +54,7 @@
           },
           "destination": {
             "fragment": "L104-L105",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +78,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.constantCoeff_polyMap",
         "lines": [108, 113],
@@ -80,7 +94,7 @@
           },
           "destination": {
             "fragment": "L108-L113",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -100,8 +114,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [3, 4],
+        "printed": [3, 4]
       },
       "proof": {
         "kind": "chain",

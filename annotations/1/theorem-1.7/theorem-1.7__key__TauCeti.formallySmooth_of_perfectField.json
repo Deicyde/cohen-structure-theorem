@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.219066, 0.77451, 0.020202]
+        "page": 2,
+        "rect": [0.112745, 0.679293, 0.77451, 0.020202]
       },
       "title": "Theorem 1.7 (Every extension of a perfect field is formally smooth)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-1.7@p003"
+          "region": "theorem-1.7@p002"
         }
       }
     }
@@ -47,8 +47,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       }
     }
   }

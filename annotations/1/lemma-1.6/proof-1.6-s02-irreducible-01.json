@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.151515, 0.77451, 0.037879]
+        "page": 2,
+        "rect": [0.112745, 0.614899, 0.77451, 0.038037]
       },
       "title": "The minimal polynomial of the new element",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.171048, 0.151515, 0.887255, 0.151515, 0.887255, 0.171559, 0.171048, 0.171559],
-            [0.112745, 0.171559, 0.827114, 0.171559, 0.827114, 0.189394, 0.112745, 0.189394]
+            [0.171048, 0.614899, 0.887255, 0.614899, 0.887255, 0.635101, 0.171048, 0.635101],
+            [0.112745, 0.635101, 0.827114, 0.635101, 0.827114, 0.652936, 0.112745, 0.652936]
           ],
-          "region": "proof-1.6-s02-irreducible@p003"
+          "region": "proof-1.6-s02-irreducible@p002"
         }
       }
     }
@@ -70,8 +70,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

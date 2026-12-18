@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.339804, 0.77451, 0.034564]
+        "page": 5,
+        "rect": [0.112745, 0.826073, 0.77451, 0.034565]
       },
       "title": "The maximal ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.595896, 0.339804, 0.887255, 0.339804, 0.887255, 0.357323, 0.595896, 0.357323],
-            [0.112745, 0.357323, 0.364436, 0.357323, 0.364436, 0.374368, 0.112745, 0.374368]
+            [0.595896, 0.826073, 0.887255, 0.826073, 0.887255, 0.84375, 0.595896, 0.84375],
+            [0.112745, 0.84375, 0.364436, 0.84375, 0.364436, 0.860638, 0.112745, 0.860638]
           ],
-          "region": "proof-4.3-s03-maximal@p006"
+          "region": "proof-4.3-s03-maximal@p005"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.maximalIdeal_eq_span",
         "lines": [163, 166],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L163-L166",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.mem_maximalIdeal_iff_le_order",
         "lines": [212, 214],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L212-L214",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -100,8 +100,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "chain",

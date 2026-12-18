@@ -5,16 +5,30 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.408933, 0.77451, 0.051926]
+        "page": 5,
+        "rect": [0.472649, 0.895044, 0.414606, 0.02036]
       },
       "title": "Replace $Y^2$ by $X^3$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.472649, 0.408933, 0.887255, 0.408933, 0.887255, 0.426452, 0.472649, 0.426452],
-            [0.112745, 0.426452, 0.887255, 0.426452, 0.887255, 0.443971, 0.112745, 0.443971],
-            [0.112745, 0.443971, 0.444057, 0.443971, 0.444057, 0.460859, 0.112745, 0.460859]
+            [0.472649, 0.895044, 0.887255, 0.895044, 0.887255, 0.915404, 0.472649, 0.915404]
+          ],
+          "region": "proof-4.3-s11-division@p005"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.089015, 0.77451, 0.037089]
+      },
+      "title": "Replace $Y^2$ by $X^3$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.089015, 0.887255, 0.089015, 0.887255, 0.109059, 0.112745, 0.109059],
+            [0.112745, 0.109059, 0.444057, 0.109059, 0.444057, 0.126104, 0.112745, 0.126104]
           ],
           "region": "proof-4.3-s11-division@p006"
         }
@@ -25,7 +39,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.reduced",
         "lines": [455, 456],
@@ -41,7 +55,7 @@
           },
           "destination": {
             "fragment": "L455-L456",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -60,7 +74,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.reduced_eq",
         "lines": [458, 469],
@@ -76,7 +90,7 @@
           },
           "destination": {
             "fragment": "L458-L469",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -95,7 +109,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.quo",
         "lines": [473, 474],
@@ -111,7 +125,7 @@
           },
           "destination": {
             "fragment": "L473-L474",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -136,8 +150,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5, 6],
+        "printed": [5, 6]
       },
       "proof": {
         "kind": "chain",

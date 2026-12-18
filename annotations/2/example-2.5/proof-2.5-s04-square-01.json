@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.64173, 0.77451, 0.035038]
+        "rect": [0.112745, 0.268939, 0.77451, 0.035038]
       },
       "title": "A square root of $-1$ in $R$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.289616, 0.64173, 0.887255, 0.64173, 0.887255, 0.660038, 0.289616, 0.660038],
-            [0.112745, 0.660038, 0.241942, 0.660038, 0.241942, 0.676768, 0.112745, 0.676768]
+            [0.289616, 0.268939, 0.887255, 0.268939, 0.887255, 0.287247, 0.289616, 0.287247],
+            [0.112745, 0.287247, 0.241942, 0.287247, 0.241942, 0.303977, 0.112745, 0.303977]
           ],
           "region": "proof-2.5-s04-square@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.toRatFunc_injective",
         "lines": [133, 137],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L133-L137",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.sq_toRatFunc",
         "lines": [141, 143],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L141-L143",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

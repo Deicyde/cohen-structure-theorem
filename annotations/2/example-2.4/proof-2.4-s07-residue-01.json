@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.490967, 0.483902, 0.230387, 0.017835]
+        "rect": [0.490967, 0.109691, 0.230387, 0.017835]
       },
       "title": "A section of the residue map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.490967, 0.483902, 0.721354, 0.483902, 0.721354, 0.501737, 0.490967, 0.501737]
+            [0.490967, 0.109691, 0.721354, 0.109691, 0.721354, 0.127526, 0.490967, 0.127526]
           ],
           "region": "proof-2.4-s07-residue@p004"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.constantCoeff_shiftSection",
         "lines": [131, 134],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L131-L134",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.43024, 0.77451, 0.036931]
+        "page": 3,
+        "rect": [0.112745, 0.877525, 0.77451, 0.039458]
       },
       "title": "A complete local ring with residue field $K$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.490968, 0.43024, 0.887255, 0.43024, 0.887255, 0.450126, 0.490968, 0.450126],
-            [0.112745, 0.450126, 0.24024, 0.450126, 0.24024, 0.467171, 0.112745, 0.467171]
+            [0.490968, 0.877525, 0.887255, 0.877525, 0.887255, 0.897411, 0.490968, 0.897411],
+            [0.112745, 0.897412, 0.24024, 0.897412, 0.24024, 0.916983, 0.112745, 0.916983]
           ],
-          "region": "proof-2.4-s02-local@p004"
+          "region": "proof-2.4-s02-local@p003"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.isLocalRing_R",
         "lines": [61, 62],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L61-L62",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.maximalIdeal_eq",
         "lines": [65, 66],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L65-L66",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -94,7 +94,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.isAdicComplete",
         "lines": [69, 71],
@@ -110,7 +110,7 @@
           },
           "destination": {
             "fragment": "L69-L71",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -129,7 +129,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.residueFieldEquiv",
         "lines": [75, 77],
@@ -145,7 +145,7 @@
           },
           "destination": {
             "fragment": "L75-L77",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -165,8 +165,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "chain",

@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.784091, 0.77451, 0.032512]
+        "rect": [0.112745, 0.411932, 0.77451, 0.033775]
       },
       "title": "Each is a Newton step",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.851184, 0.784091, 0.887255, 0.784091, 0.887255, 0.801136, 0.851184, 0.801136],
-            [0.112745, 0.801136, 0.750205, 0.801136, 0.750205, 0.816603, 0.112745, 0.816603]
+            [0.811835, 0.411932, 0.887255, 0.411932, 0.887255, 0.42803, 0.811835, 0.42803],
+            [0.112745, 0.42803, 0.671532, 0.42803, 0.671532, 0.445707, 0.112745, 0.445707]
           ],
           "region": "proof-2.6-s08-newton@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.approx_succ_sub_newton_mem",
         "lines": [227, 235],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L227-L235",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

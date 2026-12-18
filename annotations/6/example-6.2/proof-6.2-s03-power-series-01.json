@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.51457, 0.317866, 0.150144, 0.017203]
+        "page": 8,
+        "rect": [0.51457, 0.84596, 0.150144, 0.017203]
       },
       "title": "The power series ring over $C$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.51457, 0.317866, 0.664714, 0.317866, 0.664714, 0.335069, 0.51457, 0.335069]
+            [0.51457, 0.84596, 0.664714, 0.84596, 0.664714, 0.863163, 0.51457, 0.863163]
           ],
-          "region": "proof-6.2-s03-power-series@p009"
+          "region": "proof-6.2-s03-power-series@p008"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.RingR",
         "lines": [213, 214],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L213-L214",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [8],
+        "printed": [8]
       },
       "proof": {
         "kind": "direct",

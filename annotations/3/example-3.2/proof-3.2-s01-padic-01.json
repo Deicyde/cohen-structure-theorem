@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.532828, 0.77451, 0.036774]
+        "rect": [0.112745, 0.181503, 0.77451, 0.036773]
       },
       "title": "The $p$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.266475, 0.532828, 0.887255, 0.532828, 0.887255, 0.552399, 0.266475, 0.552399],
-            [0.112745, 0.552399, 0.171618, 0.552399, 0.171618, 0.569602, 0.112745, 0.569602]
+            [0.266475, 0.181503, 0.887255, 0.181503, 0.887255, 0.201232, 0.266475, 0.201232],
+            [0.112745, 0.201231, 0.171618, 0.201231, 0.171618, 0.218276, 0.112745, 0.218276]
           ],
           "region": "proof-3.2-s01-padic@p005"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.isAdicComplete_span_p",
         "lines": [57, 59],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L57-L59",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

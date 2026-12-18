@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.672664, 0.77451, 0.036617]
+        "rect": [0.112745, 0.321338, 0.77451, 0.036617]
       },
       "title": "Its coefficients are Catalan numbers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.860096, 0.672664, 0.887255, 0.672664, 0.887255, 0.690656, 0.860096, 0.690656],
-            [0.112745, 0.690657, 0.494948, 0.690657, 0.494948, 0.709281, 0.112745, 0.709281]
+            [0.860096, 0.321338, 0.887255, 0.321338, 0.887255, 0.33933, 0.860096, 0.33933],
+            [0.112745, 0.339331, 0.494948, 0.339331, 0.494948, 0.357955, 0.112745, 0.357955]
           ],
           "region": "proof-3.2-s09-catalan@p005"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.coeff_succ_catalanSolution",
         "lines": [263, 266],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L263-L266",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

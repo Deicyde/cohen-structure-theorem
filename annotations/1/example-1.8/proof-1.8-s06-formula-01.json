@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.112745, 0.679135, 0.77451, 0.036774]
+        "rect": [0.112745, 0.296244, 0.77451, 0.036774]
       },
       "title": "A formula for the lift",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.614586, 0.679135, 0.887255, 0.679135, 0.887255, 0.695865, 0.614586, 0.695865],
-            [0.112745, 0.695865, 0.205378, 0.695865, 0.205378, 0.715909, 0.112745, 0.715909]
+            [0.614586, 0.296244, 0.887255, 0.296244, 0.887255, 0.312816, 0.614586, 0.312816],
+            [0.112745, 0.312816, 0.205378, 0.312816, 0.205378, 0.333018, 0.112745, 0.333018]
           ],
           "region": "proof-1.8-s06-formula@p003"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.fst_lift",
         "lines": [179, 182],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L179-L182",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.deriv",
         "lines": [194, 195],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L194-L195",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.deriv_algebraMap",
         "lines": [198, 207],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L198-L207",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -134,7 +134,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.lift_apply",
         "lines": [218, 229],
@@ -150,7 +150,7 @@
           },
           "destination": {
             "fragment": "L218-L229",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

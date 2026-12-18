@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.115196, 0.679135, 0.49631, 0.01673]
+        "rect": [0.115196, 0.296244, 0.49631, 0.016572]
       },
       "title": "Extend the inclusion to $L$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.679135, 0.611506, 0.679135, 0.611506, 0.695865, 0.115196, 0.695865]
+            [0.115196, 0.296244, 0.611506, 0.296244, 0.611506, 0.312816, 0.115196, 0.312816]
           ],
           "region": "proof-1.8-s05-extend@p003"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.adjoin_insert_X",
         "lines": [132, 135],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L132-L135",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.lift",
         "lines": [156, 157],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L156-L157",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.lift_X",
         "lines": [165, 167],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L165-L167",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -134,7 +134,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.lift_pow",
         "lines": [185, 186],
@@ -150,7 +150,7 @@
           },
           "destination": {
             "fragment": "L185-L186",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

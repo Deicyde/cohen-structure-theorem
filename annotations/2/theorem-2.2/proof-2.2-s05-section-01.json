@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.199179, 0.77451, 0.040562]
+        "page": 3,
+        "rect": [0.112745, 0.647727, 0.77451, 0.040404]
       },
       "title": "The limit is a section of the residue map",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.666444, 0.199179, 0.887255, 0.199179, 0.887255, 0.22238, 0.666444, 0.22238],
-            [0.112745, 0.22238, 0.308803, 0.22238, 0.308803, 0.239741, 0.112745, 0.239741]
+            [0.666444, 0.647727, 0.887255, 0.647727, 0.887255, 0.67077, 0.666444, 0.67077],
+            [0.112745, 0.67077, 0.308803, 0.67077, 0.308803, 0.688131, 0.112745, 0.688131]
           ],
-          "region": "proof-2.2-s05-section@p004"
+          "region": "proof-2.2-s05-section@p003"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "direct",

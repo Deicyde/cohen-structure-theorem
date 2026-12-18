@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.115196, 0.602904, 0.767157, 0.017361]
+        "rect": [0.115196, 0.251578, 0.767157, 0.017361]
       },
       "title": "The expansion of $1/3$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.602904, 0.882353, 0.602904, 0.882353, 0.620265, 0.115196, 0.620265]
+            [0.115196, 0.251578, 0.882353, 0.251578, 0.882353, 0.268939, 0.115196, 0.268939]
           ],
           "region": "proof-3.2-s05-continuing@p005"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.oneThirdDigit",
         "lines": [172, 174],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L172-L174",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -63,7 +63,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.three_mul_sum_oneThirdDigit",
         "lines": [178, 191],
@@ -79,7 +79,7 @@
           },
           "destination": {
             "fragment": "L178-L191",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -98,7 +98,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.hasSum_oneThird",
         "lines": [196, 214],
@@ -114,7 +114,7 @@
           },
           "destination": {
             "fragment": "L196-L214",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.115196, 0.391888, 0.288691, 0.017045]
+        "page": 5,
+        "rect": [0.115196, 0.878157, 0.288691, 0.016888]
       },
       "title": "The constants are a coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.391888, 0.403887, 0.391888, 0.403887, 0.408933, 0.115196, 0.408933]
+            [0.115196, 0.878157, 0.403887, 0.878157, 0.403887, 0.895045, 0.115196, 0.895045]
           ],
-          "region": "proof-4.3-s08-constants@p006"
+          "region": "proof-4.3-s08-constants@p005"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.isCoefficientField_range_algebraMap",
         "lines": [313, 324],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L313-L324",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

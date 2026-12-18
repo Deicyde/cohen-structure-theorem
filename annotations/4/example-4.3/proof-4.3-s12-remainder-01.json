@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.112745, 0.443971, 0.77451, 0.034565]
+        "rect": [0.112745, 0.109059, 0.77451, 0.034565]
       },
       "title": "The remainder",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.452456, 0.443971, 0.887255, 0.443971, 0.887255, 0.460859, 0.452456, 0.460859],
-            [0.112745, 0.460859, 0.257534, 0.460859, 0.257534, 0.478536, 0.112745, 0.478536]
+            [0.452456, 0.109059, 0.887255, 0.109059, 0.887255, 0.126104, 0.452456, 0.126104],
+            [0.112745, 0.126105, 0.257534, 0.126105, 0.257534, 0.143624, 0.112745, 0.143624]
           ],
           "region": "proof-4.3-s12-remainder@p006"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.rem",
         "lines": [482, 483],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L482-L483",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -68,7 +68,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.eq_mul_add",
         "lines": [487, 503],
@@ -84,7 +84,7 @@
           },
           "destination": {
             "fragment": "L487-L503",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {

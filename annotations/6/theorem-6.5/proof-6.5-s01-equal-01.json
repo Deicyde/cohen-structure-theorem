@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 10,
-        "rect": [0.112745, 0.153093, 0.774509, 0.036616]
+        "page": 9,
+        "rect": [0.112745, 0.66572, 0.774509, 0.036616]
       },
       "title": "A regular ring containing a field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.240668, 0.153093, 0.887254, 0.153093, 0.887254, 0.172348, 0.240668, 0.172348],
-            [0.112745, 0.172348, 0.318695, 0.172348, 0.318695, 0.189709, 0.112745, 0.189709]
+            [0.240668, 0.66572, 0.887254, 0.66572, 0.887254, 0.684975, 0.240668, 0.684975],
+            [0.112745, 0.684975, 0.318695, 0.684975, 0.318695, 0.702336, 0.112745, 0.702336]
           ],
-          "region": "proof-6.5-s01-equal@p010"
+          "region": "proof-6.5-s01-equal@p009"
         }
       }
     }
@@ -82,8 +82,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [10],
-        "printed": [10]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "direct",

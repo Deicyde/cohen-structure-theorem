@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.112745, 0.317866, 0.77451, 0.033459]
+        "page": 8,
+        "rect": [0.112745, 0.84596, 0.77451, 0.033459]
       },
       "title": "The constants are a coefficient ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.669966, 0.317866, 0.887255, 0.317866, 0.887255, 0.335069, 0.669966, 0.335069],
-            [0.112745, 0.335069, 0.156467, 0.335069, 0.156467, 0.351325, 0.112745, 0.351325]
+            [0.669966, 0.84596, 0.887255, 0.84596, 0.887255, 0.863163, 0.669966, 0.863163],
+            [0.112745, 0.863163, 0.156467, 0.863163, 0.156467, 0.879419, 0.112745, 0.879419]
           ],
-          "region": "proof-6.2-s04-constants@p009"
+          "region": "proof-6.2-s04-constants@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.IsCoefficientRing",
         "lines": [60, 71],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L60-L71",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_C",
         "lines": [229, 232],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L229-L232",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -95,8 +95,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [8],
+        "printed": [8]
       },
       "proof": {
         "kind": "chain",

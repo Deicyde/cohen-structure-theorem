@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.530423, 0.544823, 0.164012, 0.017361]
+        "rect": [0.530423, 0.209912, 0.164012, 0.017519]
       },
       "title": "The powers of $u$ are not zero",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.530423, 0.544823, 0.694435, 0.544823, 0.694435, 0.562184, 0.530423, 0.562184]
+            [0.530423, 0.209912, 0.694435, 0.209912, 0.694435, 0.227431, 0.530423, 0.227431]
           ],
           "region": "proof-4.4-s05-powers@p006"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.toCompletion_X",
         "lines": [104, 105],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L104-L105",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -63,7 +63,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.u_pow_ne_zero",
         "lines": [108, 124],
@@ -79,7 +79,7 @@
           },
           "destination": {
             "fragment": "L108-L124",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {

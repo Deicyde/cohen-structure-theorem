@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.204791, 0.897412, 0.627078, 0.019571]
+        "rect": [0.204791, 0.526989, 0.627078, 0.017203]
       },
       "title": "A lift of the variable of $K$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.204791, 0.897412, 0.831869, 0.897412, 0.831869, 0.916983, 0.204791, 0.916983]
+            [0.204791, 0.526989, 0.831869, 0.526989, 0.831869, 0.544192, 0.204791, 0.544192]
           ],
           "region": "proof-2.7-s06-element@p004"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.exists_add_mem",
         "lines": [110, 114],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L110-L114",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {

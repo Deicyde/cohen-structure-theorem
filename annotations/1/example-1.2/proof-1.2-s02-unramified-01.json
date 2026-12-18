@@ -1,0 +1,89 @@
+{
+  "id": "proof-1.2-s02-unramified",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 1,
+        "rect": [0.178657, 0.812973, 0.413453, 0.01673]
+      },
+      "title": "Not formally unramified",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.178657, 0.812973, 0.59211, 0.812973, 0.59211, 0.829703, 0.178657, 0.829703]
+          ],
+          "region": "proof-1.2-s02-unramified@p001"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
+      "location": {
+        "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+        "lines": [96, 97],
+        "module": "CohenExamples.PolynomialLifts"
+      },
+      "title": "Not formally unramified",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s02-unramified-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L96-L97",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/PolynomialLifts.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "When $R\\ne0$ and $J\\ne\\emptyset$, the polynomial algebra is not formally unramified over $R$.",
+            "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+            "lines": [96, 104],
+            "notation": [
+              {
+                "lean": "MvPolynomial σ R",
+                "math": "$R[X_j:j\\in J]$"
+              },
+              {
+                "lean": "[Nontrivial R]",
+                "math": "$R\\ne0$"
+              },
+              {
+                "lean": "[Nonempty σ]",
+                "math": "$J\\ne\\emptyset$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 96,
+            "text": "theorem not_formallyUnramified [Nontrivial R] [Nonempty σ] :\n    ¬ Algebra.FormallyUnramified R (MvPolynomial σ R) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [1],
+        "printed": [1]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.321023, 0.77451, 0.0363]
+        "page": 5,
+        "rect": [0.112745, 0.807449, 0.77451, 0.036301]
       },
       "title": "Series with no term of degree $1$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.32167, 0.321023, 0.887255, 0.321023, 0.887255, 0.339805, 0.32167, 0.339805],
-            [0.112745, 0.339804, 0.280386, 0.339804, 0.280386, 0.357323, 0.112745, 0.357323]
+            [0.32167, 0.807449, 0.887255, 0.807449, 0.887255, 0.826073, 0.32167, 0.826073],
+            [0.112745, 0.826073, 0.280386, 0.826073, 0.280386, 0.84375, 0.112745, 0.84375]
           ],
-          "region": "proof-4.3-s01-ring@p006"
+          "region": "proof-4.3-s01-ring@p005"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.cusp",
         "lines": [81, 87],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L81-L87",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

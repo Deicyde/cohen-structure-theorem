@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.281229, 0.408933, 0.184551, 0.017519]
+        "page": 5,
+        "rect": [0.281229, 0.895044, 0.184551, 0.02036]
       },
       "title": "An element of the kernel",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.281229, 0.408933, 0.46578, 0.408933, 0.46578, 0.426452, 0.281229, 0.426452]
+            [0.281229, 0.895044, 0.46578, 0.895044, 0.46578, 0.915404, 0.281229, 0.915404]
           ],
-          "region": "proof-4.3-s10-kernel@p006"
+          "region": "proof-4.3-s10-kernel@p005"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.Cusp.cusp_mem_ker_phi",
         "lines": [355, 361],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L355-L361",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

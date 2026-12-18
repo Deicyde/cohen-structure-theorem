@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.112745, 0.389047, 0.77451, 0.035826]
+        "page": 6,
+        "rect": [0.112745, 0.871212, 0.77451, 0.037879]
       },
       "title": "The representative of $2$ modulo $125$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.374386, 0.389047, 0.887255, 0.389047, 0.887255, 0.406724, 0.374386, 0.406724],
-            [0.112745, 0.406723, 0.423913, 0.406723, 0.423913, 0.424873, 0.112745, 0.424873]
+            [0.374386, 0.871212, 0.887255, 0.871212, 0.887255, 0.888731, 0.374386, 0.888731],
+            [0.112745, 0.888731, 0.423913, 0.888731, 0.423913, 0.909091, 0.112745, 0.909091]
           ],
-          "region": "proof-5.3-s03-two@p007"
+          "region": "proof-5.3-s03-two@p006"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_congr",
         "lines": [160, 174],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L160-L174",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

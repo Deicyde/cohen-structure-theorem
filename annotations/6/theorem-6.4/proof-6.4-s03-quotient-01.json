@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.340691, 0.826705, 0.490697, 0.018308]
+        "rect": [0.340691, 0.522096, 0.490697, 0.018308]
       },
       "title": "A quotient of a power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.340691, 0.826705, 0.831388, 0.826705, 0.831388, 0.845013, 0.340691, 0.845013]
+            [0.340691, 0.522096, 0.831388, 0.522096, 0.831388, 0.540404, 0.340691, 0.540404]
           ],
           "region": "proof-6.4-s03-quotient@p009"
         }

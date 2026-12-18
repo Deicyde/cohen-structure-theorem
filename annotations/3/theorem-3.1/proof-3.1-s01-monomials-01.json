@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.554789, 0.340593, 0.118284, 0.020991]
+        "page": 4,
+        "rect": [0.554789, 0.801768, 0.118284, 0.021149]
       },
       "title": "Monomials of high degree have values in high powers of the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.554789, 0.340593, 0.673073, 0.340593, 0.673073, 0.361584, 0.554789, 0.361584]
+            [0.554789, 0.801768, 0.673073, 0.801768, 0.673073, 0.822917, 0.554789, 0.822917]
           ],
-          "region": "proof-3.1-s01-monomials@p005"
+          "region": "proof-3.1-s01-monomials@p004"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.434941, 0.406723, 0.234957, 0.01815]
+        "page": 6,
+        "rect": [0.434941, 0.888731, 0.234957, 0.02036]
       },
       "title": "The representative of $4$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.434941, 0.406723, 0.669898, 0.406723, 0.669898, 0.424873, 0.434941, 0.424873]
+            [0.434941, 0.888731, 0.669898, 0.888731, 0.669898, 0.909091, 0.434941, 0.909091]
           ],
-          "region": "proof-5.3-s04-four@p007"
+          "region": "proof-5.3-s04-four@p006"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_two_sq",
         "lines": [184, 192],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L184-L192",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.263573, 0.77451, 0.055871]
+        "page": 4,
+        "rect": [0.112745, 0.720328, 0.77451, 0.055556]
       },
       "title": "Theorem 3.1 (A surjective ring homomorphism to a complete ring)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-3.1@p005"
+          "region": "theorem-3.1@p004"
         }
       }
     }
@@ -47,8 +47,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       }
     }
   }

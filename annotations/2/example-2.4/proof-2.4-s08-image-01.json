@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.483902, 0.77451, 0.033143]
+        "rect": [0.112745, 0.109691, 0.77451, 0.033143]
       },
       "title": "The image is a coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.728859, 0.483902, 0.887255, 0.483902, 0.887255, 0.501737, 0.728859, 0.501737],
-            [0.112745, 0.501736, 0.268907, 0.501736, 0.268907, 0.517045, 0.112745, 0.517045]
+            [0.728859, 0.109691, 0.887255, 0.109691, 0.887255, 0.127526, 0.728859, 0.127526],
+            [0.112745, 0.127525, 0.268907, 0.127525, 0.268907, 0.142834, 0.112745, 0.142834]
           ],
           "region": "proof-2.4-s08-image@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.isCoefficientField_range_shiftSection",
         "lines": [137, 139],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L137-L139",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {

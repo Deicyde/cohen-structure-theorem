@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 10,
-        "rect": [0.112745, 0.172348, 0.77451, 0.03567]
+        "page": 9,
+        "rect": [0.112745, 0.684975, 0.77451, 0.035669]
       },
       "title": "A regular ring containing no field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.325262, 0.172348, 0.887255, 0.172348, 0.887255, 0.189709, 0.325262, 0.189709],
-            [0.112745, 0.18971, 0.304992, 0.18971, 0.304992, 0.208018, 0.112745, 0.208018]
+            [0.325262, 0.684975, 0.887255, 0.684975, 0.887255, 0.702336, 0.325262, 0.702336],
+            [0.112745, 0.702336, 0.304992, 0.702336, 0.304992, 0.720644, 0.112745, 0.720644]
           ],
-          "region": "proof-6.5-s02-mixed@p010"
+          "region": "proof-6.5-s02-mixed@p009"
         }
       }
     }
@@ -82,8 +82,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [10],
-        "printed": [10]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "direct",

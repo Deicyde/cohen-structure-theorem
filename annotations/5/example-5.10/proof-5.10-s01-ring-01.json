@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.248883, 0.742424, 0.235828, 0.020044]
+        "rect": [0.248883, 0.449811, 0.235828, 0.020044]
       },
       "title": "The ring $R$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.248883, 0.742424, 0.484711, 0.742424, 0.484711, 0.762468, 0.248883, 0.762468]
+            [0.248883, 0.449811, 0.484711, 0.449811, 0.484711, 0.469855, 0.248883, 0.469855]
           ],
           "region": "proof-5.10-s01-ring@p008"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.PadicIntSqrt",
         "lines": [54, 55],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L54-L55",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -67,7 +67,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_eq_add_mul",
         "lines": [72, 85],
@@ -83,7 +83,7 @@
           },
           "destination": {
             "fragment": "L72-L85",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -102,7 +102,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.eq_zero_of_add_mul_eq_zero",
         "lines": [89, 101],
@@ -118,7 +118,7 @@
           },
           "destination": {
             "fragment": "L89-L101",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

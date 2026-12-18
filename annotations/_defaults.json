@@ -3,17 +3,17 @@
   "relation": "exactMatch",
   "subject": {
     "type": "pdf",
-    "uri": "https://github.com/Deicyde/cohen-tauceti/releases/download/v25/cohen-tauceti.pdf",
-    "sha256": "f60998c30c2cd946abd6d26a9e019b0e22070977b8b1573f4ab44a08c93ae5e7",
+    "uri": "https://github.com/Deicyde/cohen-tauceti/releases/download/v26/cohen-tauceti.pdf",
+    "sha256": "12f0560d0b051e4aeea4310e5ab62eb16dd0b8ccab47c32430d29b0420eb5cfb",
     "citation": {
       "type": "book",
-      "URL": "https://github.com/Deicyde/cohen-tauceti/releases/download/v25/cohen-tauceti.pdf",
+      "URL": "https://github.com/Deicyde/cohen-tauceti/releases/download/v26/cohen-tauceti.pdf",
       "id": "cohen-tauceti",
       "title": "The Cohen Structure Theorem"
     },
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
-        "bytes": 355703,
+        "bytes": 353550,
         "physical_page_count": 10,
         "source_id": "cohen-tauceti"
       }

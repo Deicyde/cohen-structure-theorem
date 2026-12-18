@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.70607, 0.265309, 0.175207, 0.017203]
+        "page": 2,
+        "rect": [0.70607, 0.722538, 0.175207, 0.017203]
       },
       "title": "Apply the lemma on separably generated extensions",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.70607, 0.265309, 0.881277, 0.265309, 0.881277, 0.282512, 0.70607, 0.282512]
+            [0.70607, 0.722538, 0.881277, 0.722538, 0.881277, 0.739741, 0.70607, 0.739741]
           ],
-          "region": "proof-1.7-s03-apply@p003"
+          "region": "proof-1.7-s03-apply@p002"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

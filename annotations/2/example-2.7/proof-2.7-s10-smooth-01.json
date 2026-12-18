@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.110006, 0.77451, 0.036774]
+        "page": 4,
+        "rect": [0.112745, 0.561237, 0.77451, 0.036933]
       },
       "title": "Not formally smooth",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.425156, 0.110006, 0.887255, 0.110006, 0.887255, 0.126578, 0.425156, 0.126578],
-            [0.112745, 0.126578, 0.208809, 0.126578, 0.208809, 0.14678, 0.112745, 0.14678]
+            [0.425156, 0.561237, 0.887255, 0.561237, 0.887255, 0.577651, 0.425156, 0.577651],
+            [0.112745, 0.577652, 0.208809, 0.577652, 0.208809, 0.59817, 0.112745, 0.59817]
           ],
-          "region": "proof-2.7-s10-smooth@p005"
+          "region": "proof-2.7-s10-smooth@p004"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth",
         "lines": [156, 162],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L156-L162",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth_ratFunc",
         "lines": [166, 170],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L166-L170",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -95,8 +95,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",

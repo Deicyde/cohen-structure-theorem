@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.237549, 0.368371, 0.435483, 0.020676]
+        "page": 6,
+        "rect": [0.237549, 0.850379, 0.435483, 0.020833]
       },
       "title": "The residue field of the $5$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.237549, 0.368371, 0.673032, 0.368371, 0.673032, 0.389047, 0.237549, 0.389047]
+            [0.237549, 0.850379, 0.673032, 0.850379, 0.673032, 0.871212, 0.237549, 0.871212]
           ],
-          "region": "proof-5.3-s01-residues@p007"
+          "region": "proof-5.3-s01-residues@p006"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.quotient_five",
         "lines": [147, 150],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L147-L150",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

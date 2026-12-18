@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.569602, 0.774509, 0.033302]
+        "rect": [0.112745, 0.218277, 0.774509, 0.033301]
       },
       "title": "The first two digits of $1/3$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.583854, 0.569602, 0.887254, 0.569602, 0.887254, 0.58649, 0.583854, 0.58649],
-            [0.112745, 0.58649, 0.882353, 0.58649, 0.882353, 0.602904, 0.112745, 0.602904]
+            [0.583854, 0.218277, 0.887254, 0.218277, 0.887254, 0.235165, 0.583854, 0.235165],
+            [0.112745, 0.235164, 0.882353, 0.235164, 0.882353, 0.251578, 0.112745, 0.251578]
           ],
           "region": "proof-3.2-s04-first-digits@p005"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.oneThird_first_digits",
         "lines": [158, 169],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L158-L169",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

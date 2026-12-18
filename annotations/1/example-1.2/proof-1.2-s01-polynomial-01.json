@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.112745, 0.30303, 0.77451, 0.036616]
+        "page": 1,
+        "rect": [0.112745, 0.793561, 0.77451, 0.036142]
       },
       "title": "Polynomial algebras are formally smooth",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.242117, 0.30303, 0.887255, 0.30303, 0.887255, 0.322601, 0.242117, 0.322601],
-            [0.112745, 0.322601, 0.176582, 0.322601, 0.176582, 0.339646, 0.112745, 0.339646]
+            [0.242117, 0.793561, 0.887255, 0.793561, 0.887255, 0.812974, 0.242117, 0.812974],
+            [0.112745, 0.812973, 0.174767, 0.812973, 0.174767, 0.829703, 0.112745, 0.829703]
           ],
-          "region": "proof-1.2-s01-polynomial@p002"
+          "region": "proof-1.2-s01-polynomial@p001"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [1],
+        "printed": [1]
       },
       "proof": {
         "kind": "direct",

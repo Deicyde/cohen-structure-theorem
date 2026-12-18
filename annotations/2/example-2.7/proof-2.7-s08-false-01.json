@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.090278, 0.77451, 0.0363]
+        "page": 4,
+        "rect": [0.112745, 0.544192, 0.77451, 0.033459]
       },
       "title": "A contradiction",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.643781, 0.090278, 0.887255, 0.090278, 0.887255, 0.110007, 0.643781, 0.110007],
-            [0.112745, 0.110006, 0.156863, 0.110006, 0.156863, 0.126578, 0.112745, 0.126578]
+            [0.643781, 0.544192, 0.887255, 0.544192, 0.887255, 0.561237, 0.643781, 0.561237],
+            [0.112745, 0.561237, 0.156863, 0.561237, 0.156863, 0.577651, 0.112745, 0.577651]
           ],
-          "region": "proof-2.7-s08-false@p005"
+          "region": "proof-2.7-s08-false@p004"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.t_notMem",
         "lines": [136, 143],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L136-L143",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -60,8 +60,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "direct",

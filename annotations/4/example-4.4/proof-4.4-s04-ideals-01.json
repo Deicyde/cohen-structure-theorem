@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.203495, 0.544823, 0.324009, 0.017361]
+        "rect": [0.203495, 0.209912, 0.324009, 0.017519]
       },
       "title": "The ideals of the power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.203495, 0.544823, 0.527504, 0.544823, 0.527504, 0.562184, 0.203495, 0.562184]
+            [0.203495, 0.209912, 0.527504, 0.209912, 0.527504, 0.227431, 0.203495, 0.227431]
           ],
           "region": "proof-4.4-s04-ideals@p006"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ne_bot_iff_eq_span_X_pow",
         "lines": [42, 47],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L42-L47",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {

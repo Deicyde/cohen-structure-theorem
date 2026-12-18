@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.142072, 0.377841, 0.228707, 0.018466]
+        "page": 4,
+        "rect": [0.142072, 0.839331, 0.228707, 0.018308]
       },
       "title": "Evaluate a power series as a convergent sum",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.142072, 0.377841, 0.370779, 0.377841, 0.370779, 0.396307, 0.142072, 0.396307]
+            [0.142072, 0.839331, 0.370779, 0.839331, 0.370779, 0.857639, 0.142072, 0.857639]
           ],
-          "region": "proof-3.1-s04-series@p005"
+          "region": "proof-3.1-s04-series@p004"
         }
       }
     }
@@ -73,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

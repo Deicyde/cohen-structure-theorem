@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.243069, 0.762468, 0.639284, 0.017361]
+        "rect": [0.243069, 0.469855, 0.639284, 0.017361]
       },
       "title": "A surjection from the power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.243069, 0.762468, 0.882353, 0.762468, 0.882353, 0.779829, 0.243069, 0.779829]
+            [0.243069, 0.469855, 0.882353, 0.469855, 0.882353, 0.487216, 0.243069, 0.487216]
           ],
           "region": "proof-5.10-s03-surjection@p008"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_surjection",
         "lines": [258, 269],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L258-L269",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

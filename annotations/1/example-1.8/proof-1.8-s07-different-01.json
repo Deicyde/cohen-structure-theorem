@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.21085, 0.695865, 0.231446, 0.020044]
+        "rect": [0.21085, 0.312816, 0.231446, 0.020202]
       },
       "title": "Different values give different lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.21085, 0.695865, 0.442296, 0.695865, 0.442296, 0.715909, 0.21085, 0.715909]
+            [0.21085, 0.312816, 0.442296, 0.312816, 0.442296, 0.333018, 0.21085, 0.333018]
           ],
           "region": "proof-1.8-s07-different@p003"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.DualNumbers.lift_injective",
         "lines": [232, 233],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L232-L233",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/DualNumbers.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/DualNumbers.lean",
             "resolution": "exact"
           },
           "proof_context": {

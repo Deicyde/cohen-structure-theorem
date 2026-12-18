@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.880208, 0.77451, 0.036775]
+        "rect": [0.112745, 0.509943, 0.77451, 0.034249]
       },
       "title": "The subfield $k$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.695118, 0.880208, 0.887255, 0.880208, 0.887255, 0.897411, 0.695118, 0.897411],
-            [0.112745, 0.897412, 0.197359, 0.897412, 0.197359, 0.916983, 0.112745, 0.916983]
+            [0.695118, 0.509943, 0.887255, 0.509943, 0.887255, 0.526988, 0.695118, 0.526988],
+            [0.112745, 0.526989, 0.197359, 0.526989, 0.197359, 0.544192, 0.112745, 0.544192]
           ],
           "region": "proof-2.7-s05-field@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding",
         "lines": [94, 97],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L94-L97",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_X",
         "lines": [100, 102],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L100-L102",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.ImperfectSubfield.fieldEmbedding_injective",
         "lines": [105, 106],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L105-L106",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ImperfectSubfield.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ImperfectSubfield.lean",
             "resolution": "exact"
           },
           "proof_context": {

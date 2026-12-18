@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.335733, 0.676768, 0.224183, 0.016098]
+        "rect": [0.335733, 0.303977, 0.224183, 0.016098]
       },
       "title": "No coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.335733, 0.676768, 0.559916, 0.676768, 0.559916, 0.692866, 0.335733, 0.692866]
+            [0.335733, 0.303977, 0.559916, 0.303977, 0.559916, 0.320075, 0.335733, 0.320075]
           ],
           "region": "proof-2.5-s06-conclusion@p004"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.isEmpty_ringHom_complex",
         "lines": [169, 170],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L169-L170",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.not_exists_isCoefficientField",
         "lines": [173, 177],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L173-L177",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/NoCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NoCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

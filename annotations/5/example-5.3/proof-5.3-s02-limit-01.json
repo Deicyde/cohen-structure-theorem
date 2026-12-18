@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.112745, 0.368371, 0.774509, 0.038353]
+        "page": 6,
+        "rect": [0.112745, 0.850379, 0.774509, 0.038352]
       },
       "title": "The representative is a limit of powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.67811, 0.368371, 0.887254, 0.368371, 0.887254, 0.389047, 0.67811, 0.389047],
-            [0.112745, 0.389047, 0.368751, 0.389047, 0.368751, 0.406724, 0.112745, 0.406724]
+            [0.67811, 0.850379, 0.887254, 0.850379, 0.887254, 0.871212, 0.67811, 0.871212],
+            [0.112745, 0.871212, 0.368751, 0.871212, 0.368751, 0.888731, 0.112745, 0.888731]
           ],
-          "region": "proof-5.3-s02-limit@p007"
+          "region": "proof-5.3-s02-limit@p006"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.teichmullerRep",
         "lines": [85, 86],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L85-L86",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.tendsto_pow_teichmullerRep",
         "lines": [113, 116],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L113-L116",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -99,7 +99,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.tendsto_pow_five_pow",
         "lines": [154, 156],
@@ -115,7 +115,7 @@
           },
           "destination": {
             "fragment": "L154-L156",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -135,8 +135,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "chain",

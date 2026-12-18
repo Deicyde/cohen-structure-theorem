@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.139836, 0.77451, 0.072601]
+        "page": 5,
+        "rect": [0.112745, 0.625947, 0.77451, 0.072601]
       },
       "title": "Theorem 4.2 (The Cohen structure theorem for rings containing a field)",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "theorem-4.2@p006"
+          "region": "theorem-4.2@p005"
         }
       }
     }
@@ -47,8 +47,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }

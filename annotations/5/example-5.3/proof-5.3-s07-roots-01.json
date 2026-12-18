@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.112745, 0.441446, 0.77451, 0.037405]
+        "rect": [0.112745, 0.109059, 0.77451, 0.037406]
       },
       "title": "The fourth roots of unity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.355298, 0.441446, 0.887255, 0.441446, 0.887255, 0.459438, 0.355298, 0.459438],
-            [0.112745, 0.459438, 0.285185, 0.459438, 0.285185, 0.478851, 0.112745, 0.478851]
+            [0.355298, 0.109059, 0.887255, 0.109059, 0.887255, 0.127209, 0.355298, 0.127209],
+            [0.112745, 0.12721, 0.285185, 0.12721, 0.285185, 0.146465, 0.112745, 0.146465]
           ],
           "region": "proof-5.3-s07-roots@p007"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_fourth_roots",
         "lines": [212, 248],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L212-L248",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {

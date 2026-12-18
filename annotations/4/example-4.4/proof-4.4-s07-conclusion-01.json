@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.115196, 0.562184, 0.588475, 0.02178]
+        "rect": [0.115196, 0.227431, 0.588475, 0.021622]
       },
       "title": "The completion is a power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.562184, 0.703671, 0.562184, 0.703671, 0.583964, 0.115196, 0.583964]
+            [0.115196, 0.227431, 0.703671, 0.227431, 0.703671, 0.249053, 0.115196, 0.249053]
           ],
           "region": "proof-4.4-s07-conclusion@p006"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.nonempty_ringEquiv_and_sq_ne_neg_one",
         "lines": [140, 144],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L140-L144",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {

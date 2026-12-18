@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.594805, 0.467172, 0.152548, 0.01673]
+        "rect": [0.594805, 0.090278, 0.152548, 0.019413]
       },
       "title": "So $g(t+x)$ is a unit",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.594805, 0.467172, 0.747353, 0.467172, 0.747353, 0.483902, 0.594805, 0.483902]
+            [0.594805, 0.090278, 0.747353, 0.090278, 0.747353, 0.109691, 0.594805, 0.109691]
           ],
           "region": "proof-2.4-s05-unit@p004"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientFields.isUnit_polyMap",
         "lines": [116, 118],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L116-L118",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/TwoCoefficientFields.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/TwoCoefficientFields.lean",
             "resolution": "exact"
           },
           "proof_context": {

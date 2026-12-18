@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.743213, 0.77451, 0.040878]
+        "rect": [0.112745, 0.371054, 0.77451, 0.040878]
       },
       "title": "Its square is $-1$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.820187, 0.743213, 0.887255, 0.743213, 0.887255, 0.763573, 0.820187, 0.763573],
-            [0.112745, 0.763573, 0.294461, 0.763573, 0.294461, 0.784091, 0.112745, 0.784091]
+            [0.820187, 0.371054, 0.887255, 0.371054, 0.887255, 0.391572, 0.820187, 0.391572],
+            [0.112745, 0.391572, 0.294461, 0.391572, 0.294461, 0.411932, 0.112745, 0.411932]
           ],
           "region": "proof-2.6-s05-square@p004"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.invSqrtOneSubU_sq_mul",
         "lines": [401, 409],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L401-L409",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.sqrtNegOne_sq",
         "lines": [416, 419],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L416-L419",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/CompletionCoefficientField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/CompletionCoefficientField.lean",
             "resolution": "exact"
           },
           "proof_context": {

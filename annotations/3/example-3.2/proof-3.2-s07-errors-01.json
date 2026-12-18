@@ -6,15 +6,15 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.620265, 0.77451, 0.052399]
+        "rect": [0.112745, 0.268939, 0.77451, 0.052399]
       },
       "title": "The first approximations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.859601, 0.620265, 0.887255, 0.620265, 0.887255, 0.637626, 0.859601, 0.637626],
-            [0.112745, 0.637626, 0.887255, 0.637626, 0.887255, 0.655145, 0.112745, 0.655145],
-            [0.112745, 0.655145, 0.794253, 0.655145, 0.794253, 0.672664, 0.112745, 0.672664]
+            [0.859601, 0.268939, 0.887255, 0.268939, 0.887255, 0.286458, 0.859601, 0.286458],
+            [0.112745, 0.286458, 0.887255, 0.286458, 0.887255, 0.303819, 0.112745, 0.303819],
+            [0.112745, 0.303819, 0.794253, 0.303819, 0.794253, 0.321338, 0.112745, 0.321338]
           ],
           "region": "proof-3.2-s07-errors@p005"
         }
@@ -25,7 +25,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "198585db0f036f171cd6655131c18716ba3ec526",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.approximation_errors",
         "lines": [238, 250],
@@ -41,7 +41,7 @@
           },
           "destination": {
             "fragment": "L238-L250",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/198585db0f036f171cd6655131c18716ba3ec526/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

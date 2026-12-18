@@ -5,15 +5,29 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.429609, 0.77451, 0.036616]
+        "page": 4,
+        "rect": [0.683027, 0.890783, 0.204228, 0.022727]
       },
       "title": "Construct successive approximations",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.683027, 0.429609, 0.887255, 0.429609, 0.887255, 0.449811, 0.683027, 0.449811],
-            [0.112745, 0.449811, 0.219619, 0.449811, 0.219619, 0.466225, 0.112745, 0.466225]
+            [0.683027, 0.890783, 0.887255, 0.890783, 0.887255, 0.91351, 0.683027, 0.91351]
+          ],
+          "region": "proof-3.1-s07-sequence@p004"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.090278, 0.106874, 0.018939]
+      },
+      "title": "Construct successive approximations",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.090278, 0.219619, 0.090278, 0.219619, 0.109217, 0.112745, 0.109217]
           ],
           "region": "proof-3.1-s07-sequence@p005"
         }
@@ -135,8 +149,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4, 5],
+        "printed": [4, 5]
       },
       "proof": {
         "kind": "chain",

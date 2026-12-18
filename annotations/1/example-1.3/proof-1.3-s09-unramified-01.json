@@ -1,0 +1,157 @@
+{
+  "id": "proof-1.3-s09-unramified",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.160985, 0.77451, 0.037563]
+      },
+      "title": "Many lifts to the dual numbers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.342653, 0.160985, 0.887255, 0.160985, 0.887255, 0.17803, 0.342653, 0.17803],
+            [0.112745, 0.17803, 0.711739, 0.17803, 0.711739, 0.198548, 0.112745, 0.198548]
+          ],
+          "region": "proof-1.3-s09-unramified@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.liftEps",
+        "lines": [121, 124],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "The lifts $x\\mapsto a\\varepsilon$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.3-s09-unramified-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L121-L124",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean writes $a\\varepsilon$ as the product of the image of $a$ in $R[\\varepsilon]$ with $\\varepsilon$.",
+            "conclusion": "For every $a\\in R$, the $R$-algebra homomorphism $A\\to R[\\varepsilon]$ with $x\\mapsto a\\varepsilon$, which exists since $(a\\varepsilon)^2=0$.",
+            "declaration": "CohenExamples.NotFormallySmooth.liftEps",
+            "lines": [121, 124],
+            "notation": [
+              {
+                "lean": "algebraMap R R[ε] a * ε",
+                "math": "$a\\varepsilon$"
+              },
+              {
+                "lean": "Ideal.Quotient.mk _ X",
+                "math": "$x$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 121,
+            "text": "noncomputable def liftEps (a : R) : A R →ₐ[R] R[ε] :=\n  Ideal.Quotient.liftₐ _ (aeval (algebraMap R R[ε] a * ε)) fun p hp ↦ by\n    obtain ⟨q, rfl⟩ := Ideal.mem_span_singleton'.mp hp\n    rw [map_mul, map_pow, aeval_X, mul_pow, pow_two (ε : R[ε]), eps_mul_eps, mul_zero, mul_zero]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
+        "lines": [134, 140],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "They lift one map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.3-s09-unramified-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L134-L140",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Composed with $R[\\varepsilon]\\to R[\\varepsilon]/(\\varepsilon)=R$, these homomorphisms all give the map with $x\\mapsto0$, since $a\\varepsilon\\in(\\varepsilon)$.",
+            "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
+            "lines": [134, 140],
+            "notation": []
+          },
+          "snippet": {
+            "line": 134,
+            "text": "theorem mkₐ_comp_liftEps (a : R) :\n    (Ideal.Quotient.mkₐ R (Ideal.span {ε} : Ideal R[ε])).comp (liftEps a) =\n      (Ideal.Quotient.mkₐ R (Ideal.span {ε} : Ideal R[ε])).comp (liftEps 0) := by\n  refine Ideal.Quotient.algHom_ext R (Polynomial.algHom_ext ?_)\n  simp only [AlgHom.comp_apply, Ideal.Quotient.mkₐ_eq_mk, liftEps_mk_X, map_zero, zero_mul]\n  exact Ideal.Quotient.eq_zero_iff_mem.mpr\n    (Ideal.mul_mem_left _ _ (Ideal.mem_span_singleton_self ε))"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "271b72d44784a9e1217ac9f6333b0df500197927",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+        "lines": [146, 153],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "Two different lifts",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.3-s09-unramified-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L146-L153",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/271b72d44784a9e1217ac9f6333b0df500197927/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Since $(\\varepsilon)$ has square zero, formal unramifiedness would make the lifts for $a=1$ and $a=0$ equal, and then $\\varepsilon=0$.",
+            "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+            "lines": [144, 153],
+            "notation": []
+          },
+          "snippet": {
+            "line": 146,
+            "text": "  -- The ideal `(ε)` has square zero, so lifts along `R[ε] → R[ε] ⧸ (ε)` are unique, and\n  -- `liftEps 1 = liftEps 0`.\n  have h := Algebra.FormallyUnramified.comp_injective _ (PolynomialLifts.sq_span_eps R)\n    (mkₐ_comp_liftEps 1)\n  -- At `x`, this says that `ε = 1 * ε` equals `0 * ε = 0`, but `ε ≠ 0`.\n  have hε := congr(($h) (Ideal.Quotient.mk _ X))\n  rw [liftEps_mk_X, liftEps_mk_X, map_one, one_mul, map_zero, zero_mul] at hε\n  exact PolynomialLifts.span_eps_ne_bot (Ideal.span_singleton_eq_bot.mpr hε)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The homomorphisms $x\\mapsto a\\varepsilon$ all lift the map with $x\\mapsto0$, and they differ since $\\varepsilon\\ne0$; so $A$ is not formally unramified."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 7,
-        "rect": [0.112745, 0.145676, 0.77451, 0.038352]
+        "page": 6,
+        "rect": [0.112745, 0.624211, 0.77451, 0.038352]
       },
       "title": "The limit is multiplicative",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.409206, 0.145676, 0.887255, 0.145676, 0.887255, 0.163668, 0.409206, 0.163668],
-            [0.112745, 0.163668, 0.159329, 0.163668, 0.159329, 0.184028, 0.112745, 0.184028]
+            [0.409206, 0.624211, 0.887255, 0.624211, 0.887255, 0.642203, 0.409206, 0.642203],
+            [0.112745, 0.642203, 0.159329, 0.642203, 0.159329, 0.662563, 0.112745, 0.662563]
           ],
-          "region": "proof-5.2-s03-multiplicative@p007"
+          "region": "proof-5.2-s03-multiplicative@p006"
         }
       }
     }
@@ -70,8 +70,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [7],
-        "printed": [7]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

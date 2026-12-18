@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 2,
-        "rect": [0.591758, 0.170139, 0.128249, 0.018624]
+        "page": 1,
+        "rect": [0.346178, 0.666824, 0.128317, 0.017045]
       },
       "title": "Formal smoothness and infinitesimal lifting",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Algebra.FormallySmooth.iff_comp_surjective@p002"
+          "region": "notion:Algebra.FormallySmooth.iff_comp_surjective@p001"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [2],
-        "printed": [2]
+        "physical": [1],
+        "printed": [1]
       }
     }
   }

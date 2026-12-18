@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.291497, 0.569602, 0.287113, 0.016888]
+        "rect": [0.291497, 0.218277, 0.287113, 0.016888]
       },
       "title": "The proof finds the coefficients one at a time",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.291497, 0.569602, 0.57861, 0.569602, 0.57861, 0.58649, 0.291497, 0.58649]
+            [0.291497, 0.218277, 0.57861, 0.218277, 0.57861, 0.235165, 0.291497, 0.235165]
           ],
           "region": "proof-3.2-s03-one-at-a-time@p005"
         }
