@@ -53,6 +53,11 @@
   {-2ex \@plus -1ex \@minus -.2ex}{1.5ex \@plus .2ex}{\normalfont\Large\bfseries}}
 \makeatother
 
+% The unnumbered lemma of the introduction, in the style of the numbered statements.
+\theoremstyle{fcplain}
+\newtheorem*{introlemma}{Lemma}
+\theoremstyle{plain}
+
 \title{The Cohen Structure Theorem}
 \author{Jack McCarthy}
 \date{}
@@ -63,9 +68,33 @@
 
 \section*{Introduction}
 
-Cohen's structure theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient
-of a ring of formal power series over a field or a discrete valuation ring. We prove the theorem;
-when $R$ contains no field, the proof cites two facts about discrete valuation rings.
+Examples of complete local rings are the power series rings $\pow k$ over a field $k$ and their
+quotients, the ring $\Zp$ of $p$-adic integers and its quotients $\Z/p^n\Z$, and the completion of
+$\mathbb R[x]$ at the maximal ideal $(x^2+1)$. Let $(R,\fm,K)$ be a complete local ring, and
+suppose that $R$ contains a field $k$ such that the composite
+\[k\hookrightarrow R\twoheadrightarrow R/\fm=K\]
+is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the exact sequence
+$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$ splits, and $R=k\oplus\fm$ as $k$-vector spaces. Hence, if
+$\fm=(x_1,\dots,x_n)$, every element of $R$ is a power series in the $x_i$ with coefficients in
+$k$, because $R$ is complete, and \itemref{3.1} gives a surjective ring homomorphism
+$\pow k\longrightarrow R$ with $X_i\mapsto x_i$. As $\fm$ is finitely generated when $R$ is
+Noetherian, we get:
+
+\begin{introlemma}
+If a complete Noetherian local ring $R$ has a coefficient field $k$, then $R\cong\pow k/I$ for some
+$n$ and some ideal $I$.
+\end{introlemma}
+
+This is the simplest form of Cohen's structure theorem. To get the sharp statement, we must find
+when $R$ has a coefficient field. It has one exactly when it contains a field (\itemref{2.3}), though
+not always an obvious one: the completion of $\mathbb R[x]$ at $(x^2+1)$ has residue field
+$\mathbb C$, and its coefficient fields need a square root of $-1$, which \itemref{2.6} finds. When
+$R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, the characteristic of $K$ is a
+prime $p$, and a complete discrete valuation ring $V$ with maximal ideal $(p)$ and residue field $K$
+takes the place of $k$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}. Cohen's structure
+theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient of a ring of
+formal power series over a field or a discrete valuation ring. We prove the theorem; when $R$
+contains no field, the proof cites two facts about discrete valuation rings.
 
 This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-structure-theorem/}{Literature
 Links viewer}, which shows the Lean formalizations of its statements and proofs. We follow the code
@@ -73,13 +102,11 @@ in TauCeti~\cite{library} for the case where $R$ contains a field, Axiom's forma
 Stacks project~\cite{axiom} for the general case, and our own repository~\cite{examples} for the
 examples.
 
-Section~\ref{sec:1} studies formally smooth field extensions. Section~\ref{sec:2} uses them to find
-a coefficient field, a subfield of $R$ that maps isomorphically onto its residue field.
-Section~\ref{sec:3} evaluates power series in complete rings, and Section~\ref{sec:4} combines
-Sections~\ref{sec:2} and~\ref{sec:3} to prove the theorem when $R$ contains a field.
-Section~\ref{sec:5} introduces the ring of Witt vectors, which takes the place of a coefficient
-field when $R$ contains no field and its residue field is perfect. Section~\ref{sec:6} proves the
-theorem in general and gives its consequences for regular rings and domains.
+Section~\ref{sec:1} studies formally smooth field extensions, and Section~\ref{sec:2} uses them to
+find coefficient fields. Section~\ref{sec:3} evaluates power series in complete rings, and
+Section~\ref{sec:4} proves the theorem for rings that contain a field. Section~\ref{sec:5}
+introduces Witt vectors, and Section~\ref{sec:6} proves the theorem in general and gives its
+consequences for regular rings and domains.
 
 \input{sections}
 

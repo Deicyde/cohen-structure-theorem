@@ -221,9 +221,25 @@ In version 28 the author called the first sentence of the introduction, "A
 finitely generated algebra over a field $k$ is a quotient of a polynomial ring
 over $k$", a "bad opening line" and had it cut. The sentence after the
 statement of the theorem, that in this local analogue power series take the
-place of polynomials because $R$ is complete, referred to it and went too. The
-introduction opens with the statement of the theorem; do not put the analogy
-with polynomial rings back at its start.
+place of polynomials because $R$ is complete, referred to it and went too. Do
+not put the analogy with polynomial rings back at the start of the
+introduction.
+
+In version 29 the author said they "generally dislike the framing of the
+intro" and gave its new outline: "Consider some examples of complete local
+rings [give some concrete examples]", then a field $k\subseteq R$ that maps
+isomorphically onto $K$ through $k\hookrightarrow R\twoheadrightarrow R/\fm$,
+called a coefficient field; the splitting $R=k\oplus\fm$; the surjection from
+power series when $\fm$ is finitely generated ("see Theorem 3.1"); a lemma, that
+a complete Noetherian local ring with a coefficient field $k$ is a quotient of a
+power series ring over $k$, "the simplest form of the Cohen Structure Theorem";
+then, for "the sharp statement", when $R$ has a coefficient field, and otherwise
+a discrete valuation ring and Witt vectors. The text follows that outline with
+three corrections: power series, not polynomials, in the lemma; the Witt vectors
+of the residue field, $W(K)$, which is $V$ only when $K$ is perfect (in general
+$V$ is the complete discrete valuation ring of Section 6); and "ring of Witt
+vectors", the name of Section 5, for the author's "Witt ring", which also names
+the ring of quadratic forms of a field.
 
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
@@ -385,8 +401,16 @@ results and proofs"). All five kinds are listed under `results` in
 `main.tex` keeps the statement of a numbered result on one page. Examples are
 longer and may break across pages.
 
-The paper opens with an unnumbered Introduction, with no diagram, in three short
-paragraphs. The first opens with the statement of the theorem in general and
+The paper opens with an unnumbered Introduction, with no diagram. Its first
+paragraph lists examples of complete local rings ($\pow k$ and its quotients,
+$\Zp$ and the $\Z/p^n\Z$, the completion of $\mathbb R[x]$ at $(x^2+1)$),
+defines a coefficient field with the display
+$k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits $R=k\oplus\fm$ and gets
+the surjection from \itemref{3.1}, and ends with an unnumbered Lemma
+(`introlemma`, in the style `fcplain` of the numbered statements). The second
+asks when $R$ has a coefficient field (exactly when it contains a field, 2.3;
+the square root of $-1$ of 2.6), says what takes the place of $k$ when $R$
+contains no field, and ends with the statement of the theorem in general and
 in one clause: a complete Noetherian
 local ring is a quotient of a ring of formal power series over a field or a
 discrete valuation ring. The author had the longer clause "over $K$ if $R$
@@ -398,15 +422,15 @@ give the details. Then: "We prove the theorem; when $R$ contains no field,
 the proof cites two facts about discrete valuation rings". Version 24 said that
 the paper sketches the general case, and the author asked "don't we prove the
 more general case too?": Theorem 6.4 has a proof, and only the two facts in
-the sketch of 6.3 are cited. The second paragraph is the author's own two
+the sketch of 6.3 are cited. The third paragraph is the author's own two
 sentences on the viewer, which replaced one they called slop: the PDF is meant
 to be read with the Literature Links viewer, which shows the Lean
 formalizations of its statements and proofs, and the paper follows the code in
 TauCeti for rings that contain a field, the formalization of the Stacks
 project for the general case, and its own repository for the examples. It
 does not say "each statement", since 1.1, 2.1, 5.4, 5.7 and 5.9 have no Lean
-statement. The third paragraph is the organization, like a table of contents:
-one sentence for what each section does, with no examples and no numbers of
+statement. The fourth paragraph is the organization, like a table of contents:
+one clause for what each section does, with no examples and no numbers of
 results. Do not present the paper as an account of the equal characteristic
 case only.
 Introduce each letter where it is needed, without a section that only
