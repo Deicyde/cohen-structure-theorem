@@ -201,6 +201,21 @@ the section": one Newton step along an ideal of square zero, and the question
 of the section. Example 2.6 therefore names its Newton step,
 $b\mapsto b-(b^2+1)/(2b)$, instead of pointing to the start of Section 1.
 
+Also in version 26 the author asked that Example 1.2 say in its first
+sentence that a polynomial algebra "is formally smooth but not formally
+unramified", and end with "The lift is not unique since each $b_j$ may be
+changed by any element of $I$". The first sentence keeps "in any set of
+variables", which the proof of 1.4 needs for $k[S]$, and puts the hypotheses
+$R\ne0$ and $J\ne\emptyset$ on the second half; the last sentence names a
+nonzero ideal of square zero, $(\varepsilon)$ in $R[\varepsilon]$. Asked
+whether $R[X]/(X^2)$ is formally unramified, the author had Example 1.3 say
+that it is neither formally smooth nor formally unramified, with a last
+sentence on the lifts $x\mapsto a\varepsilon$ to $R[\varepsilon]$. The word
+"perfect" is in italics where perfect fields are defined, "so it's clear it's a
+definition". That paragraph no longer says how the proofs of 1.4 to 1.7 go:
+"I'd rather just keep these in the proofs themselves, this doesn't really help
+'tell the story'".
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
@@ -214,16 +229,14 @@ Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 The lift $\psi$ on $L^p$ (`powFieldLift`) stays inside the proof of 1.7. It
 could be a fourth lemma, at the cost of about four lines.
 
-1. Open with how Sections 1 and 2 serve the theorem: the identity of $K$ is
-   lifted along the ideals $\fm^n/\fm^{n+1}$ of square zero, one at a time.
-   One Newton step in the completion of the ring of 2.5 shows why square
-   zero makes lifting work.
+1. Open with one step of Newton's method along an ideal of square zero, and
+   ask when homomorphisms lift along such ideals; do not anticipate Section 2.
    Define formal smoothness and formal unramifiedness in one numbered
    definition (1.1), as above, and end it with the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
-   sentence of its own. Polynomial algebras (1.2) and
-   $R[X]/(X^2)$ (1.3) are the examples; in 1.3, say why the image of the
-   class of $X$ must square to zero. Then the three lemmas above (1.4 with
+   sentence of its own. Polynomial algebras (1.2), formally smooth but not
+   formally unramified, and $R[X]/(X^2)$ (1.3), neither, are the examples; in
+   1.3, say why the image of the class of $X$ must square to zero. Then the three lemmas above (1.4 with
    a sketch of Newton's method, 1.5, 1.6), each placed before its use, and the
    theorem that every extension of a perfect field is formally smooth (1.7):
    by 1.4 in characteristic zero, and in characteristic $p$ by the lift on

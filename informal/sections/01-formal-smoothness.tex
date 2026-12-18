@@ -25,28 +25,32 @@ second at most one:
 
 \begin{examplesresult}{example}{1.2}{Polynomial algebras}
 \proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
-$R[X_j:j\in J]$, in any set of variables, is formally smooth over $R$.} \proofstep{1.2-s02-lift}{Lift the images of the variables}{Indeed, given $f$ as in
-\itemref{1.1}, lift each $f(X_j)$ to some $b_j\in B$.} \proofstep{1.2-s03-homomorphism}{The homomorphism with these values is a lift}{The $R$-algebra
+$R[X_j:j\in J]$, in any set of variables, is formally smooth over $R$,}
+\proofstep{1.2-s02-unramified}{Not formally unramified}{but not formally unramified when $R\ne0$
+and $J\ne\emptyset$.} \proofstep{1.2-s03-lift}{Lift the images of the variables}{Indeed, given $f$ as in
+\itemref{1.1}, lift each $f(X_j)$ to some $b_j\in B$.} \proofstep{1.2-s04-homomorphism}{The homomorphism with these values is a lift}{The $R$-algebra
 homomorphism $g$ with $g(X_j)=b_j$ lifts $f$, since its composite with $B\longrightarrow B/I$
-agrees with $f$ on every $X_j$.} \proofstep{1.2-s04-any-ideal}{No hypothesis on the ideal}{This does not use $I^2=0$,} \proofstep{1.2-s05-not-unique}{The lift is far from unique}{and the lift is far from unique: each
-$b_j$ may be changed by any element of $I$.}
+agrees with $f$ on every $X_j$.} \proofstep{1.2-s05-any-ideal}{No hypothesis on the ideal}{This does not use $I^2=0$.} \proofstep{1.2-s06-not-unique}{The lift is not unique}{The lift is not unique since each
+$b_j$ may be changed by any element of $I$,} \proofstep{1.2-s07-dual-numbers}{A nonzero ideal of square zero}{such as $\varepsilon$ when $B=R[\varepsilon]$ with
+$\varepsilon^2=0$ and $I=(\varepsilon)$.}
 \end{examplesresult}
 
-\begin{examplesresult}{example}{1.3}{An algebra that is not formally smooth}
-\proofstep{1.3-s01-statement}{The algebra is not formally smooth}{The algebra $A=R[X]/(X^2)$ is not formally smooth over a nonzero ring $R$.} \proofstep{1.3-s02-extension}{A square-zero extension of the algebra}{Indeed, let
+\begin{examplesresult}{example}{1.3}{Neither formally smooth nor formally unramified}
+\proofstep{1.3-s01-statement}{Neither formally smooth nor formally unramified}{The algebra
+$A=R[X]/(X^2)$ is neither formally smooth nor formally unramified over a nonzero ring $R$.} \proofstep{1.3-s02-extension}{A square-zero extension of the algebra}{Indeed, let
 $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.3-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.3-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
 the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.3-s05-form}{The lift of the class of $X$}{so $b$ is the class of $X+cX^2$ for some $c\in R$,}
 \proofstep{1.3-s06-square}{The square of the lift is zero}{and $b^2=g(x^2)=0$.} \proofstep{1.3-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.3-s08-nonzero}{The class of $X^2$ is not zero}{and it is not
-zero in $B$.}
+zero in $B$.} \proofstep{1.3-s09-unramified}{Many lifts to the dual numbers}{Finally, $A$ is not
+formally unramified: the map $A\longrightarrow R$ with $x\mapsto0$ lifts along
+$R[\varepsilon]\longrightarrow R[\varepsilon]/(\varepsilon)=R$ as $x\mapsto a\varepsilon$ for every
+$a\in R$, since $(a\varepsilon)^2=0$.}
 \end{examplesresult}
 
-A field $k$ is \fcnotion{PerfectField}{perfect} if every irreducible polynomial over $k$ is separable.
+A field $k$ is \fcnotion{PerfectField}{\emph{perfect}} if every irreducible polynomial over $k$ is separable.
 Fields of characteristic zero are perfect, and in characteristic $p>0$ a field is perfect exactly
 when every element is a $p$-th power. Every extension $L$ of a perfect field is formally smooth
-(\itemref{1.7}). In characteristic zero, we choose a lift freely on a transcendence
-basis of $L$, as in \itemref{1.2}, and Newton's method determines it on the rest (\itemref{1.4}).
-In characteristic $p$, the Frobenius map determines it on $p$-th powers (\itemref{1.5}), and we
-choose it freely, one $p$-th root at a time (\itemref{1.6}).
+(\itemref{1.7}).
 
 \begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
 \proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a

@@ -16,7 +16,7 @@
     },
     "examples": {
       "url": "https://github.com/Deicyde/cohen-examples",
-      "commit": "198585db0f036f171cd6655131c18716ba3ec526"
+      "commit": "271b72d44784a9e1217ac9f6333b0df500197927"
     }
   },
   "results": [
@@ -35,7 +35,7 @@
     {
       "id": "1.3",
       "kind": "example",
-      "title": "An algebra that is not formally smooth",
+      "title": "Neither formally smooth nor formally unramified",
       "links": "examples"
     },
     {
@@ -252,7 +252,55 @@
       }
     },
     {
-      "id": "1.2-s02-lift",
+      "id": "1.2-s02-unramified",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Not formally unramified",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.PolynomialLifts",
+          "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+          "lines": [
+            96,
+            97
+          ],
+          "sha256": "8dc09cfd88a3a342ce955efd74a4e33adf798e9352ca20c0d0def908377adcc9",
+          "title": "Not formally unramified",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+            "lines": [
+              96,
+              104
+            ],
+            "sha256": "017990433a46905f4fa7be120be83710d182a962d67565f0ac5c3d37372ccad0",
+            "conclusion": "When $R\\ne0$ and $J\\ne\\emptyset$, the polynomial algebra is not formally unramified over $R$.",
+            "notation": [
+              {
+                "math": "$R[X_j:j\\in J]$",
+                "lean": "MvPolynomial σ R"
+              },
+              {
+                "math": "$R\\ne0$",
+                "lean": "[Nontrivial R]"
+              },
+              {
+                "math": "$J\\ne\\emptyset$",
+                "lean": "[Nonempty σ]"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s03-lift",
       "item": "1.2",
       "label": "Step",
       "title": "Lift the images of the variables",
@@ -263,8 +311,8 @@
           "module": "CohenExamples.PolynomialLifts",
           "declaration": "CohenExamples.PolynomialLifts.exists_lift",
           "lines": [
-            39,
-            40
+            47,
+            48
           ],
           "sha256": "adce54f7db6096fc9d936f05a2c4670de1087385c23550cc2617bae8e1275dd9",
           "title": "Lift the images of the variables",
@@ -272,8 +320,8 @@
           "context": {
             "declaration": "CohenExamples.PolynomialLifts.exists_lift",
             "lines": [
-              37,
-              44
+              45,
+              52
             ],
             "sha256": "be8cdd12877aa82731303178528956debfbbc72a23190cc09ab761d23ff4a6b4",
             "conclusion": "Each $f(X_j)$ has a preimage $b_j$ in $B$, since $B\\to B/I$ is surjective.",
@@ -300,7 +348,7 @@
       }
     },
     {
-      "id": "1.2-s03-homomorphism",
+      "id": "1.2-s04-homomorphism",
       "item": "1.2",
       "label": "Step",
       "title": "The homomorphism with these values is a lift",
@@ -311,8 +359,8 @@
           "module": "CohenExamples.PolynomialLifts",
           "declaration": "CohenExamples.PolynomialLifts.exists_lift",
           "lines": [
-            41,
-            44
+            49,
+            52
           ],
           "sha256": "3304b828d9d82faf458068abebe30969e889720dc7cd746d60724afec1152ba4",
           "title": "The homomorphism with these values is a lift",
@@ -320,8 +368,8 @@
           "context": {
             "declaration": "CohenExamples.PolynomialLifts.exists_lift",
             "lines": [
-              37,
-              44
+              45,
+              52
             ],
             "sha256": "be8cdd12877aa82731303178528956debfbbc72a23190cc09ab761d23ff4a6b4",
             "conclusion": "The $R$-algebra homomorphism $g$ with $g(X_j)=b_j$ lifts $f$: its composite with $B\\to B/I$ agrees with $f$ on the variables, so it is $f$.",
@@ -344,7 +392,7 @@
       }
     },
     {
-      "id": "1.2-s04-any-ideal",
+      "id": "1.2-s05-any-ideal",
       "item": "1.2",
       "label": "Step",
       "title": "No hypothesis on the ideal",
@@ -355,8 +403,8 @@
           "module": "CohenExamples.PolynomialLifts",
           "declaration": "CohenExamples.PolynomialLifts.exists_lift",
           "lines": [
-            37,
-            38
+            45,
+            46
           ],
           "sha256": "2399723a0a4e2f12158ee2d774f8c7b79b9bf2207676d92217e34b6319725d4c",
           "title": "No hypothesis on the ideal",
@@ -364,8 +412,8 @@
           "context": {
             "declaration": "CohenExamples.PolynomialLifts.exists_lift",
             "lines": [
-              37,
-              44
+              45,
+              52
             ],
             "sha256": "be8cdd12877aa82731303178528956debfbbc72a23190cc09ab761d23ff4a6b4",
             "conclusion": "Every $R$-algebra homomorphism from a polynomial algebra to $B/I$ lifts to $B$, for every ideal $I$ of $B$.",
@@ -388,10 +436,10 @@
       }
     },
     {
-      "id": "1.2-s05-not-unique",
+      "id": "1.2-s06-not-unique",
       "item": "1.2",
       "label": "Step",
-      "title": "The lift is far from unique",
+      "title": "The lift is not unique",
       "span": "inline",
       "targets": [
         {
@@ -399,8 +447,8 @@
           "module": "CohenExamples.PolynomialLifts",
           "declaration": "CohenExamples.PolynomialLifts.lift_add",
           "lines": [
-            47,
-            50
+            55,
+            58
           ],
           "sha256": "8433c4b7ac7bf5108473334b81c93981743b53f995f928a30c795e068d5c1c83",
           "title": "Change the values by elements of the ideal",
@@ -408,8 +456,8 @@
           "context": {
             "declaration": "CohenExamples.PolynomialLifts.lift_add",
             "lines": [
-              47,
-              53
+              55,
+              61
             ],
             "sha256": "c3f97405b8672a93327dae09bdaa961e945ea3b47942eee6b9e4c11d98b0afd6",
             "conclusion": "If $g$ lifts $f$ and $i_j\\in I$ for every $j$, then the homomorphism with $X_j\\mapsto g(X_j)+i_j$ lifts $f$ too.",
@@ -426,8 +474,8 @@
           "module": "CohenExamples.PolynomialLifts",
           "declaration": "CohenExamples.PolynomialLifts.exists_lift_ne",
           "lines": [
-            57,
-            60
+            65,
+            68
           ],
           "sha256": "e494c6672c737649311f3ea1b162570373b7e59d812591d3ec67337dfec316ad",
           "title": "Two different lifts",
@@ -435,8 +483,8 @@
           "context": {
             "declaration": "CohenExamples.PolynomialLifts.exists_lift_ne",
             "lines": [
-              57,
-              70
+              65,
+              78
             ],
             "sha256": "cc8dc4ab432341577e4978928a7df5add599fc9abd0a3e5ba9d651b5fbe9ebcb",
             "conclusion": "If $I\\ne0$ and there is at least one variable, then $f$ has two different lifts.",
@@ -459,10 +507,107 @@
       }
     },
     {
+      "id": "1.2-s07-dual-numbers",
+      "item": "1.2",
+      "label": "Step",
+      "title": "A nonzero ideal of square zero",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.PolynomialLifts",
+          "declaration": "CohenExamples.PolynomialLifts.sq_span_eps",
+          "lines": [
+            84,
+            85
+          ],
+          "sha256": "1c3fc86ac080c7c30357abcb2be13c52eafa670264d47d41dae281534b39e9f8",
+          "title": "The ideal has square zero",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.PolynomialLifts.sq_span_eps",
+            "lines": [
+              84,
+              85
+            ],
+            "sha256": "1c3fc86ac080c7c30357abcb2be13c52eafa670264d47d41dae281534b39e9f8",
+            "conclusion": "In $B=R[\\varepsilon]$, where $\\varepsilon^2=0$, the ideal $I=(\\varepsilon)$ has square zero.",
+            "notation": [
+              {
+                "math": "$R[\\varepsilon]$",
+                "lean": "R[ε]"
+              },
+              {
+                "math": "$(\\varepsilon)$",
+                "lean": "Ideal.span {ε}"
+              }
+            ]
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.PolynomialLifts",
+          "declaration": "CohenExamples.PolynomialLifts.span_eps_ne_bot",
+          "lines": [
+            88,
+            91
+          ],
+          "sha256": "c85f27761d5edcb66584e4e7260d12d587cdd2d0d0dfea44f56a4fad5b93b79b",
+          "title": "The ideal is not zero",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.PolynomialLifts.span_eps_ne_bot",
+            "lines": [
+              88,
+              91
+            ],
+            "sha256": "c85f27761d5edcb66584e4e7260d12d587cdd2d0d0dfea44f56a4fad5b93b79b",
+            "conclusion": "When $R\\ne0$, the ideal $(\\varepsilon)$ is not zero, since $\\varepsilon\\ne0$.",
+            "notation": []
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.PolynomialLifts",
+          "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+          "lines": [
+            99,
+            104
+          ],
+          "sha256": "72bf35bf28cc0ed9db80af2d70c4fcfbc784665cc2345ec316604d6b8ce70032",
+          "title": "Two different lifts",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
+            "lines": [
+              96,
+              104
+            ],
+            "sha256": "017990433a46905f4fa7be120be83710d182a962d67565f0ac5c3d37372ccad0",
+            "conclusion": "So a homomorphism to $B/I$ has two different lifts to $B$, and the polynomial algebra is not formally unramified.",
+            "notation": [
+              {
+                "math": "$f$",
+                "lean": "aeval fun _ ↦ 0"
+              },
+              {
+                "math": "$g$, $g'$",
+                "lean": "g, g'"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "In $B=R[\\varepsilon]$, the ideal $I=(\\varepsilon)$ has square zero and is not zero, so the lifts to $B$ are not unique."
+      }
+    },
+    {
       "id": "1.3-s01-statement",
       "item": "1.3",
       "label": "Step",
-      "title": "The algebra is not formally smooth",
+      "title": "Neither formally smooth nor formally unramified",
       "span": "inline",
       "targets": [
         {
@@ -470,17 +615,17 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
           "lines": [
-            96,
-            96
+            101,
+            101
           ],
           "sha256": "bd423f110d8fee33292262cc40cfe2e569a165a4d7e8cfbbd595c45c9d1d730d",
-          "title": "The algebra is not formally smooth",
+          "title": "Not formally smooth",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
             "lines": [
-              96,
-              110
+              101,
+              115
             ],
             "sha256": "3795c411a2fce3c218224cad89cf32ec5c0483bb92100556b82bb4cf5e6fe21b",
             "conclusion": "$A=R[X]/(X^2)$ is not formally smooth over $R$ when $R$ is nonzero.",
@@ -495,11 +640,42 @@
               }
             ]
           }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.NotFormallySmooth",
+          "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+          "lines": [
+            144,
+            144
+          ],
+          "sha256": "ddf1fa1f20922d835cffcaff2e231f3b7cc620ec18b5bc193f916da199df0513",
+          "title": "Not formally unramified",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+            "lines": [
+              144,
+              153
+            ],
+            "sha256": "570882c8e0d2ee51cbcee837ef6e0aab50fd7d603899463fdf312609e51c6a63",
+            "conclusion": "$A$ is not formally unramified over $R$ when $R$ is nonzero.",
+            "notation": [
+              {
+                "math": "$A$",
+                "lean": "A R"
+              },
+              {
+                "math": "$R$ is nonzero",
+                "lean": "[Nontrivial R]"
+              }
+            ]
+          }
         }
       ],
       "proof": {
-        "kind": "direct",
-        "summary": ""
+        "kind": "chain",
+        "summary": "$A=R[X]/(X^2)$ is neither formally smooth nor formally unramified over a nonzero ring $R$."
       }
     },
     {
@@ -514,8 +690,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.B",
           "lines": [
-            39,
-            39
+            44,
+            44
           ],
           "sha256": "ca7f8263a9277a4e6ffc2b2b3d845b3542d5119151d18a7e813c6d99fb6ee3f5",
           "title": "The ring $B$",
@@ -523,8 +699,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.B",
             "lines": [
-              39,
-              39
+              44,
+              44
             ],
             "sha256": "ca7f8263a9277a4e6ffc2b2b3d845b3542d5119151d18a7e813c6d99fb6ee3f5",
             "conclusion": "$B=R[X]/(X^3)$.",
@@ -541,8 +717,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.I",
           "lines": [
-            42,
-            43
+            47,
+            48
           ],
           "sha256": "984d109f06c0cc51a4a278d2927556a215a2225b6dcbf7032b77ae41d0136434",
           "title": "The ideal $I$",
@@ -550,8 +726,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.I",
             "lines": [
-              42,
-              43
+              47,
+              48
             ],
             "sha256": "984d109f06c0cc51a4a278d2927556a215a2225b6dcbf7032b77ae41d0136434",
             "conclusion": "$I=(X^2)/(X^3)$, the image in $B$ of the ideal $(X^2)$ of $R[X]$.",
@@ -581,8 +757,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.sq_I",
           "lines": [
-            51,
-            54
+            56,
+            59
           ],
           "sha256": "968c8d215d6383db2110a62049581a32360e80f0c45af675d85d710280a69418",
           "title": "The ideal has square zero",
@@ -590,8 +766,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.sq_I",
             "lines": [
-              51,
-              54
+              56,
+              59
             ],
             "sha256": "968c8d215d6383db2110a62049581a32360e80f0c45af675d85d710280a69418",
             "conclusion": "$I^2=0$: $I$ is generated by the class of $X^2$, and $X^4$ is divisible by $X^3$.",
@@ -603,8 +779,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.quotientEquiv",
           "lines": [
-            57,
-            59
+            62,
+            64
           ],
           "sha256": "708ca5a4f91261870f17cf5b8077627dd6cbc501ba72f3c16b8dacd57cc38600",
           "title": "The quotient is $A$",
@@ -612,8 +788,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.quotientEquiv",
             "lines": [
-              57,
-              59
+              62,
+              64
             ],
             "sha256": "708ca5a4f91261870f17cf5b8077627dd6cbc501ba72f3c16b8dacd57cc38600",
             "conclusion": "$B/I\\cong A$ as $R$-algebras, by the third isomorphism theorem for $(X^3)\\subseteq(X^2)$.",
@@ -638,8 +814,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
           "lines": [
-            98,
-            100
+            103,
+            105
           ],
           "sha256": "a2fec359b697ed5183053a8903138f91ef28dbb31d923cd52ead8c3f52cb1304",
           "title": "A lift of the identity",
@@ -647,8 +823,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
             "lines": [
-              96,
-              110
+              101,
+              115
             ],
             "sha256": "3795c411a2fce3c218224cad89cf32ec5c0483bb92100556b82bb4cf5e6fe21b",
             "conclusion": "If $A$ were formally smooth over $R$, the identity of $A$ would lift to an $R$-algebra homomorphism $g:A\\to B$.",
@@ -683,8 +859,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
           "lines": [
-            101,
-            104
+            106,
+            109
           ],
           "sha256": "29b4b2563d0805297e250609a242e006d45e632b522b9610287923730e3c5f63",
           "title": "Apply this to $b=g(x)$",
@@ -692,8 +868,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
             "lines": [
-              96,
-              110
+              101,
+              115
             ],
             "sha256": "3795c411a2fce3c218224cad89cf32ec5c0483bb92100556b82bb4cf5e6fe21b",
             "conclusion": "$b=g(x)$ lifts $x$, since $g$ lifts the identity, so $b$ is the class of $X+cX^2$ for some $c\\in R$.",
@@ -714,8 +890,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.exists_eq_mk_X_add",
           "lines": [
-            65,
-            78
+            70,
+            83
           ],
           "sha256": "80a4afcfedb1638ca89350d52f524100617422ba0d9e910924752515f539753c",
           "title": "The lifts of the class of $X$",
@@ -723,8 +899,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.exists_eq_mk_X_add",
             "lines": [
-              65,
-              78
+              70,
+              83
             ],
             "sha256": "80a4afcfedb1638ca89350d52f524100617422ba0d9e910924752515f539753c",
             "conclusion": "An element $b\\in B$ that lifts the class of $X$ in $B/I$ is the class of $X+cX^2$ for some $c\\in R$.",
@@ -754,8 +930,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
           "lines": [
-            105,
-            107
+            110,
+            112
           ],
           "sha256": "b2b61762249c432854ae6e0ab472df9f1f083bf0aee8bd4656468ecb083d3b5d",
           "title": "The square of the lift is zero",
@@ -763,8 +939,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
             "lines": [
-              96,
-              110
+              101,
+              115
             ],
             "sha256": "3795c411a2fce3c218224cad89cf32ec5c0483bb92100556b82bb4cf5e6fe21b",
             "conclusion": "$b^2=g(x^2)=0$, since $x^2=0$ in $A$.",
@@ -789,8 +965,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.mk_X_add_sq",
           "lines": [
-            81,
-            87
+            86,
+            92
           ],
           "sha256": "f23cf53e37455a869bca08ccd8c69d39ba4d3e5e9002b0917d09d2f10a318225",
           "title": "Compute the square",
@@ -798,8 +974,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.mk_X_add_sq",
             "lines": [
-              81,
-              87
+              86,
+              92
             ],
             "sha256": "f23cf53e37455a869bca08ccd8c69d39ba4d3e5e9002b0917d09d2f10a318225",
             "conclusion": "$(X+cX^2)^2=X^2+2cX^3+c^2X^4$, which is congruent to $X^2$ modulo $X^3$.",
@@ -824,8 +1000,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.mk_X_sq_ne_zero",
           "lines": [
-            90,
-            93
+            95,
+            98
           ],
           "sha256": "9a0942bf0a92e12ccc77a2cd9a32f4cc9ac10da67e52db3b930c6d815e8191b0",
           "title": "The class of $X^2$ is not zero",
@@ -833,8 +1009,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.mk_X_sq_ne_zero",
             "lines": [
-              90,
-              93
+              95,
+              98
             ],
             "sha256": "9a0942bf0a92e12ccc77a2cd9a32f4cc9ac10da67e52db3b930c6d815e8191b0",
             "conclusion": "When $R$ is nonzero, $X^2$ is not divisible by $X^3$, so its class in $B$ is not zero.",
@@ -846,8 +1022,8 @@
           "module": "CohenExamples.NotFormallySmooth",
           "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
           "lines": [
-            108,
-            110
+            113,
+            115
           ],
           "sha256": "6c969059a77d1e07e087932ddf9ad4980f0b68d4db773436c7fe0e5d7b0798e6",
           "title": "A contradiction",
@@ -855,8 +1031,8 @@
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
             "lines": [
-              96,
-              110
+              101,
+              115
             ],
             "sha256": "3795c411a2fce3c218224cad89cf32ec5c0483bb92100556b82bb4cf5e6fe21b",
             "conclusion": "$b^2$ is the class of $X^2$, which is not zero, contradicting $b^2=0$.",
@@ -867,6 +1043,95 @@
       "proof": {
         "kind": "chain",
         "summary": "The class of $X^2$ is not zero, which contradicts $b^2=0$."
+      }
+    },
+    {
+      "id": "1.3-s09-unramified",
+      "item": "1.3",
+      "label": "Step",
+      "title": "Many lifts to the dual numbers",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.NotFormallySmooth",
+          "declaration": "CohenExamples.NotFormallySmooth.liftEps",
+          "lines": [
+            121,
+            124
+          ],
+          "sha256": "e03f24dfaa9da23ca31c9c9851cd1782703a6b01514524d1680f2b05f28043d6",
+          "title": "The lifts $x\\mapsto a\\varepsilon$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.NotFormallySmooth.liftEps",
+            "lines": [
+              121,
+              124
+            ],
+            "sha256": "e03f24dfaa9da23ca31c9c9851cd1782703a6b01514524d1680f2b05f28043d6",
+            "conclusion": "For every $a\\in R$, the $R$-algebra homomorphism $A\\to R[\\varepsilon]$ with $x\\mapsto a\\varepsilon$, which exists since $(a\\varepsilon)^2=0$.",
+            "notation": [
+              {
+                "math": "$a\\varepsilon$",
+                "lean": "algebraMap R R[ε] a * ε"
+              },
+              {
+                "math": "$x$",
+                "lean": "Ideal.Quotient.mk _ X"
+              }
+            ],
+            "bookkeeping": "Lean writes $a\\varepsilon$ as the product of the image of $a$ in $R[\\varepsilon]$ with $\\varepsilon$."
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.NotFormallySmooth",
+          "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
+          "lines": [
+            134,
+            140
+          ],
+          "sha256": "10f858ad1a6cd0715634b6bdecb457641f4af5b11a542e7984a47317deecdb3c",
+          "title": "They lift one map",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
+            "lines": [
+              134,
+              140
+            ],
+            "sha256": "10f858ad1a6cd0715634b6bdecb457641f4af5b11a542e7984a47317deecdb3c",
+            "conclusion": "Composed with $R[\\varepsilon]\\to R[\\varepsilon]/(\\varepsilon)=R$, these homomorphisms all give the map with $x\\mapsto0$, since $a\\varepsilon\\in(\\varepsilon)$.",
+            "notation": []
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.NotFormallySmooth",
+          "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+          "lines": [
+            146,
+            153
+          ],
+          "sha256": "e5dcb41387e3ad2154e8ad48a80f16bb285b9845e2873846adb327161325b482",
+          "title": "Two different lifts",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
+            "lines": [
+              144,
+              153
+            ],
+            "sha256": "570882c8e0d2ee51cbcee837ef6e0aab50fd7d603899463fdf312609e51c6a63",
+            "conclusion": "Since $(\\varepsilon)$ has square zero, formal unramifiedness would make the lifts for $a=1$ and $a=0$ equal, and then $\\varepsilon=0$.",
+            "notation": []
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "The homomorphisms $x\\mapsto a\\varepsilon$ all lift the map with $x\\mapsto0$, and they differ since $\\varepsilon\\ne0$; so $A$ is not formally unramified."
       }
     },
     {
