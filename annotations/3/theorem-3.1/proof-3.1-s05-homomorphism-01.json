@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.112745, 0.839331, 0.77451, 0.035511]
+        "page": 5,
+        "rect": [0.112745, 0.377841, 0.77451, 0.035669]
       },
       "title": "Evaluation is a ring homomorphism",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.376916, 0.839331, 0.887255, 0.839331, 0.887255, 0.857639, 0.376916, 0.857639],
-            [0.112745, 0.857639, 0.495646, 0.857639, 0.495646, 0.874842, 0.112745, 0.874842]
+            [0.376916, 0.377841, 0.887255, 0.377841, 0.887255, 0.396307, 0.376916, 0.396307],
+            [0.112745, 0.396307, 0.495646, 0.396307, 0.495646, 0.41351, 0.112745, 0.41351]
           ],
-          "region": "proof-3.1-s05-homomorphism@p004"
+          "region": "proof-3.1-s05-homomorphism@p005"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "helper",

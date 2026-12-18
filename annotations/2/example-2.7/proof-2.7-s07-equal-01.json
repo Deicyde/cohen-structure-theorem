@@ -6,16 +6,30 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.112745, 0.526989, 0.774509, 0.034248]
+        "rect": [0.8393, 0.897412, 0.047954, 0.019571]
       },
       "title": "Two elements with the same residue",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.8393, 0.526989, 0.887254, 0.526989, 0.887254, 0.544192, 0.8393, 0.544192],
-            [0.112745, 0.544192, 0.639647, 0.544192, 0.639647, 0.561237, 0.112745, 0.561237]
+            [0.8393, 0.897412, 0.887254, 0.897412, 0.887254, 0.916983, 0.8393, 0.916983]
           ],
           "region": "proof-2.7-s07-equal@p004"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.090278, 0.526902, 0.019729]
+      },
+      "title": "Two elements with the same residue",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.112745, 0.090278, 0.639647, 0.090278, 0.639647, 0.110007, 0.112745, 0.110007]
+          ],
+          "region": "proof-2.7-s07-equal@p005"
         }
       }
     }
@@ -61,8 +75,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [4, 5],
+        "printed": [4, 5]
       },
       "proof": {
         "kind": "direct",

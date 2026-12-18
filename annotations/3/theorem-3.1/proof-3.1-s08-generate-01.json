@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.178933, 0.109217, 0.351868, 0.020518]
+        "rect": [0.178933, 0.466225, 0.351868, 0.020518]
       },
       "title": "The values of the monomials generate the powers of the ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.178933, 0.109217, 0.530801, 0.109217, 0.530801, 0.129735, 0.178933, 0.129735]
+            [0.178933, 0.466225, 0.530801, 0.466225, 0.530801, 0.486743, 0.178933, 0.486743]
           ],
           "region": "proof-3.1-s08-generate@p005"
         }

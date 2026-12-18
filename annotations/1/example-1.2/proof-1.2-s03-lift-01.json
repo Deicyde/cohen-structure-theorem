@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.112745, 0.781092, 0.77451, 0.033933]
+        "page": 2,
+        "rect": [0.112745, 0.274148, 0.77451, 0.034091]
       },
       "title": "Lift the images of the variables",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.598541, 0.781092, 0.887255, 0.781092, 0.887255, 0.797822, 0.598541, 0.797822],
-            [0.112745, 0.797822, 0.36235, 0.797822, 0.36235, 0.815025, 0.112745, 0.815025]
+            [0.598541, 0.274148, 0.887255, 0.274148, 0.887255, 0.290878, 0.598541, 0.290878],
+            [0.112745, 0.290878, 0.36235, 0.290878, 0.36235, 0.308239, 0.112745, 0.308239]
           ],
-          "region": "proof-1.2-s03-lift@p001"
+          "region": "proof-1.2-s03-lift@p002"
         }
       }
     }
@@ -73,8 +73,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

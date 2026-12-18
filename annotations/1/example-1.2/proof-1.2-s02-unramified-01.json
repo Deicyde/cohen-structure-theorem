@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.178657, 0.781092, 0.413453, 0.01673]
+        "page": 2,
+        "rect": [0.178657, 0.274148, 0.413453, 0.01673]
       },
       "title": "Not formally unramified",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.178657, 0.781092, 0.59211, 0.781092, 0.59211, 0.797822, 0.178657, 0.797822]
+            [0.178657, 0.274148, 0.59211, 0.274148, 0.59211, 0.290878, 0.178657, 0.290878]
           ],
-          "region": "proof-1.2-s02-unramified@p001"
+          "region": "proof-1.2-s02-unramified@p002"
         }
       }
     }
@@ -72,8 +72,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

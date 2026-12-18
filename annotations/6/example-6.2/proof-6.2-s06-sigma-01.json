@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.112745, 0.863163, 0.77451, 0.034248]
+        "page": 9,
+        "rect": [0.112745, 0.335069, 0.77451, 0.034249]
       },
       "title": "The substitution on the completion",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.746604, 0.863163, 0.887255, 0.863163, 0.887255, 0.879419, 0.746604, 0.879419],
-            [0.112745, 0.879419, 0.755075, 0.879419, 0.755075, 0.897411, 0.112745, 0.897411]
+            [0.746604, 0.335069, 0.887255, 0.335069, 0.887255, 0.351325, 0.746604, 0.351325],
+            [0.112745, 0.351326, 0.755075, 0.351326, 0.755075, 0.369318, 0.112745, 0.369318]
           ],
-          "region": "proof-6.2-s06-sigma@p008"
+          "region": "proof-6.2-s06-sigma@p009"
         }
       }
     }
@@ -135,8 +135,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "chain",

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.112745, 0.879419, 0.77451, 0.036932]
+        "page": 9,
+        "rect": [0.112745, 0.351326, 0.77451, 0.036931]
       },
       "title": "Another coefficient ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.75839, 0.879419, 0.887255, 0.879419, 0.887255, 0.897411, 0.75839, 0.897411],
-            [0.112745, 0.897412, 0.276446, 0.897412, 0.276446, 0.916351, 0.112745, 0.916351]
+            [0.75839, 0.351326, 0.887255, 0.351326, 0.887255, 0.369318, 0.75839, 0.369318],
+            [0.112745, 0.369318, 0.276446, 0.369318, 0.276446, 0.388257, 0.112745, 0.388257]
           ],
-          "region": "proof-6.2-s07-another@p008"
+          "region": "proof-6.2-s07-another@p009"
         }
       }
     }
@@ -95,8 +95,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "chain",

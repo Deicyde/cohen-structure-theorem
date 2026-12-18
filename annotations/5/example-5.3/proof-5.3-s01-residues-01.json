@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.237549, 0.850379, 0.435483, 0.020833]
+        "page": 7,
+        "rect": [0.237549, 0.368371, 0.435483, 0.020676]
       },
       "title": "The residue field of the $5$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.237549, 0.850379, 0.673032, 0.850379, 0.673032, 0.871212, 0.237549, 0.871212]
+            [0.237549, 0.368371, 0.673032, 0.368371, 0.673032, 0.389047, 0.237549, 0.389047]
           ],
-          "region": "proof-5.3-s01-residues@p006"
+          "region": "proof-5.3-s01-residues@p007"
         }
       }
     }
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

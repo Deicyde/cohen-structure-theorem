@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.162268, 0.561237, 0.257483, 0.016414]
+        "page": 5,
+        "rect": [0.162268, 0.110006, 0.257483, 0.016572]
       },
       "title": "No coefficient field contains $k$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.162268, 0.561237, 0.419751, 0.561237, 0.419751, 0.577651, 0.162268, 0.577651]
+            [0.162268, 0.110006, 0.419751, 0.110006, 0.419751, 0.126578, 0.162268, 0.126578]
           ],
-          "region": "proof-2.7-s09-none@p004"
+          "region": "proof-2.7-s09-none@p005"
         }
       }
     }
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

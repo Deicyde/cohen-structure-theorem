@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.243069, 0.469855, 0.639284, 0.017361]
+        "rect": [0.243069, 0.762468, 0.639284, 0.017361]
       },
       "title": "A surjection from the power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.243069, 0.469855, 0.882353, 0.469855, 0.882353, 0.487216, 0.243069, 0.487216]
+            [0.243069, 0.762468, 0.882353, 0.762468, 0.882353, 0.779829, 0.243069, 0.779829]
           ],
           "region": "proof-5.10-s03-surjection@p008"
         }

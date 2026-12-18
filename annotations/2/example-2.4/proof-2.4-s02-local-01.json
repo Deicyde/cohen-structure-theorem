@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.877525, 0.77451, 0.039458]
+        "page": 4,
+        "rect": [0.112745, 0.429924, 0.77451, 0.036616]
       },
       "title": "A complete local ring with residue field $K$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.490968, 0.877525, 0.887255, 0.877525, 0.887255, 0.897411, 0.490968, 0.897411],
-            [0.112745, 0.897412, 0.24024, 0.897412, 0.24024, 0.916983, 0.112745, 0.916983]
+            [0.490968, 0.429924, 0.887255, 0.429924, 0.887255, 0.449495, 0.490968, 0.449495],
+            [0.112745, 0.449495, 0.24024, 0.449495, 0.24024, 0.46654, 0.112745, 0.46654]
           ],
-          "region": "proof-2.4-s02-local@p003"
+          "region": "proof-2.4-s02-local@p004"
         }
       }
     }
@@ -165,8 +165,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",

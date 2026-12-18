@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.282683, 0.860638, 0.315559, 0.017519]
+        "page": 6,
+        "rect": [0.282683, 0.374369, 0.315559, 0.017519]
       },
       "title": "A basis of the cotangent space",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.282683, 0.860638, 0.598242, 0.860638, 0.598242, 0.878157, 0.282683, 0.878157]
+            [0.282683, 0.374369, 0.598242, 0.374369, 0.598242, 0.391888, 0.282683, 0.391888]
           ],
-          "region": "proof-4.3-s06-basis@p005"
+          "region": "proof-4.3-s06-basis@p006"
         }
       }
     }
@@ -129,8 +129,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "chain",

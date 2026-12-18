@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.473341, 0.848801, 0.301673, 0.020202]
+        "page": 4,
+        "rect": [0.473341, 0.400884, 0.301673, 0.019886]
       },
       "title": "Apply the argument over the prime field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.473341, 0.848801, 0.775014, 0.848801, 0.775014, 0.869003, 0.473341, 0.869003]
+            [0.473341, 0.400884, 0.775014, 0.400884, 0.775014, 0.42077, 0.473341, 0.42077]
           ],
-          "region": "proof-2.3-s03-charp@p003"
+          "region": "proof-2.3-s03-charp@p004"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "direct",

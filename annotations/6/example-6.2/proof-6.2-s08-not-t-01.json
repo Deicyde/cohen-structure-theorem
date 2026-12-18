@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.281918, 0.897412, 0.550061, 0.018939]
+        "page": 9,
+        "rect": [0.281918, 0.369318, 0.550061, 0.018939]
       },
       "title": "It does not contain $t$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.281918, 0.897412, 0.831979, 0.897412, 0.831979, 0.916351, 0.281918, 0.916351]
+            [0.281918, 0.369318, 0.831979, 0.369318, 0.831979, 0.388257, 0.281918, 0.388257]
           ],
-          "region": "proof-6.2-s08-not-t@p008"
+          "region": "proof-6.2-s08-not-t@p009"
         }
       }
     }
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "direct",

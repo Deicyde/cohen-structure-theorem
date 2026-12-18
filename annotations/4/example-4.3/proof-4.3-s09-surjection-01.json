@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.878157, 0.77451, 0.037247]
+        "page": 6,
+        "rect": [0.112745, 0.391888, 0.77451, 0.034564]
       },
       "title": "Evaluation is a surjection",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.408689, 0.878157, 0.887255, 0.878157, 0.887255, 0.895045, 0.408689, 0.895045],
-            [0.112745, 0.895044, 0.274359, 0.895044, 0.274359, 0.915404, 0.112745, 0.915404]
+            [0.408689, 0.391888, 0.887255, 0.391888, 0.887255, 0.408933, 0.408689, 0.408933],
+            [0.112745, 0.408933, 0.274359, 0.408933, 0.274359, 0.426452, 0.112745, 0.426452]
           ],
-          "region": "proof-4.3-s09-surjection@p005"
+          "region": "proof-4.3-s09-surjection@p006"
         }
       }
     }
@@ -69,8 +69,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

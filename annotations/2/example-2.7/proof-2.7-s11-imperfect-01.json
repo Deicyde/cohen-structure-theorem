@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.212299, 0.577652, 0.650985, 0.020518]
+        "page": 5,
+        "rect": [0.212299, 0.126578, 0.650985, 0.020202]
       },
       "title": "The field $k$ is not perfect",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.212299, 0.577652, 0.863284, 0.577652, 0.863284, 0.59817, 0.212299, 0.59817]
+            [0.212299, 0.126578, 0.863284, 0.126578, 0.863284, 0.14678, 0.212299, 0.14678]
           ],
-          "region": "proof-2.7-s11-imperfect@p004"
+          "region": "proof-2.7-s11-imperfect@p005"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [5],
+        "printed": [5]
       },
       "proof": {
         "kind": "direct",

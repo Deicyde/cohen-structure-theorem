@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.199653, 0.624211, 0.205057, 0.017992]
+        "page": 7,
+        "rect": [0.199653, 0.145676, 0.205057, 0.017992]
       },
       "title": "The limit lifts the first term",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.199653, 0.624211, 0.40471, 0.624211, 0.40471, 0.642203, 0.199653, 0.642203]
+            [0.199653, 0.145676, 0.40471, 0.145676, 0.40471, 0.163668, 0.199653, 0.163668]
           ],
-          "region": "proof-5.2-s02-reduce@p006"
+          "region": "proof-5.2-s02-reduce@p007"
         }
       }
     }
@@ -68,8 +68,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

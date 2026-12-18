@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.675705, 0.888731, 0.206648, 0.02036]
+        "page": 7,
+        "rect": [0.675705, 0.406723, 0.206648, 0.01815]
       },
       "title": "The square of the representative of $2$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.675705, 0.888731, 0.882353, 0.888731, 0.882353, 0.909091, 0.675705, 0.909091]
+            [0.675705, 0.406723, 0.882353, 0.406723, 0.882353, 0.424873, 0.675705, 0.424873]
           ],
-          "region": "proof-5.3-s05-square@p006"
+          "region": "proof-5.3-s05-square@p007"
         }
       }
     }
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.290117, 0.826073, 0.300869, 0.017677]
+        "page": 6,
+        "rect": [0.290117, 0.339804, 0.300869, 0.017519]
       },
       "title": "A local ring with residue field $K$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.290117, 0.826073, 0.590986, 0.826073, 0.590986, 0.84375, 0.290117, 0.84375]
+            [0.290117, 0.339804, 0.590986, 0.339804, 0.590986, 0.357323, 0.290117, 0.357323]
           ],
-          "region": "proof-4.3-s02-local@p005"
+          "region": "proof-4.3-s02-local@p006"
         }
       }
     }
@@ -94,8 +94,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "chain",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.173126, 0.268939, 0.679362, 0.017519]
+        "rect": [0.173126, 0.620265, 0.679362, 0.017361]
       },
       "title": "Power series in one variable",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.173126, 0.268939, 0.852488, 0.268939, 0.852488, 0.286458, 0.173126, 0.286458]
+            [0.173126, 0.620265, 0.852488, 0.620265, 0.852488, 0.637626, 0.173126, 0.637626]
           ],
           "region": "proof-3.2-s06-power-series@p005"
         }

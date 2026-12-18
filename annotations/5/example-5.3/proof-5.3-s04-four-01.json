@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.434941, 0.888731, 0.234957, 0.02036]
+        "page": 7,
+        "rect": [0.434941, 0.406723, 0.234957, 0.01815]
       },
       "title": "The representative of $4$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.434941, 0.888731, 0.669898, 0.888731, 0.669898, 0.909091, 0.434941, 0.909091]
+            [0.434941, 0.406723, 0.669898, 0.406723, 0.669898, 0.424873, 0.434941, 0.424873]
           ],
-          "region": "proof-5.3-s04-four@p006"
+          "region": "proof-5.3-s04-four@p007"
         }
       }
     }
@@ -64,8 +64,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

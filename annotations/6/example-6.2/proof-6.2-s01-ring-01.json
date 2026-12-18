@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.241247, 0.825126, 0.40429, 0.020833]
+        "page": 9,
+        "rect": [0.241247, 0.297033, 0.40429, 0.020833]
       },
       "title": "The completion of a localization",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.241247, 0.825126, 0.645537, 0.825126, 0.645537, 0.845959, 0.241247, 0.845959]
+            [0.241247, 0.297033, 0.645537, 0.297033, 0.645537, 0.317866, 0.241247, 0.317866]
           ],
-          "region": "proof-6.2-s01-ring@p008"
+          "region": "proof-6.2-s01-ring@p009"
         }
       }
     }
@@ -139,8 +139,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "chain",

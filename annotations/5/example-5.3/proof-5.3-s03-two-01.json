@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.871212, 0.77451, 0.037879]
+        "page": 7,
+        "rect": [0.112745, 0.389047, 0.77451, 0.035826]
       },
       "title": "The representative of $2$ modulo $125$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.374386, 0.871212, 0.887255, 0.871212, 0.887255, 0.888731, 0.374386, 0.888731],
-            [0.112745, 0.888731, 0.423913, 0.888731, 0.423913, 0.909091, 0.112745, 0.909091]
+            [0.374386, 0.389047, 0.887255, 0.389047, 0.887255, 0.406724, 0.374386, 0.406724],
+            [0.112745, 0.406723, 0.423913, 0.406723, 0.423913, 0.424873, 0.112745, 0.424873]
           ],
-          "region": "proof-5.3-s03-two@p006"
+          "region": "proof-5.3-s03-two@p007"
         }
       }
     }
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "direct",

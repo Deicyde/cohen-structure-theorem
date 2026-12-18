@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.112745, 0.682449, 0.77451, 0.037564]
+        "page": 9,
+        "rect": [0.112745, 0.153409, 0.77451, 0.037563]
       },
       "title": "The definition of a coefficient ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.253829, 0.682449, 0.887255, 0.682449, 0.887255, 0.701388, 0.253829, 0.701388],
-            [0.112745, 0.701389, 0.647238, 0.701389, 0.647238, 0.720013, 0.112745, 0.720013]
+            [0.253829, 0.153409, 0.887255, 0.153409, 0.887255, 0.172348, 0.253829, 0.172348],
+            [0.112745, 0.172348, 0.647238, 0.172348, 0.647238, 0.190972, 0.112745, 0.190972]
           ],
-          "region": "proof-6.1-s01-definition@p008"
+          "region": "proof-6.1-s01-definition@p009"
         }
       }
     }
@@ -86,8 +86,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "direct",

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.813131, 0.774509, 0.035669]
+        "page": 4,
+        "rect": [0.112745, 0.364899, 0.774509, 0.035985]
       },
       "title": "A field of characteristic zero is perfect",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.339105, 0.813131, 0.887254, 0.813131, 0.887254, 0.831755, 0.339105, 0.831755],
-            [0.112745, 0.831755, 0.629095, 0.831755, 0.629095, 0.8488, 0.112745, 0.8488]
+            [0.339105, 0.364899, 0.887254, 0.364899, 0.887254, 0.383681, 0.339105, 0.383681],
+            [0.112745, 0.383681, 0.629095, 0.383681, 0.629095, 0.400884, 0.112745, 0.400884]
           ],
-          "region": "proof-2.3-s01-charzero@p003"
+          "region": "proof-2.3-s01-charzero@p004"
         }
       }
     }
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "direct",

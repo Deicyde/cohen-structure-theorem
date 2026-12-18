@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.115196, 0.878157, 0.288691, 0.016888]
+        "page": 6,
+        "rect": [0.115196, 0.391888, 0.288691, 0.017045]
       },
       "title": "The constants are a coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.878157, 0.403887, 0.878157, 0.403887, 0.895045, 0.115196, 0.895045]
+            [0.115196, 0.391888, 0.403887, 0.391888, 0.403887, 0.408933, 0.115196, 0.408933]
           ],
-          "region": "proof-4.3-s08-constants@p005"
+          "region": "proof-4.3-s08-constants@p006"
         }
       }
     }
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

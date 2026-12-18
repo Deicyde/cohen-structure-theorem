@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.850379, 0.774509, 0.038352]
+        "page": 7,
+        "rect": [0.112745, 0.368371, 0.774509, 0.038353]
       },
       "title": "The representative is a limit of powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.67811, 0.850379, 0.887254, 0.850379, 0.887254, 0.871212, 0.67811, 0.871212],
-            [0.112745, 0.871212, 0.368751, 0.871212, 0.368751, 0.888731, 0.112745, 0.888731]
+            [0.67811, 0.368371, 0.887254, 0.368371, 0.887254, 0.389047, 0.67811, 0.389047],
+            [0.112745, 0.389047, 0.368751, 0.389047, 0.368751, 0.406724, 0.112745, 0.406724]
           ],
-          "region": "proof-5.3-s02-limit@p006"
+          "region": "proof-5.3-s02-limit@p007"
         }
       }
     }
@@ -135,8 +135,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [7],
+        "printed": [7]
       },
       "proof": {
         "kind": "chain",

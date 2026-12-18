@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.537563, 0.77451, 0.039457]
+        "page": 4,
+        "rect": [0.112745, 0.089331, 0.77451, 0.039141]
       },
       "title": "The kernel at each stage has square zero",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.29414, 0.537563, 0.887255, 0.537563, 0.887255, 0.558396, 0.29414, 0.558396],
-            [0.112745, 0.558396, 0.27333, 0.558396, 0.27333, 0.57702, 0.112745, 0.57702]
+            [0.29414, 0.089331, 0.887255, 0.089331, 0.887255, 0.110007, 0.29414, 0.110007],
+            [0.112745, 0.110006, 0.27333, 0.110006, 0.27333, 0.128472, 0.112745, 0.128472]
           ],
-          "region": "proof-2.2-s02-kernel@p003"
+          "region": "proof-2.2-s02-kernel@p004"
         }
       }
     }
@@ -74,8 +74,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.601049, 0.860638, 0.281304, 0.017519]
+        "page": 6,
+        "rect": [0.601049, 0.374369, 0.281304, 0.017519]
       },
       "title": "Two variables",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.601049, 0.860638, 0.882353, 0.860638, 0.882353, 0.878157, 0.601049, 0.878157]
+            [0.601049, 0.374369, 0.882353, 0.374369, 0.882353, 0.391888, 0.601049, 0.391888]
           ],
-          "region": "proof-4.3-s07-two@p005"
+          "region": "proof-4.3-s07-two@p006"
         }
       }
     }
@@ -59,8 +59,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "direct",

@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 1,
-        "rect": [0.112745, 0.815025, 0.77451, 0.036301]
+        "page": 2,
+        "rect": [0.112745, 0.308239, 0.77451, 0.036458]
       },
       "title": "The lift is not unique",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.769537, 0.815025, 0.887255, 0.815025, 0.887255, 0.833017, 0.769537, 0.833017],
-            [0.112745, 0.833018, 0.578317, 0.833018, 0.578317, 0.851326, 0.112745, 0.851326]
+            [0.769537, 0.308239, 0.887255, 0.308239, 0.887255, 0.326389, 0.769537, 0.326389],
+            [0.112745, 0.326389, 0.578317, 0.326389, 0.578317, 0.344697, 0.112745, 0.344697]
           ],
-          "region": "proof-1.2-s06-not-unique@p001"
+          "region": "proof-1.2-s06-not-unique@p002"
         }
       }
     }
@@ -109,8 +109,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [1],
-        "printed": [1]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "chain",

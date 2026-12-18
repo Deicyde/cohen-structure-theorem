@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.241005, 0.877525, 0.245635, 0.019886]
+        "page": 4,
+        "rect": [0.241005, 0.429924, 0.245635, 0.019571]
       },
       "title": "A power series ring over $K$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.241005, 0.877525, 0.48664, 0.877525, 0.48664, 0.897411, 0.241005, 0.897411]
+            [0.241005, 0.429924, 0.48664, 0.429924, 0.48664, 0.449495, 0.241005, 0.449495]
           ],
-          "region": "proof-2.4-s01-ring@p003"
+          "region": "proof-2.4-s01-ring@p004"
         }
       }
     }
@@ -112,8 +112,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",

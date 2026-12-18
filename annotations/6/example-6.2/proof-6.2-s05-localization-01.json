@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 8,
-        "rect": [0.161903, 0.863163, 0.581294, 0.016256]
+        "page": 9,
+        "rect": [0.161903, 0.335069, 0.581294, 0.016256]
       },
       "title": "The substitution on the localization",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.161903, 0.863163, 0.743197, 0.863163, 0.743197, 0.879419, 0.161903, 0.879419]
+            [0.161903, 0.335069, 0.743197, 0.335069, 0.743197, 0.351325, 0.161903, 0.351325]
           ],
-          "region": "proof-6.2-s05-localization@p008"
+          "region": "proof-6.2-s05-localization@p009"
         }
       }
     }
@@ -129,8 +129,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [8],
-        "printed": [8]
+        "physical": [9],
+        "printed": [9]
       },
       "proof": {
         "kind": "chain",

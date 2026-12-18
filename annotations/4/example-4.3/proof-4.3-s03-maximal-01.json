@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.826073, 0.77451, 0.034565]
+        "page": 6,
+        "rect": [0.112745, 0.339804, 0.77451, 0.034564]
       },
       "title": "The maximal ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.595896, 0.826073, 0.887255, 0.826073, 0.887255, 0.84375, 0.595896, 0.84375],
-            [0.112745, 0.84375, 0.364436, 0.84375, 0.364436, 0.860638, 0.112745, 0.860638]
+            [0.595896, 0.339804, 0.887255, 0.339804, 0.887255, 0.357323, 0.595896, 0.357323],
+            [0.112745, 0.357323, 0.364436, 0.357323, 0.364436, 0.374368, 0.112745, 0.374368]
           ],
-          "region": "proof-4.3-s03-maximal@p005"
+          "region": "proof-4.3-s03-maximal@p006"
         }
       }
     }
@@ -100,8 +100,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [6],
+        "printed": [6]
       },
       "proof": {
         "kind": "chain",

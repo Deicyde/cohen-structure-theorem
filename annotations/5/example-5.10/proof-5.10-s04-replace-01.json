@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.115196, 0.487216, 0.767157, 0.019886]
+        "rect": [0.115196, 0.77983, 0.767157, 0.019886]
       },
       "title": "Replace the square of the variable by $p$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.487216, 0.882353, 0.487216, 0.882353, 0.507102, 0.115196, 0.507102]
+            [0.115196, 0.77983, 0.882353, 0.77983, 0.882353, 0.799716, 0.115196, 0.799716]
           ],
           "region": "proof-5.10-s04-replace@p008"
         }
