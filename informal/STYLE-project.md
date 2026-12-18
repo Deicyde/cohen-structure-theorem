@@ -279,6 +279,14 @@ In the same version the author asked:
   generated maximal ideal, instead of the sentence "As $\fm$ is finitely
   generated when $R$ is Noetherian, we get:", which they called awkward.
 
+In version 33 the author called that list of version 31 "a little convoluted"
+and asked for "some standard examples". The list is now the ring $\Zp$ of
+$p$-adic integers, the power series rings $\pow k$ over a field $k$, Artinian
+local rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$, and the completion of any
+Noetherian local ring at its maximal ideal. It starts with $\Zp$, and it names
+the power series rings without "and their quotients", the phrase the author said
+leads the question. Keep the examples standard and short.
+
 In version 32 the author replaced the sentence "It has one exactly when it
 contains a field (Theorem 2.3), though not always an obvious one: the completion
 of $\mathbb R[x]$ at $(x^2+1)$ has residue field $\mathbb C$, and its coefficient
@@ -451,10 +459,9 @@ results and proofs"). All five kinds are listed under `results` in
 longer and may break across pages.
 
 The paper opens with an unnumbered Introduction, with no diagram. Its first
-paragraph lists examples of complete local rings ($\Zp$, the $\Z/p^n\Z$ and
-$\Zp[\sqrt p]$; completions of polynomial rings at maximal ideals, such as that
-of $\mathbb R[x]$ at $(x^2+1)$; the power series in $t$ with no term of degree
-1), defines a coefficient field with the display
+paragraph lists standard examples of complete local rings ($\Zp$; the power
+series rings $\pow k$ over a field $k$; Artinian local rings such as $\Z/p^n\Z$
+and $k[x]/(x^n)$; the completion of any Noetherian local ring), defines a coefficient field with the display
 $k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
 to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
 finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
