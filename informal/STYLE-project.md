@@ -294,6 +294,17 @@ fields need a square root of $-1$, which Example 2.6 finds" with their own: "Whe
 $R$ contains a field $k$, it always has a coefficient field (Theorem 2.3), but
 this may be distinct from $k$ (Example 2.6)". Keep their wording.
 
+After version 33 the author asked whether the paper gives "the sharp statement",
+and proposed cutting "In order to get the sharp statement, we must determine
+when $R$ has a coefficient field", since "we don't actually determine the
+conditions for which $R$ contains a field". The paper does determine both:
+- Theorem 2.3: $R$ has a coefficient field exactly when it contains a field;
+- the first paragraph of Section 5: $R$ contains a field exactly when $R$ and
+  $K$ have the same characteristic.
+
+Theorem 6.4 is the sharp statement. Once told this, the author answered "Keep
+it". Keep the sentence, and do not ask again.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
