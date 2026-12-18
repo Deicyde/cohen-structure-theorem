@@ -57,7 +57,7 @@ make pdf
 ```
 
 Checks require Python 3.11 or later, Git, and Make on Linux or macOS.
-The development PDF is `build/pdf/cohen-tauceti.pdf`. Install TeX Live with
+The development PDF is `build/pdf/cohen-structure-theorem.pdf`. Install TeX Live with
 `pdflatex`, `latexmk`, Latin Modern, and the packages listed in
 `informal/informalize.json`. Install any additional packages the text uses.
 
@@ -101,7 +101,7 @@ for the PDF.
 PRODUCER=/path/to/formal-companion
 TAUCETI=/path/to/pinned/TauCeti
 PACKAGES=/path/to/packages
-PDF_URL=https://example.org/NEW_TAG/cohen-tauceti.pdf
+PDF_URL=https://example.org/NEW_TAG/cohen-structure-theorem.pdf
 
 python3 tools/proof_steps.py \
   --formal-companion "$PRODUCER" \

@@ -13,8 +13,8 @@ by Axiom Math. Every worked example is proved in Lean in
 [cohen-examples](https://github.com/Deicyde/cohen-examples), and each of its
 sentences links to the proof.
 
-**[Read the annotated PDF](https://deicyde.github.io/cohen-tauceti/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-tauceti/releases/download/v26/cohen-tauceti.pdf) ·
+**[Read the annotated PDF](https://deicyde.github.io/cohen-structure-theorem/)** ·
+[Download the PDF](https://github.com/Deicyde/cohen-structure-theorem/releases/download/v27/cohen-structure-theorem.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |

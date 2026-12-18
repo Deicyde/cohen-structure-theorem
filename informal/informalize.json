@@ -1,8 +1,8 @@
 {
   "schema": "formal-companion/informalize-runtime",
   "schema_version": 1,
-  "id": "cohen-tauceti",
-  "job": "cohen-tauceti",
+  "id": "cohen-structure-theorem",
+  "job": "cohen-structure-theorem",
   "main": "main.tex",
   "library": {
     "url": "https://github.com/TauCetiProject/TauCeti",

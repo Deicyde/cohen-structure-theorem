@@ -57,7 +57,7 @@ def target_library(config, target):
 
 def read_targets(config, library, packages=None):
     """Refuse stale ranges before generating or replacing any annotation."""
-    if config.get('schema') != 'cohen-tauceti/proof-steps' or config.get('schema_version') != 2:
+    if config.get('schema') != 'cohen-structure-theorem/proof-steps' or config.get('schema_version') != 2:
         raise ValueError('unsupported proofsteps.json schema')
     if not re.fullmatch(r'[0-9a-f]{40}', config.get('library', {}).get('commit', '')):
         raise ValueError('proof steps need a pinned library commit')
@@ -617,9 +617,10 @@ def main():
     manifest['inputs'] = [inputs[k] for k in sorted(inputs) if (ROOT / k).is_file()]
     sync.record_annotations(ROOT, manifest)
     sync.sync(ROOT)
-    cache = ROOT / '.lake/overlay-pdf'
+    pdf = json.loads((ROOT / 'pdf-overlay/overlay.config.json').read_text())['pdf']
+    cache = ROOT / pdf['cache_dir']
     cache.mkdir(parents=True, exist_ok=True)
-    shutil.copyfile(build.pdf, cache / 'cohen-tauceti.pdf')
+    shutil.copyfile(build.pdf, cache / pdf['file_name'])
     report = {'pdf_sha256': digest(build.pdf.read_bytes()), 'library': config['library'],
               'proof_steps': len(boxes), 'lean_ranges': sum(map(len, targets.values())),
               'annotations': manifest['count'], 'steps': boxes, 'confirmed_by_human': False}

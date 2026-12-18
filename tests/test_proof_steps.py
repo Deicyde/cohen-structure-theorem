@@ -20,7 +20,7 @@ class RangeValidation(unittest.TestCase):
         self.source = self.root / 'TauCeti/Example.lean'
         self.source.parent.mkdir()
         self.source.write_text('theorem sample : True := by\n  trivial\n')
-        self.config = {'schema':'cohen-tauceti/proof-steps', 'schema_version':2,
+        self.config = {'schema':'cohen-structure-theorem/proof-steps', 'schema_version':2,
             'library': {'commit':'a'*40}, 'steps':[{'id':'1.1-test', 'span':'inline', 'targets':[
                 {'module':'TauCeti.Example', 'lines':[2,2],
                  'sha256':hashlib.sha256(b'  trivial\n').hexdigest(), 'role':'key'}]}]}
@@ -161,7 +161,7 @@ class DependencyRangeValidation(unittest.TestCase):
                         'user.email=test@example.invalid', '-c', 'commit.gpgsign=false',
                         'commit', '-qm', 'fixture'], check=True)
         commit = subprocess.check_output(['git', '-C', str(self.repo), 'rev-parse', 'HEAD'], text=True).strip()
-        self.config = {'schema': 'cohen-tauceti/proof-steps', 'schema_version': 2,
+        self.config = {'schema': 'cohen-structure-theorem/proof-steps', 'schema_version': 2,
             'library': {'commit': 'a'*40}, 'dependencies': {'mathlib': {
                 'url': 'https://github.com/leanprover-community/mathlib4', 'commit': commit}},
             'steps': [{'id': '1.1-test', 'span': 'inline', 'targets': [{

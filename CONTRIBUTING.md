@@ -1,6 +1,6 @@
 # Contributing
 
-Use the [published PDF viewer](https://deicyde.github.io/cohen-tauceti/) to review
+Use the [published PDF viewer](https://deicyde.github.io/cohen-structure-theorem/) to review
 the text and its Lean counterparts. Include the item number or selected-passage
 link when reporting a problem.
 

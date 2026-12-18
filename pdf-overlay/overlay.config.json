@@ -1,7 +1,7 @@
 {
   "schema": "formal-companion/overlay-config",
   "schema_version": 1,
-  "source_id": "cohen-tauceti",
+  "source_id": "cohen-structure-theorem",
   "title": "The Cohen Structure Theorem",
   "lede": "Statements, proofs and constructions, with their corresponding Lean arguments.",
   "display": {
@@ -10,9 +10,9 @@
   },
   "storage_key": "formal-companion-overlay-page",
   "pdf": {
-    "file_name": "cohen-tauceti.pdf",
+    "file_name": "cohen-structure-theorem.pdf",
     "cache_dir": ".lake/overlay-pdf",
-    "route": "/__overlay_pdf__/cohen-tauceti.pdf",
+    "route": "/__overlay_pdf__/cohen-structure-theorem.pdf",
     "publish": {
       "license": "Apache-2.0"
     }
