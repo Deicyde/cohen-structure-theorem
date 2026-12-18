@@ -307,6 +307,24 @@ conditions for which $R$ contains a field". The paper does determine both:
 Theorem 6.4 is the sharp statement. Once told this, the author answered "Keep
 it". Keep the sentence, and do not ask again.
 
+In version 35 the author asked to say "We replace k above with a local dvr
+(V, (p), K) where p = Char K" in place of "the characteristic of $K$ is a prime
+$p$, and a complete discrete valuation ring $V$ with maximal ideal $(p)$ and
+residue field $K$ takes the place of $k$". The text says "we replace $k$ above
+with a complete discrete valuation ring $(V,(p),K)$, where
+$p=\operatorname{char}K$". A discrete valuation ring is local by definition, so
+"local" adds nothing, and $V$ must be complete. Keep "complete", and write the
+words out rather than "dvr", as elsewhere in the text. In the same version the
+author asked "does R always contain a field in char zero? If so, we should say
+that like 'In particular, this always happens when K has charactaristic zero.
+Otherwise, when R contains no field...'". It does when $K$ has characteristic
+zero, since every nonzero integer is then a unit of $R$; a ring of
+characteristic zero such as $\Zp$ need not contain one. The text says: "In
+particular, $R$ has a coefficient field when $K$ has characteristic zero, since
+$R$ then contains $\Q$. Otherwise, when $R$ contains no field, ..." Also in
+version 35 the author cut the statement of the theorem and the sentence after
+it from the end of that paragraph, as described below.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -481,20 +499,16 @@ finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
 style `fcplain` of the numbered statements) for a complete local ring with
 finitely generated maximal ideal. The second
 asks when $R$ has a coefficient field (always when it contains a field $k$, 2.3,
-though it may be distinct from $k$, 2.6), says what takes the place of $k$ when $R$
-contains no field, and ends with the statement of the theorem in general and
-in one clause: a complete Noetherian
-local ring is a quotient of a ring of formal power series over a field or a
-discrete valuation ring. The author had the longer clause "over $K$ if $R$
-contains a field, and over a complete discrete valuation ring otherwise" cut
-in version 16, and in version 18 accepted the words "over a field or a
-discrete valuation ring" in its place: without them the sentence holds for
-every ring, since $R=R[[X]]/(X)$. Do not lengthen it; Theorems 4.2 and 6.4
-give the details. Then: "We prove the theorem; when $R$ contains no field,
-the proof cites two facts about discrete valuation rings". Version 24 said that
-the paper sketches the general case, and the author asked "don't we prove the
-more general case too?": Theorem 6.4 has a proof, and only the two facts in
-the sketch of 6.3 are cited. The third paragraph is the author's own two
+though it may be distinct from $k$, 2.6; in particular when $K$ has characteristic
+zero, since $R$ then contains $\Q$), and says what takes the place of $k$ when $R$
+contains no field. Until version 34 the paragraph ended with the statement of
+the theorem in one clause, "Cohen's structure theorem [1] says that a complete
+Noetherian local ring $R$ is a quotient of a ring of formal power series over a
+field or a discrete valuation ring", and with "We prove the theorem; when $R$
+contains no field, the proof cites two facts about discrete valuation rings".
+In version 35 the author cut both ("we can cut this"). The citation of Cohen's
+paper moved to "the simplest form of Cohen's structure theorem [1]", its only
+place in the text. Do not restore the two sentences. The third paragraph is the author's own two
 sentences on the viewer, which replaced one they called slop: the PDF is meant
 to be read with the Literature Links viewer, which shows the Lean
 formalizations of its statements and proofs, and the paper follows the code in

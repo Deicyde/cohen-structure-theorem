@@ -97,15 +97,12 @@ If a complete local ring $R$ with finitely generated maximal ideal has a coeffic
 $R\cong\pow k/I$ for some $n$ and some ideal $I$.
 \end{introlemma}
 
-This is the simplest form of Cohen's structure theorem. In order to get the sharp statement, we must
+This is the simplest form of Cohen's structure theorem~\cite{cohen}. In order to get the sharp statement, we must
 determine when $R$ has a coefficient field. When $R$ contains a field $k$, it always has a
-coefficient field (\itemref{2.3}), but this may be distinct from $k$ (\itemref{2.6}). When
-$R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, the characteristic of $K$ is a
-prime $p$, and a complete discrete valuation ring $V$ with maximal ideal $(p)$ and residue field $K$
-takes the place of $k$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}. Cohen's structure
-theorem~\cite{cohen} says that a complete Noetherian local ring $R$ is a quotient of a ring of
-formal power series over a field or a discrete valuation ring. We prove the theorem; when $R$
-contains no field, the proof cites two facts about discrete valuation rings.
+coefficient field (\itemref{2.3}), but this may be distinct from $k$ (\itemref{2.6}). In
+particular, $R$ has a coefficient field when $K$ has characteristic zero, since $R$ then contains
+$\Q$. Otherwise, when $R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, we replace $k$ above with a
+complete discrete valuation ring $(V,(p),K)$, where $p=\operatorname{char}K$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}.
 
 This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-structure-theorem/}{Literature
 Links viewer}, which shows the Lean formalizations of its statements and proofs. We follow the code
