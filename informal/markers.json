@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-structure-theorem",
- "source_commit": "b055066a9a51c2edc3b5b300aebfaef51f137643",
- "pdf_sha256": "d94e56101ccc120434c941b14f088721aa0ce0c9f7ee96b0af50b8eaa62bb36f",
+ "source_commit": "3e7e9dab133996f15d438a793a99ffd877410c0b",
+ "pdf_sha256": "74205eef1a6770d66583f4a33c8af9d571f401dba333c12b74b2c85356e151de",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -27,7 +27,7 @@
     "Ideal.Quotient.powLift_mk"
    ],
    "boxes": [
-    [2, 0.112745, 0.470328, 0.77451, 0.037879]
+    [2, 0.112745, 0.449179, 0.77451, 0.037879]
    ]
   },
   {
@@ -42,7 +42,7 @@
     "TauCeti.formallySmooth_of_perfectField"
    ],
    "boxes": [
-    [2, 0.112745, 0.679293, 0.77451, 0.020202]
+    [2, 0.112745, 0.672348, 0.77451, 0.020202]
    ]
   },
   {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.346178, 0.666824, 0.128317, 0.017045]
+    [1, 0.346178, 0.634154, 0.128317, 0.017045]
    ]
   },
   {
@@ -141,8 +141,8 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.814989, 0.666824, 0.072266, 0.017045],
-    [1, 0.112745, 0.68387, 0.088036, 0.017835]
+    [1, 0.814989, 0.634154, 0.072266, 0.017045],
+    [1, 0.112745, 0.651199, 0.088036, 0.017677]
    ]
   },
   {
@@ -152,7 +152,7 @@
    "label": "notion:3",
    "number": "n3",
    "boxes": [
-    [2, 0.236898, 0.20202, 0.054467, 0.018939]
+    [2, 0.236898, 0.17077, 0.054467, 0.018939]
    ]
   },
   {
