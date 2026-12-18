@@ -285,7 +285,9 @@ $p$-adic integers, the power series rings $\pow k$ over a field $k$, Artinian
 local rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$, and the completion of any
 Noetherian local ring at its maximal ideal. It starts with $\Zp$, and it names
 the power series rings without "and their quotients", the phrase the author said
-leads the question. Keep the examples standard and short.
+leads the question. Keep the examples standard and short. In version 34 the
+author cut the last example, "the completion of any Noetherian local ring at its
+maximal ideal".
 
 In version 32 the author replaced the sentence "It has one exactly when it
 contains a field (Theorem 2.3), though not always an obvious one: the completion
@@ -472,7 +474,7 @@ longer and may break across pages.
 The paper opens with an unnumbered Introduction, with no diagram. Its first
 paragraph lists standard examples of complete local rings ($\Zp$; the power
 series rings $\pow k$ over a field $k$; Artinian local rings such as $\Z/p^n\Z$
-and $k[x]/(x^n)$; the completion of any Noetherian local ring), defines a coefficient field with the display
+and $k[x]/(x^n)$), defines a coefficient field with the display
 $k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
 to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
 finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
