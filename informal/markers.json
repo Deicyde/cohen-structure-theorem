@@ -1,9 +1,9 @@
 {
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
- "job": "cohen-tauceti",
- "source_commit": "66d46e784b31313c09e2564779a7d917f5e8b907",
- "pdf_sha256": "12f0560d0b051e4aeea4310e5ab62eb16dd0b8ccab47c32430d29b0420eb5cfb",
+ "job": "cohen-structure-theorem",
+ "source_commit": "b055066a9a51c2edc3b5b300aebfaef51f137643",
+ "pdf_sha256": "d94e56101ccc120434c941b14f088721aa0ce0c9f7ee96b0af50b8eaa62bb36f",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
