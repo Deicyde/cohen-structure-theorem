@@ -279,6 +279,13 @@ In the same version the author asked:
   generated maximal ideal, instead of the sentence "As $\fm$ is finitely
   generated when $R$ is Noetherian, we get:", which they called awkward.
 
+In version 32 the author replaced the sentence "It has one exactly when it
+contains a field (Theorem 2.3), though not always an obvious one: the completion
+of $\mathbb R[x]$ at $(x^2+1)$ has residue field $\mathbb C$, and its coefficient
+fields need a square root of $-1$, which Example 2.6 finds" with their own: "When
+$R$ contains a field $k$, it always has a coefficient field (Theorem 2.3), but
+this may be distinct from $k$ (Example 2.6)". Keep their wording.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -453,8 +460,8 @@ to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
 finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
 style `fcplain` of the numbered statements) for a complete local ring with
 finitely generated maximal ideal. The second
-asks when $R$ has a coefficient field (exactly when it contains a field, 2.3;
-the square root of $-1$ of 2.6), says what takes the place of $k$ when $R$
+asks when $R$ has a coefficient field (always when it contains a field $k$, 2.3,
+though it may be distinct from $k$, 2.6), says what takes the place of $k$ when $R$
 contains no field, and ends with the statement of the theorem in general and
 in one clause: a complete Noetherian
 local ring is a quotient of a ring of formal power series over a field or a
