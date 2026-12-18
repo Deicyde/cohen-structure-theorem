@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.161903, 0.335069, 0.581294, 0.016256]
+        "rect": [0.161903, 0.312973, 0.581294, 0.016256]
       },
       "title": "The substitution on the localization",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.161903, 0.335069, 0.743197, 0.335069, 0.743197, 0.351325, 0.161903, 0.351325]
+            [0.161903, 0.312973, 0.743197, 0.312973, 0.743197, 0.329229, 0.161903, 0.329229]
           ],
           "region": "proof-6.2-s05-localization@p009"
         }

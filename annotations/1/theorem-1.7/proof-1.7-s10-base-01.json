@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.309151, 0.485795, 0.189808, 0.017045]
+        "rect": [0.57346, 0.406881, 0.179937, 0.017045]
       },
       "title": "The lift on $p$-th powers is a partial lift",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.309151, 0.485795, 0.498959, 0.485795, 0.498959, 0.50284, 0.309151, 0.50284]
+            [0.57346, 0.406881, 0.753397, 0.406881, 0.753397, 0.423926, 0.57346, 0.423926]
           ],
           "region": "proof-1.7-s10-base@p003"
         }

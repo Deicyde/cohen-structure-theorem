@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.51457, 0.317866, 0.150144, 0.017203]
+        "rect": [0.51457, 0.29577, 0.150144, 0.017203]
       },
       "title": "The power series ring over $C$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.51457, 0.317866, 0.664714, 0.317866, 0.664714, 0.335069, 0.51457, 0.335069]
+            [0.51457, 0.29577, 0.664714, 0.29577, 0.664714, 0.312973, 0.51457, 0.312973]
           ],
           "region": "proof-6.2-s03-power-series@p009"
         }

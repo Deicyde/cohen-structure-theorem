@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 5,
-        "rect": [0.112745, 0.110006, 0.77451, 0.036774]
+        "page": 4,
+        "rect": [0.112745, 0.803346, 0.77451, 0.036616]
       },
       "title": "Not formally smooth",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.425156, 0.110006, 0.887255, 0.110006, 0.887255, 0.126578, 0.425156, 0.126578],
-            [0.112745, 0.126578, 0.208809, 0.126578, 0.208809, 0.14678, 0.112745, 0.14678]
+            [0.425156, 0.803346, 0.887255, 0.803346, 0.887255, 0.81976, 0.425156, 0.81976],
+            [0.112745, 0.81976, 0.208809, 0.81976, 0.208809, 0.839962, 0.112745, 0.839962]
           ],
-          "region": "proof-2.7-s10-smooth@p005"
+          "region": "proof-2.7-s10-smooth@p004"
         }
       }
     }
@@ -95,8 +95,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [5],
-        "printed": [5]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "chain",

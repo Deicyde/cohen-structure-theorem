@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.203495, 0.544823, 0.324009, 0.017361]
+        "rect": [0.34643, 0.414457, 0.328487, 0.017361]
       },
       "title": "The ideals of the power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.203495, 0.544823, 0.527504, 0.544823, 0.527504, 0.562184, 0.203495, 0.562184]
+            [0.34643, 0.414457, 0.674917, 0.414457, 0.674917, 0.431818, 0.34643, 0.431818]
           ],
           "region": "proof-4.4-s04-ideals@p006"
         }

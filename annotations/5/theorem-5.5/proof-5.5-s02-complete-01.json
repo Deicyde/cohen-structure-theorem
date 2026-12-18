@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.566468, 0.630208, 0.280137, 0.017045]
+        "rect": [0.566468, 0.497159, 0.280137, 0.016888]
       },
       "title": "The ring of Witt vectors is complete",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.566468, 0.630208, 0.846605, 0.630208, 0.846605, 0.647253, 0.566468, 0.647253]
+            [0.566468, 0.497159, 0.846605, 0.497159, 0.846605, 0.514047, 0.566468, 0.514047]
           ],
           "region": "proof-5.5-s02-complete@p007"
         }

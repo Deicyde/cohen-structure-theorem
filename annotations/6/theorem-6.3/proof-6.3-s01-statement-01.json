@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.24227, 0.395833, 0.372136, 0.020202]
+        "rect": [0.24227, 0.371843, 0.372136, 0.020202]
       },
       "title": "Every complete local ring has a coefficient ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.24227, 0.395833, 0.614406, 0.395833, 0.614406, 0.416035, 0.24227, 0.416035]
+            [0.24227, 0.371843, 0.614406, 0.371843, 0.614406, 0.392045, 0.24227, 0.392045]
           ],
           "region": "proof-6.3-s01-statement@p009"
         }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.248785, 0.449495, 0.300948, 0.017045]
+        "rect": [0.247355, 0.330492, 0.299518, 0.017045]
       },
       "title": "The constants form a coefficient field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.248785, 0.449495, 0.549733, 0.449495, 0.549733, 0.46654, 0.248785, 0.46654]
+            [0.247355, 0.330492, 0.546873, 0.330492, 0.546873, 0.347537, 0.247355, 0.347537]
           ],
           "region": "proof-2.4-s03-constants@p004"
         }

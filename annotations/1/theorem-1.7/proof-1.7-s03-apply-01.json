@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.70607, 0.205019, 0.175207, 0.017203]
+        "rect": [0.70607, 0.13447, 0.175207, 0.017203]
       },
       "title": "Apply the lemma on separably generated extensions",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.70607, 0.205019, 0.881277, 0.205019, 0.881277, 0.222222, 0.70607, 0.222222]
+            [0.70607, 0.13447, 0.881277, 0.13447, 0.881277, 0.151673, 0.70607, 0.151673]
           ],
           "region": "proof-1.7-s03-apply@p003"
         }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.501117, 0.396307, 0.319759, 0.017203]
+        "rect": [0.501117, 0.27036, 0.319759, 0.017045]
       },
       "title": "Determine the values on constants and variables",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.501117, 0.396307, 0.820876, 0.396307, 0.820876, 0.41351, 0.501117, 0.41351]
+            [0.501117, 0.27036, 0.820876, 0.27036, 0.820876, 0.287405, 0.501117, 0.287405]
           ],
           "region": "proof-3.1-s06-values@p005"
         }

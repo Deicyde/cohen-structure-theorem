@@ -4,25 +4,25 @@
   "subject": [
     {
       "location": {
-        "page": 6,
-        "rect": [0.816127, 0.159091, 0.071128, 0.017361]
+        "page": 5,
+        "rect": [0.816127, 0.862689, 0.071128, 0.017361]
       },
       "title": "Minimal number of generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.spanFinrank@p006"
+          "region": "notion:Submodule.spanFinrank@p005"
         }
       }
     },
     {
       "location": {
-        "page": 6,
-        "rect": [0.112745, 0.176452, 0.170276, 0.016414]
+        "page": 5,
+        "rect": [0.112745, 0.880051, 0.170276, 0.016572]
       },
       "title": "Minimal number of generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:Submodule.spanFinrank@p006#2"
+          "region": "notion:Submodule.spanFinrank@p005#2"
         }
       }
     }
@@ -54,8 +54,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [6],
-        "printed": [6]
+        "physical": [5],
+        "printed": [5]
       }
     }
   }

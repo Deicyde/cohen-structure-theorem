@@ -5,12 +5,24 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.698581, 0.697285, 0.095829, 0.019413]
+        "rect": [0.825287, 0.632576, 0.061968, 0.017361]
       },
       "title": "residue field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "region": "notion:IsLocalRing.ResidueField@p003"
+        }
+      }
+    },
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.112745, 0.649937, 0.037581, 0.017361]
+      },
+      "title": "residue field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "region": "notion:IsLocalRing.ResidueField@p003#2"
         }
       }
     }

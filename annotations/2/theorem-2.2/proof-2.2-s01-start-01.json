@@ -5,16 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 4,
-        "rect": [0.171048, 0.089331, 0.113461, 0.020676]
+        "page": 3,
+        "rect": [0.559513, 0.791035, 0.161564, 0.018624]
       },
       "title": "Start from the identity",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.171048, 0.089331, 0.284509, 0.089331, 0.284509, 0.110007, 0.171048, 0.110007]
+            [0.559513, 0.791035, 0.721077, 0.791035, 0.721077, 0.809659, 0.559513, 0.809659]
           ],
-          "region": "proof-2.2-s01-start@p004"
+          "region": "proof-2.2-s01-start@p003"
         }
       }
     }
@@ -116,8 +116,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [4],
-        "printed": [4]
+        "physical": [3],
+        "printed": [3]
       },
       "proof": {
         "kind": "chain",
