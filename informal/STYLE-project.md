@@ -103,7 +103,8 @@ closed Section 6 with the analogy to polynomial rings and Noether
 normalization. Keep them; version 22 moved the analogy with polynomial rings
 into the opening sentence, version 24 into a remark of the introduction, and
 version 26 to the first sentence of the introduction, with the analogy with
-Noether normalization just before 6.6. Two proposals of that pass were declined: merging
+Noether normalization just before 6.6. Version 28 cut it from the introduction
+(see below); only the analogy with Noether normalization remains. Two proposals of that pass were declined: merging
 4.1 into 4.2, because they are two TauCeti theorems with links of their own,
 and shortening the opening of Section 5, because the author asked for its
 argument.
@@ -216,6 +217,14 @@ definition". That paragraph no longer says how the proofs of 1.4 to 1.7 go:
 "I'd rather just keep these in the proofs themselves, this doesn't really help
 'tell the story'".
 
+In version 28 the author called the first sentence of the introduction, "A
+finitely generated algebra over a field $k$ is a quotient of a polynomial ring
+over $k$", a "bad opening line" and had it cut. The sentence after the
+statement of the theorem, that in this local analogue power series take the
+place of polynomials because $R$ is complete, referred to it and went too. The
+introduction opens with the statement of the theorem; do not put the analogy
+with polynomial rings back at its start.
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
@@ -269,8 +278,7 @@ could be a fourth lemma, at the cost of about four lines.
    by hand.
 4. The title is "The structure theorem for rings containing a field"; until
    version 22 it was "The Cohen structure theorem", the name of 6.4.
-   Open with what Sections 2 and 3 contribute; the analogy with polynomial
-   rings opens the introduction. Combine the two
+   Open with what Sections 2 and 3 contribute. Combine the two
    constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
    Noetherian ones, give $n$ by Nakayama's lemma, and deduce
    $\ker\varphi\subseteq(X_1,\dots,X_n)^2$.
@@ -378,18 +386,16 @@ results and proofs"). All five kinds are listed under `results` in
 longer and may break across pages.
 
 The paper opens with an unnumbered Introduction, with no diagram, in three short
-paragraphs. The first opens with the analogy: a finitely generated algebra
-over a field $k$ is a quotient of a polynomial ring over $k$. Then comes the
-statement of the theorem in general and in one clause: a complete Noetherian
+paragraphs. The first opens with the statement of the theorem in general and
+in one clause: a complete Noetherian
 local ring is a quotient of a ring of formal power series over a field or a
 discrete valuation ring. The author had the longer clause "over $K$ if $R$
 contains a field, and over a complete discrete valuation ring otherwise" cut
 in version 16, and in version 18 accepted the words "over a field or a
 discrete valuation ring" in its place: without them the sentence holds for
 every ring, since $R=R[[X]]/(X)$. Do not lengthen it; Theorems 4.2 and 6.4
-give the details. Then: power series take the place of polynomials because
-$R$ is complete, and "We prove the theorem; when $R$ contains no field, the
-proof cites two facts about discrete valuation rings". Version 24 said that
+give the details. Then: "We prove the theorem; when $R$ contains no field,
+the proof cites two facts about discrete valuation rings". Version 24 said that
 the paper sketches the general case, and the author asked "don't we prove the
 more general case too?": Theorem 6.4 has a proof, and only the two facts in
 the sketch of 6.3 are cited. The second paragraph is the author's own two
