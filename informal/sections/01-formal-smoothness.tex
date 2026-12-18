@@ -1,16 +1,16 @@
-If $I$ is an ideal of square zero in a ring $B$, one step of Newton's method lifts a root
-$\bar b$ of a polynomial $P$ in $B/I$ to a root in $B$, provided that $P'(\bar b)$ is a unit. This
-section asks when homomorphisms of algebras lift along such ideals, and when the lifts are unique.
+If $I$ is an ideal of square zero in a ring $B$, one step of Newton's method lifts a root $\bar b$ of a polynomial $P$ in $B/I$ to a root in $B$, provided that $P'(\bar b)$ is a
+unit. When, more generally, do homomorphisms of algebras lift along such ideals, and when are the
+lifts unique?
 
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
 Let $A$ be an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with $I^2=0$,
-composition with $B\longrightarrow B/I$ gives a map $\Hom_R(A,B)\longrightarrow\Hom_R(A,B/I)$ on
-$R$-algebra homomorphisms. The algebra $A$ is
+composing with $B\longrightarrow B/I$ gives a map $\Hom_R(A,B)\longrightarrow\Hom_R(A,B/I)$ on
+$R$-algebra homomorphisms. We call $A$
 \fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{\emph{formally
 smooth}} over $R$ if this map is always surjective, and
 \fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
-unramified}} if it is always injective. So in the first case every $f$ has a lift $g$, and in the
-second at most one:
+unramified}} if it is always injective. So every $f$ has a lift $g$ in the first case, at most one in
+the second:
 \begin{diagram}
 \begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};
@@ -27,30 +27,29 @@ second at most one:
 \proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
 $R[X_j:j\in J]$, in any set of variables, is formally smooth over $R$,}
 \proofstep{1.2-s02-unramified}{Not formally unramified}{but not formally unramified when $R\ne0$
-and $J\ne\emptyset$.} \proofstep{1.2-s03-lift}{Lift the images of the variables}{Indeed, given $f$ as in
+and $J\ne\emptyset$.} \proofstep{1.2-s03-lift}{Lift the images of the variables}{Given $f$ as in
 \itemref{1.1}, lift each $f(X_j)$ to some $b_j\in B$.} \proofstep{1.2-s04-homomorphism}{The homomorphism with these values is a lift}{The $R$-algebra
 homomorphism $g$ with $g(X_j)=b_j$ lifts $f$, since its composite with $B\longrightarrow B/I$
-agrees with $f$ on every $X_j$.} \proofstep{1.2-s05-any-ideal}{No hypothesis on the ideal}{This does not use $I^2=0$.} \proofstep{1.2-s06-not-unique}{The lift is not unique}{The lift is not unique since each
+agrees with $f$ on every $X_j$.} \proofstep{1.2-s05-any-ideal}{No hypothesis on the ideal}{We never used $I^2=0$.} \proofstep{1.2-s06-not-unique}{The lift is not unique}{The lift is not unique since each
 $b_j$ may be changed by any element of $I$,} \proofstep{1.2-s07-dual-numbers}{A nonzero ideal of square zero}{such as $\varepsilon$ when $B=R[\varepsilon]$ with
 $\varepsilon^2=0$ and $I=(\varepsilon)$.}
 \end{examplesresult}
 
 \begin{examplesresult}{example}{1.3}{Neither formally smooth nor formally unramified}
-\proofstep{1.3-s01-statement}{Neither formally smooth nor formally unramified}{The algebra
-$A=R[X]/(X^2)$ is neither formally smooth nor formally unramified over a nonzero ring $R$.} \proofstep{1.3-s02-extension}{A square-zero extension of the algebra}{Indeed, let
-$B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.3-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.3-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
-the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.3-s05-form}{The lift of the class of $X$}{so $b$ is the class of $X+cX^2$ for some $c\in R$,}
-\proofstep{1.3-s06-square}{The square of the lift is zero}{and $b^2=g(x^2)=0$.} \proofstep{1.3-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.3-s08-nonzero}{The class of $X^2$ is not zero}{and it is not
-zero in $B$.} \proofstep{1.3-s09-unramified}{Many lifts to the dual numbers}{Finally, $A$ is not
-formally unramified: the map $A\longrightarrow R$ with $x\mapsto0$ lifts along
+\proofstep{1.3-s01-statement}{Neither formally smooth nor formally unramified}{By contrast, the
+algebra $A=R[X]/(X^2)$ is neither formally smooth nor formally unramified over a nonzero ring $R$.} \proofstep{1.3-s02-extension}{A square-zero extension of the algebra}{Indeed, let $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.3-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.3-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
+the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.3-s05-form}{The lift of the class of $X$}{so $b$ would be the class of $X+cX^2$ for some $c\in R$,}
+\proofstep{1.3-s06-square}{The square of the lift is zero}{with $b^2=g(x^2)=0$.} \proofstep{1.3-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.3-s08-nonzero}{The class of $X^2$ is not zero}{which is not
+zero in $B$.} \proofstep{1.3-s09-unramified}{Many lifts to the dual numbers}{Finally, $A$ is not formally
+unramified: the map $A\longrightarrow R$ with $x\mapsto0$ lifts along
 $R[\varepsilon]\longrightarrow R[\varepsilon]/(\varepsilon)=R$ as $x\mapsto a\varepsilon$ for every
 $a\in R$, since $(a\varepsilon)^2=0$.}
 \end{examplesresult}
 
-A field $k$ is \fcnotion{PerfectField}{\emph{perfect}} if every irreducible polynomial over $k$ is separable.
-Fields of characteristic zero are perfect, and in characteristic $p>0$ a field is perfect exactly
-when every element is a $p$-th power. Every extension $L$ of a perfect field is formally smooth
-(\itemref{1.7}).
+Which field extensions are formally smooth? A field $k$ is \fcnotion{PerfectField}{\emph{perfect}} if
+every irreducible polynomial over $k$ is separable. This holds in characteristic zero, and in characteristic
+$p>0$ exactly when every element is a $p$-th power. Every extension
+of a perfect field is formally smooth (\itemref{1.7}).
 
 \begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
 \proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a
@@ -63,8 +62,8 @@ Let $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$.
 \proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{k[S]}$ has
 a lift $k[S]\longrightarrow B$,}
 \proofstep{1.4-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
-field $E$ of $k[S]$, because an element of $B$ that is a unit modulo $I$ is a unit.}
-\proofstep{1.4-s04-algebra}{Reduce to the extension over the intermediate field}{The extension makes $B$ an
+field $E$ of $k[S]$, since an element of $B$ that is a unit modulo $I$ is a unit.}
+\proofstep{1.4-s04-algebra}{Reduce to the extension over the intermediate field}{This makes $B$ an
 $E$-algebra.}
 Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and let $b\in B$ lift $f(\alpha)$.
 \proofstep{1.4-s05-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$,}
@@ -73,11 +72,10 @@ because $P'(\alpha)\ne0$.}
 \proofstep{1.4-s07-newton}{Correct the lift to a root}{For $h\in I$, the binomial theorem gives
 $P(b+h)=P(b)+P'(b)h$, because $h^2=0$. So $b+h$ is a root of $P$ for $h=-P(b)/P'(b)$, one step of
 Newton's method,}
-\proofstep{1.4-s08-unique}{The root is unique}{and for no other $h\in I$: it is the only root of
-$P$ that lifts $f(\alpha)$.}
+\proofstep{1.4-s08-unique}{The root is unique}{and for no other $h\in I$.}
 \proofstep{1.4-s09-simple}{Define the lift on a simple extension}{So $f|_{E(\alpha)}$ has exactly
 one lift that is an $E$-algebra homomorphism.}
-\proofstep{1.4-s10-overlap}{The lifts are compatible}{These lifts are compatible by uniqueness,}
+\proofstep{1.4-s10-overlap}{The lifts are compatible}{By uniqueness these lifts are compatible,}
 \proofstep{1.4-s11-primitive}{Any two elements lie in a simple extension}{and any two elements of
 $L$ lie in some $E(\alpha)$ by the primitive element theorem,}
 \proofstep{1.4-s12-glue}{Glue the lifts}{so the lifts glue to a lift of $f$.}
@@ -94,9 +92,9 @@ $\Phi:B/I\longrightarrow B$.
 \begin{proofpassage}{1.5-descend}{Proof}{The Frobenius endomorphism}
 \proofstep{1.5-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
 the map $b\mapsto b^p$ is a ring endomorphism of $B$.}
-\proofstep{1.5-s02-vanish}{The endomorphism vanishes on the ideal}{If $i\in I$, then $i^2=0$ and
-hence $i^p=0$.}
-The endomorphism therefore factors through $B/I$.
+\proofstep{1.5-s02-vanish}{The endomorphism vanishes on the ideal}{It kills $I$: if $i\in I$, then
+$i^2=0$, so $i^p=0$.}
+Hence it factors through $B/I$.
 \end{proofpassage}
 
 \begin{libraryresult}{lemma}{1.6}{Adjoining a $p$-th root}
@@ -108,10 +106,10 @@ ring homomorphism $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
 
 \begin{proofpassage}{1.6-minimal}{Proof}{The minimal polynomial}
 \proofstep{1.6-s02-irreducible}{The minimal polynomial of the new element}{The minimal polynomial
-of $a$ over $M$ divides $X^p-a^p=(X-a)^p$, so it is $(X-a)^j$ with $1\le j\le p$. Its coefficient
-$-ja$ of $X^{j-1}$ lies in $M$, and $a\notin M$, so $j=0$ in $M$, that is, $j=p$.}
+of $a$ over $M$ divides $X^p-a^p=(X-a)^p$, so it is $(X-a)^j$ for some $1\le j\le p$. Its
+coefficient of $X^{j-1}$ is $-ja\in M$; as $a\notin M$, we get $j=0$ in $M$, that is, $j=p$.}
 \proofstep{1.6-s03-extend}{Extend to the simple extension}{Hence $M(a)\cong M[X]/(X^p-a^p)$, and
-$X\mapsto b$ defines $g'$, because $b^p=g(a^p)$.}
+we may define $g'$ by $X\mapsto b$, because $b^p=g(a^p)$.}
 \end{proofpassage}
 
 \begin{theorem}[id=1.7]{Every extension of a perfect field is formally smooth}
@@ -120,7 +118,7 @@ Every field extension $L$ of a perfect field $k$ is formally smooth over $k$.
 \end{theorem}
 
 \begin{proofpassage}{1.7-lift}{Proof}{Separability and Frobenius}
-Suppose first that $k$ has characteristic zero.
+If $k$ has characteristic zero, the proof is short.
 \proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of
 $L/k$.}
 \proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{As $E=k(S)$ has
@@ -128,16 +126,16 @@ characteristic zero, the algebraic extension $L/E$ is separable,}
 \proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so \itemref{1.4}
 applies.}
 
-Now suppose that $k$ has characteristic $p>0$. The extension $L/k(S)$ may then be inseparable for every
-transcendence basis $S$, as for $\Fp(t,t^{1/p},t^{1/p^2},\dots)$, so we use the Frobenius map instead. Let
-$f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$. We construct a lift of $f$.
+Now let $k$ have characteristic $p>0$. Then $L/k(S)$ may be inseparable for every transcendence
+basis $S$, as for $\Fp(t,t^{1/p},t^{1/p^2},\dots)$, so we use the Frobenius map instead. Let
+$f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$; we construct a lift of $f$.
 \proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
 \itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
 $k=k^p\subseteq L^p$.}
-A lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$. The map
-$a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, so there is a ring homomorphism $\psi$ with
+On $L^p$ there is no choice: a lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$.
+As $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, there is a ring homomorphism $\psi$ with
 \proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
   \begin{tikzpicture}[x=3cm,y=0.95cm,>=stealth,baseline=(current bounding box.center)]
     \node (L)  at (0,1) {$L$};
@@ -158,7 +156,8 @@ $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 If $L$ is perfect, then $L^p=L$, and $\psi$ is a lift of $f$, the only one; so $L$ is then also
 formally unramified over $k$.
 
-\proofstep{1.7-s09-family}{Order the partial lifts by extension}{In general, order by extension the
+In general, we extend $\psi$ one element at a time.
+\proofstep{1.7-s09-family}{Order the partial lifts by extension}{Order by extension the
 pairs $(M,g)$ of a field $L^p\subseteq M\subseteq L$ and a lift $g:M\longrightarrow B$ of $f|_M$
 that extends $\psi$.}
 \proofstep{1.7-s10-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one,}

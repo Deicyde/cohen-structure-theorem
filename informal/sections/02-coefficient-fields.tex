@@ -1,7 +1,8 @@
-From now on, $(R,\fm,K)$ denotes a \fcnotion{IsLocalRing}{local ring} $R$ with
+We now come back to the question of the introduction: when does a complete local ring have a
+coefficient field? From now on, $(R,\fm,K)$ denotes a \fcnotion{IsLocalRing}{local ring} $R$ with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$ and
-\fcnotion{IsLocalRing.ResidueField}{residue field} $K=R/\fm$, and the quotient map
-\fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} is called the \emph{residue map}.
+\fcnotion{IsLocalRing.ResidueField}{residue field} $K=R/\fm$, and we call the quotient map
+\fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} the \emph{residue map}.
 A \emph{section} of the residue map is a ring homomorphism $s:K\longrightarrow R$ whose composite
 with it is the identity of $K$.
 
@@ -21,7 +22,8 @@ formally unramified over $k$, then $R$ has only one such coefficient field.
 \end{theorem}
 
 \begin{proofpassage}{2.2-successive}{Proof}{Successive lifting}
-\proofstep{2.2-s01-start}{Start from the identity}{Let $s_1=\id_K$.}
+We build a section one quotient $R/\fm^n$ at a time.
+\proofstep{2.2-s01-start}{Start from the identity}{Start with $s_1=\id_K$.}
 \proofstep{2.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the ideal
 ${\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has square zero, because $2n\ge n+1$,}
 \proofstep{2.2-s03-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
@@ -42,11 +44,11 @@ $s:K\longrightarrow\invlim R/\fm^n=R$,}
 residue map is $s_1=\id_K$.}
 So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is $k$-linear.
 
-Suppose that $K$ is formally unramified over $k$. Two coefficient fields that contain $k$ are the
-images of sections $s$ and $s'$ that are $k$-algebra homomorphisms.
+For uniqueness, suppose that $K$ is also formally unramified over $k$. Two coefficient fields that
+contain $k$ are the images of sections $s$ and $s'$ that are $k$-algebra homomorphisms.
 \proofstep{2.2-s06-agree}{Two sections agree modulo every power}{By induction on $n$, they agree
 modulo $\fm^n$ for every $n$: if they agree modulo $\fm^n$, then modulo $\fm^{n+1}$ they are two lifts
-of one map, so they are equal.}
+of the same map, so they are equal.}
 \proofstep{2.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
 complete, $\bigcap_n\fm^n=0$,}
 \proofstep{2.2-s08-equal}{Conclude that the sections agree}{and therefore $s=s'$.}
@@ -58,19 +60,19 @@ Suppose that \hypCompleteLocal. Then $R$ has a coefficient field.
 \end{theorem}
 
 \begin{proofpassage}{2.3-perfect}{Proof}{Reduction to a perfect field}
-Let $k\subseteq R$ be a field.
-\proofstep{2.3-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic zero,
-then $k$ is perfect, so $K$ is formally smooth over $k$ by \itemref{1.7}, and
-\itemref{2.2} gives a coefficient field.}
-\proofstep{2.3-s02-prime}{Replace the field by its prime field}{If $k$ has characteristic $p>0$, it
-need not be perfect, but its prime field $\Fp$ is.}
-\proofstep{2.3-s03-charp}{Apply the argument over the prime field}{The same argument over $\Fp$ gives
-one.}
+We need a perfect field in $R$. Let $k\subseteq R$ be a field.
+\proofstep{2.3-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic
+zero, it is perfect, so $K$ is formally smooth over $k$ by \itemref{1.7}, and \itemref{2.2}
+gives a coefficient field.}
+\proofstep{2.3-s02-prime}{Replace the field by its prime field}{In characteristic $p>0$, $k$ need
+not be perfect, but $\Fp$ is,}
+\proofstep{2.3-s03-charp}{Apply the argument over the prime field}{so we run the same argument
+over $\Fp$.}
 \end{proofpassage}
 
 \begin{examplesresult}{example}{2.4}{Two coefficient fields}
 \proofstep{2.4-s01-ring}{A power series ring over $K$}{Let $K=\Fp(t)$ and $R=\ps Kx$,} \proofstep{2.4-s02-local}{A complete local ring with residue field $K$}{a complete local ring with maximal ideal $(x)$ and residue
-field $K$.} \proofstep{2.4-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{2.4-s04-constant-term}{The constant term of $g(t+x)$}{To find another, note that if $g\in\Fp[t]$
+field $K$.} \proofstep{2.4-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{2.4-s04-constant-term}{The constant term of $g(t+x)$}{Are there others? If $g\in\Fp[t]$
 is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$,} \proofstep{2.4-s05-unit}{So $g(t+x)$ is a unit}{so it is a unit of $R$.} \proofstep{2.4-s06-section}{Extend to a ring homomorphism}{Hence
 $t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$,} \proofstep{2.4-s07-residue}{A section of the residue map}{a section of the residue map.} \proofstep{2.4-s08-image}{The image is a coefficient field}{Its image $\Fp(t+x)$ is a coefficient
 field} \proofstep{2.4-s09-not-t}{The image does not contain $t$}{that does not contain $t$, because its only element with residue $t$ is $t+x$.} \proofstep{2.4-s10-unramified}{The field is not formally unramified}{By
@@ -78,21 +80,22 @@ field} \proofstep{2.4-s09-not-t}{The image does not contain $t$}{that does not c
 $x^2$, the two sections are the lifts of \itemref{1.8} with $c=0$ and $c=1$, for $\varepsilon=x$.}
 \end{examplesresult}
 
-If $K$ is algebraic over $\Q$ or perfect of characteristic $p$, then $K$ is formally unramified over its
-prime field (see \itemref{1.4} and \itemref{1.7}), so a complete $R$ has at most one coefficient field.
+If $K$ is algebraic over $\Q$ or perfect of characteristic $p$, then $K$ is
+formally unramified over its prime field (see \itemref{1.4} and \itemref{1.7}), so a complete $R$
+has at most one coefficient field.
 
 \named\begin{examplesresult}{example}{2.5}{Completeness is needed}
 \proofstep{2.5-s01-ring}{The localization at $x^2+1$}{Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
 from~\cite[pp.~2--3]{hochster}.} \proofstep{2.5-s02-local}{A local ring containing the real numbers}{It is a local ring containing the field $\mathbb R$,} \proofstep{2.5-s03-residue}{The residue field is the complex numbers}{and its residue
 field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$.} \proofstep{2.5-s04-square}{A square root of $-1$ in $R$}{A ring homomorphism $s:\mathbb C\longrightarrow R$
-would give an element $s(i)$ of $R\subseteq\mathbb R(x)$ with square $-1$.} \proofstep{2.5-s05-none}{No rational function squares to $-1$}{There is none, since the
+would send $i$ to an element of $R\subseteq\mathbb R(x)$ with square $-1$.} \proofstep{2.5-s05-none}{No rational function squares to $-1$}{But there is none, since the
 square of a rational function is nonnegative at every real number where it is defined.} \proofstep{2.5-s06-conclusion}{No coefficient field}{So $R$ has no
 coefficient field.}
 \end{examplesresult}
 
 \begin{examplesresult}{example}{2.6}{A coefficient field of the completion}
-\proofstep{2.6-s01-exists}{The completion has a coefficient field}{By \itemref{2.3}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{2.5} has
-a coefficient field.} \proofstep{2.6-s02-u}{The element $u$}{To find one, let
+\proofstep{2.6-s01-exists}{The completion has a coefficient field}{Completing fixes this: by \itemref{2.3}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{2.5} has
+a coefficient field.} \proofstep{2.6-s02-u}{The element $u$}{Let us find one. Put
 $u=x^2+1$, so that $x^2=-(1-u)$.} \proofstep{2.6-s03-series}{The binomial series converges}{The binomial series
 $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$,} \proofstep{2.6-s04-iota}{A square root of $-1$}{and
 $\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$}

@@ -1,12 +1,12 @@
-When does a local ring $(R,\fm,K)$ contain a field? Exactly when $R$ and $K$ have the same
-characteristic. Indeed, a field $k\subseteq R$
+So far $R$ contained a field. When does a local ring $(R,\fm,K)$ contain one? Exactly when $R$ and
+$K$ have the same characteristic. Indeed, a field $k\subseteq R$
 embeds in $K$, since $k\cap\fm=0$, so $R$ and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
 then it contains $\Fp$; and if $K$ has characteristic zero, then every nonzero integer has nonzero
 image in $K$, so it is a unit of $R$, and $R$ contains $\Q$. In the remaining case $R$ has \emph{mixed characteristic}: the
 characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p^2\Z$ (some authors
 also require characteristic zero). Such a ring has no coefficient field. When $K$ is perfect, the
-ring $W(K)$ of Witt vectors takes its place, and we map it to $R$ through canonical lifts of the
-elements of $K$, built from $p^n$-th powers. Fix a prime $p$.
+ring $W(K)$ of Witt vectors takes its place, and we map it to $R$ through canonical lifts built from $p^n$-th
+powers. Fix a prime $p$.
 
 \begin{mathlibresult}{lemma}{5.1}{Congruences between $p$-th powers}
 Let $I$ be an ideal of a ring $B$ with $p\in I$, and $a,b\in B$.
@@ -22,7 +22,7 @@ $a^p-b^p=(a-b)\sum_{i=0}^{p-1}a^ib^{p-1-i}$. The first factor lies in $I^m$. Sin
 $a\equiv b\pmod I$, the second is congruent to $pb^{p-1}$ modulo $I$, so it lies in $I$.}
 \end{proofpassage}
 
-For $I^2=0$ and $m=1$, the lemma says that $b^p$ depends only on $b+I$, the fact behind
+For $I^2=0$ and $m=1$, the lemma says that $b^p$ depends only on $b+I$, which is the fact behind
 \itemref{1.5}. Iterating it in a complete ring gives canonical lifts of elements.
 
 \begin{mathlibresult}{proposition}{5.2}{Limits of $p$-power lifts}
@@ -58,7 +58,7 @@ for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}
 $z\equiv[a]\pmod{I^{n+1}}$.
 
 \begin{examplesresult}{example}{5.3}{Teichmüller representatives of the $5$-adic integers}
-\proofstep{5.3-s01-residues}{The residue field of the $5$-adic integers}{Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$.} \proofstep{5.3-s02-limit}{The representative is a limit of powers}{Then $[a]$ is the limit of
+\proofstep{5.3-s01-residues}{The residue field of the $5$-adic integers}{Let us compute some of them. Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$.} \proofstep{5.3-s02-limit}{The representative is a limit of powers}{Then $[a]$ is the limit of
 $y^{5^n}$ for any integer $y$ with residue $a$.} \proofstep{5.3-s03-two}{The representative of $2$ modulo $125$}{For $a=2$ the sequence begins $2$, $2^5=32$, $2^{25}$,
 so $[2]$ is congruent to $2$, $7$ and $57$ modulo $5$, $25$ and $125$.}
 \proofstep{5.3-s04-four}{The representative of $4$}{Since $[4]=\lim(-1)^{5^n}=-1$,} \proofstep{5.3-s05-square}{The square of the representative of $2$}{we have $[2]^2=[4]=-1$:} \proofstep{5.3-s06-root}{A square root of $-1$}{the representative $[2]$ is the square root
@@ -102,7 +102,7 @@ $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmül
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
-To map $W(S)$ to a ring $B$ that is not a ring of Witt vectors, we use the tilt of $B$.
+How do we map $W(S)$ to a ring $B$ that is not a ring of Witt vectors? We use the tilt of $B$.
 
 \begin{mathlibresult}{proposition}{5.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
@@ -145,10 +145,10 @@ commute, where the vertical maps are the reductions modulo $p$ and modulo $I$.
 \end{textresult}
 
 \begin{proofpassage}{5.7-lift}{Sketch}{Teichmüller expansions and Fontaine's map}
-Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
+First, uniqueness. Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
 $f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{5.2}, $g([a])=c^\sharp$ for the
 sequence $c_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
-$\sum_n[a_n]p^n$, so $g$ is unique. If $I=(p)$, the remark after \itemref{5.6} gives the lift
+$\sum_n[a_n]p^n$, so $g$ is unique. For existence, if $I=(p)$, the remark after \itemref{5.6} gives the lift
 $\theta\circ W(f^\flat)$. In general, fix $m$. In $B/(I^m+pB)$, where $p=0$, \itemref{5.2} makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$,
 a ring homomorphism that lifts $f$. As $p^m\in I^m$, the ring $B/I^m$ is complete for $(p)$, and
 the case $I=(p)$ lifts this homomorphism to $W(S)\longrightarrow B/I^m$. These maps are compatible
@@ -185,7 +185,7 @@ If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
 \itemref{4.1} with the coefficient field of \itemref{5.4}.
 
 \begin{examplesresult}{example}{5.10}{A ramified extension of the $p$-adic integers}
-\proofstep{5.10-s01-ring}{The ring $R$}{Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{5.10-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field
+\proofstep{5.10-s01-ring}{The ring $R$}{We end with a ramified example. Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{5.10-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field
 $\Fp$.} \proofstep{5.10-s03-surjection}{A surjection from the power series ring}{As $W(\Fp)\cong\Zp$, \itemref{5.9} makes $X\mapsto\sqrt p$ define a surjection
 $\varphi:\ps\Zp X\longrightarrow R$.} \proofstep{5.10-s04-replace}{Replace the square of the variable by $p$}{As in \itemref{4.3}, replacing $X^2$ by $p$ in every monomial
 changes a series $\sum_ja_jX^j$ by $(X^2-p)G$;} \proofstep{5.10-s05-coefficients}{The coefficients of $G$}{the

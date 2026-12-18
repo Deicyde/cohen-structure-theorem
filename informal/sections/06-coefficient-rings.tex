@@ -1,8 +1,8 @@
-Let $(R,\fm,K)$ be a complete local ring, and let $p$ be the characteristic of $K$, a prime number
-or zero. \itemref{5.9} needs $K$ to be perfect: Witt vectors exist for every $K$, but
-$W(K)/pW(K)\cong K$ only when $K$ is perfect. In general, for $p>0$, a complete discrete valuation
-ring with maximal ideal $(p)$ and residue field $K$ takes the place of $W(K)$, and the successive
-lifting of \itemref{2.2} maps it to $R$. For the proofs that this section omits, see Hochster's
+What if $K$ is not perfect? Then \itemref{5.9} does not apply: Witt vectors exist for every field,
+but $W(K)/pW(K)\cong K$ only when $K$ is perfect. Now let $(R,\fm,K)$ be a complete local ring and $p$
+the characteristic of $K$, a prime or zero. For $p>0$, a
+complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$ takes the place of
+$W(K)$, and the successive lifting of \itemref{2.2} maps it to $R$. For the proofs we omit, see Hochster's
 notes~\cite[pp.~8, 18--26]{hochster}.
 
 \begin{stacksresult}{definition}{6.1}{Coefficient rings}
@@ -11,7 +11,7 @@ $R$ is a subring $V\subseteq R$ that is a complete local ring with maximal ideal
 that the residue map sends onto $K$.}
 \end{stacksresult}
 
-There are three kinds of coefficient rings. Since $V$ is complete, every nonzero element of $V$ is
+What do coefficient rings look like? There are three kinds. Since $V$ is complete, every nonzero element of $V$ is
 a unit times a power of $p$. If $p=0$ in $R$, that is, if $R$ contains a field, then $V$ is a field,
 and the coefficient rings of $R$ are its coefficient fields. If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
 valuation ring with maximal ideal $(p)$, like $\Zp$ in $\ps\Zp X$ or in $\Zp[\sqrt p]$. Otherwise the only
@@ -60,7 +60,7 @@ ${s:C\longrightarrow R}$ that induces the identity of $K$.}
 $s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
 \end{proofpassage}
 
-The ring $C$ is determined by $K$ up to isomorphism: if $C'$ is another such ring, the sketch
+Is $C$ unique? It is determined by $K$ up to isomorphism: if $C'$ is another such ring, the sketch
 gives ${s:C\longrightarrow C'}$, which is injective, and surjective because $C'=s(C)+pC'$ and $C$ is
 complete. A coefficient ring need not be unique (\itemref{6.2}), but it is when $K$ is perfect and
 $p>0$: by the same argument, every coefficient ring $V$ is the image of the map
@@ -114,9 +114,9 @@ be one of the $x_i$, and omitting its variable gives $R\cong\ps C{X_1,\dots,X_{d
 $R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$, where $g=p-X^2$ (\itemref{5.10}). By
 \itemref{6.4}, every complete Noetherian local ring is a quotient of a complete regular local ring.
 
-Noether normalization says that a finitely generated algebra over a field $k$ is a finitely
-generated module over a subring isomorphic to a polynomial ring over $k$. Its local analogue has a
-power series ring in place of the polynomial ring.
+Finally, recall that by Noether normalization a finitely generated algebra over a field $k$ is a
+finitely generated module over a subring isomorphic to a polynomial ring over $k$. The local
+analogue has a power series ring in place of the polynomial ring.
 
 \begin{stacksresult}{theorem}{6.6}{Power series subrings}
 \proofstep{6.6-s01-finite}{Finite over a power series ring}{A complete Noetherian local domain is a

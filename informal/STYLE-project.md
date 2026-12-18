@@ -241,6 +241,21 @@ $V$ is the complete discrete valuation ring of Section 6); and "ring of Witt
 vectors", the name of Section 5, for the author's "Witt ring", which also names
 the ring of quadratic forms of a field.
 
+In version 30 the author asked to "rewrite the paper in a similar
+conversational tone", the tone of their outline for the introduction ("Consider
+some examples", "let us assume", "In order to get the sharp statement, we must
+determine"). Sections and some examples now open with the question they answer
+("Which field extensions are formally smooth?", "When does a local ring contain
+one?", "What if $K$ is not perfect?"), the text says "we" and "let us", and a
+few short questions join results ("Are there others?", "What about
+$\ker\varphi$?", "Is $C$ unique?"). Keep that tone, but keep the questions few:
+at most one where a section, an example or a proof turns, not one in every
+paragraph. The statements, the step ids and titles, and the reading notes did
+not change; only the printed text of some steps did. To keep ten pages,
+version 30 prints the title and the author with less space around them and no
+date line (the `\@maketitle` of `main.tex`), and drops a few redundant words and
+clauses.
+
 A long proof is split into lemmas where the Lean proof is. The lemmas of
 Section 1 are the declarations that TauCeti's proof of 1.7 calls:
 
