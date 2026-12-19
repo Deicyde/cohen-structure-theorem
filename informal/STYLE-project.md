@@ -38,7 +38,11 @@ together, over a base ring $R$. For an $R$-algebra $B$ and an ideal $I\subseteq 
 composition with $B\to B/I$ is a map $\Hom_R(A,B)\to\Hom_R(A,B/I)$, which the
 definition gives inline since version 26, when the author asked for it "to be
 more concise". The algebra $A$ is formally smooth if this map is always
-surjective, and formally unramified if it is always injective. Mathlib defines
+surjective, and formally unramified if it is always injective, "for all such
+choices of $B$ and $I$" (the author's words, version 37). The box ends there.
+After it comes the author's reformulation, "Equivalently, this means that
+$f:A\to B/I$ always lifts to $g:A\to B$ if $A$ is formally smooth, and lifts are
+unique when $A$ is formally unramified", and then the lifting diagram. Mathlib defines
 both notions by differentials, so each term in the definition is marked with
 the Lean theorem that proves the two forms equivalent, and the card beside it
 shows that theorem:
@@ -343,6 +347,24 @@ paragraph of Section 5 proves it in prose, so the sentence cites "(Section 5)".
 At the author's request the sentence reads "$R$ \emph{always} has a coefficient
 field", with the emphasis they marked.
 
+In version 37 the author suggested ending Definition 1.1 with "it is always
+injective, for all such choices of B, I", followed by a new paragraph:
+"Equivalently, this means that f : A -> B/I always lifts A->B if A is formally
+smooth, and lifts are unique when A is formally ramified. [Show diagram]".
+"Ramified" is a slip for "unramified", and the text says "unramified". The
+definition now ends "for all such choices of $B$ and $I$", and its box ends
+there. The reformulation and the diagram follow the box as ordinary text. I
+tried three ways of keeping them inside the box:
+- with the paragraph break, the definition broke across pages 1 and 2;
+- without it, the definition moved to page 2 and the paper ran to eleven pages;
+- a shorter "Equivalently, $f$ ..." fit in ten pages but left seven empty lines
+  at the foot of page 1.
+
+Outside the box, the author's words fit. Page 1 ends with the definition, 2.3
+lines short of the foot. Page 2 opens with the reformulation and the diagram,
+which stay together, since the diagram environment forbids a page break before
+itself.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -363,7 +385,8 @@ could be a fourth lemma, at the cost of about four lines.
 1. Open with one step of Newton's method along an ideal of square zero, and
    ask when homomorphisms lift along such ideals; do not anticipate Section 2.
    Define formal smoothness and formal unramifiedness in one numbered
-   definition (1.1), as above, and end it with the lifting diagram. The
+   definition (1.1), as above, and follow it with the author's reformulation
+   and the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
    sentence of its own. Polynomial algebras (1.2), formally smooth but not
    formally unramified, and $R[X]/(X^2)$ (1.3), neither, are the examples; in
@@ -575,7 +598,7 @@ it makes unnecessary, and keep the paper within ten pages.
 
 | Where | Diagram |
 | --- | --- |
-| Definition 1.1 | The lifting triangle |
+| After Definition 1.1 | The lifting triangle |
 | Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
 | Proof of 2.2 | One inductive step: the triangle of 1.1 with $K$, $R/\fm^{n+1}$ and $R/\fm^n$, and the dashed lift $s_{n+1}$ of $s_n$ |
 | Proof of 4.1 | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$ and the surjection $\varphi$: the two parts of the proof are its two arrows into $R$ |

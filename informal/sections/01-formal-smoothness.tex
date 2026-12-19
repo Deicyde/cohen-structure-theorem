@@ -10,8 +10,11 @@ $R$-algebra homomorphisms. We call $A$
 \fcnotion[Formal smoothness and infinitesimal lifting]{Algebra.FormallySmooth.iff_comp_surjective}{\emph{formally
 smooth}} over $R$ if this map is always surjective, and
 \fcnotion[Formal unramifiedness and uniqueness of lifts]{Algebra.FormallyUnramified.iff_comp_injective}{\emph{formally
-unramified}} if it is always injective. So every $f$ has a lift $g$ in the first case, at most one in
-the second:
+unramified}} if it is always injective, for all such choices of $B$ and $I$.
+\end{textresult}
+
+Equivalently, this means that $f:A\longrightarrow B/I$ always lifts to $g:A\longrightarrow B$ if $A$ is
+formally smooth, and lifts are unique when $A$ is formally unramified:
 \begin{diagram}
 \begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
   \node (A) at (0,0) {$A$};
@@ -22,7 +25,6 @@ the second:
   \draw[->,dashed] (A) -- node[above left] {$\scriptstyle g$} (B);
 \end{tikzpicture}
 \end{diagram}
-\end{textresult}
 
 \begin{examplesresult}{example}{1.2}{Polynomial algebras}
 \proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
