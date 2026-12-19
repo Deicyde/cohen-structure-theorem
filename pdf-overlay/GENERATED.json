@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "dddba6c8f95b3a913c1ce779c978d7464148bffced02ce2788e8b9332f91c31f"
+      "sha256": "e94246535a52bacc1f8fb4347fdd1f0a610828610ede3cc03bb708bc6d1a1430"
     },
     "count": 236,
     "directory": "annotations",
     "export": {
-      "commit": "22496dd8facedad9d59b3d383a784299fc36e67c",
+      "commit": "295df73e641d4c726c037470b28918bbb712913c",
       "convention": "informal-markers",
       "source_id": "cohen-structure-theorem",
       "lean": {
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "f106c50fe6c7c7e956a74c3dd462d5c732c4ab0f8a4a8c125c6369b1e279e45f"
+        "sha256": "f83f038b53193636efb179010141eae488e301e606ad278240191b73ecabf775"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "515628c5482f77d5016ed239e34971861423a3b160b8ce6976ad1b013988172c"
+        "sha256": "c26d388eeddfcc330d16f59affdba353a28fbd296fcc38af7f4a4db5e8bac2d6"
       },
       {
         "path": "informal/notation.sty",
@@ -232,6 +232,6 @@
         "sha256": "0f3ba61ca9f7d7b529cb12889871b4c3887ee811141296c9fbbf4bd7f794c3f0"
       }
     ],
-    "manifest_sha256": "98f9fc02514f6de93bb7dd3ed185f96985b860bd1a5495bda42f99defdd5861f"
+    "manifest_sha256": "9fdbee0cac335dfdc2bcbb7b83612511a6ebcec3c0dbade9fc1bbc0c1f8c8add"
   }
 }
