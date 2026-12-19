@@ -1,0 +1,85 @@
+{
+  "id": "proof-1.3-s04-homomorphism",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.115196, 0.647885, 0.767157, 0.017519]
+      },
+      "title": "The homomorphism with these values is a lift",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.647885, 0.882353, 0.647885, 0.882353, 0.665404, 0.115196, 0.665404]
+          ],
+          "region": "proof-1.3-s04-homomorphism@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.PolynomialLifts.exists_lift",
+        "lines": [49, 52],
+        "module": "CohenExamples.PolynomialLifts"
+      },
+      "title": "The homomorphism with these values is a lift",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.3-s04-homomorphism-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L49-L52",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PolynomialLifts.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The $R$-algebra homomorphism $g$ with $g(X_j)=b_j$ lifts $f$: its composite with $B\\to B/I$ agrees with $f$ on the variables, so it is $f$.",
+            "declaration": "CohenExamples.PolynomialLifts.exists_lift",
+            "lines": [45, 52],
+            "notation": [
+              {
+                "lean": "aeval b",
+                "math": "$g$"
+              },
+              {
+                "lean": "(Ideal.Quotient.mkₐ R I).comp g = f",
+                "math": "$g$ lifts $f$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 49,
+            "text": "  -- The homomorphism `g` with `g (X j) = b j` lifts `f`: its composite with `B → B ⧸ I` agrees\n  -- with `f` on every variable.\n  refine ⟨aeval b, algHom_ext fun j ↦ ?_⟩\n  simp [hb]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "proof-1.14-s01-perfect",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.668245, 0.77451, 0.036301]
+      },
+      "title": "A perfect subfield lies in a coefficient field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.250188, 0.668245, 0.887255, 0.668245, 0.887255, 0.686711, 0.250188, 0.686711],
+            [0.112745, 0.686711, 0.238576, 0.686711, 0.238576, 0.704546, 0.112745, 0.704546]
+          ],
+          "region": "proof-1.14-s01-perfect@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.exists_isCoefficientField_le",
+        "lines": [54, 63],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "A perfect subfield lies in a coefficient field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s01-perfect-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L54-L63",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Theorem 1.8 makes the residue field formally smooth over $k$, and Theorem 1.2 then gives a $k$-algebra section of the residue map.",
+            "conclusion": "If $k$ is a perfect field and $R$ a complete local $k$-algebra, then some coefficient field of $R$ contains the image of $k$.",
+            "declaration": "CohenExamples.ImperfectSubfield.exists_isCoefficientField_le",
+            "lines": [54, 63],
+            "notation": []
+          },
+          "snippet": {
+            "line": 54,
+            "text": "theorem exists_isCoefficientField_le :\n    ∃ F : Subring R, IsCoefficientField F ∧ (algebraMap k R).range ≤ F := by\n  -- Theorem 1.8: the residue field is formally smooth over the perfect field `k`\n  have : Algebra.FormallySmooth k (ResidueField R) := TauCeti.formallySmooth_of_perfectField\n  -- Theorem 1.2: so the residue map has a `k`-algebra section\n  let s := TauCeti.residueFieldSection k R\n  refine ⟨s.toRingHom.range, isCoefficientField_range (TauCeti.residue_residueFieldSection k R),\n    ?_⟩\n  rintro _ ⟨c, rfl⟩\n  exact ⟨algebraMap k _ c, s.commutes c⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

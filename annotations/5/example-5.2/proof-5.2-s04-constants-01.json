@@ -1,0 +1,112 @@
+{
+  "id": "proof-5.2-s04-constants",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.29577, 0.77451, 0.033459]
+      },
+      "title": "The constants are a coefficient ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.669966, 0.29577, 0.887255, 0.29577, 0.887255, 0.312973, 0.669966, 0.312973],
+            [0.112745, 0.312973, 0.156015, 0.312973, 0.156015, 0.329229, 0.112745, 0.329229]
+          ],
+          "region": "proof-5.2-s04-constants@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.IsCoefficientRing",
+        "lines": [60, 71],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "Coefficient rings",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s04-constants-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L60-L71",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Definition 5.1: a subring $V$ of $R$ is a coefficient ring if it is a complete local ring with maximal ideal $V\\cap\\mathfrak m=pV$ that the residue map sends onto $K$.",
+            "declaration": "CohenExamples.IsCoefficientRing",
+            "lines": [60, 71],
+            "notation": []
+          },
+          "snippet": {
+            "line": 60,
+            "text": "structure IsCoefficientRing (V : Subring R) : Prop where\n  /-- `V` is a local ring. -/\n  isLocalRing : IsLocalRing V\n  /-- The maximal ideal of `V` is `V ∩ 𝔪`. -/\n  maximalIdeal_eq_comap : maximalIdeal V = (maximalIdeal R).comap V.subtype\n  /-- `V ∩ 𝔪 = pV`, where `p` is the characteristic of the residue field. -/\n  comap_eq_span :\n    (maximalIdeal R).comap V.subtype = Ideal.span {(ringChar (ResidueField R) : V)}\n  /-- `V` is complete for its maximal ideal. -/\n  isAdicComplete : IsAdicComplete (maximalIdeal V) V\n  /-- The residue map sends `V` onto the residue field. -/\n  surjective_residue : Function.Surjective fun v : V ↦ residue R v"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_C",
+        "lines": [229, 232],
+        "module": "CohenExamples.TwoCoefficientRings"
+      },
+      "title": "The constants",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.2-s04-constants-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L229-L232",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientRings.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$C$, embedded in $R$ as the constants, is a coefficient ring of $R$.",
+            "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_C",
+            "lines": [229, 232],
+            "notation": []
+          },
+          "snippet": {
+            "line": 229,
+            "text": "theorem isCoefficientRing_range_C :\n    IsCoefficientRing (PowerSeries.C : RingC p →+* RingR p).range :=\n  isCoefficientRing_range (maximalIdeal_ringC_eq_span_ringChar p) _ fun _ ↦\n    PowerSeries.constantCoeff_C _"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The constants $C\\subseteq R$ satisfy Definition 5.1."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

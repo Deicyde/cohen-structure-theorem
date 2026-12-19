@@ -4,13 +4,13 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.518175, 0.582229, 0.075285, 0.017519]
+        "page": 2,
+        "rect": [0.480324, 0.28851, 0.075225, 0.019255]
       },
       "title": "local ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
-          "region": "notion:IsLocalRing@p003"
+          "region": "notion:IsLocalRing@p002"
         }
       }
     }
@@ -42,8 +42,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       }
     }
   }

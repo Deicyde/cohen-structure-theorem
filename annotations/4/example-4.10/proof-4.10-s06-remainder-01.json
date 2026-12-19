@@ -1,0 +1,78 @@
+{
+  "id": "proof-4.10-s06-remainder",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.756629, 0.77451, 0.059343]
+      },
+      "title": "The remainder and its image",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.812679, 0.756629, 0.887255, 0.756629, 0.887255, 0.776358, 0.812679, 0.776358],
+            [0.112745, 0.776357, 0.887255, 0.776357, 0.887255, 0.794981, 0.112745, 0.794981],
+            [0.112745, 0.794981, 0.248802, 0.794981, 0.248802, 0.815972, 0.112745, 0.815972]
+          ],
+          "region": "proof-4.10-s06-remainder@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.RamifiedExtension.exists_sub_mem_span",
+        "lines": [332, 343],
+        "module": "CohenExamples.RamifiedExtension"
+      },
+      "title": "The remainder and its image",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.10-s06-remainder-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L332-L343",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Every series is congruent modulo $X^2-p$ to some $a+bX$ with $a,b\\in\\mathbb Z_p$; and $\\varphi(a+bX)=a+b\\sqrt p$, which is $0$ only if $a=b=0$.",
+            "declaration": "CohenExamples.RamifiedExtension.exists_sub_mem_span",
+            "lines": [332, 343],
+            "notation": []
+          },
+          "snippet": {
+            "line": 332,
+            "text": "theorem exists_sub_mem_span (φ : ℤ_[p]⟦X⟧ →+* PadicIntSqrt p) (hC : φ.comp C = ι)\n    (hX : φ X = sqrtP p) :\n    (∀ F : ℤ_[p]⟦X⟧, ∃ a b : ℤ_[p], F - (C a + C b * X) ∈ Ideal.span {X ^ 2 - C (p : ℤ_[p])}) ∧\n      ∀ a b : ℤ_[p], φ (C a + C b * X) = ι a + ι b * sqrtP p ∧\n        (ι a + ι b * sqrtP p = 0 ↔ a = 0 ∧ b = 0) := by\n  have hφC (c : ℤ_[p]) : φ (C c) = ι c := RingHom.congr_fun hC c\n  refine ⟨fun F ↦ ⟨∑' i, coeff (2 * i) F * (p : ℤ_[p]) ^ i,\n      ∑' i, coeff (2 * i + 1) F * (p : ℤ_[p]) ^ i,\n      Ideal.mem_span_singleton.2 ⟨quotientSeries p F, by linear_combination (eq_mul_add p F).2.2⟩⟩,\n    fun a b ↦ ⟨by rw [map_add, map_mul, hφC, hφC, hX], eq_zero_of_add_mul_eq_zero p, ?_⟩⟩\n  rintro ⟨rfl, rfl⟩\n  simp"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

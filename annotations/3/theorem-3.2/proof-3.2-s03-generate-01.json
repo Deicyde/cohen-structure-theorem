@@ -1,0 +1,80 @@
+{
+  "id": "proof-3.2-s03-generate",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.60144, 0.090278, 0.24902, 0.020991]
+      },
+      "title": "The images of the variables generate the maximal ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.60144, 0.090278, 0.85046, 0.090278, 0.85046, 0.111269, 0.60144, 0.111269]
+          ],
+          "region": "proof-3.2-s03-generate@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [173, 173],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "The images of the variables generate the maximal ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.2-s03-generate-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L173-L173",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The variables are sent to the chosen generators of $\\mathfrak m$.",
+            "declaration": "exists_surjective_mvPowerSeries_spanFinrank",
+            "lines": [164, 173],
+            "notation": [
+              {
+                "lean": "hX",
+                "math": "$\\varphi(X_i)=x_i$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 173,
+            "text": "  exact ⟨s, hs, φ, hφ, hC, by rwa [funext hX]⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

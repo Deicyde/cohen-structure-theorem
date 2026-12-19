@@ -1,0 +1,76 @@
+{
+  "id": "proof-3.4-s02-field",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.334341, 0.389836, 0.26621, 0.017045]
+      },
+      "title": "A coefficient field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.334341, 0.389836, 0.600551, 0.389836, 0.600551, 0.406881, 0.334341, 0.406881]
+          ],
+          "region": "proof-3.4-s02-field@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.isCoefficientField_coefficientField",
+        "lines": [478, 486],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "A coefficient field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.4-s02-field-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L478-L486",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb R+\\mathbb R\\iota$ is a coefficient field of $\\widehat R$ (Example 1.13).",
+            "declaration": "CohenExamples.CompletionXSqAddOne.isCoefficientField_coefficientField",
+            "lines": [478, 486],
+            "notation": []
+          },
+          "snippet": {
+            "line": 478,
+            "text": "theorem isCoefficientField_coefficientField : IsCoefficientField coefficientField := by\n  constructor\n  · rintro ⟨_, c, rfl⟩ ⟨_, d, rfl⟩ h\n    obtain rfl : c = d := ((residue CompletionXSqAddOne).comp ofComplex.toRingHom).injective h\n    rfl\n  · intro w\n    obtain ⟨z, rfl⟩ := residue_surjective w\n    obtain ⟨c, hc⟩ := exists_ofComplex_sub_mem z\n    exact ⟨⟨ofComplex c, c, rfl⟩, (Ideal.Quotient.eq.mpr hc).symm⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

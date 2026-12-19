@@ -1,0 +1,117 @@
+{
+  "id": "proof-3.4-s05-powers",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.406881, 0.77451, 0.039142]
+      },
+      "title": "The powers of $u$ are not zero",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.851184, 0.406881, 0.887255, 0.406881, 0.887255, 0.42582, 0.851184, 0.42582],
+            [0.112745, 0.425821, 0.245784, 0.425821, 0.245784, 0.446023, 0.112745, 0.446023]
+          ],
+          "region": "proof-3.4-s05-powers@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.toCompletion_X",
+        "lines": [104, 105],
+        "module": "CohenExamples.ComplexPowerSeries"
+      },
+      "title": "The image of $X$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.4-s05-powers-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L104-L105",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ComplexPowerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\varphi(X)=u$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.toCompletion_X",
+            "lines": [104, 105],
+            "notation": [
+              {
+                "lean": "toCompletion",
+                "math": "$\\varphi$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 104,
+            "text": "theorem toCompletion_X : toCompletion PowerSeries.X = u :=\n  exists_surjective_ringHom.choose_spec.2.2.2"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.u_pow_ne_zero",
+        "lines": [108, 124],
+        "module": "CohenExamples.ComplexPowerSeries"
+      },
+      "title": "Powers of $u$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.4-s05-powers-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L108-L124",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ComplexPowerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$u^j\\ne0$ in $\\widehat R$, since $R\\to\\widehat R$ is injective and $R$ is a domain.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.u_pow_ne_zero",
+            "lines": [108, 124],
+            "notation": []
+          },
+          "snippet": {
+            "line": 108,
+            "text": "theorem u_pow_ne_zero (j : ℕ) : u ^ j ≠ 0 := by\n  have hinj : Function.Injective (algebraMap LocalizationXSqAddOne CompletionXSqAddOne) := by\n    intro a b h\n    apply AdicCompletion.of_injective (maximalIdeal LocalizationXSqAddOne) LocalizationXSqAddOne\n    simpa only [AdicCompletion.algebraMap_apply, Algebra.algebraMap_self, RingHom.id_apply]\n      using h\n  have hu : LocalizationXSqAddOne.u ≠ 0 := by\n    have hX : (Polynomial.X ^ 2 + 1 : Polynomial ℝ) ≠ 0 := fun h ↦ by\n      simpa using congrArg (Polynomial.eval 0) h\n    have : LocalizationXSqAddOne.u =\n        algebraMap (Polynomial ℝ) LocalizationXSqAddOne (Polynomial.X ^ 2 + 1) := by\n      simp [LocalizationXSqAddOne.u, LocalizationXSqAddOne.x]\n    rw [this]\n    exact (map_ne_zero_iff _ (IsLocalization.injective LocalizationXSqAddOne\n      idealXSqAddOne.primeCompl_le_nonZeroDivisors)).mpr hX\n  rw [u, ← map_pow]\n  exact (map_ne_zero_iff _ hinj).mpr (pow_ne_zero j hu)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\varphi(X^j)=u^j\\ne0$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

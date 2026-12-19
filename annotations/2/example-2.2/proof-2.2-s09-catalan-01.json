@@ -1,0 +1,81 @@
+{
+  "id": "proof-2.2-s09-catalan",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.301024, 0.575758, 0.4055, 0.018624]
+      },
+      "title": "Its coefficients are Catalan numbers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.301024, 0.575758, 0.706524, 0.575758, 0.706524, 0.594382, 0.301024, 0.594382]
+          ],
+          "region": "proof-2.2-s09-catalan@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.coeff_succ_catalanSolution",
+        "lines": [263, 266],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "Its coefficients are Catalan numbers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s09-catalan-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L263-L266",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The coefficient of $X^{n+1}$ in $F$ is $(-1)^nC_n$.",
+            "declaration": "CohenExamples.SuccessiveApproximation.coeff_succ_catalanSolution",
+            "lines": [263, 266],
+            "notation": [
+              {
+                "lean": "catalan n",
+                "math": "$C_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 263,
+            "text": "theorem coeff_succ_catalanSolution (n : ℕ) :\n    coeff (n + 1) (catalanSolution K) = (-1) ^ n * catalan n := by\n  rw [catalanSolution, coeff_succ_X_mul, coeff_rescale, coeff_map, catalanSeries_coeff]\n  rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

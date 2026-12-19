@@ -1,0 +1,76 @@
+{
+  "id": "proof-1.14-s09-none",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.162268, 0.755682, 0.257483, 0.016572]
+      },
+      "title": "No coefficient field contains $k$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.162268, 0.755682, 0.419751, 0.755682, 0.419751, 0.772254, 0.162268, 0.772254]
+          ],
+          "region": "proof-1.14-s09-none@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_exists_isCoefficientField_le",
+        "lines": [146, 149],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "No coefficient field contains $k$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s09-none-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L146-L149",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "No coefficient field of $R$ contains $k$, since it would contain $t$.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_exists_isCoefficientField_le",
+            "lines": [146, 149],
+            "notation": []
+          },
+          "snippet": {
+            "line": 146,
+            "text": "theorem not_exists_isCoefficientField_le :\n    ¬ ∃ F : Subring (RatFunc (ZMod p))⟦X⟧, IsCoefficientField F ∧ (fieldEmbedding p).range ≤ F := by\n  rintro ⟨F, hF, hk⟩\n  exact t_notMem p hF (hk ⟨RatFunc.X, fieldEmbedding_X p⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

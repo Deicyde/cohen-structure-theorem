@@ -1,0 +1,92 @@
+{
+  "id": "proof-4.5-s05-series",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.594066, 0.77451, 0.035038]
+      },
+      "title": "Teichmüller expansions",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.489625, 0.594066, 0.887255, 0.594066, 0.887255, 0.610322, 0.489625, 0.610322],
+            [0.112745, 0.610322, 0.887255, 0.610322, 0.887255, 0.612532, 0.112745, 0.612532],
+            [0.112745, 0.612532, 0.544777, 0.612532, 0.544777, 0.629104, 0.112745, 0.629104]
+          ],
+          "region": "proof-4.5-s05-series@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff",
+        "lines": [92, 94],
+        "module": "Mathlib.RingTheory.WittVector.TeichmullerSeries"
+      },
+      "title": "Teichmüller expansions",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.5-s05-series-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L92-L94",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/WittVector/TeichmullerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "This is the existence of the expansion. The entries of a Witt vector are the powers $a_i^{p^i}$ of the coefficients of its expansion.",
+            "conclusion": "The element $w$ is congruent modulo $p^{n+1}$ to $\\sum_{i\\le n}[a_i]p^i$, where $a_i$ is the $p^i$-th root of the $i$-th entry of $w$.",
+            "declaration": "WittVector.dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff",
+            "lines": [92, 110],
+            "notation": [
+              {
+                "lean": "teichmuller p a",
+                "math": "$[a]$"
+              },
+              {
+                "lean": "((frobeniusEquiv R p).symm ^ i) a",
+                "math": "$a^{1/p^i}$"
+              },
+              {
+                "lean": "x.coeff i",
+                "math": "The $i$-th entry of $w$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem dvd_sub_sum_teichmuller_iterateFrobeniusEquiv_coeff (x : 𝕎 R) (n : ℕ) :\n    (p : 𝕎 R) ^ (n + 1) ∣ x - ∑ (i ≤ n), (teichmuller p\n        (((_root_.frobeniusEquiv R p).symm ^ i) (x.coeff i)) * p ^ i) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

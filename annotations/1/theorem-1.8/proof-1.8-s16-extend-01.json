@@ -1,0 +1,94 @@
+{
+  "id": "proof-1.8-s16-extend",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.112745, 0.779987, 0.77451, 0.035828]
+      },
+      "title": "Adjoin the new element",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.863958, 0.779987, 0.887255, 0.779987, 0.887255, 0.797032, 0.863958, 0.797032],
+            [0.112745, 0.797033, 0.583058, 0.797033, 0.583058, 0.815815, 0.112745, 0.815815]
+          ],
+          "region": "proof-1.8-s16-extend@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [241, 241],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Adjoin the new element",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s16-extend-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L241-L241",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`PartialLift.exists_le_of_pow_mem` is the lemma on adjoining a $p$-th root.",
+            "conclusion": "The partial lift $g$ extends to $M(a)$, with value $b$ at $a$.",
+            "declaration": "exists_comp_eq_of_charP",
+            "lines": [219, 246],
+            "notation": [
+              {
+                "lean": "φ",
+                "math": "$(M,g)$"
+              },
+              {
+                "lean": "φ'",
+                "math": "$(M(a),g')$"
+              },
+              {
+                "lean": "hbp",
+                "math": "$g(a^p)=b^p$"
+              },
+              {
+                "lean": "hφ'a",
+                "math": "$g'(a)=b$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 241,
+            "text": "    obtain ⟨φ', hφφ', hcarrier, ha', hφ'a⟩ := PartialLift.exists_le_of_pow_mem p φ ha hap hbp"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

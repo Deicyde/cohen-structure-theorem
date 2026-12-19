@@ -1,0 +1,157 @@
+{
+  "id": "proof-1.13-s04-iota",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.562658, 0.77451, 0.041035]
+      },
+      "title": "A square root of $-1$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.637298, 0.562658, 0.887255, 0.562658, 0.887255, 0.583334, 0.637298, 0.583334],
+            [0.112745, 0.583333, 0.240779, 0.583333, 0.240779, 0.603693, 0.112745, 0.603693]
+          ],
+          "region": "proof-1.13-s04-iota@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.invSqrtCoeff_zero_one_two",
+        "lines": [60, 62],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The first coefficients",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s04-iota-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L60-L62",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$c_0=1$, $c_1=1/2$ and $c_2=3/8$.",
+            "declaration": "CohenExamples.invSqrtCoeff_zero_one_two",
+            "lines": [60, 62],
+            "notation": []
+          },
+          "snippet": {
+            "line": 60,
+            "text": "theorem invSqrtCoeff_zero_one_two :\n    invSqrtCoeff 0 = 1 ∧ invSqrtCoeff 1 = 1 / 2 ∧ invSqrtCoeff 2 = 3 / 8 := by\n  refine ⟨?_, ?_, ?_⟩ <;> norm_num [invSqrtCoeff, Nat.centralBinom, Nat.choose]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.invSqrtOneSubU",
+        "lines": [391, 392],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The sum",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s04-iota-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L391-L392",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$y=(1-u)^{-1/2}$ is the sum of the series.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.invSqrtOneSubU",
+            "lines": [391, 392],
+            "notation": [
+              {
+                "lean": "invSqrtOneSubU",
+                "math": "$(1-u)^{-1/2}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 391,
+            "text": "noncomputable def invSqrtOneSubU : CompletionXSqAddOne :=\n  exists_sub_sum_mem.choose"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.sqrtNegOne",
+        "lines": [412, 413],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "Its product with $x$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s04-iota-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L412-L413",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\iota=x(1-u)^{-1/2}$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.sqrtNegOne",
+            "lines": [412, 413],
+            "notation": [
+              {
+                "lean": "sqrtNegOne",
+                "math": "$\\iota$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 412,
+            "text": "noncomputable def sqrtNegOne : CompletionXSqAddOne :=\n  x * invSqrtOneSubU"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\iota=x(1-u)^{-1/2}$, where the series begins $1+\\frac12u+\\frac38u^2$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "proof-3.3-s14-presentation",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.467542, 0.345644, 0.258173, 0.020202]
+      },
+      "title": "The presentation of $R$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.467542, 0.345644, 0.725715, 0.345644, 0.725715, 0.365846, 0.467542, 0.365846]
+          ],
+          "region": "proof-3.3-s14-presentation@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.Cusp.ker_phi",
+        "lines": [507, 519],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The kernel",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.3-s14-presentation-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L507-L519",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\ker\\varphi=(Y^2-X^3)$.",
+            "declaration": "CohenExamples.Cusp.ker_phi",
+            "lines": [507, 519],
+            "notation": []
+          },
+          "snippet": {
+            "line": 507,
+            "text": "theorem ker_phi :\n    RingHom.ker (phi K) = Ideal.span {MvPowerSeries.X 1 ^ 2 - MvPowerSeries.X 0 ^ 3} := by\n  refine le_antisymm (fun F hF ↦ ?_)\n    (Ideal.span_le.mpr (Set.singleton_subset_iff.mpr (cusp_mem_ker_phi K)))\n  rw [RingHom.mem_ker] at hF\n  have hdiv := eq_mul_add K F\n  have hcusp := cusp_mem_ker_phi K\n  rw [RingHom.mem_ker] at hcusp\n  have h0 : phi K (toX K (rem K F 0) + MvPowerSeries.X 1 * toX K (rem K F 1)) = 0 := by\n    rwa [hdiv, add_assoc, map_add, map_mul, hcusp, zero_mul, zero_add] at hF\n  obtain ⟨h₀, h₁⟩ := eq_zero_of_phi_eq_zero K h0\n  rw [hdiv, h₀, h₁, map_zero, mul_zero, add_zero, add_zero]\n  exact Ideal.mul_mem_right _ _ (Ideal.mem_span_singleton_self _)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.Cusp.equivQuotient",
+        "lines": [522, 526],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "The isomorphism",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.3-s14-presentation-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L522-L526",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R\\cong K[[X,Y]]/(Y^2-X^3)$.",
+            "declaration": "CohenExamples.Cusp.equivQuotient",
+            "lines": [522, 526],
+            "notation": []
+          },
+          "snippet": {
+            "line": 522,
+            "text": "noncomputable def equivQuotient :\n    cusp K ≃+* MvPowerSeries (Fin 2) K ⧸\n      Ideal.span {(MvPowerSeries.X 1 ^ 2 - MvPowerSeries.X 0 ^ 3 : MvPowerSeries (Fin 2) K)} :=\n  (RingHom.quotientKerEquivOfSurjective (phi_surjective K)).symm.trans\n    (Ideal.quotEquivOfEq (ker_phi K))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\ker\\varphi=(Y^2-X^3)$, so $R\\cong K[[X,Y]]/(Y^2-X^3)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

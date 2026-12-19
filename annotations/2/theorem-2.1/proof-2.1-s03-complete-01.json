@@ -1,0 +1,86 @@
+{
+  "id": "proof-2.1-s03-complete",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.227904, 0.77451, 0.03709]
+      },
+      "title": "Completeness defines the value of a power series",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.533989, 0.227904, 0.887255, 0.227904, 0.887255, 0.246528, 0.533989, 0.246528],
+            [0.112745, 0.246528, 0.45349, 0.246528, 0.45349, 0.264994, 0.112745, 0.264994]
+          ],
+          "region": "proof-2.1-s03-complete@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [342, 346],
+        "module": "TauCeti.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Completeness defines the value of a power series",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.1-s03-complete-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L342-L346",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean works with topologies. It gives $R$ the $I$-adic topology, in which a sequence converges to $r$ when its terms are eventually congruent to $r$ modulo each $I^m$, and $A$ the discrete topology. That $R$ is complete gives the limit $\\varphi(F)$ of the values $\\eta(F_m)$, and that it is Hausdorff makes the limit unique. The text says the same with congruences.",
+            "conclusion": "In the $I$-adic topology, completeness for $I$ means that $R$ is complete and Hausdorff.",
+            "declaration": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+            "lines": [336, 354],
+            "notation": [
+              {
+                "lean": "UniformSpace A := ⊥",
+                "math": "The discrete topology on $A$"
+              },
+              {
+                "lean": "hI",
+                "math": "The topology on $R$ is $I$-adic"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 342,
+            "text": "  let : WithIdeal R := ⟨I⟩\n  let : UniformSpace A := ⊥\n  -- The topology that `WithIdeal` puts on `R` is by definition `I.adicTopology`.\n  have hI : IsAdic I := rfl\n  obtain ⟨_, _⟩ := hI.isAdicComplete_iff.mp ‹_›"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

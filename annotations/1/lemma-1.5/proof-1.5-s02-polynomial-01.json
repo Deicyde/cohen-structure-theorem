@@ -1,0 +1,87 @@
+{
+  "id": "proof-1.5-s02-polynomial",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.876578, 0.77451, 0.039458]
+      },
+      "title": "Lift on the polynomial algebra",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.703033, 0.876578, 0.887255, 0.876578, 0.887255, 0.897254, 0.703033, 0.897254],
+            [0.112745, 0.897254, 0.285755, 0.897254, 0.285755, 0.916036, 0.112745, 0.916036]
+          ],
+          "region": "proof-1.5-s02-polynomial@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
+        "lines": [28, 29],
+        "module": "Mathlib.RingTheory.Smooth.Field"
+      },
+      "title": "Lift on the polynomial algebra",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.5-s02-polynomial-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L28-L29",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Algebraic independence identifies $k[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.3.",
+            "conclusion": "The polynomial algebra $k[S]$ is formally smooth over $k$.",
+            "declaration": "Algebra.FormallySmooth.adjoin_of_algebraicIndependent",
+            "lines": [25, 33],
+            "notation": [
+              {
+                "lean": "adjoin K (Set.range v)",
+                "math": "$k[S]$"
+              },
+              {
+                "lean": "hb.aevalEquiv",
+                "math": "The isomorphism from the polynomial ring"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 28,
+            "text": "  have : Algebra.FormallySmooth K (adjoin K (Set.range v)) :=\n    .of_equiv hb.aevalEquiv"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

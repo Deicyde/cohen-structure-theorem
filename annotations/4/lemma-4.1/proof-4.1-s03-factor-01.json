@@ -1,0 +1,91 @@
+{
+  "id": "proof-4.1-s03-factor",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.690025, 0.77451, 0.040878]
+      },
+      "title": "Factor the difference of the powers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.171048, 0.690025, 0.887255, 0.690025, 0.887255, 0.712752, 0.171048, 0.712752],
+            [0.112745, 0.712753, 0.565845, 0.712753, 0.565845, 0.730903, 0.112745, 0.730903]
+          ],
+          "region": "proof-4.1-s03-factor@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "SModEq.pow_mul_of_le",
+        "lines": [22, 32],
+        "module": "Mathlib.LinearAlgebra.SModEq.Pow"
+      },
+      "title": "Factor the difference of the powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.1-s03-factor-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L22-L32",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/LinearAlgebra/SModEq/Pow.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean proves the statement for every ideal $J\\subseteq I$; `pow_add_one` is the case $J=I^m$.",
+            "conclusion": "If $x\\equiv y$ modulo an ideal $J\\subseteq I$, then $x^p\\equiv y^p$ modulo $JI$.",
+            "declaration": "SModEq.pow_mul_of_le",
+            "lines": [22, 32],
+            "notation": [
+              {
+                "lean": "J",
+                "math": "$I^m$"
+              },
+              {
+                "lean": "Commute.mul_neg_geom_sum₂",
+                "math": "$a^p-b^p=(a-b)\\sum_ia^ib^{p-1-i}$"
+              },
+              {
+                "lean": "h₂",
+                "math": "$p=0$ in $B/I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 22,
+            "text": "theorem pow_mul_of_le {x y : R} (h : x ≡ y [SMOD J]) (hJI : J ≤ I) :\n    x ^ p ≡ y ^ p [SMOD J * I] := by\n  have h₁ := idealQuotientMk.mp <| h.mono hJI\n  rw [SModEq.sub_mem] at h ⊢\n  rw [← Commute.mul_neg_geom_sum₂ (.all _ _)]\n  refine Ideal.mul_mem_mul h ?_\n  have h₂ : (p : R ⧸ I) = 0 := by simpa using Ideal.Quotient.eq_zero_iff_mem.mpr hpI\n  simp only [← Ideal.Quotient.eq_zero_iff_mem, map_sum, map_mul, map_pow, h₁, ← pow_add]\n  trans ∑ x ∈ Finset.range p, Ideal.Quotient.mk I y ^ (p - 1)\n  · exact Finset.sum_congr rfl fun _ _ ↦ by grind\n  simp [h₂]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

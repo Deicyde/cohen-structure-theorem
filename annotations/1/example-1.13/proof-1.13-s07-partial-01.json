@@ -1,0 +1,194 @@
+{
+  "id": "proof-1.13-s07-partial",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.583333, 0.77451, 0.056819]
+      },
+      "title": "The partial sums are the lifts",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.791899, 0.583333, 0.887255, 0.583333, 0.887255, 0.603693, 0.791899, 0.603693],
+            [0.112745, 0.603693, 0.887255, 0.603693, 0.887255, 0.622632, 0.112745, 0.622632],
+            [0.112745, 0.622633, 0.213559, 0.622633, 0.213559, 0.640152, 0.112745, 0.640152]
+          ],
+          "region": "proof-1.13-s07-partial@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.approx",
+        "lines": [187, 188],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The partial sums",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s07-partial-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L187-L188",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$b_n=x\\sum_{k<n}c_ku^k$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.approx",
+            "lines": [187, 188],
+            "notation": [
+              {
+                "lean": "approx n",
+                "math": "$b_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 187,
+            "text": "noncomputable def approx (n : ℕ) : LocalizationXSqAddOne :=\n  x * ∑ k ∈ range n, invSqrtCoeff k • u ^ k"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.approx_one_two",
+        "lines": [191, 193],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The first two",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s07-partial-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L191-L193",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$b_1=x$ and $b_2=x+\\frac12xu$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.approx_one_two",
+            "lines": [191, 193],
+            "notation": []
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem approx_one_two : approx 1 = x ∧ approx 2 = x + (1 / 2 : ℝ) • (x * u) := by\n  obtain ⟨h0, h1, -⟩ := invSqrtCoeff_zero_one_two\n  refine ⟨?_, ?_⟩ <;> simp [approx, sum_range_succ, h0, h1, mul_add]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.liftMod",
+        "lines": [259, 264],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The lifts",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s07-partial-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L259-L264",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$s_n:\\mathbb C\\to R/\\mathfrak m^n$ sends $i$ to the class of $b_n$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.liftMod",
+            "lines": [259, 264],
+            "notation": [
+              {
+                "lean": "liftMod n",
+                "math": "$s_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 259,
+            "text": "noncomputable def liftMod (n : ℕ) :\n    ℂ →ₐ[ℝ] LocalizationXSqAddOne ⧸ maximalIdeal LocalizationXSqAddOne ^ n :=\n  Complex.lift ⟨Ideal.Quotient.mk _ (approx n), by\n    rw [← map_mul, ← sub_eq_zero, sub_neg_eq_add, ← map_one (Ideal.Quotient.mk _), ← map_add,\n      Ideal.Quotient.eq_zero_iff_mem, ← sq]\n    exact approx_sq_add_one_mem n⟩"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.eq_liftMod",
+        "lines": [287, 298],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "They are the lifts of Theorem 1.2",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s07-partial-4",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L287-L298",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean works in $R/\\mathfrak m^n$, which is $\\widehat R/\\widehat{\\mathfrak m}^n$. The lifts in the proof of Theorem 1.2 are unique, so they are the $s_n$.",
+            "conclusion": "For $n\\ge1$, an $\\mathbb R$-algebra homomorphism $\\mathbb C\\to R/\\mathfrak m^n$ that lifts $s_1$ is $s_n$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.eq_liftMod",
+            "lines": [287, 298],
+            "notation": []
+          },
+          "snippet": {
+            "line": 287,
+            "text": "theorem eq_liftMod {n : ℕ} (hn : 1 ≤ n)\n    (t : ℂ →ₐ[ℝ] LocalizationXSqAddOne ⧸ maximalIdeal LocalizationXSqAddOne ^ n)\n    (ht : Ideal.Quotient.factor (Ideal.pow_le_self (by omega)) (t Complex.I) = residue _ x) :\n    t = liftMod n := by\n  refine Complex.algHom_ext ?_\n  obtain ⟨b, hb⟩ := Ideal.Quotient.mk_surjective (t Complex.I)\n  rw [liftMod_I, ← hb, Ideal.Quotient.eq]\n  refine sub_approx_mem_of_sq_add_one_mem hn ?_ ?_\n  · rw [← hb, Ideal.Quotient.factor_mk] at ht\n    exact Ideal.Quotient.eq.mp ht\n  · rw [← Ideal.Quotient.eq_zero_iff_mem, map_add, map_pow, hb, ← map_pow, Complex.I_sq]\n    simp"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The partial sums $b_n$ give lifts $s_n$, and these are the only lifts."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,87 @@
+{
+  "id": "proof-4.2-s03-multiplicative",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.82923, 0.77451, 0.03851]
+      },
+      "title": "The limit is multiplicative",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.409206, 0.82923, 0.887255, 0.82923, 0.887255, 0.847065, 0.409206, 0.847065],
+            [0.112745, 0.847064, 0.159329, 0.847064, 0.159329, 0.86774, 0.112745, 0.86774]
+          ],
+          "region": "proof-4.2-s03-multiplicative@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "Perfection.teichmuller",
+        "lines": [104, 108],
+        "module": "Mathlib.RingTheory.Teichmuller"
+      },
+      "title": "The limit is multiplicative",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.2-s03-multiplicative-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L104-L108",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Teichmuller.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Here `.out` chooses a lift to $R$ of a class in $R/I$, and `teichmullerFun_spec` says that an element congruent to the $p^n$-th powers of such lifts is the limit.",
+            "conclusion": "The map $c\\mapsto c^\\sharp$ sends the product of two sequences to the product of their images.",
+            "declaration": "Perfection.teichmuller",
+            "lines": [101, 108],
+            "notation": [
+              {
+                "lean": "y",
+                "math": "$c'$"
+              },
+              {
+                "lean": "(coeff _ p n x).out * (coeff _ p n y).out",
+                "math": "$y_ny'_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 104,
+            "text": "  map_mul' x y := by\n    refine teichmullerFun_spec fun n ↦ ?_\n    refine ⟨(coeff _ p n x).out * (coeff _ p n y).out, by simp, ?_⟩\n    rw [mul_pow]\n    refine (teichmullerFun_sModEq ?_).symm.mul (teichmullerFun_sModEq ?_).symm <;> simp"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

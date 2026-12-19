@@ -1,0 +1,81 @@
+{
+  "id": "proof-1.14-s11-imperfect",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.212299, 0.772254, 0.659898, 0.02036]
+      },
+      "title": "The field $k$ is not perfect",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.212299, 0.772254, 0.872197, 0.772254, 0.872197, 0.792614, 0.212299, 0.792614]
+          ],
+          "region": "proof-1.14-s11-imperfect@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_perfectField",
+        "lines": [174, 193],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "The field $k$ is not perfect",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s11-imperfect-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L174-L193",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$k=\\mathbb F_p(t)$ is not perfect: $t$ is not a $p$-th power, since the degree of a $p$-th power is divisible by $p$.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_perfectField",
+            "lines": [174, 193],
+            "notation": [
+              {
+                "lean": "RatFunc (ZMod p)",
+                "math": "$k$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 174,
+            "text": "theorem not_perfectField : ¬ PerfectField (RatFunc (ZMod p)) := by\n  intro _\n  obtain ⟨f, hf⟩ := surjective_frobenius (RatFunc (ZMod p)) p RatFunc.X\n  rw [frobenius_def] at hf\n  have hf0 : f ≠ 0 := by\n    rintro rfl\n    rw [zero_pow (Fact.out : p.Prime).ne_zero] at hf\n    exact RatFunc.X_ne_zero hf.symm\n  have hdeg : ∀ n : ℕ, (f ^ n).intDegree = n * f.intDegree := by\n    intro n\n    induction n with\n    | zero => simp\n    | succ n ih =>\n      rw [pow_succ, RatFunc.intDegree_mul (pow_ne_zero _ hf0) hf0, ih]\n      push_cast\n      ring\n  have h1 := hdeg p\n  rw [hf, RatFunc.intDegree_X] at h1\n  have hdvd : (p : ℤ) ∣ 1 := ⟨_, h1⟩\n  exact (Fact.out : p.Prime).not_dvd_one (Int.natCast_dvd_natCast.mp hdvd)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "id": "proof-1.12-s05-none",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.478851, 0.77451, 0.033144]
+      },
+      "title": "No rational function squares to $-1$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.248629, 0.478851, 0.887255, 0.478851, 0.887255, 0.495739, 0.248629, 0.495739],
+            [0.112745, 0.495739, 0.364972, 0.495739, 0.364972, 0.511995, 0.112745, 0.511995]
+          ],
+          "region": "proof-1.12-s05-none@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.RatFunc.sq_ne_neg_one",
+        "lines": [149, 164],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "No rational function squares to $-1$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.12-s05-none-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L149-L164",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean evaluates the polynomial $P^2+Q^2$ rather than the rational function $z^2$.",
+            "conclusion": "No $z\\in\\mathbb R(x)$ has $z^2=-1$: writing $z=P/Q$ gives $P^2+Q^2=0$, which fails at a real number $a$ with $Q(a)\\ne0$.",
+            "declaration": "CohenExamples.RatFunc.sq_ne_neg_one",
+            "lines": [149, 164],
+            "notation": []
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem RatFunc.sq_ne_neg_one (z : RatFunc ℝ) : z ^ 2 ≠ -1 := by\n  intro hz\n  -- Write `z = P / Q` with polynomials `P` and `Q ≠ 0`; then `P² + Q² = 0`.\n  have hQ : algebraMap ℝ[X] (RatFunc ℝ) z.denom ≠ 0 :=\n    (map_ne_zero_iff _ (IsFractionRing.injective ℝ[X] (RatFunc ℝ))).mpr z.denom_ne_zero\n  have hPQ : z.num ^ 2 + z.denom ^ 2 = 0 := by\n    apply IsFractionRing.injective ℝ[X] (RatFunc ℝ)\n    rw [← z.num_div_denom, div_pow, div_eq_iff (pow_ne_zero 2 hQ)] at hz\n    simp [hz]\n  -- Evaluate at a real number `a` where `Q(a) ≠ 0`.\n  obtain ⟨a, ha⟩ : ∃ a : ℝ, z.denom.eval a ≠ 0 := by\n    by_contra! h\n    exact z.denom_ne_zero (Polynomial.funext (by simpa using h))\n  have := congrArg (eval a) hPQ\n  simp only [eval_add, eval_pow, eval_zero] at this\n  nlinarith [sq_nonneg (z.num.eval a), sq_pos_of_ne_zero ha]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "id": "proof-4.8-s02-padic",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.115196, 0.459754, 0.161855, 0.017203]
+      },
+      "title": "Witt vectors of the prime field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.459754, 0.277051, 0.459754, 0.277051, 0.476957, 0.115196, 0.476957]
+          ],
+          "region": "proof-4.8-s02-padic@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "WittVector.equiv",
+        "lines": [200, 206],
+        "module": "Mathlib.RingTheory.WittVector.Compare"
+      },
+      "title": "Witt vectors of the prime field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s02-padic-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L200-L206",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/WittVector/Compare.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Mathlib builds the isomorphism from the truncated Witt vectors, which form the rings $\\mathbb Z/p^n\\mathbb Z$. The text deduces it from the uniqueness of $W(\\mathbb F_p)$.",
+            "conclusion": "The ring of Witt vectors of $\\mathbb Z/p\\mathbb Z$ is isomorphic to the ring of $p$-adic integers.",
+            "declaration": "WittVector.equiv",
+            "lines": [200, 206],
+            "notation": [
+              {
+                "lean": "𝕎 (ZMod p)",
+                "math": "$W(\\mathbb F_p)$"
+              },
+              {
+                "lean": "ℤ_[p]",
+                "math": "$\\mathbb Z_p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 200,
+            "text": "def equiv : 𝕎 (ZMod p) ≃+* ℤ_[p] where\n  toFun := toPadicInt p\n  invFun := fromPadicInt p\n  left_inv := fromPadicInt_comp_toPadicInt_ext _\n  right_inv := toPadicInt_comp_fromPadicInt_ext _\n  map_mul' := map_mul _\n  map_add' := map_add _"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

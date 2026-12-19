@@ -1,0 +1,82 @@
+{
+  "id": "proof-4.1-s02-iterate",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.386926, 0.666982, 0.489946, 0.020518]
+      },
+      "title": "Iterate the improvement",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.386926, 0.666982, 0.876872, 0.666982, 0.876872, 0.6875, 0.386926, 0.6875]
+          ],
+          "region": "proof-4.1-s02-iterate@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "SModEq.pow_pow_add_one",
+        "lines": [37, 43],
+        "module": "Mathlib.LinearAlgebra.SModEq.Pow"
+      },
+      "title": "Iterate the improvement",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.1-s02-iterate-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L37-L43",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/LinearAlgebra/SModEq/Pow.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean argues by induction on $m$, with `pow_add_one` at each step.",
+            "conclusion": "If $x\\equiv y$ modulo $I$, then $x^{p^m}\\equiv y^{p^m}$ modulo $I^{m+1}$.",
+            "declaration": "SModEq.pow_pow_add_one",
+            "lines": [37, 43],
+            "notation": [
+              {
+                "lean": "x, y, m",
+                "math": "$a$, $b$, $n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 37,
+            "text": "theorem pow_pow_add_one {x y : R} (h : x ≡ y [SMOD I]) (m : ℕ) :\n    x ^ p ^ m ≡ y ^ p ^ m [SMOD I ^ (m + 1)] := by\n  induction m with\n  | zero => simpa\n  | succ m ih =>\n    simp_rw [pow_succ _ m, pow_mul]\n    exact ih.pow_add_one hpI m.succ_ne_zero"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "id": "proof-1.2-s07-intersection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.434079, 0.581755, 0.251918, 0.020202]
+      },
+      "title": "The powers of the maximal ideal intersect in zero",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.434079, 0.581755, 0.685997, 0.581755, 0.685997, 0.601957, 0.434079, 0.601957]
+          ],
+          "region": "proof-1.2-s07-intersection@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [114, 116],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "The powers of the maximal ideal intersect in zero",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.2-s07-intersection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L114-L116",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "This is the Hausdorff half of completeness.",
+            "conclusion": "The intersection of the powers of $\\mathfrak m$ is zero.",
+            "declaration": "eq_residueFieldSection",
+            "lines": [110, 119],
+            "notation": [
+              {
+                "lean": "⨅ n : ℕ, maximalIdeal R ^ n",
+                "math": "$\\bigcap_n\\mathfrak m^n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 114,
+            "text": "  have hI : ⨅ n : ℕ, maximalIdeal R ^ n = ⊥ := by\n    simpa only [smul_eq_mul, Ideal.mul_top] using\n      (IsAdicComplete.toIsHausdorff (I := maximalIdeal R) (M := R)).iInf_pow_smul"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

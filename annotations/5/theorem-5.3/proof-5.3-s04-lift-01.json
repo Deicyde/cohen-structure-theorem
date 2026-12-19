@@ -1,0 +1,149 @@
+{
+  "id": "proof-5.3-s04-lift",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.559028, 0.77451, 0.055082]
+      },
+      "title": "Lift through the powers of the maximal ideal",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.559028, 0.887255, 0.559028, 0.887255, 0.580177, 0.115196, 0.580177],
+            [0.112745, 0.580177, 0.887255, 0.580177, 0.887255, 0.596591, 0.112745, 0.596591],
+            [0.112745, 0.596591, 0.463252, 0.596591, 0.463252, 0.61411, 0.112745, 0.61411]
+          ],
+          "region": "proof-5.3-s04-lift@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/AxiomMath/Stacks",
+      "version": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "location": {
+        "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+        "lines": [369, 371],
+        "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing"
+      },
+      "title": "Lift one power of the maximal ideal at a time",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s04-lift-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L369-L371",
+            "href": "https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/CompleteLocalRing/CohenStructureTheorem/CoefficientRing.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`exists_ringHom_of_liftStep`, earlier in the file, turns a rule for lifting one step into a homomorphism to $R$; this is where the completeness of $R$ is used. The theorem is private to its file.",
+            "conclusion": "There is a ring homomorphism $C\\to R$ that reduces to the given map $C\\to R/\\mathfrak m$, built one step at a time from maps $C\\to R/\\mathfrak m^n$ that send $p^n$ to zero.",
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+            "lines": [344, 424],
+            "notation": [
+              {
+                "lean": "Λ",
+                "math": "$C$"
+              },
+              {
+                "lean": "ψ",
+                "math": "$s_1$, composed with $C\\to C/pC$"
+              },
+              {
+                "lean": "fun n g => g ((p : Λ) ^ n) = 0",
+                "math": "$s_n$ is defined on $C/p^nC$"
+              },
+              {
+                "lean": "f",
+                "math": "$s$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 369,
+            "text": "  have main : ∃ f : Λ →+* R, ∀ x, Ideal.Quotient.mk (maximalIdeal R ^ 1) (f x) = ψ x := by\n    refine exists_ringHom_of_liftStep (maximalIdeal R)\n      (fun n g => g ((p : Λ) ^ n) = 0) ψ hψ ?_"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/AxiomMath/Stacks",
+      "version": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "location": {
+        "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+        "lines": [399, 401],
+        "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing"
+      },
+      "title": "Lift one step by formal smoothness",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s04-lift-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L399-L401",
+            "href": "https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/CompleteLocalRing/CohenStructureTheorem/CoefficientRing.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Above these lines, three `Algebra (ZMod (p ^ (n + 1)))` structures make the quotients algebras over $\\mathbb Z/p^{n+1}\\mathbb Z$; this uses $p\\in\\mathfrak m$ (`hpR`). The formal smoothness is `hfs`, which is Tag 0329 in the form `IsCohenRing.formallySmooth_quotient_span_pow`.",
+            "conclusion": "Formal smoothness of $C/p^{n+1}C$ over $\\mathbb Z/p^{n+1}\\mathbb Z$ lifts the map to $R/\\mathfrak m^n$ along $R/\\mathfrak m^{n+1}\\to R/\\mathfrak m^n$.",
+            "declaration": "Stacks.CompleteLocalRing.CohenStructure.hasCoefficientRingHom_of_charP",
+            "lines": [344, 424],
+            "notation": [
+              {
+                "lean": "g₁",
+                "math": "The composite of $C/p^{n+1}C\\to C/p^nC$ with $s_n$"
+              },
+              {
+                "lean": "π",
+                "math": "The map $R/\\mathfrak m^{n+1}\\to R/\\mathfrak m^n$"
+              },
+              {
+                "lean": "hsurj, hnil",
+                "math": "It is surjective, and its kernel is nilpotent"
+              },
+              {
+                "lean": "the first component after `refine`",
+                "math": "$s_{n+1}$, composed with $C\\to C/p^{n+1}C$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 399,
+            "text": "    refine ⟨(Algebra.FormallySmooth.liftOfSurjective (zmodAlgHom (p ^ (n + 1)) g₁)\n      (zmodAlgHom (p ^ (n + 1)) π) hsurj hnil).toRingHom.comp\n      (Ideal.Quotient.mk (Ideal.span {(p : Λ) ^ (n + 1)})), ?_, fun x => ?_⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Set up the induction, then lift one step by formal smoothness."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

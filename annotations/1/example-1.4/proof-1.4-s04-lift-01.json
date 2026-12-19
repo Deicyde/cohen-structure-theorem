@@ -1,0 +1,87 @@
+{
+  "id": "proof-1.4-s04-lift",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.709596, 0.77451, 0.034249]
+      },
+      "title": "A lift of the identity",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.676228, 0.709596, 0.887255, 0.709596, 0.887255, 0.726957, 0.676228, 0.726957],
+            [0.112745, 0.726957, 0.434807, 0.726957, 0.434807, 0.743845, 0.112745, 0.743845]
+          ],
+          "region": "proof-1.4-s04-lift@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
+        "lines": [103, 105],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "A lift of the identity",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s04-lift-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L103-L105",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean lifts the isomorphism $A\\cong B/I$, which is the identity of $A$ once $B/I$ is identified with $A$.",
+            "conclusion": "If $A$ were formally smooth over $R$, the identity of $A$ would lift to an $R$-algebra homomorphism $g:A\\to B$.",
+            "declaration": "CohenExamples.NotFormallySmooth.not_formallySmooth",
+            "lines": [101, 115],
+            "notation": [
+              {
+                "lean": "g",
+                "math": "$g$"
+              },
+              {
+                "lean": "(quotientEquiv R).symm.toAlgHom",
+                "math": "$\\mathrm{id}_A$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 103,
+            "text": "  -- Lifts along `B → B/I = A` exist, since `I^2 = 0`: let `g` lift the identity of `A`.\n  obtain ⟨g, hg⟩ := Algebra.FormallySmooth.comp_surjective R (A R) (I R) (sq_I R)\n    (quotientEquiv R).symm.toAlgHom"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

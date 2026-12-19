@@ -1,0 +1,85 @@
+{
+  "id": "proof-3.1-s02-present",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.800821, 0.77451, 0.037563]
+      },
+      "title": "Evaluate power series at the generators",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.808356, 0.800821, 0.887255, 0.800821, 0.887255, 0.819287, 0.808356, 0.819287],
+            [0.112745, 0.819287, 0.850663, 0.819287, 0.850663, 0.838384, 0.112745, 0.838384]
+          ],
+          "region": "proof-3.1-s02-present@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [156, 156],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "Evaluate power series at the generators",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s02-present-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L156-L156",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Evaluation gives a surjection $\\varphi$ with $\\varphi|_K=s$ and $\\varphi(X_i)=x_i$.",
+            "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+            "lines": [148, 156],
+            "notation": [
+              {
+                "lean": "fun a ↦ ⟨a, hs a⟩",
+                "math": "Every class is reached by $s$"
+              },
+              {
+                "lean": "hx",
+                "math": "$x_1,\\dots,x_n$ generate $\\mathfrak m$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 156,
+            "text": "    ⟨hs, exists_surjective_ringHom_of_isAdicComplete s (fun a ↦ ⟨a, hs a⟩) x hx⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

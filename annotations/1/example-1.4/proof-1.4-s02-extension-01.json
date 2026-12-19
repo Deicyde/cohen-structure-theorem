@@ -1,0 +1,122 @@
+{
+  "id": "proof-1.4-s02-extension",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.112745, 0.689394, 0.774509, 0.037563]
+      },
+      "title": "A square-zero extension of the algebra",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.82296, 0.689394, 0.887254, 0.689394, 0.887254, 0.709596, 0.82296, 0.709596],
+            [0.112745, 0.709596, 0.434354, 0.709596, 0.434354, 0.726957, 0.112745, 0.726957]
+          ],
+          "region": "proof-1.4-s02-extension@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.B",
+        "lines": [44, 44],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "The ring $B$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s02-extension-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L44-L44",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$B=R[X]/(X^3)$.",
+            "declaration": "CohenExamples.NotFormallySmooth.B",
+            "lines": [44, 44],
+            "notation": [
+              {
+                "lean": "B R",
+                "math": "$B$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 44,
+            "text": "abbrev B : Type _ := R[X] ⧸ Ideal.span {(X : R[X]) ^ 3}"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.I",
+        "lines": [47, 48],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "The ideal $I$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s02-extension-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L47-L48",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$I=(X^2)/(X^3)$, the image in $B$ of the ideal $(X^2)$ of $R[X]$.",
+            "declaration": "CohenExamples.NotFormallySmooth.I",
+            "lines": [47, 48],
+            "notation": [
+              {
+                "lean": "I R",
+                "math": "$I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 47,
+            "text": "noncomputable abbrev I : Ideal (B R) :=\n  (Ideal.span {(X : R[X]) ^ 2}).map (Ideal.Quotient.mkₐ R (Ideal.span {(X : R[X]) ^ 3}))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Define $B$ and its ideal $I$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

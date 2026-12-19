@@ -1,0 +1,76 @@
+{
+  "id": "proof-1.9-s04-power",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.749362, 0.861742, 0.132991, 0.018308]
+      },
+      "title": "The $p$-th power of the new value",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.749362, 0.861742, 0.882353, 0.861742, 0.882353, 0.88005, 0.749362, 0.88005]
+          ],
+          "region": "proof-1.9-s04-power@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.inl_X_add_inr_pow",
+        "lines": [127, 129],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The $p$-th power of the new value",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.9-s04-power-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L127-L129",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$(t+c\\varepsilon)^p=t^p$.",
+            "declaration": "CohenExamples.DualNumbers.inl_X_add_inr_pow",
+            "lines": [127, 129],
+            "notation": []
+          },
+          "snippet": {
+            "line": 127,
+            "text": "theorem inl_X_add_inr_pow (c : L p) :\n    (inl RatFunc.X + inr c : B p) ^ p = inl (RatFunc.X ^ p) := by\n  simp [pow_eq_inl]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

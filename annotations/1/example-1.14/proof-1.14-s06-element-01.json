@@ -1,0 +1,76 @@
+{
+  "id": "proof-1.14-s06-element",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.204791, 0.721591, 0.627078, 0.017203]
+      },
+      "title": "A lift of the variable of $K$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.204791, 0.721591, 0.831869, 0.721591, 0.831869, 0.738794, 0.204791, 0.738794]
+          ],
+          "region": "proof-1.14-s06-element@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.exists_add_mem",
+        "lines": [110, 114],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "A lift of the variable of $K$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s06-element-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L110-L114",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "A coefficient field $F$ contains $\\tau+w$ for some $w\\in(u)$: it contains an element with residue $\\tau$.",
+            "declaration": "CohenExamples.ImperfectSubfield.exists_add_mem",
+            "lines": [110, 114],
+            "notation": []
+          },
+          "snippet": {
+            "line": 110,
+            "text": "theorem exists_add_mem {F : Subring (RatFunc (ZMod p))⟦X⟧} (hF : IsCoefficientField F) :\n    ∃ w ∈ Ideal.span {(X : (RatFunc (ZMod p))⟦X⟧)}, C RatFunc.X + w ∈ F := by\n  obtain ⟨y, hy : residue _ (y : (RatFunc (ZMod p))⟦X⟧) = _⟩ := hF.2 (residue _ (C RatFunc.X))\n  refine ⟨(y : (RatFunc (ZMod p))⟦X⟧) - C RatFunc.X, ?_, by simp⟩\n  rw [← maximalIdeal_eq_span_X, ← residue_eq_zero_iff, map_sub, hy, sub_self]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

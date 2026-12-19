@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "441be507b634b96e6a46de64f5042e122f900fd5b44a41c7eaf3874f79e053f1"
+      "sha256": "2cbb0f540879e08a061d4040f1f0c8aa2edcaef7b25a327dcdacacaaf5d96c99"
     },
     "count": 233,
     "directory": "annotations",
     "export": {
-      "commit": "ee0b46242043f16663cb81620df7a3bcfc57a11d",
+      "commit": "758f170f0da7dabebee2aa4e38a7f96edcc654c7",
       "convention": "informal-markers",
       "source_id": "cohen-structure-theorem",
       "lean": {
@@ -169,15 +169,15 @@
       },
       {
         "path": "informal/items.json",
-        "sha256": "2048b8167d74296fc1aed0b7bd6e0840721a4c35eb8636727aa043eebb97eac2"
+        "sha256": "6761ee68a7c3526ae2f0e2e7a67f1431984a0571d1a8637bd8974ead7fcf2c6f"
       },
       {
         "path": "informal/main.tex",
-        "sha256": "8e2095d16e7b78856e02a2e8e52546c56bbbab92b873d3e41c6fe47d41777355"
+        "sha256": "af21b0522804dc56d84e24fda35b891345c4bd89b5277ff03f62e5effc53d16f"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "040bd6cf53d16e71ef753eabd5efa35582fe4a6ad56b598f0de395c563475ffb"
+        "sha256": "85885e2e91cc437c2127716bb275f510de025e8a71d10b5fb5777e1193c29f85"
       },
       {
         "path": "informal/notation.sty",
@@ -185,7 +185,7 @@
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "2545adab8fc10ca991950b77100e61a76a6b323b55a63609d3b6490687091050"
+        "sha256": "8baa6b65865d6023b5755f99bfe298af7ffbb09e7e80bd49c5c81987e6af13cf"
       },
       {
         "path": "informal/proofsteps.sty",
@@ -193,31 +193,27 @@
       },
       {
         "path": "informal/sections.tex",
-        "sha256": "5234867e5ffaf0168a1c5448a2767e9993d345a08bf787f0b4cce5e782251c20"
+        "sha256": "5a3f46a60f64fa6d5e96bc64513abd68e5789884f86af195892bfc02fb0853e9"
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "5b4d76db39cd0c6ad991fd58d98303f6ff4dc2c0ba3f2602f2ffd1183e5f04b2"
+        "sha256": "733cd1e62e77cfa3b0356f9754f6f220697ac64eee52290e85303fffa6b1473d"
       },
       {
-        "path": "informal/sections/02-coefficient-fields.tex",
-        "sha256": "9b0bb8cca733cdf96131c70c331ecdc93af4bbff14d7d81aacc844a667be9f5d"
+        "path": "informal/sections/02-power-series.tex",
+        "sha256": "ff4e8a81d3dc8283788ac6eff4b452ab7d4db0ceb2606fe0f78de4e50e89e399"
       },
       {
-        "path": "informal/sections/03-power-series.tex",
-        "sha256": "f3790947def9e3828b4096b22025b630f6a250afb36f3b40a94ea2ceb4daa92f"
+        "path": "informal/sections/03-cohen-structure-theorem.tex",
+        "sha256": "803823de2163f44bf98a61ca2d4a4531a9c5f5ec6d420a6636670ca6bb309c43"
       },
       {
-        "path": "informal/sections/04-cohen-structure-theorem.tex",
-        "sha256": "85741d2b280cb733bad48823503e637c3190afc1e13d3f957d0f89044d3cf876"
+        "path": "informal/sections/04-witt-vectors.tex",
+        "sha256": "1ed9c3c033e761de95e025a36a5394cd62c4dcb530f3d9b6a985895a81207567"
       },
       {
-        "path": "informal/sections/05-witt-vectors.tex",
-        "sha256": "2f0881e5cb353f2a7eed19653665c877c323b21cc11423a868cb111e3d2c3341"
-      },
-      {
-        "path": "informal/sections/06-coefficient-rings.tex",
-        "sha256": "ed458a4691f2880a381ff9c32f12b62adde2388c0a4ae18c44575230727a96d8"
+        "path": "informal/sections/05-coefficient-rings.tex",
+        "sha256": "833a73615c30f114b8a6698a608546882c081e44ced1fd14b42bd0cfbe7aecf9"
       },
       {
         "path": "tools/mathlib_hovers.py",
@@ -225,13 +221,13 @@
       },
       {
         "path": "tools/package_hovers.py",
-        "sha256": "cacd549fa461b23ebfa0128b08894728a11cd49f3115f824d2e74bb49f9a7955"
+        "sha256": "ed4fe9371d71df458e131735bf1824d964ce66e0ec66a952f697089f8e1f9366"
       },
       {
         "path": "tools/proof_steps.py",
         "sha256": "0f3ba61ca9f7d7b529cb12889871b4c3887ee811141296c9fbbf4bd7f794c3f0"
       }
     ],
-    "manifest_sha256": "488be69e927045f9f89d5b0d9c8fe724c6700b5ed94533bed9000772bef240dd"
+    "manifest_sha256": "f84d7b857828e0604605836da28e0e2afa966dbc222531fa97845f56c4926f20"
   }
 }

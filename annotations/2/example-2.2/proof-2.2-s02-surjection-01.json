@@ -1,0 +1,130 @@
+{
+  "id": "proof-2.2-s02-surjection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.112745, 0.437658, 0.77451, 0.034091]
+      },
+      "title": "Every $p$-adic integer is a sum of multiples of powers of $p$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.177059, 0.437658, 0.887255, 0.437658, 0.887255, 0.454861, 0.177059, 0.454861],
+            [0.112745, 0.454861, 0.286253, 0.454861, 0.286253, 0.471749, 0.112745, 0.471749]
+          ],
+          "region": "proof-2.2-s02-surjection@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.exists_surjection_hasSum",
+        "lines": [100, 116],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The surjection and the coefficients",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s02-surjection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L100-L116",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Theorem 2.1 with $A=\\mathbb Z$ and $x_1=p$ gives a surjection $\\varphi:\\mathbb Z[[X]]\\to\\mathbb Z_p$ with $X\\mapsto p$. Writing $y=\\varphi(F)$, the coefficients $a_n\\in\\mathbb Z$ of $F$ give $y=\\sum_na_np^n$.",
+            "declaration": "CohenExamples.SuccessiveApproximation.exists_surjection_hasSum",
+            "lines": [100, 116],
+            "notation": [
+              {
+                "lean": "ℤ⟦X⟧",
+                "math": "$\\mathbb Z[[X]]$"
+              },
+              {
+                "lean": "φ",
+                "math": "$\\varphi$"
+              },
+              {
+                "lean": "HasSum (fun n ↦ (a n : ℤ_[p]) * (p : ℤ_[p]) ^ n) y",
+                "math": "$y=\\sum_na_np^n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 100,
+            "text": "theorem exists_surjection_hasSum :\n    (∃ φ : ℤ⟦X⟧ →+* ℤ_[p], Function.Surjective φ ∧ φ X = p) ∧\n      ∀ y : ℤ_[p], ∃ a : ℕ → ℤ, HasSum (fun n ↦ (a n : ℤ_[p]) * (p : ℤ_[p]) ^ n) y := by\n  have := isAdicComplete_span_p p\n  -- Theorem 2.1 with `A = ℤ`, `x₁ = p`: every class modulo `p` contains an integer\n  obtain ⟨φ, hsurj, -, hX⟩ := MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete\n    (σ := Unit) (I := Ideal.span {(p : ℤ_[p])}) (Int.castRingHom ℤ_[p])\n    (fun q ↦ by\n      obtain ⟨z, rfl⟩ := Ideal.Quotient.mk_surjective q\n      refine ⟨PadicInt.appr z 1, Ideal.Quotient.eq.2 ?_⟩\n      rw [← neg_sub, Ideal.neg_mem_iff]\n      simpa using PadicInt.appr_spec 1 z)\n    (fun _ ↦ (p : ℤ_[p])) (by rw [Set.range_const])\n  refine ⟨⟨φ, hsurj, hX ()⟩, fun y ↦ ?_⟩\n  -- writing `y = φ F`, the integers `a_n` are the coefficients of `F`\n  obtain ⟨F, rfl⟩ := hsurj y\n  exact ⟨fun n ↦ coeff n F, hasSum_coeff_mul_pow p φ (hX ()) F⟩"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.SuccessiveApproximation.hasSum_coeff_mul_pow",
+        "lines": [88, 96],
+        "module": "CohenExamples.SuccessiveApproximation"
+      },
+      "title": "The value is the sum of the series",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.2-s02-surjection-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L88-L96",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/SuccessiveApproximation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $\\varphi(X)=p$, then $\\varphi(F)=\\sum_na_np^n$ for $F=\\sum_na_nX^n$: $\\varphi(F)$ and the sum of the terms below $p^n$ differ by a multiple of $p^n$.",
+            "declaration": "CohenExamples.SuccessiveApproximation.hasSum_coeff_mul_pow",
+            "lines": [88, 96],
+            "notation": [
+              {
+                "lean": "coeff n F",
+                "math": "$a_n$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 88,
+            "text": "theorem hasSum_coeff_mul_pow (φ : ℤ⟦X⟧ →+* ℤ_[p]) (hφ : φ X = p) (F : ℤ⟦X⟧) :\n    HasSum (fun n ↦ ((coeff n F : ℤ) : ℤ_[p]) * (p : ℤ_[p]) ^ n) (φ F) := by\n  refine hasSum_of_pow_dvd p fun n ↦ ?_\n  have h := congrArg φ (eq_X_pow_mul_shift_add_trunc n F)\n  rw [map_add, map_mul, map_pow, hφ, ← Polynomial.eval₂_C_X_eq_coe, Polynomial.hom_eval₂,\n    eval₂_trunc_eq_sum_range, hφ] at h\n  simp only [eq_intCast] at h\n  rw [h, add_sub_cancel_right]\n  exact dvd_mul_right _ _"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Theorem 2.1 gives the surjection, and the image of $F=\\sum_na_nX^n$ is the convergent sum $\\sum_na_np^n$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "id": "proof-4.3-s08-additive",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.470515, 0.321023, 0.411838, 0.019255]
+      },
+      "title": "The representatives are not additive",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.470515, 0.321023, 0.882353, 0.321023, 0.882353, 0.340278, 0.470515, 0.340278]
+          ],
+          "region": "proof-4.3-s08-additive@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_not_additive",
+        "lines": [251, 263],
+        "module": "CohenExamples.TeichmullerFive"
+      },
+      "title": "The representatives are not additive",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.3-s08-additive-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L251-L263",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TeichmullerFive.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$[1]+[1]=2$, but $2\\ne[2]$ because $[2]\\equiv7\\pmod{25}$; so $[1+1]\\ne[1]+[1]$.",
+            "declaration": "CohenExamples.TeichmullerFive.teichmullerRep_not_additive",
+            "lines": [251, 263],
+            "notation": []
+          },
+          "snippet": {
+            "line": 251,
+            "text": "theorem teichmullerRep_not_additive :\n    teichmullerRep 5 1 + teichmullerRep 5 1 = 2 ∧ (2 : ℤ_[5]) ≠ teichmullerRep 5 2 ∧\n      teichmullerRep 5 (1 + 1) ≠ teichmullerRep 5 1 + teichmullerRep 5 1 := by\n  have h1 : teichmullerRep 5 1 + teichmullerRep 5 1 = 2 := by rw [map_one]; norm_num\n  -- if `[2] = 2`, then `25 ∣ [2] - 7 = -5`\n  have h2 : (2 : ℤ_[5]) ≠ teichmullerRep 5 2 := by\n    intro h\n    have h7 := teichmullerRep_two_congr.2.2.1\n    rw [← h, show (2 : ℤ_[5]) - 7 = -5 by norm_num, dvd_neg] at h7\n    exact not_twentyFive_dvd_five h7\n  refine ⟨h1, h2, ?_⟩\n  rw [h1, show (1 + 1 : ZMod 5) = 2 by decide]\n  exact h2.symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

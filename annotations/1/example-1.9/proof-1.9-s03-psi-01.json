@@ -1,0 +1,111 @@
+{
+  "id": "proof-1.9-s03-psi",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.46855, 0.861742, 0.27565, 0.018308]
+      },
+      "title": "The inclusion of the $p$-th powers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.46855, 0.861742, 0.7442, 0.861742, 0.7442, 0.88005, 0.46855, 0.88005]
+          ],
+          "region": "proof-1.9-s03-psi@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.powLift_mk_inl",
+        "lines": [94, 97],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The values on $p$-th powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.9-s03-psi-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L94-L97",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\psi(a^p)=\\Phi(f(a))=a^p$ for $a\\in L$: $\\psi$ is the inclusion of $L^p$.",
+            "declaration": "CohenExamples.DualNumbers.powLift_mk_inl",
+            "lines": [94, 97],
+            "notation": []
+          },
+          "snippet": {
+            "line": 94,
+            "text": "theorem powLift_mk_inl (a : L p) :\n    Ideal.Quotient.powLift p natCast_eq_zero sq_I (Ideal.Quotient.mk (I p) (inl a)) =\n      inl (a ^ p) := by\n  rw [powLift_mk, TrivSqZeroExt.fst_inl]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.DualNumbers.range_pow",
+        "lines": [100, 124],
+        "module": "CohenExamples.DualNumbers"
+      },
+      "title": "The $p$-th powers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.9-s03-psi-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L100-L124",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/DualNumbers.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The $p$-th powers in $L=\\mathbb F_p(t)$ form the subfield $\\mathbb F_p(t^p)$.",
+            "declaration": "CohenExamples.DualNumbers.range_pow",
+            "lines": [100, 124],
+            "notation": []
+          },
+          "snippet": {
+            "line": 100,
+            "text": "theorem range_pow :\n    Set.range (· ^ p : L p → L p) =\n      IntermediateField.adjoin (ZMod p) {(RatFunc.X : L p) ^ p} := by\n  -- the Frobenius map, as a homomorphism of `F_p`-algebras\n  let φ : L p →ₐ[ZMod p] L p :=\n    { frobenius (L p) p with\n      commutes' := fun a ↦ by simp [frobenius_def, ← map_pow, ZMod.pow_card] }\n  have hφ (h : L p) : φ h = h ^ p := by\n    rw [← frobenius_def]\n    rfl\n  ext x\n  constructor\n  · -- if `h = P(t)/Q(t)`, then `h^p = P(t^p)/Q(t^p)`\n    rintro ⟨h, rfl⟩\n    refine (IntermediateField.mem_adjoin_simple_iff _ _).mpr ⟨h.num, h.denom, ?_⟩\n    rw [← Polynomial.expand_aeval, ← Polynomial.expand_aeval, ZMod.expand_card,\n      ZMod.expand_card, map_pow, map_pow, ← div_pow]\n    simp\n  · -- the image of the Frobenius map is a subfield that contains `t^p`\n    intro hx\n    have hle : IntermediateField.adjoin (ZMod p) {(RatFunc.X : L p) ^ p} ≤ φ.fieldRange := by\n      rw [IntermediateField.adjoin_le_iff, Set.singleton_subset_iff]\n      exact AlgHom.mem_fieldRange.mpr ⟨RatFunc.X, hφ _⟩\n    obtain ⟨h, rfl⟩ := AlgHom.mem_fieldRange.mp (hle hx)\n    exact ⟨h, (hφ h).symm⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$\\psi$ is the inclusion of $L^p$, and $L^p=\\mathbb F_p(t^p)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

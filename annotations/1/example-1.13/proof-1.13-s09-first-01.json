@@ -1,0 +1,77 @@
+{
+  "id": "proof-1.13-s09-first",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.622633, 0.774509, 0.039299]
+      },
+      "title": "The first Newton step",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.855144, 0.622633, 0.887254, 0.622633, 0.887254, 0.640152, 0.855144, 0.640152],
+            [0.112745, 0.640152, 0.680757, 0.640152, 0.680757, 0.661932, 0.112745, 0.661932]
+          ],
+          "region": "proof-1.13-s09-first@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.first_newton_step",
+        "lines": [301, 320],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The first Newton step",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s09-first-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L301-L320",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$x-(x^2+1)/(2x)=x+xu/(2(1-u))$, and this is congruent to $x+\\frac12xu$ modulo $u^2$.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.first_newton_step",
+            "lines": [301, 320],
+            "notation": []
+          },
+          "snippet": {
+            "line": 301,
+            "text": "theorem first_newton_step :\n    x - (x ^ 2 + 1) * Ring.inverse (2 * x) = x + x * u * Ring.inverse (2 * (1 - u)) ∧\n      x + x * u * Ring.inverse (2 * (1 - u)) - (x + (1 / 2 : ℝ) • (x * u)) ∈\n        Ideal.span {u ^ 2} := by\n  have hx := Ring.mul_inverse_cancel _ (isUnit_two.mul isUnit_x)\n  have hu : 2 * (1 - u) * Ring.inverse (2 * (1 - u)) = 1 := by\n    refine Ring.mul_inverse_cancel _ ?_\n    rw [show 2 * (1 - u) = -(2 * x ^ 2) by rw [x_sq]; ring]\n    exact (isUnit_two.mul (isUnit_x.pow 2)).neg\n  have hux : u = x ^ 2 + 1 := rfl\n  have hhalf : algebraMap ℝ LocalizationXSqAddOne (1 / 2) * 2 = 1 := by\n    rw [← map_ofNat (algebraMap ℝ LocalizationXSqAddOne) 2, ← map_mul]\n    norm_num\n  refine ⟨?_, Ideal.mem_span_singleton'.mpr ⟨x * Ring.inverse (2 * (1 - u)), ?_⟩⟩\n  · linear_combination (u * Ring.inverse (2 * x)) * hu +\n      (x * u * Ring.inverse (2 * (1 - u))) * hx +\n      (2 * u * Ring.inverse (2 * x) * Ring.inverse (2 * (1 - u)) + Ring.inverse (2 * x)) * hux\n  · rw [Algebra.smul_def]\n    linear_combination (-(algebraMap ℝ LocalizationXSqAddOne (1 / 2) * x * u)) * hu +\n      (x * u * (1 - u) * Ring.inverse (2 * (1 - u))) * hhalf"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

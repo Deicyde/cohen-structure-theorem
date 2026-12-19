@@ -1,0 +1,187 @@
+{
+  "id": "proof-1.11-s11-dual",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.334438, 0.77451, 0.036775]
+      },
+      "title": "The two sections modulo $x^2$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.629725, 0.334438, 0.887255, 0.334438, 0.887255, 0.353377, 0.629725, 0.353377],
+            [0.112745, 0.353378, 0.55403, 0.353378, 0.55403, 0.371213, 0.112745, 0.371213]
+          ],
+          "region": "proof-1.11-s11-dual@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.ker_mod2",
+        "lines": [197, 208],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "Reduction modulo $x^2$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s11-dual-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L197-L208",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The ring homomorphism $R\\to K[\\varepsilon]$, $f\\mapsto f(0)+f'(0)\\varepsilon$, has kernel $(x^2)$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.ker_mod2",
+            "lines": [197, 208],
+            "notation": [
+              {
+                "lean": "mod2",
+                "math": "$f\\mapsto f(0)+f'(0)\\varepsilon$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 197,
+            "text": "theorem ker_mod2 : RingHom.ker (mod2 (p := p)) = Ideal.span {X ^ 2} := by\n  ext f\n  rw [RingHom.mem_ker, Ideal.mem_span_singleton, X_pow_dvd_iff]\n  constructor\n  · intro h m hm\n    interval_cases m\n    · simpa [mod2_apply] using congr(($h).fst)\n    · simpa [mod2_apply] using congr(($h).snd)\n  · intro h\n    ext\n    · simpa [mod2_apply] using h 0 (by norm_num)\n    · simpa [mod2_apply] using h 1 (by norm_num)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.mod2_X",
+        "lines": [211, 212],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The image of $x$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s11-dual-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L211-L212",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "It sends $x$ to $\\varepsilon$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.mod2_X",
+            "lines": [211, 212],
+            "notation": []
+          },
+          "snippet": {
+            "line": 211,
+            "text": "theorem mod2_X : mod2 (X : R p) = ε := by\n  ext <;> simp [mod2_apply]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_C",
+        "lines": [215, 216],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The constants",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s11-dual-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L215-L216",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Modulo $x^2$, the constant section is the lift of Example 1.9 with $c=0$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_C",
+            "lines": [215, 216],
+            "notation": []
+          },
+          "snippet": {
+            "line": 215,
+            "text": "theorem mod2_comp_C : (mod2 (p := p)).comp C = DualNumbers.lift 0 :=\n  DualNumbers.eq_lift (by simp [mod2_apply, coeff_C])"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_shiftSection",
+        "lines": [219, 220],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The section $s$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s11-dual-4",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L219-L220",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Modulo $x^2$, the section $s$ is the lift of Example 1.9 with $c=1$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.mod2_comp_shiftSection",
+            "lines": [219, 220],
+            "notation": []
+          },
+          "snippet": {
+            "line": 219,
+            "text": "theorem mod2_comp_shiftSection : (mod2 (p := p)).comp shiftSection = DualNumbers.lift 1 :=\n  DualNumbers.eq_lift (by simp [mod2_apply, shiftSection_X, coeff_X])"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Reduction modulo $x^2$ identifies $R/(x^2)$ with $K[\\varepsilon]$ and turns the two sections into the lifts with $c=0$ and $c=1$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

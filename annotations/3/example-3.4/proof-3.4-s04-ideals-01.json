@@ -1,0 +1,76 @@
+{
+  "id": "proof-3.4-s04-ideals",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.506505, 0.406881, 0.339343, 0.018939]
+      },
+      "title": "The ideals of the power series ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.506505, 0.406881, 0.845848, 0.406881, 0.845848, 0.42582, 0.506505, 0.42582]
+          ],
+          "region": "proof-3.4-s04-ideals@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ne_bot_iff_eq_span_X_pow",
+        "lines": [42, 47],
+        "module": "CohenExamples.ComplexPowerSeries"
+      },
+      "title": "The ideals of the power series ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.4-s04-ideals-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L42-L47",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ComplexPowerSeries.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The nonzero ideals of $\\mathbb C[[X]]$ are the $(X^j)$, as it is a discrete valuation ring in which $X$ is irreducible.",
+            "declaration": "CohenExamples.ne_bot_iff_eq_span_X_pow",
+            "lines": [42, 47],
+            "notation": []
+          },
+          "snippet": {
+            "line": 42,
+            "text": "theorem ne_bot_iff_eq_span_X_pow (J : Ideal (PowerSeries ℂ)) :\n    J ≠ ⊥ ↔ ∃ j : ℕ, J = Ideal.span {PowerSeries.X ^ j} := by\n  refine ⟨fun hJ ↦ IsDiscreteValuationRing.ideal_eq_span_pow_irreducible hJ\n    PowerSeries.irreducible_X, ?_⟩\n  rintro ⟨j, rfl⟩\n  exact Ideal.span_singleton_eq_bot.not.mpr (pow_ne_zero j PowerSeries.X_ne_zero)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

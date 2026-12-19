@@ -1,0 +1,112 @@
+{
+  "id": "proof-1.14-s10-smooth",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.755682, 0.77451, 0.036932]
+      },
+      "title": "Not formally smooth",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.425156, 0.755682, 0.887255, 0.755682, 0.887255, 0.772254, 0.425156, 0.772254],
+            [0.112745, 0.772254, 0.208809, 0.772254, 0.208809, 0.792614, 0.112745, 0.792614]
+          ],
+          "region": "proof-1.14-s10-smooth@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth",
+        "lines": [156, 162],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "Over a ring whose image contains $t$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s10-smooth-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L156-L162",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $t$ is in the image of $k\\to R$, then the residue field $K$ is not formally smooth over $k$: Theorem 1.2 would give a coefficient field containing $t$.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth",
+            "lines": [156, 162],
+            "notation": []
+          },
+          "snippet": {
+            "line": 156,
+            "text": "theorem not_formallySmooth (k : Type*) [CommRing k] [Algebra k (RatFunc (ZMod p))⟦X⟧]\n    (ht : t p ∈ Set.range (algebraMap k (RatFunc (ZMod p))⟦X⟧)) :\n    ¬ Algebra.FormallySmooth k (ResidueField (RatFunc (ZMod p))⟦X⟧) := by\n  intro _\n  obtain ⟨c, hc⟩ := ht\n  refine t_notMem p (isCoefficientField_range (TauCeti.residue_residueFieldSection k _)) ?_\n  exact ⟨algebraMap k _ c, by simp [hc]⟩"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth_ratFunc",
+        "lines": [166, 170],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "Over the field $k$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s10-smooth-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L166-L170",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$K$ is not formally smooth over $k=\\mathbb F_p(t)$, which acts on $K$ through $\\mathbb F_p(\\tau^p)$.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_formallySmooth_ratFunc",
+            "lines": [166, 170],
+            "notation": []
+          },
+          "snippet": {
+            "line": 166,
+            "text": "theorem not_formallySmooth_ratFunc :\n    letI := (fieldEmbedding p).toAlgebra\n    ¬ Algebra.FormallySmooth (RatFunc (ZMod p)) (ResidueField (RatFunc (ZMod p))⟦X⟧) :=\n  letI := (fieldEmbedding p).toAlgebra\n  not_formallySmooth p _ ⟨RatFunc.X, fieldEmbedding_X p⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "By Theorem 1.2, $K$ is not formally smooth over $k$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

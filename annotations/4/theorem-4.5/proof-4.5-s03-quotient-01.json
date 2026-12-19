@@ -1,0 +1,87 @@
+{
+  "id": "proof-4.5-s03-quotient",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.497159, 0.77451, 0.034091]
+      },
+      "title": "Reduction modulo the prime",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.85166, 0.497159, 0.887255, 0.497159, 0.887255, 0.514047, 0.85166, 0.514047],
+            [0.112745, 0.514047, 0.266986, 0.514047, 0.266986, 0.53125, 0.112745, 0.53125]
+          ],
+          "region": "proof-4.5-s03-quotient@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "WittVector.quotientPEquiv",
+        "lines": [105, 107],
+        "module": "Mathlib.RingTheory.WittVector.Complete"
+      },
+      "title": "Reduction modulo the prime",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.5-s03-quotient-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L105-L107",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/WittVector/Complete.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The map `constantCoeff` takes the first entry of a Witt vector. It is surjective, and `ker_constantCoeff` says that its kernel is $(p)$.",
+            "conclusion": "The quotient of $W(S)$ by the ideal $(p)$ is isomorphic to $S$.",
+            "declaration": "WittVector.quotientPEquiv",
+            "lines": [105, 107],
+            "notation": [
+              {
+                "lean": "k, 𝕎 k",
+                "math": "$S$, $W(S)$"
+              },
+              {
+                "lean": "constantCoeff",
+                "math": "The map $W(S)\\to S$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 105,
+            "text": "noncomputable def quotientPEquiv : 𝕎 k ⧸ Ideal.span {(p : 𝕎 k)} ≃+* k :=\n  (Ideal.quotEquivOfEq ker_constantCoeff.symm).trans\n    (RingHom.quotientKerEquivOfSurjective (constantCoeff_surjective p))"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

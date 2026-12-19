@@ -1,0 +1,111 @@
+{
+  "id": "proof-1.11-s09-not-t",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.153352, 0.319129, 0.555966, 0.015309]
+      },
+      "title": "The image does not contain $t$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.153352, 0.319129, 0.709318, 0.319129, 0.709318, 0.334438, 0.153352, 0.334438]
+          ],
+          "region": "proof-1.11-s09-not-t@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.eq_of_constantCoeff_eq_X",
+        "lines": [142, 146],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "Its element with residue $t$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s09-not-t-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L142-L146",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The only element of the image of $s$ with residue $t$ is $t+x$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.eq_of_constantCoeff_eq_X",
+            "lines": [142, 146],
+            "notation": []
+          },
+          "snippet": {
+            "line": 142,
+            "text": "theorem eq_of_constantCoeff_eq_X {y : R p} (hy : y ∈ (shiftSection (p := p)).range)\n    (ht : constantCoeff y = RatFunc.X) : y = C RatFunc.X + X := by\n  obtain ⟨a, rfl⟩ := hy\n  rw [constantCoeff_shiftSection] at ht\n  rw [ht, shiftSection_X]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.C_X_notMem",
+        "lines": [149, 151],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "It does not contain $t$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s09-not-t-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L149-L151",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The image of $s$ does not contain $t$, as $t\\ne t+x$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.C_X_notMem",
+            "lines": [149, 151],
+            "notation": []
+          },
+          "snippet": {
+            "line": 149,
+            "text": "theorem C_X_notMem : C (RatFunc.X : K p) ∉ (shiftSection (p := p)).range := fun h ↦ by\n  have h' := eq_of_constantCoeff_eq_X h (constantCoeff_C _)\n  exact X_ne_zero (R := K p) (by linear_combination (-1 : R p) * h')"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Its only element with residue $t$ is $t+x$, so it does not contain $t$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

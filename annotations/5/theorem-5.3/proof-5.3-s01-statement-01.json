@@ -1,0 +1,90 @@
+{
+  "id": "proof-5.3-s01-statement",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.24227, 0.371843, 0.372136, 0.020202]
+      },
+      "title": "Every complete local ring has a coefficient ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.24227, 0.371843, 0.614406, 0.371843, 0.614406, 0.392045, 0.24227, 0.392045]
+          ],
+          "region": "proof-5.3-s01-statement@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/AxiomMath/Stacks",
+      "version": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "location": {
+        "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+        "lines": [673, 675],
+        "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing"
+      },
+      "title": "Every complete local ring has a coefficient ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.3-s01-statement-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L673-L675",
+            "href": "https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/CompleteLocalRing/CohenStructureTheorem/CoefficientRing.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The second part, after `∧`, is linked from Theorem 5.4. The proof applies `exists_isCoefficientRing_of_hasCoefficientRingHom` to `hasCoefficientRingHom R`: the first says that the image of a suitable homomorphism is a coefficient ring, and the second provides the homomorphism, as in the sketch.",
+            "conclusion": "A complete local ring $R$ has a coefficient ring. This is the first of the two parts of the Lean theorem.",
+            "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+            "lines": [673, 682],
+            "notation": [
+              {
+                "lean": "[IsLocalRing R] [IsAdicComplete (maximalIdeal R) R]",
+                "math": "$R$ is a complete local ring"
+              },
+              {
+                "lean": "Λ : LocalSubring R",
+                "math": "$V$"
+              },
+              {
+                "lean": "Λ.IsCoefficientRing",
+                "math": "$V$ is a coefficient ring of $R$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 673,
+            "text": "public theorem IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries\n    (R : Type u) [CommRing R] [IsLocalRing R] [IsAdicComplete (maximalIdeal R) R] :\n    (∃ Λ : LocalSubring R, Λ.IsCoefficientRing) ∧"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

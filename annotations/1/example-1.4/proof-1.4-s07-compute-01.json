@@ -1,0 +1,76 @@
+{
+  "id": "proof-1.4-s07-compute",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 2,
+        "rect": [0.240826, 0.743845, 0.438778, 0.02036]
+      },
+      "title": "Compute the square",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.240826, 0.743845, 0.679604, 0.743845, 0.679604, 0.764205, 0.240826, 0.764205]
+          ],
+          "region": "proof-1.4-s07-compute@p002"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.NotFormallySmooth.mk_X_add_sq",
+        "lines": [86, 92],
+        "module": "CohenExamples.NotFormallySmooth"
+      },
+      "title": "Compute the square",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.4-s07-compute-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L86-L92",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NotFormallySmooth.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$(X+cX^2)^2=X^2+2cX^3+c^2X^4$, which is congruent to $X^2$ modulo $X^3$.",
+            "declaration": "CohenExamples.NotFormallySmooth.mk_X_add_sq",
+            "lines": [86, 92],
+            "notation": []
+          },
+          "snippet": {
+            "line": 86,
+            "text": "theorem mk_X_add_sq (c : R) :\n    (Ideal.Quotient.mk _ (X + C c * X ^ 2) : B R) ^ 2 = Ideal.Quotient.mk _ (X ^ 2) := by\n  -- `(X + cX^2)^2 = X^2 + 2cX^3 + c^2X^4`\n  have h : (X + C c * X ^ 2) ^ 2 = X ^ 2 + 2 * C c * X ^ 3 + C c ^ 2 * X ^ 4 := by ring\n  -- and `2cX^3 + c^2X^4` is a multiple of `X^3`\n  rw [← map_pow, h, Ideal.Quotient.eq, Ideal.mem_span_singleton]\n  exact ⟨2 * C c + C c ^ 2 * X, by ring⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [2],
+        "printed": [2]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

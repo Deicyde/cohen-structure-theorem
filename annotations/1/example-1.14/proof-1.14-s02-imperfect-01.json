@@ -1,0 +1,111 @@
+{
+  "id": "proof-1.14-s02-imperfect",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.24439, 0.686711, 0.216364, 0.017835]
+      },
+      "title": "An imperfect one need not",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.24439, 0.686711, 0.460754, 0.686711, 0.460754, 0.704546, 0.24439, 0.704546]
+          ],
+          "region": "proof-1.14-s02-imperfect@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_perfectField",
+        "lines": [174, 174],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "An imperfect field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s02-imperfect-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L174-L174",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\mathbb F_p(t)$ is not perfect.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_perfectField",
+            "lines": [174, 193],
+            "notation": []
+          },
+          "snippet": {
+            "line": 174,
+            "text": "theorem not_perfectField : ¬ PerfectField (RatFunc (ZMod p)) := by"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.ImperfectSubfield.not_exists_isCoefficientField_le",
+        "lines": [146, 147],
+        "module": "CohenExamples.ImperfectSubfield"
+      },
+      "title": "No coefficient field contains it",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.14-s02-imperfect-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L146-L147",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ImperfectSubfield.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "No coefficient field of $R$ contains $k$.",
+            "declaration": "CohenExamples.ImperfectSubfield.not_exists_isCoefficientField_le",
+            "lines": [146, 149],
+            "notation": []
+          },
+          "snippet": {
+            "line": 146,
+            "text": "theorem not_exists_isCoefficientField_le :\n    ¬ ∃ F : Subring (RatFunc (ZMod p))⟦X⟧, IsCoefficientField F ∧ (fieldEmbedding p).range ≤ F := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The field $k=\\mathbb F_p(t)$ below is imperfect, and no coefficient field contains it."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

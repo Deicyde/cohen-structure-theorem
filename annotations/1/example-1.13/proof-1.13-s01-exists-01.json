@@ -1,0 +1,117 @@
+{
+  "id": "proof-1.13-s01-exists",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.518939, 0.77451, 0.043719]
+      },
+      "title": "The completion has a coefficient field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.248337, 0.518939, 0.887255, 0.518939, 0.887255, 0.544981, 0.248337, 0.544981],
+            [0.112745, 0.544981, 0.437506, 0.544981, 0.437506, 0.562658, 0.112745, 0.562658]
+          ],
+          "region": "proof-1.13-s01-exists@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne",
+        "lines": [342, 343],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "The completion",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s01-exists-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L342-L343",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\widehat R=\\varprojlim R/\\mathfrak m^n$, the completion of $R$.",
+            "declaration": "CohenExamples.CompletionXSqAddOne",
+            "lines": [342, 343],
+            "notation": [
+              {
+                "lean": "CompletionXSqAddOne",
+                "math": "$\\widehat R$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 342,
+            "text": "abbrev CompletionXSqAddOne : Type :=\n  AdicCompletion (maximalIdeal LocalizationXSqAddOne) LocalizationXSqAddOne"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.CompletionXSqAddOne.exists_isCoefficientField",
+        "lines": [348, 350],
+        "module": "CohenExamples.CompletionCoefficientField"
+      },
+      "title": "Theorem 1.10",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.13-s01-exists-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L348-L350",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/CompletionCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\widehat R$ has a coefficient field, by Theorem 1.10.",
+            "declaration": "CohenExamples.CompletionXSqAddOne.exists_isCoefficientField",
+            "lines": [348, 350],
+            "notation": []
+          },
+          "snippet": {
+            "line": 348,
+            "text": "theorem exists_isCoefficientField : ∃ k : Subring CompletionXSqAddOne, IsCoefficientField k := by\n  obtain ⟨s, hs⟩ := TauCeti.exists_residueFieldSection ℝ CompletionXSqAddOne\n  exact ⟨_, isCoefficientField_range hs⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "By Theorem 1.10, the completion has a coefficient field."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

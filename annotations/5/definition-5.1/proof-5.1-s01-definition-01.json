@@ -1,0 +1,103 @@
+{
+  "id": "proof-5.1-s01-definition",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 9,
+        "rect": [0.112745, 0.13447, 0.77451, 0.037563]
+      },
+      "title": "The definition of a coefficient ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.253829, 0.13447, 0.887255, 0.13447, 0.887255, 0.153409, 0.253829, 0.153409],
+            [0.112745, 0.153409, 0.647238, 0.153409, 0.647238, 0.172033, 0.112745, 0.172033]
+          ],
+          "region": "proof-5.1-s01-definition@p009"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/AxiomMath/Stacks",
+      "version": "0fda22615cc667db43a1f335ab21abba659c976e",
+      "location": {
+        "declaration": "LocalSubring.IsCoefficientRing",
+        "lines": [100, 115],
+        "module": "StacksFrontier.RingTheory.CompleteLocalRing.CoefficientRing"
+      },
+      "title": "The definition of a coefficient ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-5.1-s01-definition-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L100-L115",
+            "href": "https://github.com/AxiomMath/Stacks/blob/0fda22615cc667db43a1f335ab21abba659c976e/StacksFrontier/RingTheory/CompleteLocalRing/CoefficientRing.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The ring `R` is a local ring, declared before these lines; Lean does not ask that it be complete. That $V$ is a local ring is part of the type `LocalSubring R`. The map of residue fields is injective, being a homomorphism of fields, so it is an isomorphism when it is surjective.",
+            "conclusion": "A local subring $V$ of a local ring $R$ is a coefficient ring when the four conditions hold: its maximal ideal is $V\\cap\\mathfrak m$, it is complete, it maps onto the residue field of $R$, and $V\\cap\\mathfrak m=pV$.",
+            "declaration": "LocalSubring.IsCoefficientRing",
+            "lines": [100, 115],
+            "notation": [
+              {
+                "lean": "Λ",
+                "math": "$V$"
+              },
+              {
+                "lean": "isLocalHom",
+                "math": "The maximal ideal of $V$ is $V\\cap\\mathfrak m$"
+              },
+              {
+                "lean": "isAdicComplete",
+                "math": "$V$ is complete for its maximal ideal"
+              },
+              {
+                "lean": "residueField_map_surjective",
+                "math": "The residue map sends $V$ onto $K$"
+              },
+              {
+                "lean": "ringChar (ResidueField R)",
+                "math": "$p$, the characteristic of $K$"
+              },
+              {
+                "lean": "comap_maximalIdeal_eq_span_ringChar",
+                "math": "$V\\cap\\mathfrak m=pV$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 100,
+            "text": "public structure LocalSubring.IsCoefficientRing (Λ : LocalSubring R) : Prop where\n  /-- The inclusion `Λ → R` is local, i.e. the maximal ideal of `Λ` is `Λ ∩ 𝔪`. -/\n  isLocalHom : IsLocalHom Λ.toSubring.subtype\n  /-- `Λ` is complete and separated for its maximal-ideal-adic topology, i.e. the canonical map\n  `Λ → lim_n Λ/𝔪_Λ^n` is an isomorphism. -/\n  isAdicComplete : IsAdicComplete (maximalIdeal Λ.toSubring) Λ.toSubring\n  /-- The residue field of `Λ` maps isomorphically onto the residue field of `R`; the map is the\n  one induced by the inclusion, and surjectivity is all that is asked, a ring homomorphism out of\n  a field being injective. -/\n  residueField_map_surjective :\n    letI := isLocalHom\n    Function.Surjective (ResidueField.map Λ.toSubring.subtype)\n  /-- `Λ ∩ 𝔪 = pΛ`, where `p` is the characteristic of the residue field of `R`. -/\n  comap_maximalIdeal_eq_span_ringChar :\n    (maximalIdeal R).comap Λ.toSubring.subtype\n      = Ideal.span {(ringChar (ResidueField R) : Λ.toSubring)}"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [9],
+        "printed": [9]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

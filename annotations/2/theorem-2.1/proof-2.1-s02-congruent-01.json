@@ -1,0 +1,94 @@
+{
+  "id": "proof-2.1-s02-congruent",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.235223, 0.227904, 0.293697, 0.018624]
+      },
+      "title": "Values depend only on the terms of low degree",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.235223, 0.227904, 0.52892, 0.227904, 0.52892, 0.246528, 0.235223, 0.246528]
+          ],
+          "region": "proof-2.1-s02-congruent@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
+        "lines": [160, 191],
+        "module": "Mathlib.RingTheory.MvPowerSeries.Evaluation"
+      },
+      "title": "Values depend only on the terms of low degree",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-2.1-s02-congruent-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L160-L191",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/MvPowerSeries/Evaluation.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Mathlib states this as the uniform continuity of polynomial evaluation, for any topology defined by ideals on the target and the topology of coefficientwise convergence on polynomials. Its finite set consists of the exponents $d$ in which no variable has an exponent large enough for the corresponding power of $x_i$ to lie in the ideal. For the ideal $I^m$ the text takes the exponents with $|d|<m$ instead, which gives the same conclusion: the difference of two polynomials with the same terms of degree less than $m$ is sent into $I^m$.",
+            "conclusion": "If the coefficients of a polynomial at finitely many exponents are sent into the open ideal, so is the value of the polynomial.",
+            "declaration": "MvPolynomial.toMvPowerSeries_uniformContinuous",
+            "lines": [155, 191],
+            "notation": [
+              {
+                "lean": "R, S",
+                "math": "$A$, $R$"
+              },
+              {
+                "lean": "I",
+                "math": "The open ideal, such as $I^m$"
+              },
+              {
+                "lean": "D",
+                "math": "The finite set of exponents"
+              },
+              {
+                "lean": "φ, a",
+                "math": "$s$ and the $x_i$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 160,
+            "text": "  apply uniformContinuous_of_continuousAt_zero\n  rw [ContinuousAt, map_zero, IsLinearTopology.hasBasis_ideal.tendsto_right_iff]\n  intro I hI\n  let n : σ → ℕ := fun s ↦ sInf {n : ℕ | (a s) ^ n.succ ∈ I}\n  have hn_ne : ∀ s, Set.Nonempty {n : ℕ | (a s) ^ n.succ ∈ I} := fun s ↦ by\n    rcases ha.hpow s |>.eventually_mem hI |>.exists_forall_of_atTop with ⟨n, hn⟩\n    use n\n    simpa using hn n.succ n.le_succ\n  have hn : Set.Finite (n.support) := by\n    change n =ᶠ[cofinite] 0\n    filter_upwards [ha.tendsto_zero.eventually_mem hI] with s has\n    simpa [n, Pi.zero_apply, Nat.sInf_eq_zero, or_iff_left (hn_ne s).ne_empty] using has\n  let n₀ : σ →₀ ℕ := .ofSupportFinite n hn\n  let D := Iic n₀\n  have hD : Set.Finite D := finite_Iic _\n  have : ∀ d ∈ D, ∀ᶠ (p : MvPolynomial σ R) in 𝓝 0, φ (p.coeff d) ∈ I := fun d hd ↦ by\n    have : Tendsto (φ ∘ coeff d ∘ toMvPowerSeries) (𝓝 0) (𝓝 0) :=\n      hφ.comp (continuous_coeff R d) |>.comp continuous_induced_dom |>.tendsto' 0 0 (map_zero _)\n    filter_upwards [this.eventually_mem hI] with f hf\n    simpa using hf\n  rw [← hD.eventually_all] at this\n  filter_upwards [this] with p hp\n  rw [coe_eval₂Hom, SetLike.mem_coe, eval₂_eq]\n  apply Ideal.sum_mem\n  intro d _\n  by_cases hd : d ∈ D\n  · exact Ideal.mul_mem_right _ _ (hp d hd)\n  · apply Ideal.mul_mem_left\n    simp only [mem_Iic, D, Finsupp.le_iff] at hd\n    push Not at hd\n    rcases hd with ⟨s, hs', hs⟩\n    exact I.prod_mem hs' (I.pow_mem_of_pow_mem (Nat.sInf_mem (hn_ne s)) hs)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

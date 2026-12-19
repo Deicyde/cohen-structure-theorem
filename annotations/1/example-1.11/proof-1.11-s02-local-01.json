@@ -1,0 +1,182 @@
+{
+  "id": "proof-1.11-s02-local",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.112745, 0.24779, 0.774509, 0.036932]
+      },
+      "title": "A complete local ring with residue field $K$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.494945, 0.24779, 0.887254, 0.24779, 0.887254, 0.267519, 0.494945, 0.267519],
+            [0.112745, 0.267519, 0.239668, 0.267519, 0.239668, 0.284722, 0.112745, 0.284722]
+          ],
+          "region": "proof-1.11-s02-local@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.isLocalRing_R",
+        "lines": [61, 62],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "A local ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s02-local-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L61-L62",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is a local ring.",
+            "declaration": "CohenExamples.TwoCoefficientFields.isLocalRing_R",
+            "lines": [61, 62],
+            "notation": []
+          },
+          "snippet": {
+            "line": 61,
+            "text": "theorem isLocalRing_R : IsLocalRing (R p) :=\n  inferInstance"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.maximalIdeal_eq",
+        "lines": [65, 66],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The maximal ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s02-local-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L65-L66",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The maximal ideal of $R$ is $(x)$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.maximalIdeal_eq",
+            "lines": [65, 66],
+            "notation": []
+          },
+          "snippet": {
+            "line": 65,
+            "text": "theorem maximalIdeal_eq : maximalIdeal (R p) = Ideal.span {X} :=\n  maximalIdeal_eq_span_X"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.isAdicComplete",
+        "lines": [69, 71],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "Completeness",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s02-local-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L69-L71",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is complete for its maximal ideal.",
+            "declaration": "CohenExamples.TwoCoefficientFields.isAdicComplete",
+            "lines": [69, 71],
+            "notation": []
+          },
+          "snippet": {
+            "line": 69,
+            "text": "instance isAdicComplete : IsAdicComplete (maximalIdeal (R p)) (R p) := by\n  rw [maximalIdeal_eq]\n  infer_instance"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.TwoCoefficientFields.residueFieldEquiv",
+        "lines": [75, 77],
+        "module": "CohenExamples.TwoCoefficientFields"
+      },
+      "title": "The residue field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.11-s02-local-4",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L75-L77",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TwoCoefficientFields.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The residue field of $R$ is $K$, the residue map being $f\\mapsto f(0)$.",
+            "declaration": "CohenExamples.TwoCoefficientFields.residueFieldEquiv",
+            "lines": [75, 77],
+            "notation": []
+          },
+          "snippet": {
+            "line": 75,
+            "text": "noncomputable def residueFieldEquiv : ResidueField (R p) ≃+* K p :=\n  (Ideal.quotEquivOfEq ker_coeff_eq_max_ideal.symm).trans\n    (RingHom.quotientKerEquivOfSurjective fun a ↦ ⟨C a, constantCoeff_C a⟩)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "$R$ is a complete local ring with maximal ideal $(x)$ and residue field $K$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

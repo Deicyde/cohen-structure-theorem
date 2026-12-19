@@ -1,0 +1,87 @@
+{
+  "id": "proof-4.6-s03-value",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.711332, 0.77451, 0.037405]
+      },
+      "title": "The value on a Teichmüller representative",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.763088, 0.711332, 0.887255, 0.711332, 0.887255, 0.729798, 0.763088, 0.729798],
+            [0.112745, 0.729798, 0.2543, 0.729798, 0.2543, 0.748737, 0.112745, 0.748737]
+          ],
+          "region": "proof-4.6-s03-value@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "WittVector.fontaineTheta_teichmuller",
+        "lines": [183, 189],
+        "module": "Mathlib.RingTheory.Perfectoid.FontaineTheta"
+      },
+      "title": "The value on a Teichmüller representative",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.6-s03-value-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L183-L189",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Perfectoid/FontaineTheta.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "`PreTilt.untilt` is the limit of $p$-power lifts for the ideal $(p)$.",
+            "conclusion": "Fontaine's map sends the Teichmüller representative of $c$ to $c^\\sharp$.",
+            "declaration": "WittVector.fontaineTheta_teichmuller",
+            "lines": [183, 189],
+            "notation": [
+              {
+                "lean": "teichmuller p x",
+                "math": "$[c]$"
+              },
+              {
+                "lean": "x.untilt",
+                "math": "$c^\\sharp$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 183,
+            "text": "theorem fontaineTheta_teichmuller (x : R♭) : fontaineTheta R p (teichmuller p x) = x.untilt := by\n  rw [IsHausdorff.eq_iff_smodEq (I := 𝔭)]\n  simp only [smul_eq_mul, mul_top]\n  intro n\n  cases n\n  · simp\n  · simp [SModEq, mk_pow_fontaineTheta]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

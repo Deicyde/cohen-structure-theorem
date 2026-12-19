@@ -1,0 +1,86 @@
+{
+  "id": "proof-3.3-s09-surjection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 6,
+        "rect": [0.112745, 0.259154, 0.77451, 0.034565]
+      },
+      "title": "Evaluation is a surjection",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.408689, 0.259154, 0.887255, 0.259154, 0.887255, 0.276042, 0.408689, 0.276042],
+            [0.112745, 0.276042, 0.274359, 0.276042, 0.274359, 0.293719, 0.112745, 0.293719]
+          ],
+          "region": "proof-3.3-s09-surjection@p006"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.Cusp.exists_phi",
+        "lines": [335, 341],
+        "module": "CohenExamples.Cusp"
+      },
+      "title": "Evaluation is a surjection",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.3-s09-surjection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L335-L341",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/Cusp.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "By Theorem 2.1 there is a surjective ring homomorphism $\\varphi:K[[X,Y]]\\to R$ that is the identity on $K$ and sends $X,Y$ to $t^2,t^3$.",
+            "declaration": "CohenExamples.Cusp.exists_phi",
+            "lines": [335, 341],
+            "notation": [
+              {
+                "lean": "MvPowerSeries (Fin 2) K",
+                "math": "$K[[X,Y]]$"
+              },
+              {
+                "lean": "MvPowerSeries.X 0, MvPowerSeries.X 1",
+                "math": "$X$, $Y$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 335,
+            "text": "theorem exists_phi : ∃ φ : MvPowerSeries (Fin 2) K →+* cusp K, Function.Surjective φ ∧\n    φ.comp MvPowerSeries.C = algebraMap K (cusp K) ∧ ∀ i, φ (MvPowerSeries.X i) = gens K i :=\n  MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete (algebraMap K (cusp K))\n    (fun y ↦ by\n      obtain ⟨f, rfl⟩ := Ideal.Quotient.mk_surjective y\n      exact ⟨_, residue_algebraMap_constantCoeff K f⟩)\n    (gens K) (span_range_gens K)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [6],
+        "printed": [6]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

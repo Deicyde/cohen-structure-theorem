@@ -1,0 +1,76 @@
+{
+  "id": "proof-1.12-s02-local",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 4,
+        "rect": [0.421299, 0.443182, 0.303891, 0.017361]
+      },
+      "title": "A local ring containing the real numbers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.421299, 0.443182, 0.72519, 0.443182, 0.72519, 0.460543, 0.421299, 0.460543]
+          ],
+          "region": "proof-1.12-s02-local@p004"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "location": {
+        "declaration": "CohenExamples.LocalizationXSqAddOne.isLocalRing_and_injective",
+        "lines": [74, 76],
+        "module": "CohenExamples.NoCoefficientField"
+      },
+      "title": "A local ring containing the real numbers",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.12-s02-local-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L74-L76",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/NoCoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$R$ is a local ring, and $\\mathbb R\\to R$ is injective.",
+            "declaration": "CohenExamples.LocalizationXSqAddOne.isLocalRing_and_injective",
+            "lines": [74, 76],
+            "notation": []
+          },
+          "snippet": {
+            "line": 74,
+            "text": "theorem isLocalRing_and_injective :\n    IsLocalRing LocalizationXSqAddOne ∧ Function.Injective (algebraMap ℝ LocalizationXSqAddOne) :=\n  ⟨inferInstance, (algebraMap ℝ LocalizationXSqAddOne).injective⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [4],
+        "printed": [4]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

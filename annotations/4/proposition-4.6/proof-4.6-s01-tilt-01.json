@@ -1,0 +1,92 @@
+{
+  "id": "proof-4.6-s01-tilt",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 7,
+        "rect": [0.112745, 0.672348, 0.77451, 0.05745]
+      },
+      "title": "The tilt of a ring",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.649191, 0.672348, 0.887255, 0.672348, 0.887255, 0.691287, 0.649191, 0.691287],
+            [0.112745, 0.691288, 0.887255, 0.691288, 0.887255, 0.711332, 0.112745, 0.711332],
+            [0.112745, 0.711332, 0.214854, 0.711332, 0.214854, 0.729798, 0.112745, 0.729798]
+          ],
+          "region": "proof-4.6-s01-tilt@p007"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/leanprover-community/mathlib4",
+      "version": "1b1ccf4b088b32fa3f23f2de1127433254a81e1e",
+      "location": {
+        "declaration": "PreTilt",
+        "lines": [623, 624],
+        "module": "Mathlib.RingTheory.Perfection"
+      },
+      "title": "The tilt of a ring",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.6-s01-tilt-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L623-L624",
+            "href": "https://github.com/leanprover-community/mathlib4/blob/1b1ccf4b088b32fa3f23f2de1127433254a81e1e/Mathlib/RingTheory/Perfection.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The instances after this definition make it a perfect ring in which $p=0$. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring.",
+            "conclusion": "The tilt of $O$ is the set of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
+            "declaration": "PreTilt",
+            "lines": [623, 624],
+            "notation": [
+              {
+                "lean": "O",
+                "math": "$B$"
+              },
+              {
+                "lean": "ModP O p",
+                "math": "$B/pB$"
+              },
+              {
+                "lean": "PreTilt O p",
+                "math": "$B^\\flat$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 623,
+            "text": "def PreTilt :=\n  Perfection (ModP O p) p"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [7],
+        "printed": [7]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

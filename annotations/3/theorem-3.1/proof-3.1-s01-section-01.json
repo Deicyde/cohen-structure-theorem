@@ -1,0 +1,80 @@
+{
+  "id": "proof-3.1-s01-section",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 5,
+        "rect": [0.115196, 0.800821, 0.686955, 0.018466]
+      },
+      "title": "Choose a coefficient field",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.800821, 0.802151, 0.800821, 0.802151, 0.819287, 0.115196, 0.819287]
+          ],
+          "region": "proof-3.1-s01-section@p005"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [155, 155],
+        "module": "TauCeti.RingTheory.LocalRing.CoefficientField"
+      },
+      "title": "Choose a coefficient field",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-3.1-s01-section-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L155-L155",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/LocalRing/CoefficientField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Theorem 1.10 gives a section $s$ of the residue map.",
+            "declaration": "exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal",
+            "lines": [148, 156],
+            "notation": [
+              {
+                "lean": "s, hs",
+                "math": "$s$, and the fact that it is a section of the residue map"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 155,
+            "text": "  (exists_residueFieldSection k R).imp fun s hs ↦"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [5],
+        "printed": [5]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

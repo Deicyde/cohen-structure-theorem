@@ -1,0 +1,131 @@
+{
+  "id": "proof-1.8-s06-psi",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 3,
+        "rect": [0.286284, 0.599638, 0.427433, 0.069253]
+      },
+      "title": "Define the lift on $p$-th powers",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.286284, 0.599638, 0.713717, 0.599638, 0.713717, 0.668891, 0.286284, 0.668891]
+          ],
+          "region": "proof-1.8-s06-psi@p003"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [183, 185],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Compose with the inverse of the Frobenius isomorphism",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s06-psi-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L183-L185",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The composite $L^p\\cong L\\to B/I\\to B$ is a ring homomorphism $\\psi$.",
+            "declaration": "powFieldRingHom",
+            "lines": [183, 185],
+            "notation": [
+              {
+                "lean": "frobeniusPowers K L p 1",
+                "math": "$L^p$"
+              },
+              {
+                "lean": "Ideal.Quotient.powLift p hpB hI",
+                "math": "$\\Phi$"
+              },
+              {
+                "lean": "iterateFrobeniusEquivPowers K L p 1",
+                "math": "The isomorphism $L\\cong L^p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 183,
+            "text": "private noncomputable def powFieldRingHom (f : L →ₐ[K] B ⧸ I) : frobeniusPowers K L p 1 →+* B :=\n  ((Ideal.Quotient.powLift p hpB hI).comp f.toRingHom).comp\n    (iterateFrobeniusEquivPowers K L p 1).symm.toRingHom"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/TauCetiProject/TauCeti",
+      "version": "37f5e9dce5ac83d2825198ac72d7f5d64eb26c85",
+      "location": {
+        "lines": [187, 190],
+        "module": "TauCeti.RingTheory.Smooth.Field"
+      },
+      "title": "Evaluate the composite at a $p$-th power",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-1.8-s06-psi-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L187-L190",
+            "href": "https://github.com/TauCetiProject/TauCeti/blob/37f5e9dce5ac83d2825198ac72d7f5d64eb26c85/TauCeti/RingTheory/Smooth/Field.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The value of $\\psi$ at $a^p$ is $\\Phi(f(a))$.",
+            "declaration": "powFieldRingHom_apply",
+            "lines": [187, 190],
+            "notation": [
+              {
+                "lean": "x",
+                "math": "$a$"
+              },
+              {
+                "lean": "iterateFrobeniusEquivPowers K L p 1 x",
+                "math": "$a^p$ as an element of $L^p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 187,
+            "text": "private theorem powFieldRingHom_apply (f : L →ₐ[K] B ⧸ I) (x : L) :\n    powFieldRingHom p hpB hI f (iterateFrobeniusEquivPowers K L p 1 x) =\n      Ideal.Quotient.powLift p hpB hI (f x) := by\n  simp [powFieldRingHom]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [3],
+        "printed": [3]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Compose three homomorphisms, then compute the value at $a^p$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
