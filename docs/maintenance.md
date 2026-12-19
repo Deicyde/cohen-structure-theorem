@@ -25,7 +25,7 @@ or equation. Its hashes protect the excerpts and their enclosing declarations.
 
 The links lead to four libraries, each at a pinned commit: TauCeti, its
 Mathlib dependency, the formalization of the Stacks project by Axiom Math
-(`AxiomMath/Stacks`), which Section 6 uses, and the repository of Lean proofs
+(`AxiomMath/Stacks`), which Section 5 uses, and the repository of Lean proofs
 of the paper's examples (`Deicyde/cohen-examples`). The last two are not part
 of TauCeti's build, and their pins are recorded only in
 `informal/proofsteps.json`, under `dependencies.stacks` and
@@ -131,10 +131,10 @@ make check
 
 The workspace must contain the matching Verso package. The command refuses
 missing or stale snippets. It uses the Linux `nice` and `ionice` commands.
-It keeps the statements already committed for the cards of Section 6 and of
+It keeps the statements already committed for the cards of Section 5 and of
 the examples, which it cannot build.
 
-The cards of Section 6 and of the examples show code of libraries outside
+The cards of Section 5 and of the examples show code of libraries outside
 TauCeti's build, and each needs a Verso build of its own. In a checkout of
 the library at its pinned commit, add the Verso package at the tag of the
 library's Lean toolchain, list the linked modules in a `literate.toml`, and

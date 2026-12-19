@@ -16,7 +16,7 @@
     },
     "examples": {
       "url": "https://github.com/Deicyde/cohen-examples",
-      "commit": "271b72d44784a9e1217ac9f6333b0df500197927"
+      "commit": "015334cf0d4c35b740ec6aed40170b051aaf22f1"
     }
   },
   "results": [
@@ -27,175 +27,169 @@
       "links": "none"
     },
     {
-      "id": "1.2",
+      "id": "1.3",
       "kind": "example",
       "title": "Polynomial algebras",
       "links": "examples"
     },
     {
-      "id": "1.3",
+      "id": "1.4",
       "kind": "example",
       "title": "Not formally smooth",
       "links": "examples"
     },
     {
-      "id": "1.4",
+      "id": "1.5",
       "kind": "lemma",
       "title": "Separably generated extensions",
       "links": "mathlib"
     },
     {
-      "id": "1.6",
+      "id": "1.7",
       "kind": "lemma",
       "title": "Adjoining a $p$-th root",
       "links": "library"
     },
     {
-      "id": "1.8",
+      "id": "1.9",
       "kind": "example",
       "title": "Lifts to the dual numbers",
       "links": "examples"
     },
     {
-      "id": "2.1",
-      "kind": "definition",
-      "title": "Coefficient fields",
-      "links": "none"
-    },
-    {
-      "id": "2.4",
+      "id": "1.11",
       "kind": "example",
       "title": "Two coefficient fields",
       "links": "examples"
     },
     {
-      "id": "2.5",
+      "id": "1.12",
       "kind": "example",
       "title": "Completeness is needed",
       "links": "examples"
     },
     {
-      "id": "2.6",
+      "id": "1.13",
       "kind": "example",
       "title": "A coefficient field of the completion",
       "links": "examples"
     },
     {
-      "id": "2.7",
+      "id": "1.14",
       "kind": "example",
       "title": "No coefficient field contains the given field",
       "links": "examples"
     },
     {
-      "id": "3.2",
+      "id": "2.2",
       "kind": "example",
       "title": "Successive approximation by hand",
       "links": "examples"
     },
     {
-      "id": "4.3",
+      "id": "3.3",
       "kind": "example",
       "title": "A cusp",
       "links": "examples"
     },
     {
-      "id": "4.4",
+      "id": "3.4",
       "kind": "example",
       "title": "A power series ring over the complex numbers",
       "links": "examples"
     },
     {
-      "id": "5.1",
+      "id": "4.1",
       "kind": "lemma",
       "title": "Congruences between $p$-th powers",
       "links": "mathlib"
     },
     {
-      "id": "5.2",
+      "id": "4.2",
       "kind": "proposition",
       "title": "Limits of $p$-power lifts",
       "links": "mathlib"
     },
     {
-      "id": "5.3",
+      "id": "4.3",
       "kind": "example",
       "title": "Teichmüller representatives of the $5$-adic integers",
       "links": "examples"
     },
     {
-      "id": "5.4",
+      "id": "4.4",
       "kind": "corollary",
       "title": "The coefficient field when the residue field is perfect",
       "links": "none"
     },
     {
-      "id": "5.5",
+      "id": "4.5",
       "kind": "theorem",
       "title": "Witt vectors",
       "links": "mathlib"
     },
     {
-      "id": "5.6",
+      "id": "4.6",
       "kind": "proposition",
       "title": "Tilting",
       "links": "mathlib"
     },
     {
-      "id": "5.7",
+      "id": "4.7",
       "kind": "theorem",
       "title": "The universal property of Witt vectors",
       "links": "none"
     },
     {
-      "id": "5.8",
+      "id": "4.8",
       "kind": "example",
       "title": "The $p$-adic integers",
       "links": "examples"
     },
     {
-      "id": "5.9",
+      "id": "4.9",
       "kind": "theorem",
       "title": "The structure theorem for a perfect residue field",
       "links": "none"
     },
     {
-      "id": "5.10",
+      "id": "4.10",
       "kind": "example",
       "title": "A ramified extension of the $p$-adic integers",
       "links": "examples"
     },
     {
-      "id": "6.1",
+      "id": "5.1",
       "kind": "definition",
       "title": "Coefficient rings",
       "links": "stacks"
     },
     {
-      "id": "6.2",
+      "id": "5.2",
       "kind": "example",
       "title": "Two coefficient rings",
       "links": "examples"
     },
     {
-      "id": "6.3",
+      "id": "5.3",
       "kind": "theorem",
       "title": "Existence of coefficient rings",
       "links": "stacks"
     },
     {
-      "id": "6.4",
+      "id": "5.4",
       "kind": "theorem",
       "title": "The Cohen structure theorem",
       "links": "stacks"
     },
     {
-      "id": "6.5",
+      "id": "5.5",
       "kind": "theorem",
       "title": "Complete regular local rings",
       "links": "stacks"
     },
     {
-      "id": "6.6",
+      "id": "5.6",
       "kind": "theorem",
       "title": "Power series subrings",
       "links": "stacks"
@@ -203,8 +197,443 @@
   ],
   "steps": [
     {
-      "id": "1.2-s01-polynomial",
+      "id": "1.2-s01-start",
       "item": "1.2",
+      "label": "Step",
+      "title": "Start from the identity",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            97,
+            98
+          ],
+          "sha256": "70f147aa7dc6bf3242f5bc6761494115b9d9de6df01390fbb09457432265ea40",
+          "title": "Lift the identity of the residue field",
+          "role": "key",
+          "context": {
+            "declaration": "residueFieldSection",
+            "lines": [
+              95,
+              98
+            ],
+            "sha256": "832409997b5d4d3a7edc87fb35ac1926448e41404c67caadefeda04936bf7a85",
+            "conclusion": "The map to be lifted is the identity of $K$.",
+            "notation": [
+              {
+                "math": "$K$",
+                "lean": "ResidueField R"
+              },
+              {
+                "math": "The identity of $K$",
+                "lean": "AlgHom.id k (ResidueField R)"
+              }
+            ]
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            40,
+            40
+          ],
+          "sha256": "82c237a7f94e70b816552535074b18ae0bda49d2d7854076a43b49c229c7008b",
+          "title": "Start the sequence of lifts",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "The first map $s_1$ is the given map to $R/\\mathfrak m$.",
+            "notation": [
+              {
+                "math": "$s_1$",
+                "lean": "f"
+              },
+              {
+                "math": "The field $k$",
+                "lean": "R"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
+              }
+            ],
+            "bookkeeping": "The equality $\\mathfrak m=\\mathfrak m^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $R/\\mathfrak m^0$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "TauCeti lifts the identity of $K$, and Mathlib starts the sequence from that map."
+      }
+    },
+    {
+      "id": "1.2-s02-kernel",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The kernel at each stage has square zero",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            48,
+            51
+          ],
+          "sha256": "e6e4963560607a506738839a4b7053b56c0041dd76e3ee88ee70292486ee3ba6",
+          "title": "The kernel at each stage has square zero",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "The ideal $\\mathfrak m^n/\\mathfrak m^{n+1}$ of $R/\\mathfrak m^{n+1}$ is nilpotent.",
+            "notation": [
+              {
+                "math": "$n$",
+                "lean": "m + 1"
+              },
+              {
+                "math": "$R/\\mathfrak m^{n+1}$",
+                "lean": "T"
+              },
+              {
+                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$",
+                "lean": "J"
+              }
+            ],
+            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s03-lift",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Lift to the next quotient",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+          "lines": [
+            52,
+            52
+          ],
+          "sha256": "c06cdb1207ad523f838b985653ff824445053d1efd83de558c6a7c64c7eec7e8",
+          "title": "Lift to the next quotient",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
+            "lines": [
+              36,
+              52
+            ],
+            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
+            "conclusion": "Formal smoothness lifts $s_n$ from $R/\\mathfrak m^n$ to $R/\\mathfrak m^{n+1}$.",
+            "notation": [
+              {
+                "math": "$s_n$",
+                "lean": "q"
+              },
+              {
+                "math": "$s_{n+1}$",
+                "lean": "FormallySmooth.lift J ⟨m + 1 + 1, this⟩ q"
+              }
+            ],
+            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$. `FormallySmooth.lift` lifts along any nilpotent ideal; Mathlib reduces this to ideals of square zero by induction. Here $J$ itself has square zero."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s04-limit",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Pass to the limit",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
+          "lines": [
+            85,
+            86
+          ],
+          "sha256": "05b9778d2f90451dff284f1159d7b565f913af71ff683bf99e5e50c0cedaee59",
+          "title": "Define the map to the inverse limit",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
+            "lines": [
+              82,
+              88
+            ],
+            "sha256": "d9b9ed5485704441477a654f30ce425b9bc16badb50ecffa6e4e22718ebc2ab2",
+            "conclusion": "The compatible maps $s_n$ define a map to the completion.",
+            "notation": [
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
+              },
+              {
+                "math": "The maps $s_n$",
+                "lean": "liftAdicCompletionAux I f"
+              },
+              {
+                "math": "$\\varprojlim R/\\mathfrak m^n$",
+                "lean": "AdicCompletion I S"
+              }
+            ],
+            "bookkeeping": "`factorₐ_comp_liftAdicCompletionAux_of_le` states the compatibility of the maps."
+          }
+        },
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
+          "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
+          "lines": [
+            97,
+            98
+          ],
+          "sha256": "877efd4708b29f7fec917a04f96ff76c2f965b76423a6060b421d9f91c22ad75",
+          "title": "Identify the ring with the inverse limit",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
+            "lines": [
+              94,
+              100
+            ],
+            "sha256": "3d75b12a4d9053520da03b30a38f051fe629c6a94746eefc782344226b8cc836",
+            "conclusion": "Since $R$ is complete, it is isomorphic to its completion.",
+            "notation": [
+              {
+                "math": "The field $k$",
+                "lean": "R"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "S, I"
+              },
+              {
+                "math": "The isomorphism with the completion",
+                "lean": "AdicCompletion.ofAlgEquiv I"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "Map to the inverse limit, then identify it with $R$."
+      }
+    },
+    {
+      "id": "1.2-s05-section",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The limit is a section of the residue map",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            105,
+            106
+          ],
+          "sha256": "0903cf58d715db66808005730ee3203a9610a8ea792c97a971a1c4f17736f0ee",
+          "title": "The limit is a section of the residue map",
+          "role": "key",
+          "context": {
+            "declaration": "residue_residueFieldSection",
+            "lines": [
+              102,
+              106
+            ],
+            "sha256": "ed507dc16b20319f91df1f90343c59781f8b59f877d3a378c6eaba28635b02f9",
+            "conclusion": "The composite of $s$ with the residue map is the identity of $K$.",
+            "notation": [
+              {
+                "math": "The residue map $R\\to K$",
+                "lean": "residue R"
+              },
+              {
+                "math": "$s$",
+                "lean": "residueFieldSection k R"
+              }
+            ],
+            "bookkeeping": "The residue map `residue R` is by definition the quotient map to $R/\\mathfrak m$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s06-agree",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Two sections agree modulo every power",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+          "lines": [
+            172,
+            179
+          ],
+          "sha256": "1f4260ac864a9012e62aa7afbef39ace75b133cd651c657d14af4c454a0b232a",
+          "title": "Two sections agree modulo every power",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+            "lines": [
+              162,
+              184
+            ],
+            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
+            "conclusion": "The maps to $R/\\mathfrak m^n$ induced by $s$ and $t$ are equal.",
+            "notation": [
+              {
+                "math": "$s$, $t$",
+                "lean": "g₁, g₂"
+              },
+              {
+                "math": "$R$ and $\\mathfrak m$",
+                "lean": "B, I"
+              },
+              {
+                "math": "$n$",
+                "lean": "i"
+              }
+            ],
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from ideals of square zero. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s07-intersection",
+      "item": "1.2",
+      "label": "Step",
+      "title": "The powers of the maximal ideal intersect in zero",
+      "span": "inline",
+      "targets": [
+        {
+          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
+          "lines": [
+            114,
+            116
+          ],
+          "sha256": "c8a16cf501390abf88b199e7acb28e7379f20fd649989a608b9c6718ae1302dd",
+          "title": "The powers of the maximal ideal intersect in zero",
+          "role": "key",
+          "context": {
+            "declaration": "eq_residueFieldSection",
+            "lines": [
+              110,
+              119
+            ],
+            "sha256": "bb1e9de3e6faa175e1fae6624f9c81d19f4d962fecef8295f99f03423113a83e",
+            "conclusion": "The intersection of the powers of $\\mathfrak m$ is zero.",
+            "notation": [
+              {
+                "math": "$\\bigcap_n\\mathfrak m^n$",
+                "lean": "⨅ n : ℕ, maximalIdeal R ^ n"
+              }
+            ],
+            "bookkeeping": "This is the Hausdorff half of completeness."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.2-s08-equal",
+      "item": "1.2",
+      "label": "Step",
+      "title": "Conclude that the sections agree",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "mathlib",
+          "module": "Mathlib.RingTheory.Unramified.Basic",
+          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+          "lines": [
+            180,
+            184
+          ],
+          "sha256": "5bb4e248c3fd108cf520a829c53115965e254e14ed14ace49deb687cdbc19143",
+          "title": "Conclude that the sections agree",
+          "role": "key",
+          "context": {
+            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
+            "lines": [
+              162,
+              184
+            ],
+            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
+            "conclusion": "For every $a\\in K$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
+            "notation": [
+              {
+                "math": "$a$",
+                "lean": "x"
+              },
+              {
+                "math": "$s$, $t$",
+                "lean": "g₁, g₂"
+              },
+              {
+                "math": "$\\mathfrak m$",
+                "lean": "I"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "helper",
+        "summary": ""
+      }
+    },
+    {
+      "id": "1.3-s01-polynomial",
+      "item": "1.3",
       "label": "Step",
       "title": "Polynomial algebras are formally smooth",
       "span": "inline",
@@ -252,8 +681,8 @@
       }
     },
     {
-      "id": "1.2-s02-unramified",
-      "item": "1.2",
+      "id": "1.3-s02-unramified",
+      "item": "1.3",
       "label": "Step",
       "title": "Not formally unramified",
       "span": "inline",
@@ -300,8 +729,8 @@
       }
     },
     {
-      "id": "1.2-s03-lift",
-      "item": "1.2",
+      "id": "1.3-s03-lift",
+      "item": "1.3",
       "label": "Step",
       "title": "Lift the images of the variables",
       "span": "inline",
@@ -348,8 +777,8 @@
       }
     },
     {
-      "id": "1.2-s04-homomorphism",
-      "item": "1.2",
+      "id": "1.3-s04-homomorphism",
+      "item": "1.3",
       "label": "Step",
       "title": "The homomorphism with these values is a lift",
       "span": "inline",
@@ -392,8 +821,8 @@
       }
     },
     {
-      "id": "1.2-s06-not-unique",
-      "item": "1.2",
+      "id": "1.3-s06-not-unique",
+      "item": "1.3",
       "label": "Step",
       "title": "The lift is not unique",
       "span": "inline",
@@ -463,8 +892,8 @@
       }
     },
     {
-      "id": "1.3-s01-statement",
-      "item": "1.3",
+      "id": "1.4-s01-statement",
+      "item": "1.4",
       "label": "Step",
       "title": "Not formally smooth",
       "span": "inline",
@@ -507,8 +936,8 @@
       }
     },
     {
-      "id": "1.3-s02-extension",
-      "item": "1.3",
+      "id": "1.4-s02-extension",
+      "item": "1.4",
       "label": "Step",
       "title": "A square-zero extension of the algebra",
       "span": "inline",
@@ -574,8 +1003,8 @@
       }
     },
     {
-      "id": "1.3-s03-square-zero",
-      "item": "1.3",
+      "id": "1.4-s03-square-zero",
+      "item": "1.4",
       "label": "Step",
       "title": "The ideal has square zero and quotient $A$",
       "span": "inline",
@@ -631,8 +1060,8 @@
       }
     },
     {
-      "id": "1.3-s04-lift",
-      "item": "1.3",
+      "id": "1.4-s04-lift",
+      "item": "1.4",
       "label": "Step",
       "title": "A lift of the identity",
       "span": "inline",
@@ -676,8 +1105,8 @@
       }
     },
     {
-      "id": "1.3-s05-form",
-      "item": "1.3",
+      "id": "1.4-s05-form",
+      "item": "1.4",
       "label": "Step",
       "title": "The lift of the class of $X$",
       "span": "inline",
@@ -747,8 +1176,8 @@
       }
     },
     {
-      "id": "1.3-s06-square",
-      "item": "1.3",
+      "id": "1.4-s06-square",
+      "item": "1.4",
       "label": "Step",
       "title": "The square of the lift is zero",
       "span": "inline",
@@ -782,8 +1211,8 @@
       }
     },
     {
-      "id": "1.3-s07-compute",
-      "item": "1.3",
+      "id": "1.4-s07-compute",
+      "item": "1.4",
       "label": "Step",
       "title": "Compute the square",
       "span": "inline",
@@ -817,8 +1246,8 @@
       }
     },
     {
-      "id": "1.3-s08-nonzero",
-      "item": "1.3",
+      "id": "1.4-s08-nonzero",
+      "item": "1.4",
       "label": "Step",
       "title": "The class of $X^2$ is not zero",
       "span": "inline",
@@ -874,8 +1303,8 @@
       }
     },
     {
-      "id": "1.4-s01-statement",
-      "item": "1.4",
+      "id": "1.5-s01-statement",
+      "item": "1.5",
       "label": "Step",
       "title": "Separably generated extensions are formally smooth",
       "span": "inline",
@@ -931,8 +1360,8 @@
       }
     },
     {
-      "id": "1.4-s02-polynomial",
-      "item": "1.4",
+      "id": "1.5-s02-polynomial",
+      "item": "1.5",
       "label": "Step",
       "title": "Lift on the polynomial algebra",
       "span": "inline",
@@ -966,7 +1395,7 @@
                 "lean": "hb.aevalEquiv"
               }
             ],
-            "bookkeeping": "Algebraic independence identifies $k[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.2."
+            "bookkeeping": "Algebraic independence identifies $k[S]$ with a polynomial ring, and `of_equiv` transfers formal smoothness along this isomorphism. The polynomial ring is formally smooth by the instance of Example 1.3."
           }
         }
       ],
@@ -976,8 +1405,8 @@
       }
     },
     {
-      "id": "1.4-s03-fractions",
-      "item": "1.4",
+      "id": "1.5-s03-fractions",
+      "item": "1.5",
       "label": "Step",
       "title": "Extend the lift to the fraction field",
       "span": "inline",
@@ -1033,8 +1462,8 @@
       }
     },
     {
-      "id": "1.4-s04-algebra",
-      "item": "1.4",
+      "id": "1.5-s04-algebra",
+      "item": "1.5",
       "label": "Step",
       "title": "Reduce to the extension over the intermediate field",
       "span": "inline",
@@ -1086,8 +1515,8 @@
       }
     },
     {
-      "id": "1.4-s05-approximate",
-      "item": "1.4",
+      "id": "1.5-s05-approximate",
+      "item": "1.5",
       "label": "Step",
       "title": "The chosen lift is a root modulo the ideal",
       "span": "inline",
@@ -1138,8 +1567,8 @@
       }
     },
     {
-      "id": "1.4-s06-derivative",
-      "item": "1.4",
+      "id": "1.5-s06-derivative",
+      "item": "1.5",
       "label": "Step",
       "title": "Separability makes the derivative a unit",
       "span": "inline",
@@ -1191,8 +1620,8 @@
       }
     },
     {
-      "id": "1.4-s07-newton",
-      "item": "1.4",
+      "id": "1.5-s07-newton",
+      "item": "1.5",
       "label": "Step",
       "title": "Correct the lift to a root",
       "span": "inline",
@@ -1240,8 +1669,8 @@
       }
     },
     {
-      "id": "1.4-s08-unique",
-      "item": "1.4",
+      "id": "1.5-s08-unique",
+      "item": "1.5",
       "label": "Step",
       "title": "The root is unique",
       "span": "inline",
@@ -1297,8 +1726,8 @@
       }
     },
     {
-      "id": "1.4-s09-simple",
-      "item": "1.4",
+      "id": "1.5-s09-simple",
+      "item": "1.5",
       "label": "Step",
       "title": "Define the lift on a simple extension",
       "span": "inline",
@@ -1346,8 +1775,8 @@
       }
     },
     {
-      "id": "1.4-s10-overlap",
-      "item": "1.4",
+      "id": "1.5-s10-overlap",
+      "item": "1.5",
       "label": "Step",
       "title": "The lifts are compatible",
       "span": "inline",
@@ -1402,8 +1831,8 @@
       }
     },
     {
-      "id": "1.4-s11-primitive",
-      "item": "1.4",
+      "id": "1.5-s11-primitive",
+      "item": "1.5",
       "label": "Step",
       "title": "Any two elements lie in a simple extension",
       "span": "inline",
@@ -1447,8 +1876,8 @@
       }
     },
     {
-      "id": "1.4-s12-glue",
-      "item": "1.4",
+      "id": "1.5-s12-glue",
+      "item": "1.5",
       "label": "Step",
       "title": "Glue the lifts",
       "span": "inline",
@@ -1492,8 +1921,8 @@
       }
     },
     {
-      "id": "1.5-s01-frobenius",
-      "item": "1.5",
+      "id": "1.6-s01-frobenius",
+      "item": "1.6",
       "label": "Step",
       "title": "The $p$-th power map is a ring endomorphism",
       "span": "inline",
@@ -1535,8 +1964,8 @@
       }
     },
     {
-      "id": "1.5-s02-vanish",
-      "item": "1.5",
+      "id": "1.6-s02-vanish",
+      "item": "1.6",
       "label": "Step",
       "title": "The endomorphism vanishes on the ideal",
       "span": "inline",
@@ -1578,8 +2007,8 @@
       }
     },
     {
-      "id": "1.6-s01-statement",
-      "item": "1.6",
+      "id": "1.7-s01-statement",
+      "item": "1.7",
       "label": "Step",
       "title": "A homomorphism extends to a $p$-th root",
       "span": "inline",
@@ -1630,8 +2059,8 @@
       }
     },
     {
-      "id": "1.6-s02-irreducible",
-      "item": "1.6",
+      "id": "1.7-s02-irreducible",
+      "item": "1.7",
       "label": "Step",
       "title": "The minimal polynomial of the new element",
       "span": "inline",
@@ -1674,8 +2103,8 @@
       }
     },
     {
-      "id": "1.6-s03-extend",
-      "item": "1.6",
+      "id": "1.7-s03-extend",
+      "item": "1.7",
       "label": "Step",
       "title": "Extend to the simple extension",
       "span": "inline",
@@ -1722,8 +2151,8 @@
       }
     },
     {
-      "id": "1.7-s01-basis",
-      "item": "1.7",
+      "id": "1.8-s01-basis",
+      "item": "1.8",
       "label": "Step",
       "title": "Choose a transcendence basis",
       "span": "inline",
@@ -1768,8 +2197,8 @@
       }
     },
     {
-      "id": "1.7-s02-separable",
-      "item": "1.7",
+      "id": "1.8-s02-separable",
+      "item": "1.8",
       "label": "Step",
       "title": "The remaining algebraic extension is separable",
       "span": "inline",
@@ -1807,8 +2236,8 @@
       }
     },
     {
-      "id": "1.7-s03-apply",
-      "item": "1.7",
+      "id": "1.8-s03-apply",
+      "item": "1.8",
       "label": "Step",
       "title": "Apply the lemma on separably generated extensions",
       "span": "inline",
@@ -1846,8 +2275,8 @@
       }
     },
     {
-      "id": "1.7-s04-charp",
-      "item": "1.7",
+      "id": "1.8-s04-charp",
+      "item": "1.8",
       "label": "Step",
       "title": "The prime $p$ is zero in $B$",
       "span": "inline",
@@ -1884,8 +2313,8 @@
       }
     },
     {
-      "id": "1.7-s05-powers",
-      "item": "1.7",
+      "id": "1.8-s05-powers",
+      "item": "1.8",
       "label": "Step",
       "title": "The $p$-th powers form an intermediate field",
       "span": "inline",
@@ -1927,8 +2356,8 @@
       }
     },
     {
-      "id": "1.7-s06-psi",
-      "item": "1.7",
+      "id": "1.8-s06-psi",
+      "item": "1.8",
       "label": "Step",
       "title": "Define the lift on $p$-th powers",
       "span": "display",
@@ -2002,8 +2431,8 @@
       }
     },
     {
-      "id": "1.7-s07-linear",
-      "item": "1.7",
+      "id": "1.8-s07-linear",
+      "item": "1.8",
       "label": "Step",
       "title": "The lift is linear over the perfect field",
       "span": "inline",
@@ -2045,8 +2474,8 @@
       }
     },
     {
-      "id": "1.7-s08-reduce",
-      "item": "1.7",
+      "id": "1.8-s08-reduce",
+      "item": "1.8",
       "label": "Step",
       "title": "The map on $p$-th powers lifts the given map",
       "span": "inline",
@@ -2088,8 +2517,8 @@
       }
     },
     {
-      "id": "1.7-s09-family",
-      "item": "1.7",
+      "id": "1.8-s09-family",
+      "item": "1.8",
       "label": "Step",
       "title": "Order the partial lifts by extension",
       "span": "inline",
@@ -2135,8 +2564,8 @@
       }
     },
     {
-      "id": "1.7-s10-base",
-      "item": "1.7",
+      "id": "1.8-s10-base",
+      "item": "1.8",
       "label": "Step",
       "title": "The lift on $p$-th powers is a partial lift",
       "span": "inline",
@@ -2211,8 +2640,8 @@
       }
     },
     {
-      "id": "1.7-s11-chain",
-      "item": "1.7",
+      "id": "1.8-s11-chain",
+      "item": "1.8",
       "label": "Step",
       "title": "Chains of partial lifts have upper bounds",
       "span": "inline",
@@ -2287,8 +2716,8 @@
       }
     },
     {
-      "id": "1.7-s12-zorn",
-      "item": "1.7",
+      "id": "1.8-s12-zorn",
+      "item": "1.8",
       "label": "Step",
       "title": "Choose a maximal partial lift",
       "span": "inline",
@@ -2330,8 +2759,8 @@
       }
     },
     {
-      "id": "1.7-s13-power",
-      "item": "1.7",
+      "id": "1.8-s13-power",
+      "item": "1.8",
       "label": "Step",
       "title": "The $p$-th power lies in the domain",
       "span": "inline",
@@ -2372,8 +2801,8 @@
       }
     },
     {
-      "id": "1.7-s14-choose",
-      "item": "1.7",
+      "id": "1.8-s14-choose",
+      "item": "1.8",
       "label": "Step",
       "title": "Lift the value at the new element",
       "span": "inline",
@@ -2410,8 +2839,8 @@
       }
     },
     {
-      "id": "1.7-s15-value",
-      "item": "1.7",
+      "id": "1.8-s15-value",
+      "item": "1.8",
       "label": "Step",
       "title": "The chosen lift has the required $p$-th power",
       "span": "inline",
@@ -2457,8 +2886,8 @@
       }
     },
     {
-      "id": "1.7-s16-extend",
-      "item": "1.7",
+      "id": "1.8-s16-extend",
+      "item": "1.8",
       "label": "Step",
       "title": "Adjoin the new element",
       "span": "inline",
@@ -2508,8 +2937,8 @@
       }
     },
     {
-      "id": "1.7-s17-lifts",
-      "item": "1.7",
+      "id": "1.8-s17-lifts",
+      "item": "1.8",
       "label": "Step",
       "title": "The extension still lifts the given map",
       "span": "inline",
@@ -2550,8 +2979,8 @@
       }
     },
     {
-      "id": "1.7-s18-contradiction",
-      "item": "1.7",
+      "id": "1.8-s18-contradiction",
+      "item": "1.8",
       "label": "Step",
       "title": "Contradict maximality",
       "span": "inline",
@@ -2596,8 +3025,8 @@
       }
     },
     {
-      "id": "1.7-s19-total",
-      "item": "1.7",
+      "id": "1.8-s19-total",
+      "item": "1.8",
       "label": "Step",
       "title": "The maximal lift is defined everywhere",
       "span": "inline",
@@ -2668,8 +3097,8 @@
       }
     },
     {
-      "id": "1.8-s01-setup",
-      "item": "1.8",
+      "id": "1.9-s01-setup",
+      "item": "1.9",
       "label": "Step",
       "title": "Dual numbers over the rational function field",
       "span": "inline",
@@ -2797,8 +3226,8 @@
       }
     },
     {
-      "id": "1.8-s02-phi",
-      "item": "1.8",
+      "id": "1.9-s02-phi",
+      "item": "1.9",
       "label": "Step",
       "title": "The map on residues",
       "span": "inline",
@@ -2834,7 +3263,7 @@
             90
           ],
           "sha256": "3a75fb59fa0ccd771beb4b740fa2b11f08b6ef535e441ec82bcd4db66b1bedd6",
-          "title": "The map of Lemma 1.5",
+          "title": "The map of Lemma 1.6",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.DualNumbers.powLift_mk",
@@ -2843,7 +3272,7 @@
               90
             ],
             "sha256": "3a75fb59fa0ccd771beb4b740fa2b11f08b6ef535e441ec82bcd4db66b1bedd6",
-            "conclusion": "The map $\\Phi:B/I\\to B$ of Lemma 1.5 sends the class of $a+r\\varepsilon$ to $a^p$.",
+            "conclusion": "The map $\\Phi:B/I\\to B$ of Lemma 1.6 sends the class of $a+r\\varepsilon$ to $a^p$.",
             "notation": [
               {
                 "math": "$\\Phi$",
@@ -2859,8 +3288,8 @@
       }
     },
     {
-      "id": "1.8-s03-psi",
-      "item": "1.8",
+      "id": "1.9-s03-psi",
+      "item": "1.9",
       "label": "Step",
       "title": "The inclusion of the $p$-th powers",
       "span": "inline",
@@ -2916,8 +3345,8 @@
       }
     },
     {
-      "id": "1.8-s04-power",
-      "item": "1.8",
+      "id": "1.9-s04-power",
+      "item": "1.9",
       "label": "Step",
       "title": "The $p$-th power of the new value",
       "span": "inline",
@@ -2951,8 +3380,8 @@
       }
     },
     {
-      "id": "1.8-s05-extend",
-      "item": "1.8",
+      "id": "1.9-s05-extend",
+      "item": "1.9",
       "label": "Step",
       "title": "Extend the inclusion to $L$",
       "span": "inline",
@@ -3004,7 +3433,7 @@
                 "lean": "c : L p"
               }
             ],
-            "bookkeeping": "Lean defines the extension directly instead of applying Lemma 1.6. `lift_pow` checks that it extends $\\psi$, and `eq_lift` that it is the only ring homomorphism with $t\\mapsto t+c\\varepsilon$."
+            "bookkeeping": "Lean defines the extension directly instead of applying Lemma 1.7. `lift_pow` checks that it extends $\\psi$, and `eq_lift` that it is the only ring homomorphism with $t\\mapsto t+c\\varepsilon$."
           }
         },
         {
@@ -3058,8 +3487,8 @@
       }
     },
     {
-      "id": "1.8-s06-formula",
-      "item": "1.8",
+      "id": "1.9-s06-formula",
+      "item": "1.9",
       "label": "Step",
       "title": "A formula for the lift",
       "span": "inline",
@@ -3164,8 +3593,8 @@
       }
     },
     {
-      "id": "1.8-s07-different",
-      "item": "1.8",
+      "id": "1.9-s07-different",
+      "item": "1.9",
       "label": "Step",
       "title": "Different values give different lifts",
       "span": "inline",
@@ -3199,8 +3628,8 @@
       }
     },
     {
-      "id": "1.8-s08-unramified",
-      "item": "1.8",
+      "id": "1.9-s08-unramified",
+      "item": "1.9",
       "label": "Step",
       "title": "The field is not formally unramified",
       "span": "inline",
@@ -3239,443 +3668,8 @@
       }
     },
     {
-      "id": "2.2-s01-start",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Start from the identity",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
-          "lines": [
-            97,
-            98
-          ],
-          "sha256": "70f147aa7dc6bf3242f5bc6761494115b9d9de6df01390fbb09457432265ea40",
-          "title": "Lift the identity of the residue field",
-          "role": "key",
-          "context": {
-            "declaration": "residueFieldSection",
-            "lines": [
-              95,
-              98
-            ],
-            "sha256": "832409997b5d4d3a7edc87fb35ac1926448e41404c67caadefeda04936bf7a85",
-            "conclusion": "The map to be lifted is the identity of $K$.",
-            "notation": [
-              {
-                "math": "$K$",
-                "lean": "ResidueField R"
-              },
-              {
-                "math": "The identity of $K$",
-                "lean": "AlgHom.id k (ResidueField R)"
-              }
-            ]
-          }
-        },
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
-          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-          "lines": [
-            40,
-            40
-          ],
-          "sha256": "82c237a7f94e70b816552535074b18ae0bda49d2d7854076a43b49c229c7008b",
-          "title": "Start the sequence of lifts",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-            "lines": [
-              36,
-              52
-            ],
-            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
-            "conclusion": "The first map $s_1$ is the given map to $R/\\mathfrak m$.",
-            "notation": [
-              {
-                "math": "$s_1$",
-                "lean": "f"
-              },
-              {
-                "math": "The field $k$",
-                "lean": "R"
-              },
-              {
-                "math": "$R$ and $\\mathfrak m$",
-                "lean": "S, I"
-              }
-            ],
-            "bookkeeping": "The equality $\\mathfrak m=\\mathfrak m^1$ is written as an isomorphism of quotients. Mathlib also defines a trivial map to $R/\\mathfrak m^0$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "chain",
-        "summary": "TauCeti lifts the identity of $K$, and Mathlib starts the sequence from that map."
-      }
-    },
-    {
-      "id": "2.2-s02-kernel",
-      "item": "2.2",
-      "label": "Step",
-      "title": "The kernel at each stage has square zero",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
-          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-          "lines": [
-            48,
-            51
-          ],
-          "sha256": "e6e4963560607a506738839a4b7053b56c0041dd76e3ee88ee70292486ee3ba6",
-          "title": "The kernel at each stage has square zero",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-            "lines": [
-              36,
-              52
-            ],
-            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
-            "conclusion": "The ideal $\\mathfrak m^n/\\mathfrak m^{n+1}$ of $R/\\mathfrak m^{n+1}$ is nilpotent.",
-            "notation": [
-              {
-                "math": "$n$",
-                "lean": "m + 1"
-              },
-              {
-                "math": "$R/\\mathfrak m^{n+1}$",
-                "lean": "T"
-              },
-              {
-                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$",
-                "lean": "J"
-              }
-            ],
-            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.2-s03-lift",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Lift to the next quotient",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
-          "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-          "lines": [
-            52,
-            52
-          ],
-          "sha256": "c06cdb1207ad523f838b985653ff824445053d1efd83de558c6a7c64c7eec7e8",
-          "title": "Lift to the next quotient",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
-            "lines": [
-              36,
-              52
-            ],
-            "sha256": "ce4cbe07c7301039e467968f05471a51dd8725a89e32c4effa104a5bfb08beaf",
-            "conclusion": "Formal smoothness lifts $s_n$ from $R/\\mathfrak m^n$ to $R/\\mathfrak m^{n+1}$.",
-            "notation": [
-              {
-                "math": "$s_n$",
-                "lean": "q"
-              },
-              {
-                "math": "$s_{n+1}$",
-                "lean": "FormallySmooth.lift J ⟨m + 1 + 1, this⟩ q"
-              }
-            ],
-            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$. `FormallySmooth.lift` lifts along any nilpotent ideal; Mathlib reduces this to ideals of square zero by induction. Here $J$ itself has square zero."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.2-s04-limit",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Pass to the limit",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
-          "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
-          "lines": [
-            85,
-            86
-          ],
-          "sha256": "05b9778d2f90451dff284f1159d7b565f913af71ff683bf99e5e50c0cedaee59",
-          "title": "Define the map to the inverse limit",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.exists_adicCompletionEvalOneₐ_comp_eq",
-            "lines": [
-              82,
-              88
-            ],
-            "sha256": "d9b9ed5485704441477a654f30ce425b9bc16badb50ecffa6e4e22718ebc2ab2",
-            "conclusion": "The compatible maps $s_n$ define a map to the completion.",
-            "notation": [
-              {
-                "math": "$R$ and $\\mathfrak m$",
-                "lean": "S, I"
-              },
-              {
-                "math": "The maps $s_n$",
-                "lean": "liftAdicCompletionAux I f"
-              },
-              {
-                "math": "$\\varprojlim R/\\mathfrak m^n$",
-                "lean": "AdicCompletion I S"
-              }
-            ],
-            "bookkeeping": "`factorₐ_comp_liftAdicCompletionAux_of_le` states the compatibility of the maps."
-          }
-        },
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Smooth.AdicCompletion",
-          "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
-          "lines": [
-            97,
-            98
-          ],
-          "sha256": "877efd4708b29f7fec917a04f96ff76c2f965b76423a6060b421d9f91c22ad75",
-          "title": "Identify the ring with the inverse limit",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallySmooth.exists_mkₐ_comp_eq_of_isAdicComplete",
-            "lines": [
-              94,
-              100
-            ],
-            "sha256": "3d75b12a4d9053520da03b30a38f051fe629c6a94746eefc782344226b8cc836",
-            "conclusion": "Since $R$ is complete, it is isomorphic to its completion.",
-            "notation": [
-              {
-                "math": "The field $k$",
-                "lean": "R"
-              },
-              {
-                "math": "$R$ and $\\mathfrak m$",
-                "lean": "S, I"
-              },
-              {
-                "math": "The isomorphism with the completion",
-                "lean": "AdicCompletion.ofAlgEquiv I"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "chain",
-        "summary": "Map to the inverse limit, then identify it with $R$."
-      }
-    },
-    {
-      "id": "2.2-s05-section",
-      "item": "2.2",
-      "label": "Step",
-      "title": "The limit is a section of the residue map",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
-          "lines": [
-            105,
-            106
-          ],
-          "sha256": "0903cf58d715db66808005730ee3203a9610a8ea792c97a971a1c4f17736f0ee",
-          "title": "The limit is a section of the residue map",
-          "role": "key",
-          "context": {
-            "declaration": "residue_residueFieldSection",
-            "lines": [
-              102,
-              106
-            ],
-            "sha256": "ed507dc16b20319f91df1f90343c59781f8b59f877d3a378c6eaba28635b02f9",
-            "conclusion": "The composite of $s$ with the residue map is the identity of $K$.",
-            "notation": [
-              {
-                "math": "The residue map $R\\to K$",
-                "lean": "residue R"
-              },
-              {
-                "math": "$s$",
-                "lean": "residueFieldSection k R"
-              }
-            ],
-            "bookkeeping": "The residue map `residue R` is by definition the quotient map to $R/\\mathfrak m$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.2-s06-agree",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Two sections agree modulo every power",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
-          "lines": [
-            172,
-            179
-          ],
-          "sha256": "1f4260ac864a9012e62aa7afbef39ace75b133cd651c657d14af4c454a0b232a",
-          "title": "Two sections agree modulo every power",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
-            "lines": [
-              162,
-              184
-            ],
-            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
-            "conclusion": "The maps to $R/\\mathfrak m^n$ induced by $s$ and $t$ are equal.",
-            "notation": [
-              {
-                "math": "$s$, $t$",
-                "lean": "g₁, g₂"
-              },
-              {
-                "math": "$R$ and $\\mathfrak m$",
-                "lean": "B, I"
-              },
-              {
-                "math": "$n$",
-                "lean": "i"
-              }
-            ],
-            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from ideals of square zero. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.2-s07-intersection",
-      "item": "2.2",
-      "label": "Step",
-      "title": "The powers of the maximal ideal intersect in zero",
-      "span": "inline",
-      "targets": [
-        {
-          "module": "TauCeti.RingTheory.LocalRing.CoefficientField",
-          "lines": [
-            114,
-            116
-          ],
-          "sha256": "c8a16cf501390abf88b199e7acb28e7379f20fd649989a608b9c6718ae1302dd",
-          "title": "The powers of the maximal ideal intersect in zero",
-          "role": "key",
-          "context": {
-            "declaration": "eq_residueFieldSection",
-            "lines": [
-              110,
-              119
-            ],
-            "sha256": "bb1e9de3e6faa175e1fae6624f9c81d19f4d962fecef8295f99f03423113a83e",
-            "conclusion": "The intersection of the powers of $\\mathfrak m$ is zero.",
-            "notation": [
-              {
-                "math": "$\\bigcap_n\\mathfrak m^n$",
-                "lean": "⨅ n : ℕ, maximalIdeal R ^ n"
-              }
-            ],
-            "bookkeeping": "This is the Hausdorff half of completeness."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.2-s08-equal",
-      "item": "2.2",
-      "label": "Step",
-      "title": "Conclude that the sections agree",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "mathlib",
-          "module": "Mathlib.RingTheory.Unramified.Basic",
-          "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
-          "lines": [
-            180,
-            184
-          ],
-          "sha256": "5bb4e248c3fd108cf520a829c53115965e254e14ed14ace49deb687cdbc19143",
-          "title": "Conclude that the sections agree",
-          "role": "key",
-          "context": {
-            "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
-            "lines": [
-              162,
-              184
-            ],
-            "sha256": "c86db30a2127b8d1049c79373b5c378ee6de24f4bd9eaf45c09ecb0340126336",
-            "conclusion": "For every $a\\in K$, the difference $s(a)-t(a)$ lies in every $\\mathfrak m^n$, so it is zero.",
-            "notation": [
-              {
-                "math": "$a$",
-                "lean": "x"
-              },
-              {
-                "math": "$s$, $t$",
-                "lean": "g₁, g₂"
-              },
-              {
-                "math": "$\\mathfrak m$",
-                "lean": "I"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "helper",
-        "summary": ""
-      }
-    },
-    {
-      "id": "2.3-s01-charzero",
-      "item": "2.3",
+      "id": "1.10-s01-charzero",
+      "item": "1.10",
       "label": "Step",
       "title": "A field of characteristic zero is perfect",
       "span": "inline",
@@ -3703,7 +3697,7 @@
                 "lean": "residueFieldSection k R"
               }
             ],
-            "bookkeeping": "Theorem 1.7 is a typeclass instance, so Lean uses it without naming it."
+            "bookkeeping": "Theorem 1.8 is a typeclass instance, so Lean uses it without naming it."
           }
         }
       ],
@@ -3713,8 +3707,8 @@
       }
     },
     {
-      "id": "2.3-s02-prime",
-      "item": "2.3",
+      "id": "1.10-s02-prime",
+      "item": "1.10",
       "label": "Step",
       "title": "Replace the field by its prime field",
       "span": "inline",
@@ -3751,8 +3745,8 @@
       }
     },
     {
-      "id": "2.3-s03-charp",
-      "item": "2.3",
+      "id": "1.10-s03-charp",
+      "item": "1.10",
       "label": "Step",
       "title": "Apply the argument over the prime field",
       "span": "inline",
@@ -3780,7 +3774,7 @@
                 "lean": "residueFieldSection (ZMod p) R"
               }
             ],
-            "bookkeeping": "Finite fields are perfect, and Theorem 1.7 is used as a typeclass instance."
+            "bookkeeping": "Finite fields are perfect, and Theorem 1.8 is used as a typeclass instance."
           }
         }
       ],
@@ -3790,8 +3784,8 @@
       }
     },
     {
-      "id": "2.4-s01-ring",
-      "item": "2.4",
+      "id": "1.11-s01-ring",
+      "item": "1.11",
       "label": "Step",
       "title": "A power series ring over $K$",
       "span": "inline",
@@ -3865,8 +3859,8 @@
       }
     },
     {
-      "id": "2.4-s02-local",
-      "item": "2.4",
+      "id": "1.11-s02-local",
+      "item": "1.11",
       "label": "Step",
       "title": "A complete local ring with residue field $K$",
       "span": "inline",
@@ -3966,8 +3960,8 @@
       }
     },
     {
-      "id": "2.4-s03-constants",
-      "item": "2.4",
+      "id": "1.11-s03-constants",
+      "item": "1.11",
       "label": "Step",
       "title": "The constants form a coefficient field",
       "span": "inline",
@@ -4033,8 +4027,8 @@
       }
     },
     {
-      "id": "2.4-s04-constant-term",
-      "item": "2.4",
+      "id": "1.11-s04-constant-term",
+      "item": "1.11",
       "label": "Step",
       "title": "The constant term of $g(t+x)$",
       "span": "inline",
@@ -4095,8 +4089,8 @@
       }
     },
     {
-      "id": "2.4-s05-unit",
-      "item": "2.4",
+      "id": "1.11-s05-unit",
+      "item": "1.11",
       "label": "Step",
       "title": "So $g(t+x)$ is a unit",
       "span": "inline",
@@ -4130,8 +4124,8 @@
       }
     },
     {
-      "id": "2.4-s06-section",
-      "item": "2.4",
+      "id": "1.11-s06-section",
+      "item": "1.11",
       "label": "Step",
       "title": "Extend to a ring homomorphism",
       "span": "inline",
@@ -4192,8 +4186,8 @@
       }
     },
     {
-      "id": "2.4-s07-residue",
-      "item": "2.4",
+      "id": "1.11-s07-residue",
+      "item": "1.11",
       "label": "Step",
       "title": "A section of the residue map",
       "span": "inline",
@@ -4228,8 +4222,8 @@
       }
     },
     {
-      "id": "2.4-s08-image",
-      "item": "2.4",
+      "id": "1.11-s08-image",
+      "item": "1.11",
       "label": "Step",
       "title": "The image is a coefficient field",
       "span": "inline",
@@ -4263,8 +4257,8 @@
       }
     },
     {
-      "id": "2.4-s09-not-t",
-      "item": "2.4",
+      "id": "1.11-s09-not-t",
+      "item": "1.11",
       "label": "Step",
       "title": "The image does not contain $t$",
       "span": "inline",
@@ -4320,8 +4314,8 @@
       }
     },
     {
-      "id": "2.4-s10-unramified",
-      "item": "2.4",
+      "id": "1.11-s10-unramified",
+      "item": "1.11",
       "label": "Step",
       "title": "The field is not formally unramified",
       "span": "inline",
@@ -4334,7 +4328,7 @@
             155,
             179
           ],
-          "sha256": "d0099230d886f80dc52fc075f2d777643e45e11724547746efddd6adcbf5c4c7",
+          "sha256": "5177599beb30cbf7fb71507dbafbdf104b4ad1a74d0f47ecde4a4e03fa89f58a",
           "title": "The field is not formally unramified",
           "role": "key",
           "context": {
@@ -4343,10 +4337,10 @@
               155,
               179
             ],
-            "sha256": "d0099230d886f80dc52fc075f2d777643e45e11724547746efddd6adcbf5c4c7",
-            "conclusion": "$K$ is not formally unramified over $\\mathbb F_p$: otherwise, by Theorem 2.2, the two coefficient fields would both be the image of the unique section of the residue map.",
+            "sha256": "5177599beb30cbf7fb71507dbafbdf104b4ad1a74d0f47ecde4a4e03fa89f58a",
+            "conclusion": "$K$ is not formally unramified over $\\mathbb F_p$: otherwise, by Theorem 1.2, the two coefficient fields would both be the image of the unique section of the residue map.",
             "notation": [],
-            "bookkeeping": "Lean applies `TauCeti.eq_residueFieldSection`, the uniqueness in Theorem 2.2, which also needs $K$ to be formally smooth over $\\mathbb F_p$: that is Theorem 1.7 for the perfect field $\\mathbb F_p$."
+            "bookkeeping": "Lean applies `TauCeti.eq_residueFieldSection`, the uniqueness in Theorem 1.2, which also needs $K$ to be formally smooth over $\\mathbb F_p$: that is Theorem 1.8 for the perfect field $\\mathbb F_p$."
           }
         }
       ],
@@ -4356,8 +4350,8 @@
       }
     },
     {
-      "id": "2.4-s11-dual",
-      "item": "2.4",
+      "id": "1.11-s11-dual",
+      "item": "1.11",
       "label": "Step",
       "title": "The two sections modulo $x^2$",
       "span": "inline",
@@ -4429,7 +4423,7 @@
               216
             ],
             "sha256": "2e3471501d63214d43b0fc2229bd8d20d39e04c2f15803b3990349f65d06c498",
-            "conclusion": "Modulo $x^2$, the constant section is the lift of Example 1.8 with $c=0$.",
+            "conclusion": "Modulo $x^2$, the constant section is the lift of Example 1.9 with $c=0$.",
             "notation": []
           }
         },
@@ -4451,7 +4445,7 @@
               220
             ],
             "sha256": "f3688da0448741c70cabdb9eeb74f6e4b51123f4e293c63c5e984e35d2fe7ec9",
-            "conclusion": "Modulo $x^2$, the section $s$ is the lift of Example 1.8 with $c=1$.",
+            "conclusion": "Modulo $x^2$, the section $s$ is the lift of Example 1.9 with $c=1$.",
             "notation": []
           }
         }
@@ -4462,8 +4456,8 @@
       }
     },
     {
-      "id": "2.5-s01-ring",
-      "item": "2.5",
+      "id": "1.12-s01-ring",
+      "item": "1.12",
       "label": "Step",
       "title": "The localization at $x^2+1$",
       "span": "inline",
@@ -4524,8 +4518,8 @@
       }
     },
     {
-      "id": "2.5-s02-local",
-      "item": "2.5",
+      "id": "1.12-s02-local",
+      "item": "1.12",
       "label": "Step",
       "title": "A local ring containing the real numbers",
       "span": "inline",
@@ -4559,8 +4553,8 @@
       }
     },
     {
-      "id": "2.5-s03-residue",
-      "item": "2.5",
+      "id": "1.12-s03-residue",
+      "item": "1.12",
       "label": "Step",
       "title": "The residue field is the complex numbers",
       "span": "inline",
@@ -4616,8 +4610,8 @@
       }
     },
     {
-      "id": "2.5-s04-square",
-      "item": "2.5",
+      "id": "1.12-s04-square",
+      "item": "1.12",
       "label": "Step",
       "title": "A square root of $-1$ in $R$",
       "span": "inline",
@@ -4678,8 +4672,8 @@
       }
     },
     {
-      "id": "2.5-s05-none",
-      "item": "2.5",
+      "id": "1.12-s05-none",
+      "item": "1.12",
       "label": "Step",
       "title": "No rational function squares to $-1$",
       "span": "inline",
@@ -4714,8 +4708,8 @@
       }
     },
     {
-      "id": "2.5-s06-conclusion",
-      "item": "2.5",
+      "id": "1.12-s06-conclusion",
+      "item": "1.12",
       "label": "Step",
       "title": "No coefficient field",
       "span": "inline",
@@ -4771,8 +4765,8 @@
       }
     },
     {
-      "id": "2.6-s01-exists",
-      "item": "2.6",
+      "id": "1.13-s01-exists",
+      "item": "1.13",
       "label": "Step",
       "title": "The completion has a coefficient field",
       "span": "inline",
@@ -4813,7 +4807,7 @@
             350
           ],
           "sha256": "c65edc52064b9101e5dfa6602c69a53e99f644aa3eacebb20abd3f522059213b",
-          "title": "Theorem 2.3",
+          "title": "Theorem 1.10",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.CompletionXSqAddOne.exists_isCoefficientField",
@@ -4822,19 +4816,19 @@
               350
             ],
             "sha256": "c65edc52064b9101e5dfa6602c69a53e99f644aa3eacebb20abd3f522059213b",
-            "conclusion": "$\\widehat R$ has a coefficient field, by Theorem 2.3.",
+            "conclusion": "$\\widehat R$ has a coefficient field, by Theorem 1.10.",
             "notation": []
           }
         }
       ],
       "proof": {
         "kind": "chain",
-        "summary": "By Theorem 2.3, the completion has a coefficient field."
+        "summary": "By Theorem 1.10, the completion has a coefficient field."
       }
     },
     {
-      "id": "2.6-s02-u",
-      "item": "2.6",
+      "id": "1.13-s02-u",
+      "item": "1.13",
       "label": "Step",
       "title": "The element $u$",
       "span": "inline",
@@ -4890,8 +4884,8 @@
       }
     },
     {
-      "id": "2.6-s03-series",
-      "item": "2.6",
+      "id": "1.13-s03-series",
+      "item": "1.13",
       "label": "Step",
       "title": "The binomial series converges",
       "span": "inline",
@@ -4979,8 +4973,8 @@
       }
     },
     {
-      "id": "2.6-s04-iota",
-      "item": "2.6",
+      "id": "1.13-s04-iota",
+      "item": "1.13",
       "label": "Step",
       "title": "A square root of $-1$",
       "span": "inline",
@@ -5068,8 +5062,8 @@
       }
     },
     {
-      "id": "2.6-s05-square",
-      "item": "2.6",
+      "id": "1.13-s05-square",
+      "item": "1.13",
       "label": "Step",
       "title": "Its square is $-1$",
       "span": "inline",
@@ -5125,8 +5119,8 @@
       }
     },
     {
-      "id": "2.6-s06-field",
-      "item": "2.6",
+      "id": "1.13-s06-field",
+      "item": "1.13",
       "label": "Step",
       "title": "A coefficient field of the completion",
       "span": "inline",
@@ -5187,8 +5181,8 @@
       }
     },
     {
-      "id": "2.6-s07-partial",
-      "item": "2.6",
+      "id": "1.13-s07-partial",
+      "item": "1.13",
       "label": "Step",
       "title": "The partial sums are the lifts",
       "span": "inline",
@@ -5278,7 +5272,7 @@
             298
           ],
           "sha256": "a75e628dea830ca2cbb60dd4db5b81e6605e56d31d16c80279e01bf8a7dddec6",
-          "title": "They are the lifts of Theorem 2.2",
+          "title": "They are the lifts of Theorem 1.2",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.LocalizationXSqAddOne.eq_liftMod",
@@ -5289,7 +5283,7 @@
             "sha256": "a75e628dea830ca2cbb60dd4db5b81e6605e56d31d16c80279e01bf8a7dddec6",
             "conclusion": "For $n\\ge1$, an $\\mathbb R$-algebra homomorphism $\\mathbb C\\to R/\\mathfrak m^n$ that lifts $s_1$ is $s_n$.",
             "notation": [],
-            "bookkeeping": "Lean works in $R/\\mathfrak m^n$, which is $\\widehat R/\\widehat{\\mathfrak m}^n$. The lifts in the proof of Theorem 2.2 are unique, so they are the $s_n$."
+            "bookkeeping": "Lean works in $R/\\mathfrak m^n$, which is $\\widehat R/\\widehat{\\mathfrak m}^n$. The lifts in the proof of Theorem 1.2 are unique, so they are the $s_n$."
           }
         }
       ],
@@ -5299,8 +5293,8 @@
       }
     },
     {
-      "id": "2.6-s08-newton",
-      "item": "2.6",
+      "id": "1.13-s08-newton",
+      "item": "1.13",
       "label": "Step",
       "title": "Each is a Newton step",
       "span": "inline",
@@ -5339,8 +5333,8 @@
       }
     },
     {
-      "id": "2.6-s09-first",
-      "item": "2.6",
+      "id": "1.13-s09-first",
+      "item": "1.13",
       "label": "Step",
       "title": "The first Newton step",
       "span": "inline",
@@ -5374,8 +5368,8 @@
       }
     },
     {
-      "id": "2.7-s01-perfect",
-      "item": "2.7",
+      "id": "1.14-s01-perfect",
+      "item": "1.14",
       "label": "Step",
       "title": "A perfect subfield lies in a coefficient field",
       "span": "inline",
@@ -5388,7 +5382,7 @@
             54,
             63
           ],
-          "sha256": "c736e1c6b92533384c42a098678d20491552318abdd1fec4f681911ab18429f2",
+          "sha256": "aab8ce5fb403a7b3fb6bfecbe35ba3d472f752e9cd6c4caf92e4a86151360d2b",
           "title": "A perfect subfield lies in a coefficient field",
           "role": "key",
           "context": {
@@ -5397,10 +5391,10 @@
               54,
               63
             ],
-            "sha256": "c736e1c6b92533384c42a098678d20491552318abdd1fec4f681911ab18429f2",
+            "sha256": "aab8ce5fb403a7b3fb6bfecbe35ba3d472f752e9cd6c4caf92e4a86151360d2b",
             "conclusion": "If $k$ is a perfect field and $R$ a complete local $k$-algebra, then some coefficient field of $R$ contains the image of $k$.",
             "notation": [],
-            "bookkeeping": "Theorem 1.7 makes the residue field formally smooth over $k$, and Theorem 2.2 then gives a $k$-algebra section of the residue map."
+            "bookkeeping": "Theorem 1.8 makes the residue field formally smooth over $k$, and Theorem 1.2 then gives a $k$-algebra section of the residue map."
           }
         }
       ],
@@ -5410,8 +5404,8 @@
       }
     },
     {
-      "id": "2.7-s02-imperfect",
-      "item": "2.7",
+      "id": "1.14-s02-imperfect",
+      "item": "1.14",
       "label": "Step",
       "title": "An imperfect one need not",
       "span": "inline",
@@ -5467,8 +5461,8 @@
       }
     },
     {
-      "id": "2.7-s03-setup",
-      "item": "2.7",
+      "id": "1.14-s03-setup",
+      "item": "1.14",
       "label": "Step",
       "title": "The element $t$",
       "span": "inline",
@@ -5541,8 +5535,8 @@
       }
     },
     {
-      "id": "2.7-s04-unit",
-      "item": "2.7",
+      "id": "1.14-s04-unit",
+      "item": "1.14",
       "label": "Step",
       "title": "A unit",
       "span": "inline",
@@ -5576,8 +5570,8 @@
       }
     },
     {
-      "id": "2.7-s05-field",
-      "item": "2.7",
+      "id": "1.14-s05-field",
+      "item": "1.14",
       "label": "Step",
       "title": "The subfield $k$",
       "span": "inline",
@@ -5660,8 +5654,8 @@
       }
     },
     {
-      "id": "2.7-s06-element",
-      "item": "2.7",
+      "id": "1.14-s06-element",
+      "item": "1.14",
       "label": "Step",
       "title": "A lift of the variable of $K$",
       "span": "inline",
@@ -5695,8 +5689,8 @@
       }
     },
     {
-      "id": "2.7-s07-equal",
-      "item": "2.7",
+      "id": "1.14-s07-equal",
+      "item": "1.14",
       "label": "Step",
       "title": "Two elements with the same residue",
       "span": "inline",
@@ -5731,8 +5725,8 @@
       }
     },
     {
-      "id": "2.7-s08-false",
-      "item": "2.7",
+      "id": "1.14-s08-false",
+      "item": "1.14",
       "label": "Step",
       "title": "A contradiction",
       "span": "inline",
@@ -5766,8 +5760,8 @@
       }
     },
     {
-      "id": "2.7-s09-none",
-      "item": "2.7",
+      "id": "1.14-s09-none",
+      "item": "1.14",
       "label": "Step",
       "title": "No coefficient field contains $k$",
       "span": "inline",
@@ -5801,8 +5795,8 @@
       }
     },
     {
-      "id": "2.7-s10-smooth",
-      "item": "2.7",
+      "id": "1.14-s10-smooth",
+      "item": "1.14",
       "label": "Step",
       "title": "Not formally smooth",
       "span": "inline",
@@ -5825,7 +5819,7 @@
               162
             ],
             "sha256": "711e433b2f0933004812788bbc2f94c54c50fa90df87faa0be486e2a7c5362d0",
-            "conclusion": "If $t$ is in the image of $k\\to R$, then the residue field $K$ is not formally smooth over $k$: Theorem 2.2 would give a coefficient field containing $t$.",
+            "conclusion": "If $t$ is in the image of $k\\to R$, then the residue field $K$ is not formally smooth over $k$: Theorem 1.2 would give a coefficient field containing $t$.",
             "notation": []
           }
         },
@@ -5854,12 +5848,12 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "By Theorem 2.2, $K$ is not formally smooth over $k$."
+        "summary": "By Theorem 1.2, $K$ is not formally smooth over $k$."
       }
     },
     {
-      "id": "2.7-s11-imperfect",
-      "item": "2.7",
+      "id": "1.14-s11-imperfect",
+      "item": "1.14",
       "label": "Step",
       "title": "The field $k$ is not perfect",
       "span": "inline",
@@ -5898,8 +5892,8 @@
       }
     },
     {
-      "id": "3.1-s01-monomials",
-      "item": "3.1",
+      "id": "2.1-s01-monomials",
+      "item": "2.1",
       "label": "Step",
       "title": "Monomials of high degree have values in high powers of the ideal",
       "span": "inline",
@@ -5937,8 +5931,8 @@
       }
     },
     {
-      "id": "3.1-s02-congruent",
-      "item": "3.1",
+      "id": "2.1-s02-congruent",
+      "item": "2.1",
       "label": "Step",
       "title": "Values depend only on the terms of low degree",
       "span": "inline",
@@ -5990,8 +5984,8 @@
       }
     },
     {
-      "id": "3.1-s03-complete",
-      "item": "3.1",
+      "id": "2.1-s03-complete",
+      "item": "2.1",
       "label": "Step",
       "title": "Completeness defines the value of a power series",
       "span": "inline",
@@ -6033,8 +6027,8 @@
       }
     },
     {
-      "id": "3.1-s04-series",
-      "item": "3.1",
+      "id": "2.1-s04-series",
+      "item": "2.1",
       "label": "Step",
       "title": "Evaluate a power series as a convergent sum",
       "span": "inline",
@@ -6082,8 +6076,8 @@
       }
     },
     {
-      "id": "3.1-s05-homomorphism",
-      "item": "3.1",
+      "id": "2.1-s05-homomorphism",
+      "item": "2.1",
       "label": "Step",
       "title": "Evaluation is a ring homomorphism",
       "span": "inline",
@@ -6131,8 +6125,8 @@
       }
     },
     {
-      "id": "3.1-s06-values",
-      "item": "3.1",
+      "id": "2.1-s06-values",
+      "item": "2.1",
       "label": "Step",
       "title": "Determine the values on constants and variables",
       "span": "inline",
@@ -6174,8 +6168,8 @@
       }
     },
     {
-      "id": "3.1-s07-sequence",
-      "item": "3.1",
+      "id": "2.1-s07-sequence",
+      "item": "2.1",
       "label": "Step",
       "title": "Construct successive approximations",
       "span": "inline",
@@ -6271,8 +6265,8 @@
       }
     },
     {
-      "id": "3.1-s08-generate",
-      "item": "3.1",
+      "id": "2.1-s08-generate",
+      "item": "2.1",
       "label": "Step",
       "title": "The values of the monomials generate the powers of the ideal",
       "span": "inline",
@@ -6318,8 +6312,8 @@
       }
     },
     {
-      "id": "3.1-s09-expand",
-      "item": "3.1",
+      "id": "2.1-s09-expand",
+      "item": "2.1",
       "label": "Step",
       "title": "Expand the error",
       "span": "inline",
@@ -6367,8 +6361,8 @@
       }
     },
     {
-      "id": "3.1-s10-constants",
-      "item": "3.1",
+      "id": "2.1-s10-constants",
+      "item": "2.1",
       "label": "Step",
       "title": "Approximate the coefficients by constants",
       "span": "inline",
@@ -6414,8 +6408,8 @@
       }
     },
     {
-      "id": "3.1-s11-correct",
-      "item": "3.1",
+      "id": "2.1-s11-correct",
+      "item": "2.1",
       "label": "Step",
       "title": "Improve the approximation by one power",
       "span": "inline",
@@ -6502,8 +6496,8 @@
       }
     },
     {
-      "id": "3.1-s12-limit",
-      "item": "3.1",
+      "id": "2.1-s12-limit",
+      "item": "2.1",
       "label": "Step",
       "title": "Pass to the limit",
       "span": "inline",
@@ -6616,8 +6610,8 @@
       }
     },
     {
-      "id": "3.1-s13-value",
-      "item": "3.1",
+      "id": "2.1-s13-value",
+      "item": "2.1",
       "label": "Step",
       "title": "The limit has the required value",
       "span": "inline",
@@ -6665,8 +6659,8 @@
       }
     },
     {
-      "id": "3.2-s01-padic",
-      "item": "3.2",
+      "id": "2.2-s01-padic",
+      "item": "2.2",
       "label": "Step",
       "title": "The $p$-adic integers",
       "span": "inline",
@@ -6709,8 +6703,8 @@
       }
     },
     {
-      "id": "3.2-s02-surjection",
-      "item": "3.2",
+      "id": "2.2-s02-surjection",
+      "item": "2.2",
       "label": "Step",
       "title": "Every $p$-adic integer is a sum of multiples of powers of $p$",
       "span": "inline",
@@ -6723,7 +6717,7 @@
             100,
             116
           ],
-          "sha256": "69f9bbe2d84e21a6c42e78fb860e27b0e4492711059285add63f354ee3cec8da",
+          "sha256": "ad707013a1ff2ecc099bfc89288c97c3e8bc2506a8031d91c490e48f1bf915d0",
           "title": "The surjection and the coefficients",
           "role": "key",
           "context": {
@@ -6732,8 +6726,8 @@
               100,
               116
             ],
-            "sha256": "69f9bbe2d84e21a6c42e78fb860e27b0e4492711059285add63f354ee3cec8da",
-            "conclusion": "Theorem 3.1 with $A=\\mathbb Z$ and $x_1=p$ gives a surjection $\\varphi:\\mathbb Z[[X]]\\to\\mathbb Z_p$ with $X\\mapsto p$. Writing $y=\\varphi(F)$, the coefficients $a_n\\in\\mathbb Z$ of $F$ give $y=\\sum_na_np^n$.",
+            "sha256": "ad707013a1ff2ecc099bfc89288c97c3e8bc2506a8031d91c490e48f1bf915d0",
+            "conclusion": "Theorem 2.1 with $A=\\mathbb Z$ and $x_1=p$ gives a surjection $\\varphi:\\mathbb Z[[X]]\\to\\mathbb Z_p$ with $X\\mapsto p$. Writing $y=\\varphi(F)$, the coefficients $a_n\\in\\mathbb Z$ of $F$ give $y=\\sum_na_np^n$.",
             "notation": [
               {
                 "math": "$\\mathbb Z[[X]]$",
@@ -6780,12 +6774,12 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "Theorem 3.1 gives the surjection, and the image of $F=\\sum_na_nX^n$ is the convergent sum $\\sum_na_np^n$."
+        "summary": "Theorem 2.1 gives the surjection, and the image of $F=\\sum_na_nX^n$ is the convergent sum $\\sum_na_np^n$."
       }
     },
     {
-      "id": "3.2-s03-one-at-a-time",
-      "item": "3.2",
+      "id": "2.2-s03-one-at-a-time",
+      "item": "2.2",
       "label": "Step",
       "title": "The proof finds the coefficients one at a time",
       "span": "inline",
@@ -6833,8 +6827,8 @@
       }
     },
     {
-      "id": "3.2-s04-first-digits",
-      "item": "3.2",
+      "id": "2.2-s04-first-digits",
+      "item": "2.2",
       "label": "Step",
       "title": "The first two digits of $1/3$",
       "span": "inline",
@@ -6882,8 +6876,8 @@
       }
     },
     {
-      "id": "3.2-s05-continuing",
-      "item": "3.2",
+      "id": "2.2-s05-continuing",
+      "item": "2.2",
       "label": "Step",
       "title": "The expansion of $1/3$",
       "span": "inline",
@@ -6966,8 +6960,8 @@
       }
     },
     {
-      "id": "3.2-s06-power-series",
-      "item": "3.2",
+      "id": "2.2-s06-power-series",
+      "item": "2.2",
       "label": "Step",
       "title": "Power series in one variable",
       "span": "inline",
@@ -7014,8 +7008,8 @@
       }
     },
     {
-      "id": "3.2-s07-errors",
-      "item": "3.2",
+      "id": "2.2-s07-errors",
+      "item": "2.2",
       "label": "Step",
       "title": "The first approximations",
       "span": "inline",
@@ -7059,8 +7053,8 @@
       }
     },
     {
-      "id": "3.2-s08-result",
-      "item": "3.2",
+      "id": "2.2-s08-result",
+      "item": "2.2",
       "label": "Step",
       "title": "The limit of the approximations",
       "span": "inline",
@@ -7114,7 +7108,7 @@
               353
             ],
             "sha256": "92e32820554f53954a2244e19861ebc9739065fb26427e80ada6b6ec00650cc0",
-            "conclusion": "$F$ has no constant term and $F+F^2=X$, and it is the only such series. It begins $X-X^2+2X^3-5X^4+14X^5$, its truncations are $F_2$, $F_3$ and $F_4$, and the surjection of Theorem 3.1 with $X\\mapsto t+t^2$ sends it to $t$.",
+            "conclusion": "$F$ has no constant term and $F+F^2=X$, and it is the only such series. It begins $X-X^2+2X^3-5X^4+14X^5$, its truncations are $F_2$, $F_3$ and $F_4$, and the surjection of Theorem 2.1 with $X\\mapsto t+t^2$ sends it to $t$.",
             "notation": [
               {
                 "math": "$F_m$",
@@ -7130,8 +7124,8 @@
       }
     },
     {
-      "id": "3.2-s09-catalan",
-      "item": "3.2",
+      "id": "2.2-s09-catalan",
+      "item": "2.2",
       "label": "Step",
       "title": "Its coefficients are Catalan numbers",
       "span": "inline",
@@ -7170,8 +7164,8 @@
       }
     },
     {
-      "id": "4.1-s01-section",
-      "item": "4.1",
+      "id": "3.1-s01-section",
+      "item": "3.1",
       "label": "Step",
       "title": "Choose a coefficient field",
       "span": "inline",
@@ -7192,7 +7186,7 @@
               156
             ],
             "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
-            "conclusion": "Theorem 2.3 gives a section $s$ of the residue map.",
+            "conclusion": "Theorem 1.10 gives a section $s$ of the residue map.",
             "notation": [
               {
                 "math": "$s$, and the fact that it is a section of the residue map",
@@ -7208,8 +7202,8 @@
       }
     },
     {
-      "id": "4.1-s02-present",
-      "item": "4.1",
+      "id": "3.1-s02-present",
+      "item": "3.1",
       "label": "Step",
       "title": "Evaluate power series at the generators",
       "span": "inline",
@@ -7250,8 +7244,8 @@
       }
     },
     {
-      "id": "4.2-s01-generators",
-      "item": "4.2",
+      "id": "3.2-s01-generators",
+      "item": "3.2",
       "label": "Step",
       "title": "Choose a minimal generating family",
       "span": "inline",
@@ -7293,8 +7287,8 @@
       }
     },
     {
-      "id": "4.2-s02-apply",
-      "item": "4.2",
+      "id": "3.2-s02-apply",
+      "item": "3.2",
       "label": "Step",
       "title": "Apply the presentation theorem",
       "span": "inline",
@@ -7335,8 +7329,8 @@
       }
     },
     {
-      "id": "4.2-s03-generate",
-      "item": "4.2",
+      "id": "3.2-s03-generate",
+      "item": "3.2",
       "label": "Step",
       "title": "The images of the variables generate the maximal ideal",
       "span": "inline",
@@ -7373,8 +7367,8 @@
       }
     },
     {
-      "id": "4.3-s01-ring",
-      "item": "4.3",
+      "id": "3.3-s01-ring",
+      "item": "3.3",
       "label": "Step",
       "title": "Series with no term of degree $1$",
       "span": "inline",
@@ -7417,8 +7411,8 @@
       }
     },
     {
-      "id": "4.3-s02-local",
-      "item": "4.3",
+      "id": "3.3-s02-local",
+      "item": "3.3",
       "label": "Step",
       "title": "A local ring with residue field $K$",
       "span": "inline",
@@ -7474,8 +7468,8 @@
       }
     },
     {
-      "id": "4.3-s03-maximal",
-      "item": "4.3",
+      "id": "3.3-s03-maximal",
+      "item": "3.3",
       "label": "Step",
       "title": "The maximal ideal",
       "span": "inline",
@@ -7536,8 +7530,8 @@
       }
     },
     {
-      "id": "4.3-s04-powers",
-      "item": "4.3",
+      "id": "3.3-s04-powers",
+      "item": "3.3",
       "label": "Step",
       "title": "The powers of the maximal ideal",
       "span": "inline",
@@ -7615,8 +7609,8 @@
       }
     },
     {
-      "id": "4.3-s05-complete",
-      "item": "4.3",
+      "id": "3.3-s05-complete",
+      "item": "3.3",
       "label": "Step",
       "title": "The ring is complete",
       "span": "inline",
@@ -7650,8 +7644,8 @@
       }
     },
     {
-      "id": "4.3-s06-basis",
-      "item": "4.3",
+      "id": "3.3-s06-basis",
+      "item": "3.3",
       "label": "Step",
       "title": "A basis of the cotangent space",
       "span": "inline",
@@ -7729,8 +7723,8 @@
       }
     },
     {
-      "id": "4.3-s07-two",
-      "item": "4.3",
+      "id": "3.3-s07-two",
+      "item": "3.3",
       "label": "Step",
       "title": "Two variables",
       "span": "inline",
@@ -7753,7 +7747,7 @@
               308
             ],
             "sha256": "2f8da69fdbd4b7e840235db7703f78175a95743dde680fbbf0a9f05fd7ecd752",
-            "conclusion": "The least number of generators of $\\mathfrak m$ is $2$, the dimension of $\\mathfrak m/\\mathfrak m^2$, so Theorem 4.2 uses two variables.",
+            "conclusion": "The least number of generators of $\\mathfrak m$ is $2$, the dimension of $\\mathfrak m/\\mathfrak m^2$, so Theorem 3.2 uses two variables.",
             "notation": []
           }
         }
@@ -7764,8 +7758,8 @@
       }
     },
     {
-      "id": "4.3-s08-constants",
-      "item": "4.3",
+      "id": "3.3-s08-constants",
+      "item": "3.3",
       "label": "Step",
       "title": "The constants are a coefficient field",
       "span": "inline",
@@ -7799,8 +7793,8 @@
       }
     },
     {
-      "id": "4.3-s09-surjection",
-      "item": "4.3",
+      "id": "3.3-s09-surjection",
+      "item": "3.3",
       "label": "Step",
       "title": "Evaluation is a surjection",
       "span": "inline",
@@ -7823,7 +7817,7 @@
               341
             ],
             "sha256": "1899c216048852ac75784e7e3d27f1016e5f0d03c976029787ba938d7084bb84",
-            "conclusion": "By Theorem 3.1 there is a surjective ring homomorphism $\\varphi:K[[X,Y]]\\to R$ that is the identity on $K$ and sends $X,Y$ to $t^2,t^3$.",
+            "conclusion": "By Theorem 2.1 there is a surjective ring homomorphism $\\varphi:K[[X,Y]]\\to R$ that is the identity on $K$ and sends $X,Y$ to $t^2,t^3$.",
             "notation": [
               {
                 "math": "$K[[X,Y]]$",
@@ -7843,8 +7837,8 @@
       }
     },
     {
-      "id": "4.3-s10-kernel",
-      "item": "4.3",
+      "id": "3.3-s10-kernel",
+      "item": "3.3",
       "label": "Step",
       "title": "An element of the kernel",
       "span": "inline",
@@ -7883,8 +7877,8 @@
       }
     },
     {
-      "id": "4.3-s11-division",
-      "item": "4.3",
+      "id": "3.3-s11-division",
+      "item": "3.3",
       "label": "Step",
       "title": "Replace $Y^2$ by $X^3$",
       "span": "inline",
@@ -7967,8 +7961,8 @@
       }
     },
     {
-      "id": "4.3-s12-remainder",
-      "item": "4.3",
+      "id": "3.3-s12-remainder",
+      "item": "3.3",
       "label": "Step",
       "title": "The remainder",
       "span": "inline",
@@ -8033,8 +8027,8 @@
       }
     },
     {
-      "id": "4.3-s13-injective",
-      "item": "4.3",
+      "id": "3.3-s13-injective",
+      "item": "3.3",
       "label": "Step",
       "title": "The remainder is determined",
       "span": "inline",
@@ -8091,8 +8085,8 @@
       }
     },
     {
-      "id": "4.3-s14-presentation",
-      "item": "4.3",
+      "id": "3.3-s14-presentation",
+      "item": "3.3",
       "label": "Step",
       "title": "The presentation of $R$",
       "span": "inline",
@@ -8148,8 +8142,8 @@
       }
     },
     {
-      "id": "4.4-s01-maximal",
-      "item": "4.4",
+      "id": "3.4-s01-maximal",
+      "item": "3.4",
       "label": "Step",
       "title": "The maximal ideal is generated by $u$",
       "span": "inline",
@@ -8205,8 +8199,8 @@
       }
     },
     {
-      "id": "4.4-s02-field",
-      "item": "4.4",
+      "id": "3.4-s02-field",
+      "item": "3.4",
       "label": "Step",
       "title": "A coefficient field",
       "span": "inline",
@@ -8229,7 +8223,7 @@
               486
             ],
             "sha256": "2fa8fd0f87fc6d8bff83fbf62ad153baeae52fed3652b38c92506768b732c253",
-            "conclusion": "$\\mathbb R+\\mathbb R\\iota$ is a coefficient field of $\\widehat R$ (Example 2.6).",
+            "conclusion": "$\\mathbb R+\\mathbb R\\iota$ is a coefficient field of $\\widehat R$ (Example 1.13).",
             "notation": []
           }
         }
@@ -8240,8 +8234,8 @@
       }
     },
     {
-      "id": "4.4-s03-surjection",
-      "item": "4.4",
+      "id": "3.4-s03-surjection",
+      "item": "3.4",
       "label": "Step",
       "title": "A surjection from the power series ring",
       "span": "inline",
@@ -8264,7 +8258,7 @@
               89
             ],
             "sha256": "f25b6b40a7ad75186023e11ec06a99814aa6c3eed8009ddfeff50e3cc1053a3c",
-            "conclusion": "By Theorem 3.1 there is a surjective ring homomorphism $\\varphi:\\mathbb C[[X]]\\to\\widehat R$ with $\\varphi(a+bi)=a+b\\iota$ and $\\varphi(X)=u$.",
+            "conclusion": "By Theorem 2.1 there is a surjective ring homomorphism $\\varphi:\\mathbb C[[X]]\\to\\widehat R$ with $\\varphi(a+bi)=a+b\\iota$ and $\\varphi(X)=u$.",
             "notation": [
               {
                 "math": "$a+bi\\mapsto a+b\\iota$",
@@ -8280,8 +8274,8 @@
       }
     },
     {
-      "id": "4.4-s04-ideals",
-      "item": "4.4",
+      "id": "3.4-s04-ideals",
+      "item": "3.4",
       "label": "Step",
       "title": "The ideals of the power series ring",
       "span": "inline",
@@ -8315,8 +8309,8 @@
       }
     },
     {
-      "id": "4.4-s05-powers",
-      "item": "4.4",
+      "id": "3.4-s05-powers",
+      "item": "3.4",
       "label": "Step",
       "title": "The powers of $u$ are not zero",
       "span": "inline",
@@ -8377,8 +8371,8 @@
       }
     },
     {
-      "id": "4.4-s06-isomorphism",
-      "item": "4.4",
+      "id": "3.4-s06-isomorphism",
+      "item": "3.4",
       "label": "Step",
       "title": "An isomorphism",
       "span": "inline",
@@ -8412,8 +8406,8 @@
       }
     },
     {
-      "id": "4.4-s07-conclusion",
-      "item": "4.4",
+      "id": "3.4-s07-conclusion",
+      "item": "3.4",
       "label": "Step",
       "title": "The completion is a power series ring",
       "span": "inline",
@@ -8447,8 +8441,8 @@
       }
     },
     {
-      "id": "5.1-s01-step",
-      "item": "5.1",
+      "id": "4.1-s01-step",
+      "item": "4.1",
       "label": "Step",
       "title": "Raising to the $p$-th power improves a congruence",
       "span": "inline",
@@ -8496,8 +8490,8 @@
       }
     },
     {
-      "id": "5.1-s02-iterate",
-      "item": "5.1",
+      "id": "4.1-s02-iterate",
+      "item": "4.1",
       "label": "Step",
       "title": "Iterate the improvement",
       "span": "inline",
@@ -8537,8 +8531,8 @@
       }
     },
     {
-      "id": "5.1-s03-factor",
-      "item": "5.1",
+      "id": "4.1-s03-factor",
+      "item": "4.1",
       "label": "Step",
       "title": "Factor the difference of the powers",
       "span": "inline",
@@ -8586,8 +8580,8 @@
       }
     },
     {
-      "id": "5.2-s01-limit",
-      "item": "5.2",
+      "id": "4.2-s01-limit",
+      "item": "4.2",
       "label": "Step",
       "title": "The powers of the lifts converge",
       "span": "inline",
@@ -8639,8 +8633,8 @@
       }
     },
     {
-      "id": "5.2-s02-reduce",
-      "item": "5.2",
+      "id": "4.2-s02-reduce",
+      "item": "4.2",
       "label": "Step",
       "title": "The limit lifts the first term",
       "span": "inline",
@@ -8683,8 +8677,8 @@
       }
     },
     {
-      "id": "5.2-s03-multiplicative",
-      "item": "5.2",
+      "id": "4.2-s03-multiplicative",
+      "item": "4.2",
       "label": "Step",
       "title": "The limit is multiplicative",
       "span": "inline",
@@ -8728,8 +8722,8 @@
       }
     },
     {
-      "id": "5.2-s04-cauchy",
-      "item": "5.2",
+      "id": "4.2-s04-cauchy",
+      "item": "4.2",
       "label": "Step",
       "title": "Consecutive terms agree to higher order",
       "span": "inline",
@@ -8769,8 +8763,8 @@
       }
     },
     {
-      "id": "5.2-s05-independent",
-      "item": "5.2",
+      "id": "4.2-s05-independent",
+      "item": "4.2",
       "label": "Step",
       "title": "Any lift may be used",
       "span": "inline",
@@ -8814,8 +8808,8 @@
       }
     },
     {
-      "id": "5.3-s01-residues",
-      "item": "5.3",
+      "id": "4.3-s01-residues",
+      "item": "4.3",
       "label": "Step",
       "title": "The residue field of the $5$-adic integers",
       "span": "inline",
@@ -8858,8 +8852,8 @@
       }
     },
     {
-      "id": "5.3-s02-limit",
-      "item": "5.3",
+      "id": "4.3-s02-limit",
+      "item": "4.3",
       "label": "Step",
       "title": "The representative is a limit of powers",
       "span": "inline",
@@ -8882,7 +8876,7 @@
               86
             ],
             "sha256": "29a8b58ef52f203e1435a53d53c195b342946d5adc0c501eb49314557d9ca1c5",
-            "conclusion": "$[a]$ is the representative of Proposition 5.2 for $B=\\mathbb Z_p$ and $I=(p)$; it is multiplicative.",
+            "conclusion": "$[a]$ is the representative of Proposition 4.2 for $B=\\mathbb Z_p$ and $I=(p)$; it is multiplicative.",
             "notation": [
               {
                 "math": "$[a]$",
@@ -8938,12 +8932,12 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "Proposition 5.2 gives $[a]$ as the limit of $y^{p^n}$; here $p=5$."
+        "summary": "Proposition 4.2 gives $[a]$ as the limit of $y^{p^n}$; here $p=5$."
       }
     },
     {
-      "id": "5.3-s03-two",
-      "item": "5.3",
+      "id": "4.3-s03-two",
+      "item": "4.3",
       "label": "Step",
       "title": "The representative of $2$ modulo $125$",
       "span": "inline",
@@ -8982,8 +8976,8 @@
       }
     },
     {
-      "id": "5.3-s04-four",
-      "item": "5.3",
+      "id": "4.3-s04-four",
+      "item": "4.3",
       "label": "Step",
       "title": "The representative of $4$",
       "span": "inline",
@@ -9022,8 +9016,8 @@
       }
     },
     {
-      "id": "5.3-s05-square",
-      "item": "5.3",
+      "id": "4.3-s05-square",
+      "item": "4.3",
       "label": "Step",
       "title": "The square of the representative of $2$",
       "span": "inline",
@@ -9057,8 +9051,8 @@
       }
     },
     {
-      "id": "5.3-s06-root",
-      "item": "5.3",
+      "id": "4.3-s06-root",
+      "item": "4.3",
       "label": "Step",
       "title": "A square root of $-1$",
       "span": "inline",
@@ -9092,8 +9086,8 @@
       }
     },
     {
-      "id": "5.3-s07-roots",
-      "item": "5.3",
+      "id": "4.3-s07-roots",
+      "item": "4.3",
       "label": "Step",
       "title": "The fourth roots of unity",
       "span": "inline",
@@ -9127,8 +9121,8 @@
       }
     },
     {
-      "id": "5.3-s08-additive",
-      "item": "5.3",
+      "id": "4.3-s08-additive",
+      "item": "4.3",
       "label": "Step",
       "title": "The representatives are not additive",
       "span": "inline",
@@ -9162,8 +9156,8 @@
       }
     },
     {
-      "id": "5.5-s01-torsion",
-      "item": "5.5",
+      "id": "4.5-s01-torsion",
+      "item": "4.5",
       "label": "Step",
       "title": "The prime is not a zero divisor",
       "span": "inline",
@@ -9211,8 +9205,8 @@
       }
     },
     {
-      "id": "5.5-s02-complete",
-      "item": "5.5",
+      "id": "4.5-s02-complete",
+      "item": "4.5",
       "label": "Step",
       "title": "The ring of Witt vectors is complete",
       "span": "inline",
@@ -9256,8 +9250,8 @@
       }
     },
     {
-      "id": "5.5-s03-quotient",
-      "item": "5.5",
+      "id": "4.5-s03-quotient",
+      "item": "4.5",
       "label": "Step",
       "title": "Reduction modulo the prime",
       "span": "inline",
@@ -9301,8 +9295,8 @@
       }
     },
     {
-      "id": "5.5-s04-functorial",
-      "item": "5.5",
+      "id": "4.5-s04-functorial",
+      "item": "4.5",
       "label": "Step",
       "title": "Witt vectors are functorial",
       "span": "inline",
@@ -9346,8 +9340,8 @@
       }
     },
     {
-      "id": "5.5-s05-series",
-      "item": "5.5",
+      "id": "4.5-s05-series",
+      "item": "4.5",
       "label": "Step",
       "title": "Teichmüller expansions",
       "span": "inline",
@@ -9395,8 +9389,8 @@
       }
     },
     {
-      "id": "5.6-s01-tilt",
-      "item": "5.6",
+      "id": "4.6-s01-tilt",
+      "item": "4.6",
       "label": "Step",
       "title": "The tilt of a ring",
       "span": "inline",
@@ -9444,8 +9438,8 @@
       }
     },
     {
-      "id": "5.6-s02-theta",
-      "item": "5.6",
+      "id": "4.6-s02-theta",
+      "item": "4.6",
       "label": "Step",
       "title": "Fontaine's map",
       "span": "inline",
@@ -9497,8 +9491,8 @@
       }
     },
     {
-      "id": "5.6-s03-value",
-      "item": "5.6",
+      "id": "4.6-s03-value",
+      "item": "4.6",
       "label": "Step",
       "title": "The value on a Teichmüller representative",
       "span": "inline",
@@ -9542,8 +9536,8 @@
       }
     },
     {
-      "id": "5.6-s04-perfection",
-      "item": "5.6",
+      "id": "4.6-s04-perfection",
+      "item": "4.6",
       "label": "Step",
       "title": "Maps from a perfect ring into the tilt",
       "span": "inline",
@@ -9599,8 +9593,8 @@
       }
     },
     {
-      "id": "5.8-s01-complete",
-      "item": "5.8",
+      "id": "4.8-s01-complete",
+      "item": "4.8",
       "label": "Step",
       "title": "The $p$-adic integers have the properties of Witt vectors",
       "span": "inline",
@@ -9643,8 +9637,8 @@
       }
     },
     {
-      "id": "5.8-s02-padic",
-      "item": "5.8",
+      "id": "4.8-s02-padic",
+      "item": "4.8",
       "label": "Step",
       "title": "Witt vectors of the prime field",
       "span": "inline",
@@ -9688,8 +9682,8 @@
       }
     },
     {
-      "id": "5.8-s03-digits",
-      "item": "5.8",
+      "id": "4.8-s03-digits",
+      "item": "4.8",
       "label": "Step",
       "title": "The expansions differ from digit expansions",
       "span": "inline",
@@ -9751,8 +9745,8 @@
       }
     },
     {
-      "id": "5.8-s04-expansion",
-      "item": "5.8",
+      "id": "4.8-s04-expansion",
+      "item": "4.8",
       "label": "Step",
       "title": "The expansion of $2$ in the $5$-adic integers",
       "span": "inline",
@@ -9814,8 +9808,8 @@
       }
     },
     {
-      "id": "5.10-s01-ring",
-      "item": "5.10",
+      "id": "4.10-s01-ring",
+      "item": "4.10",
       "label": "Step",
       "title": "The ring $R$",
       "span": "inline",
@@ -9902,8 +9896,8 @@
       }
     },
     {
-      "id": "5.10-s02-local",
-      "item": "5.10",
+      "id": "4.10-s02-local",
+      "item": "4.10",
       "label": "Step",
       "title": "A complete local ring with residue field of $p$ elements",
       "span": "inline",
@@ -10003,8 +9997,8 @@
       }
     },
     {
-      "id": "5.10-s03-surjection",
-      "item": "5.10",
+      "id": "4.10-s03-surjection",
+      "item": "4.10",
       "label": "Step",
       "title": "A surjection from the power series ring",
       "span": "inline",
@@ -10038,7 +10032,7 @@
                 "lean": "φ"
               }
             ],
-            "bookkeeping": "Lean applies Theorem 3.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 5.9 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$."
+            "bookkeeping": "Lean applies Theorem 2.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 4.9 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$."
           }
         }
       ],
@@ -10048,8 +10042,8 @@
       }
     },
     {
-      "id": "5.10-s04-replace",
-      "item": "5.10",
+      "id": "4.10-s04-replace",
+      "item": "4.10",
       "label": "Step",
       "title": "Replace the square of the variable by $p$",
       "span": "inline",
@@ -10092,8 +10086,8 @@
       }
     },
     {
-      "id": "5.10-s05-coefficients",
-      "item": "5.10",
+      "id": "4.10-s05-coefficients",
+      "item": "4.10",
       "label": "Step",
       "title": "The coefficients of $G$",
       "span": "inline",
@@ -10149,8 +10143,8 @@
       }
     },
     {
-      "id": "5.10-s06-remainder",
-      "item": "5.10",
+      "id": "4.10-s06-remainder",
+      "item": "4.10",
       "label": "Step",
       "title": "The remainder and its image",
       "span": "inline",
@@ -10184,8 +10178,8 @@
       }
     },
     {
-      "id": "5.10-s07-presentation",
-      "item": "5.10",
+      "id": "4.10-s07-presentation",
+      "item": "4.10",
       "label": "Step",
       "title": "The presentation of $R$",
       "span": "inline",
@@ -10219,8 +10213,8 @@
       }
     },
     {
-      "id": "6.1-s01-definition",
-      "item": "6.1",
+      "id": "5.1-s01-definition",
+      "item": "5.1",
       "label": "Step",
       "title": "The definition of a coefficient ring",
       "span": "inline",
@@ -10280,8 +10274,8 @@
       }
     },
     {
-      "id": "6.2-s01-ring",
-      "item": "6.2",
+      "id": "5.2-s01-ring",
+      "item": "5.2",
       "label": "Step",
       "title": "The completion of a localization",
       "span": "inline",
@@ -10369,8 +10363,8 @@
       }
     },
     {
-      "id": "6.2-s02-dvr",
-      "item": "6.2",
+      "id": "5.2-s02-dvr",
+      "item": "5.2",
       "label": "Step",
       "title": "A complete discrete valuation ring",
       "span": "inline",
@@ -10470,8 +10464,8 @@
       }
     },
     {
-      "id": "6.2-s03-power-series",
-      "item": "6.2",
+      "id": "5.2-s03-power-series",
+      "item": "5.2",
       "label": "Step",
       "title": "The power series ring over $C$",
       "span": "inline",
@@ -10510,8 +10504,8 @@
       }
     },
     {
-      "id": "6.2-s04-constants",
-      "item": "6.2",
+      "id": "5.2-s04-constants",
+      "item": "5.2",
       "label": "Step",
       "title": "The constants are a coefficient ring",
       "span": "inline",
@@ -10534,7 +10528,7 @@
               71
             ],
             "sha256": "5aa2e6432b877831751e5b2f8a07406263eff3aa297bd4a9d33b920f209d86d9",
-            "conclusion": "Definition 6.1: a subring $V$ of $R$ is a coefficient ring if it is a complete local ring with maximal ideal $V\\cap\\mathfrak m=pV$ that the residue map sends onto $K$.",
+            "conclusion": "Definition 5.1: a subring $V$ of $R$ is a coefficient ring if it is a complete local ring with maximal ideal $V\\cap\\mathfrak m=pV$ that the residue map sends onto $K$.",
             "notation": []
           }
         },
@@ -10563,12 +10557,12 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "The constants $C\\subseteq R$ satisfy Definition 6.1."
+        "summary": "The constants $C\\subseteq R$ satisfy Definition 5.1."
       }
     },
     {
-      "id": "6.2-s05-localization",
-      "item": "6.2",
+      "id": "5.2-s05-localization",
+      "item": "5.2",
       "label": "Step",
       "title": "The substitution on the localization",
       "span": "inline",
@@ -10646,8 +10640,8 @@
       }
     },
     {
-      "id": "6.2-s06-sigma",
-      "item": "6.2",
+      "id": "5.2-s06-sigma",
+      "item": "5.2",
       "label": "Step",
       "title": "The substitution on the completion",
       "span": "inline",
@@ -10730,8 +10724,8 @@
       }
     },
     {
-      "id": "6.2-s07-another",
-      "item": "6.2",
+      "id": "5.2-s07-another",
+      "item": "5.2",
       "label": "Step",
       "title": "Another coefficient ring",
       "span": "inline",
@@ -10787,8 +10781,8 @@
       }
     },
     {
-      "id": "6.2-s08-not-t",
-      "item": "6.2",
+      "id": "5.2-s08-not-t",
+      "item": "5.2",
       "label": "Step",
       "title": "It does not contain $t$",
       "span": "inline",
@@ -10822,8 +10816,8 @@
       }
     },
     {
-      "id": "6.3-s01-statement",
-      "item": "6.3",
+      "id": "5.3-s01-statement",
+      "item": "5.3",
       "label": "Step",
       "title": "Every complete local ring has a coefficient ring",
       "span": "inline",
@@ -10861,7 +10855,7 @@
                 "lean": "Λ.IsCoefficientRing"
               }
             ],
-            "bookkeeping": "The second part, after `∧`, is linked from Theorem 6.4. The proof applies `exists_isCoefficientRing_of_hasCoefficientRingHom` to `hasCoefficientRingHom R`: the first says that the image of a suitable homomorphism is a coefficient ring, and the second provides the homomorphism, as in the sketch."
+            "bookkeeping": "The second part, after `∧`, is linked from Theorem 5.4. The proof applies `exists_isCoefficientRing_of_hasCoefficientRingHom` to `hasCoefficientRingHom R`: the first says that the image of a suitable homomorphism is a coefficient ring, and the second provides the homomorphism, as in the sketch."
           }
         }
       ],
@@ -10871,8 +10865,8 @@
       }
     },
     {
-      "id": "6.3-s02-dvr",
-      "item": "6.3",
+      "id": "5.3-s02-dvr",
+      "item": "5.3",
       "label": "Step",
       "title": "A discrete valuation ring with the given residue field",
       "span": "inline",
@@ -10928,8 +10922,8 @@
       }
     },
     {
-      "id": "6.3-s03-smooth",
-      "item": "6.3",
+      "id": "5.3-s03-smooth",
+      "item": "5.3",
       "label": "Step",
       "title": "Formal smoothness modulo powers of the prime",
       "span": "inline",
@@ -10975,7 +10969,7 @@
                 "lean": "φ.FormallySmooth"
               }
             ],
-            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. `φ.FormallySmooth` says that `φ` makes its target a formally smooth algebra over its source. The proof of Theorem 6.3 uses the same fact in the form `IsCohenRing.formallySmooth_quotient_span_pow`, stated just above these lines for a given algebra structure."
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. `φ.FormallySmooth` says that `φ` makes its target a formally smooth algebra over its source. The proof of Theorem 5.3 uses the same fact in the form `IsCohenRing.formallySmooth_quotient_span_pow`, stated just above these lines for a given algebra structure."
           }
         }
       ],
@@ -10985,8 +10979,8 @@
       }
     },
     {
-      "id": "6.3-s04-lift",
-      "item": "6.3",
+      "id": "5.3-s04-lift",
+      "item": "5.3",
       "label": "Step",
       "title": "Lift through the powers of the maximal ideal",
       "span": "inline",
@@ -11078,8 +11072,8 @@
       }
     },
     {
-      "id": "6.3-s05-image",
-      "item": "6.3",
+      "id": "5.3-s05-image",
+      "item": "5.3",
       "label": "Step",
       "title": "The image is a coefficient ring",
       "span": "inline",
@@ -11123,8 +11117,8 @@
       }
     },
     {
-      "id": "6.4-s01-field",
-      "item": "6.4",
+      "id": "5.4-s01-field",
+      "item": "5.4",
       "label": "Step",
       "title": "The surjection when the ring contains a field",
       "span": "inline",
@@ -11145,7 +11139,7 @@
               156
             ],
             "sha256": "786ce48202849f0c7fb700ec680b733c856e669ceec8b98a244c2fb04735cb4b",
-            "conclusion": "If $R$ contains a field and $x_1,\\dots,x_n$ generate $\\mathfrak m$, there is a surjective ring homomorphism from the power series ring over $K$ to $R$ that sends $X_i$ to $x_i$. This is Theorem 4.1, which TauCeti proves.",
+            "conclusion": "If $R$ contains a field and $x_1,\\dots,x_n$ generate $\\mathfrak m$, there is a surjective ring homomorphism from the power series ring over $K$ to $R$ that sends $X_i$ to $x_i$. This is Theorem 3.1, which TauCeti proves.",
             "notation": [
               {
                 "math": "$x_1,\\dots,x_n$ generate $\\mathfrak m$",
@@ -11174,8 +11168,8 @@
       }
     },
     {
-      "id": "6.4-s02-ring",
-      "item": "6.4",
+      "id": "5.4-s02-ring",
+      "item": "5.4",
       "label": "Step",
       "title": "The surjection from power series over a discrete valuation ring",
       "span": "inline",
@@ -11242,7 +11236,7 @@
               435
             ],
             "sha256": "66c4af8eb4816fb1303a8a3cbbab5253a8834485349c7b43fdf4941bd4e157ef",
-            "conclusion": "Every complete local ring $R$ has such a ring and homomorphism. This is the sketch of Theorem 6.3.",
+            "conclusion": "Every complete local ring $R$ has such a ring and homomorphism. This is the sketch of Theorem 5.3.",
             "notation": [
               {
                 "math": "$R$ is complete",
@@ -11333,7 +11327,7 @@
                 "lean": "F (MvPowerSeries.C c) = f c"
               }
             ],
-            "bookkeeping": "This is the statement of Theorem 3.1, which this library proves for itself. The hypothesis `hf` holds because $s$ is surjective on residue fields."
+            "bookkeeping": "This is the statement of Theorem 2.1, which this library proves for itself. The hypothesis `hf` holds because $s$ is surjective on residue fields."
           }
         }
       ],
@@ -11343,8 +11337,8 @@
       }
     },
     {
-      "id": "6.4-s03-quotient",
-      "item": "6.4",
+      "id": "5.4-s03-quotient",
+      "item": "5.4",
       "label": "Step",
       "title": "A quotient of a power series ring",
       "span": "inline",
@@ -11400,8 +11394,8 @@
       }
     },
     {
-      "id": "6.4-s04-evaluate",
-      "item": "6.4",
+      "id": "5.4-s04-evaluate",
+      "item": "5.4",
       "label": "Step",
       "title": "Evaluate power series at the generators",
       "span": "inline",
@@ -11424,7 +11418,7 @@
               574
             ],
             "sha256": "f2c45a214b6de2ff383bc1d1796843b4695a228c0e1584a28a43ad2b42b4accc",
-            "conclusion": "Take the ring and the homomorphism of Theorem 6.3, choose generators of $\\mathfrak m$, and evaluate power series at them.",
+            "conclusion": "Take the ring and the homomorphism of Theorem 5.3, choose generators of $\\mathfrak m$, and evaluate power series at them.",
             "notation": [
               {
                 "math": "$C$ and $s$",
@@ -11487,18 +11481,18 @@
                 "lean": "F (MvPowerSeries.C c) = f c"
               }
             ],
-            "bookkeeping": "This is the statement of Theorem 3.1, which this library proves for itself."
+            "bookkeeping": "This is the statement of Theorem 2.1, which this library proves for itself."
           }
         }
       ],
       "proof": {
         "kind": "chain",
-        "summary": "Apply the evaluation theorem to the ring and the homomorphism of Theorem 6.3."
+        "summary": "Apply the evaluation theorem to the ring and the homomorphism of Theorem 5.3."
       }
     },
     {
-      "id": "6.5-s01-equal",
-      "item": "6.5",
+      "id": "5.5-s01-equal",
+      "item": "5.5",
       "label": "Step",
       "title": "A regular ring containing a field",
       "span": "inline",
@@ -11554,8 +11548,8 @@
       }
     },
     {
-      "id": "6.5-s02-mixed",
-      "item": "6.5",
+      "id": "5.5-s02-mixed",
+      "item": "5.5",
       "label": "Step",
       "title": "A regular ring containing no field",
       "span": "inline",
@@ -11601,7 +11595,7 @@
                 "lean": "Function.Surjective F, RingHom.ker F = Ideal.span {g}"
               }
             ],
-            "bookkeeping": "The hypotheses are declared above the theorem: `A` is a complete regular local ring, `Λ` is a complete discrete valuation ring whose maximal ideal is generated by `p`, and `φ : Λ →+* A` sends nonunits into the maximal ideal and is surjective on residue fields. The proof of Theorem 6.4 provides such a homomorphism. In a domain, an element is not a zero divisor exactly when it is nonzero. The proof takes $g=p-\\sum_it_iX_i$, as in the paragraph after the theorem. The file proves Serre's inequality on the dimensions of intersections, where this statement is used; the Lean theorem carries no Stacks tag."
+            "bookkeeping": "The hypotheses are declared above the theorem: `A` is a complete regular local ring, `Λ` is a complete discrete valuation ring whose maximal ideal is generated by `p`, and `φ : Λ →+* A` sends nonunits into the maximal ideal and is surjective on residue fields. The proof of Theorem 5.4 provides such a homomorphism. In a domain, an element is not a zero divisor exactly when it is nonzero. The proof takes $g=p-\\sum_it_iX_i$, as in the paragraph after the theorem. The file proves Serre's inequality on the dimensions of intersections, where this statement is used; the Lean theorem carries no Stacks tag."
           }
         }
       ],
@@ -11611,8 +11605,8 @@
       }
     },
     {
-      "id": "6.6-s01-finite",
-      "item": "6.6",
+      "id": "5.6-s01-finite",
+      "item": "5.6",
       "label": "Step",
       "title": "Finite over a power series ring",
       "span": "inline",

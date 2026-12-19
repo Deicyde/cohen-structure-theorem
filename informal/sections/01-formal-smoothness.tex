@@ -26,22 +26,74 @@ formally smooth, and lifts are unique when $A$ is formally unramified:
 \end{tikzpicture}
 \end{diagram}
 
-\begin{examplesresult}{example}{1.2}{Polynomial algebras}
-\proofstep{1.2-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
+This definition is immediately motivated by the following theorem:
+
+\begin{theorem}[id=1.2]{A coefficient field for a formally smooth residue field}
+Let $(R,\fm,K)$ be a \fcnotion[$I$-adically complete ring]{IsAdicComplete}{complete} local ring
+that contains a field $k$, and regard $K$ as a $k$-algebra through the residue map. If $K$ is
+formally smooth over $k$, then $R$ has a coefficient field that contains $k$. If $K$ is also
+formally unramified over $k$, then $R$ has only one such coefficient field.
+\leanref{TauCeti.residueFieldSection}
+\leanref{TauCeti.residue_residueFieldSection}
+\leanref{TauCeti.eq_residueFieldSection}
+\end{theorem}
+
+Here, as in the introduction, $(R,\fm,K)$ is a \fcnotion{IsLocalRing}{local ring} $R$ with
+\fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$ and
+\fcnotion{IsLocalRing.ResidueField}{residue field} $K=R/\fm$, and we call the quotient map
+\fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} the \emph{residue map}. The
+coefficient fields of $R$ are exactly the images of \emph{sections} of the residue map, the ring
+homomorphisms $s:K\longrightarrow R$ whose composite with it is the identity of $K$.
+
+\begin{proofpassage}{1.2-successive}{Proof}{Successive lifting}
+We build a section one quotient $R/\fm^n$ at a time.
+\proofstep{1.2-s01-start}{Start from the identity}{Start with $s_1=\id_K$.}
+\proofstep{1.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the ideal
+${\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has square zero, because $2n\ge n+1$,}
+\proofstep{1.2-s03-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
+homomorphism $s_{n+1}$:}
+\begin{diagram}
+\begin{tikzpicture}[x=2.6cm,y=0.9cm,>=stealth]
+  \node (K) at (0,0) {$K$};
+  \node (B) at (1,1) {$R/\fm^{n+1}$};
+  \node (Q) at (1,0) {$R/\fm^n$};
+  \draw[->] (K) -- node[below] {$\scriptstyle s_n$} (Q);
+  \draw[->] (B) -- (Q);
+  \draw[->,dashed] (K) -- node[above left] {$\scriptstyle s_{n+1}$} (B);
+\end{tikzpicture}
+\end{diagram}
+\proofstep{1.2-s04-limit}{Pass to the limit}{The $s_n$ define a $k$-algebra homomorphism
+$s:K\longrightarrow\invlim R/\fm^n=R$,}
+\proofstep{1.2-s05-section}{The limit is a section of the residue map}{and its composite with the
+residue map is $s_1=\id_K$.}
+So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is $k$-linear.
+
+For uniqueness, suppose that $K$ is also formally unramified over $k$. Two coefficient fields that
+contain $k$ are the images of sections $s$ and $s'$ that are $k$-algebra homomorphisms.
+\proofstep{1.2-s06-agree}{Two sections agree modulo every power}{By induction on $n$, they agree
+modulo $\fm^n$ for every $n$: if they agree modulo $\fm^n$, then modulo $\fm^{n+1}$ they are two lifts
+of the same map, so they are equal.}
+\proofstep{1.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
+complete, $\bigcap_n\fm^n=0$,}
+\proofstep{1.2-s08-equal}{Conclude that the sections agree}{and therefore $s=s'$.}
+\end{proofpassage}
+
+\begin{examplesresult}{example}{1.3}{Polynomial algebras}
+\proofstep{1.3-s01-polynomial}{Polynomial algebras are formally smooth}{A polynomial algebra
 $R[X_j]$, in any set of variables, is formally smooth over $R$,}
-\proofstep{1.2-s02-unramified}{Not formally unramified}{but not formally unramified.}
-\proofstep{1.2-s03-lift}{Lift the images of the variables}{Given $f:R[X_j]\longrightarrow B/I$, choose
-elements $b_j\in B$ with $b_j+I=f(X_j)$.} \proofstep{1.2-s04-homomorphism}{The homomorphism with these values is a lift}{Then
+\proofstep{1.3-s02-unramified}{Not formally unramified}{but not formally unramified.}
+\proofstep{1.3-s03-lift}{Lift the images of the variables}{Given $f:R[X_j]\longrightarrow B/I$, choose
+elements $b_j\in B$ with $b_j+I=f(X_j)$.} \proofstep{1.3-s04-homomorphism}{The homomorphism with these values is a lift}{Then
 there is an $R$-algebra homomorphism $g:R[X_j]\longrightarrow B$ defined by $g(X_j)=b_j$, which lifts
-$f$.} \proofstep{1.2-s06-not-unique}{The lift is not unique}{Since there are many possible choices of
+$f$.} \proofstep{1.3-s06-not-unique}{The lift is not unique}{Since there are many possible choices of
 $b_j$, the lift is not unique.}
 \end{examplesresult}
 
-\begin{examplesresult}{example}{1.3}{Not formally smooth}
-\proofstep{1.3-s01-statement}{Not formally smooth}{By contrast, the
-algebra $A=R[X]/(X^2)$ is not formally smooth over $R$.} \proofstep{1.3-s02-extension}{A square-zero extension of the algebra}{Indeed, let $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.3-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.3-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
-the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.3-s05-form}{The lift of the class of $X$}{so $b$ would be the class of $X+cX^2$ for some $c\in R$,}
-\proofstep{1.3-s06-square}{The square of the lift is zero}{with $b^2=g(x^2)=0$.} \proofstep{1.3-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.3-s08-nonzero}{The class of $X^2$ is not zero}{which is not
+\begin{examplesresult}{example}{1.4}{Not formally smooth}
+\proofstep{1.4-s01-statement}{Not formally smooth}{By contrast, the
+algebra $A=R[X]/(X^2)$ is not formally smooth over $R$.} \proofstep{1.4-s02-extension}{A square-zero extension of the algebra}{Indeed, let $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.4-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.4-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
+the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.4-s05-form}{The lift of the class of $X$}{so $b$ would be the class of $X+cX^2$ for some $c\in R$,}
+\proofstep{1.4-s06-square}{The square of the lift is zero}{with $b^2=g(x^2)=0$.} \proofstep{1.4-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.4-s08-nonzero}{The class of $X^2$ is not zero}{which is not
 zero in $B$.}
 \end{examplesresult}
 
@@ -49,37 +101,37 @@ Which field extensions are formally smooth? Recall that a field $k$ is \fcnotion
 if every irreducible polynomial over $k$ is separable. This holds in characteristic zero, and in
 characteristic $p>0$ exactly when every element is a $p$-th power.
 
-\begin{mathlibresult}{lemma}{1.4}{Separably generated extensions}
-\proofstep{1.4-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a
+\begin{mathlibresult}{lemma}{1.5}{Separably generated extensions}
+\proofstep{1.5-s01-statement}{Separably generated extensions are formally smooth}{Let $L/k$ be a
 field extension, and let $S\subseteq L$ be algebraically independent over $k$. If $L$ is a separable
 algebraic extension of $E=k(S)$, then $L$ is formally smooth over $k$.}
 \end{mathlibresult}
 
-\begin{proofpassage}{1.4-newton}{Sketch}{Newton's method}
+\begin{proofpassage}{1.5-newton}{Sketch}{Newton's method}
 Let $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$.
-\proofstep{1.4-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.2}, $f|_{k[S]}$ has
+\proofstep{1.5-s02-polynomial}{Lift on the polynomial algebra}{By \itemref{1.3}, $f|_{k[S]}$ has
 a lift $k[S]\longrightarrow B$,}
-\proofstep{1.4-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
+\proofstep{1.5-s03-fractions}{Extend the lift to the fraction field}{which extends to the fraction
 field $E$ of $k[S]$, since an element of $B$ that is a unit modulo $I$ is a unit.}
-\proofstep{1.4-s04-algebra}{Reduce to the extension over the intermediate field}{This makes $B$ an
+\proofstep{1.5-s04-algebra}{Reduce to the extension over the intermediate field}{This makes $B$ an
 $E$-algebra.}
 Let $\alpha\in L$ have minimal polynomial $P$ over $E$, and let $b\in B$ lift $f(\alpha)$.
-\proofstep{1.4-s05-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$,}
-\proofstep{1.4-s06-derivative}{Separability makes the derivative a unit}{and $P'(b)$ is a unit
+\proofstep{1.5-s05-approximate}{The chosen lift is a root modulo the ideal}{Then $P(b)\in I$,}
+\proofstep{1.5-s06-derivative}{Separability makes the derivative a unit}{and $P'(b)$ is a unit
 because $P'(\alpha)\ne0$.}
-\proofstep{1.4-s07-newton}{Correct the lift to a root}{For $h\in I$, the binomial theorem gives
+\proofstep{1.5-s07-newton}{Correct the lift to a root}{For $h\in I$, the binomial theorem gives
 $P(b+h)=P(b)+P'(b)h$, because $h^2=0$. So $b+h$ is a root of $P$ for $h=-P(b)/P'(b)$, one step of
 Newton's method,}
-\proofstep{1.4-s08-unique}{The root is unique}{and for no other $h\in I$.}
-\proofstep{1.4-s09-simple}{Define the lift on a simple extension}{So $f|_{E(\alpha)}$ has exactly
+\proofstep{1.5-s08-unique}{The root is unique}{and for no other $h\in I$.}
+\proofstep{1.5-s09-simple}{Define the lift on a simple extension}{So $f|_{E(\alpha)}$ has exactly
 one lift that is an $E$-algebra homomorphism.}
-\proofstep{1.4-s10-overlap}{The lifts are compatible}{By uniqueness these lifts are compatible,}
-\proofstep{1.4-s11-primitive}{Any two elements lie in a simple extension}{and any two elements of
+\proofstep{1.5-s10-overlap}{The lifts are compatible}{By uniqueness these lifts are compatible,}
+\proofstep{1.5-s11-primitive}{Any two elements lie in a simple extension}{and any two elements of
 $L$ lie in some $E(\alpha)$ by the primitive element theorem,}
-\proofstep{1.4-s12-glue}{Glue the lifts}{so the lifts glue to a lift of $f$.}
+\proofstep{1.5-s12-glue}{Glue the lifts}{so the lifts glue to a lift of $f$.}
 \end{proofpassage}
 
-\begin{lemma}[id=1.5]{$b^p$ defines a ring homomorphism}
+\begin{lemma}[id=1.6]{$b^p$ defines a ring homomorphism}
 Let $p$ be a prime, let $B$ be a ring in which $p=0$, and let $I\subseteq B$ be an
 ideal with $I^2=0$. Then $\Phi(b+I)=b^p$ defines a ring homomorphism
 $\Phi:B/I\longrightarrow B$.
@@ -87,54 +139,54 @@ $\Phi:B/I\longrightarrow B$.
 \leanref{Ideal.Quotient.powLift_mk}
 \end{lemma}
 
-\begin{proofpassage}{1.5-descend}{Proof}{The Frobenius endomorphism}
-\proofstep{1.5-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
+\begin{proofpassage}{1.6-descend}{Proof}{The Frobenius endomorphism}
+\proofstep{1.6-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
 the map $b\mapsto b^p$ is a ring endomorphism of $B$.}
-\proofstep{1.5-s02-vanish}{The endomorphism vanishes on the ideal}{It kills $I$: if $i\in I$, then
+\proofstep{1.6-s02-vanish}{The endomorphism vanishes on the ideal}{It kills $I$: if $i\in I$, then
 $i^2=0$, so $i^p=0$.}
 Hence it factors through $B/I$.
 \end{proofpassage}
 
-\begin{libraryresult}{lemma}{1.6}{Adjoining a $p$-th root}
-\proofstep{1.6-s01-statement}{A homomorphism extends to a $p$-th root}{Let $M\subseteq L$ be
+\begin{libraryresult}{lemma}{1.7}{Adjoining a $p$-th root}
+\proofstep{1.7-s01-statement}{A homomorphism extends to a $p$-th root}{Let $M\subseteq L$ be
 fields of characteristic $p>0$, let $B$ be a ring, and let $g:M\longrightarrow B$ be a ring
 homomorphism. Let $a\in L\setminus M$ with $a^p\in M$, and let $b\in B$ satisfy $b^p=g(a^p)$. Then $g$ extends to a
 ring homomorphism $g':M(a)\longrightarrow B$ with $g'(a)=b$.}
 \end{libraryresult}
 
-\begin{proofpassage}{1.6-minimal}{Proof}{The minimal polynomial}
-\proofstep{1.6-s02-irreducible}{The minimal polynomial of the new element}{The minimal polynomial
+\begin{proofpassage}{1.7-minimal}{Proof}{The minimal polynomial}
+\proofstep{1.7-s02-irreducible}{The minimal polynomial of the new element}{The minimal polynomial
 of $a$ over $M$ divides $X^p-a^p=(X-a)^p$, so it is $(X-a)^j$ for some $1\le j\le p$. Its
 coefficient of $X^{j-1}$ is $-ja\in M$; as $a\notin M$, we get $j=0$ in $M$, that is, $j=p$.}
-\proofstep{1.6-s03-extend}{Extend to the simple extension}{Hence $M(a)\cong M[X]/(X^p-a^p)$, and
+\proofstep{1.7-s03-extend}{Extend to the simple extension}{Hence $M(a)\cong M[X]/(X^p-a^p)$, and
 we may define $g'$ by $X\mapsto b$, because $b^p=g(a^p)$.}
 \end{proofpassage}
 
-\begin{theorem}[id=1.7]{Every extension of a perfect field is formally smooth}
+\begin{theorem}[id=1.8]{Every extension of a perfect field is formally smooth}
 Every field extension $L$ of a perfect field $k$ is formally smooth over $k$.
 \leanref{TauCeti.formallySmooth_of_perfectField}
 \end{theorem}
 
-\begin{proofpassage}{1.7-lift}{Proof}{Separability and Frobenius}
+\begin{proofpassage}{1.8-lift}{Proof}{Separability and Frobenius}
 If $k$ has characteristic zero, the proof is short.
-\proofstep{1.7-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of
+\proofstep{1.8-s01-basis}{Choose a transcendence basis}{Choose a transcendence basis $S$ of
 $L/k$.}
-\proofstep{1.7-s02-separable}{The remaining algebraic extension is separable}{As $E=k(S)$ has
+\proofstep{1.8-s02-separable}{The remaining algebraic extension is separable}{As $E=k(S)$ has
 characteristic zero, the algebraic extension $L/E$ is separable,}
-\proofstep{1.7-s03-apply}{Apply the lemma on separably generated extensions}{so \itemref{1.4}
+\proofstep{1.8-s03-apply}{Apply the lemma on separably generated extensions}{so \itemref{1.5}
 applies.}
 
 Now let $k$ have characteristic $p>0$. Then $L/k(S)$ may be inseparable for every transcendence
 basis $S$, as for $\Fp(t,t^{1/p},t^{1/p^2},\dots)$, so we use the Frobenius map instead. Let
 $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$; we construct a lift of $f$.
-\proofstep{1.7-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
-\itemref{1.5} provides $\Phi:B/I\longrightarrow B$.
+\proofstep{1.8-s04-charp}{The prime $p$ is zero in $B$}{We have $p=0$ in $B$,} and
+\itemref{1.6} provides $\Phi:B/I\longrightarrow B$.
 Write $L^p$ for the subfield of $p$-th powers in $L$.
-\proofstep{1.7-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
+\proofstep{1.8-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
 $k=k^p\subseteq L^p$.}
 On $L^p$ there is no choice: a lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$.
 As $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, there is a ring homomorphism $\psi$ with
-\proofequation[eq:1.7-psi]{1.7-s06-psi}{Define the lift on $p$-th powers}{
+\proofequation[eq:1.8-psi]{1.8-s06-psi}{Define the lift on $p$-th powers}{
   \begin{tikzpicture}[x=3cm,y=0.95cm,>=stealth,baseline=(current bounding box.center)]
     \node (L)  at (0,1) {$L$};
     \node (Q)  at (1,1) {$B/I$};
@@ -147,40 +199,107 @@ As $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, there is a ring homomorph
   \end{tikzpicture}
   \qquad\qquad \psi(a^p)=\Phi(f(a)).
 }
-\proofstep{1.7-s07-linear}{The lift is linear over the perfect field}{The map $\psi$ is $k$-linear,
+\proofstep{1.8-s07-linear}{The lift is linear over the perfect field}{The map $\psi$ is $k$-linear,
 since an element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
-\proofstep{1.7-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
+\proofstep{1.8-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
 If $L$ is perfect, then $L^p=L$, and $\psi$ is a lift of $f$, the only one; so $L$ is then also
 formally unramified over $k$.
 
 In general, we extend $\psi$ one element at a time.
-\proofstep{1.7-s09-family}{Order the partial lifts by extension}{Order by extension the
+\proofstep{1.8-s09-family}{Order the partial lifts by extension}{Order by extension the
 pairs $(M,g)$ of a field $L^p\subseteq M\subseteq L$ and a lift $g:M\longrightarrow B$ of $f|_M$
 that extends $\psi$.}
-\proofstep{1.7-s10-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one,}
-\proofstep{1.7-s11-chain}{Chains of partial lifts have upper bounds}{and a nonempty chain of pairs
+\proofstep{1.8-s10-base}{The lift on $p$-th powers is a partial lift}{The pair $(L^p,\psi)$ is one,}
+\proofstep{1.8-s11-chain}{Chains of partial lifts have upper bounds}{and a nonempty chain of pairs
 has its union as an upper bound,}
-\proofstep{1.7-s12-zorn}{Choose a maximal partial lift}{so Zorn's lemma gives a maximal pair
+\proofstep{1.8-s12-zorn}{Choose a maximal partial lift}{so Zorn's lemma gives a maximal pair
 $(M,g)$.}
-\proofstep{1.7-s13-power}{The $p$-th power lies in the domain}{If $a\in L\setminus M$, then
+\proofstep{1.8-s13-power}{The $p$-th power lies in the domain}{If $a\in L\setminus M$, then
 $a^p\in L^p\subseteq M$;}
-\proofstep{1.7-s14-choose}{Lift the value at the new element}{choose $b\in B$ lifting $f(a)$.}
-\proofstep{1.7-s15-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.7-psi},
+\proofstep{1.8-s14-choose}{Lift the value at the new element}{choose $b\in B$ lifting $f(a)$.}
+\proofstep{1.8-s15-value}{The chosen lift has the required $p$-th power}{By \eqref{eq:1.8-psi},
 $g(a^p)=\psi(a^p)=\Phi(f(a))=b^p$,}
-\proofstep{1.7-s16-extend}{Adjoin the new element}{so $g$ extends to $g':M(a)\longrightarrow B$
-with $g'(a)=b$ by \itemref{1.6},}
-\proofstep{1.7-s17-lifts}{The extension still lifts the given map}{and $g'$ lifts $f|_{M(a)}$,
+\proofstep{1.8-s16-extend}{Adjoin the new element}{so $g$ extends to $g':M(a)\longrightarrow B$
+with $g'(a)=b$ by \itemref{1.7},}
+\proofstep{1.8-s17-lifts}{The extension still lifts the given map}{and $g'$ lifts $f|_{M(a)}$,
 since it does so on $M$ and at $a$.}
-\proofstep{1.7-s18-contradiction}{Contradict maximality}{This contradicts maximality,}
-\proofstep{1.7-s19-total}{The maximal lift is defined everywhere}{so $M=L$, and $g$ is a lift
+\proofstep{1.8-s18-contradiction}{Contradict maximality}{This contradicts maximality,}
+\proofstep{1.8-s19-total}{The maximal lift is defined everywhere}{so $M=L$, and $g$ is a lift
 of $f$.}
 \end{proofpassage}
 
-\begin{examplesresult}{example}{1.8}{Lifts to the dual numbers}
-\proofstep{1.8-s01-setup}{Dual numbers over the rational function field}{To see the proof of \itemref{1.7} at work, take $k=\Fp$, $L=\Fp(t)$, $B=L[\varepsilon]$ with
-$\varepsilon^2=0$, $I=(\varepsilon)$ and $f=\id_L$.} \proofstep{1.8-s02-phi}{The map on residues}{Here $\Phi(a)=a^p$,} \proofstep{1.8-s03-psi}{The inclusion of the $p$-th powers}{so $\psi$ is the inclusion of
-$L^p=\Fp(t^p)$.} \proofstep{1.8-s04-power}{The $p$-th power of the new value}{As $(t+c\varepsilon)^p=t^p$,} \proofstep{1.8-s05-extend}{Extend the inclusion to $L$}{\itemref{1.6} extends $\psi$ to $L=L^p(t)$ by
-$t\mapsto t+c\varepsilon$, for any $c\in L$,} \proofstep{1.8-s06-formula}{A formula for the lift}{giving the lift $h\mapsto h+ch'\varepsilon$, where
-$h'=dh/dt$.} \proofstep{1.8-s07-different}{Different values give different lifts}{Different $c$ give different lifts,} \proofstep{1.8-s08-unramified}{The field is not formally unramified}{so $L$ is not formally unramified over $\Fp$.}
+\begin{examplesresult}{example}{1.9}{Lifts to the dual numbers}
+\proofstep{1.9-s01-setup}{Dual numbers over the rational function field}{To see the proof of \itemref{1.8} at work, take $k=\Fp$, $L=\Fp(t)$, $B=L[\varepsilon]$ with
+$\varepsilon^2=0$, $I=(\varepsilon)$ and $f=\id_L$.} \proofstep{1.9-s02-phi}{The map on residues}{Here $\Phi(a)=a^p$,} \proofstep{1.9-s03-psi}{The inclusion of the $p$-th powers}{so $\psi$ is the inclusion of
+$L^p=\Fp(t^p)$.} \proofstep{1.9-s04-power}{The $p$-th power of the new value}{As $(t+c\varepsilon)^p=t^p$,} \proofstep{1.9-s05-extend}{Extend the inclusion to $L$}{\itemref{1.7} extends $\psi$ to $L=L^p(t)$ by
+$t\mapsto t+c\varepsilon$, for any $c\in L$,} \proofstep{1.9-s06-formula}{A formula for the lift}{giving the lift $h\mapsto h+ch'\varepsilon$, where
+$h'=dh/dt$.} \proofstep{1.9-s07-different}{Different values give different lifts}{Different $c$ give different lifts,} \proofstep{1.9-s08-unramified}{The field is not formally unramified}{so $L$ is not formally unramified over $\Fp$.}
+\end{examplesresult}
+
+We now come back to the question of the introduction: when does a complete local ring have a
+coefficient field?
+
+\begin{theorem}[id=1.10]{A complete local ring containing a field has a coefficient field}
+Suppose that \hypCompleteLocal. Then $R$ has a coefficient field.
+\leanref{TauCeti.exists_residueFieldSection}
+\end{theorem}
+
+\begin{proofpassage}{1.10-perfect}{Proof}{Reduction to a perfect field}
+We need a perfect field in $R$. Let $k\subseteq R$ be a field.
+\proofstep{1.10-s01-charzero}{A field of characteristic zero is perfect}{If $k$ has characteristic
+zero, it is perfect, so $K$ is formally smooth over $k$ by \itemref{1.8}, and \itemref{1.2}
+gives a coefficient field.}
+\proofstep{1.10-s02-prime}{Replace the field by its prime field}{In characteristic $p>0$, $k$ need
+not be perfect, but $\Fp$ is,}
+\proofstep{1.10-s03-charp}{Apply the argument over the prime field}{so we run the same argument
+over $\Fp$.}
+\end{proofpassage}
+
+\begin{examplesresult}{example}{1.11}{Two coefficient fields}
+\proofstep{1.11-s01-ring}{A power series ring over $K$}{Let $K=\Fp(t)$ and $R=\ps Kx$,} \proofstep{1.11-s02-local}{A complete local ring with residue field $K$}{a complete local ring with maximal ideal $(x)$ and residue
+field $K$.} \proofstep{1.11-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{1.11-s04-constant-term}{The constant term of $g(t+x)$}{Are there others? If $g\in\Fp[t]$
+is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$,} \proofstep{1.11-s05-unit}{So $g(t+x)$ is a unit}{so it is a unit of $R$.} \proofstep{1.11-s06-section}{Extend to a ring homomorphism}{Hence
+$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$,} \proofstep{1.11-s07-residue}{A section of the residue map}{a section of the residue map.} \proofstep{1.11-s08-image}{The image is a coefficient field}{Its image $\Fp(t+x)$ is a coefficient
+field} \proofstep{1.11-s09-not-t}{The image does not contain $t$}{that does not contain $t$, because its only element with residue $t$ is $t+x$.} \proofstep{1.11-s10-unramified}{The field is not formally unramified}{By
+\itemref{1.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$;} \proofstep{1.11-s11-dual}{The two sections modulo $x^2$}{modulo
+$x^2$, the two sections are the lifts of \itemref{1.9} with $c=0$ and $c=1$, for $\varepsilon=x$.}
+\end{examplesresult}
+
+If $K$ is algebraic over $\Q$ or perfect of characteristic $p$, then $K$ is
+formally unramified over its prime field (see \itemref{1.5} and \itemref{1.8}), so a complete $R$
+has at most one coefficient field.
+
+\named\begin{examplesresult}{example}{1.12}{Completeness is needed}
+\proofstep{1.12-s01-ring}{The localization at $x^2+1$}{Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
+from~\cite[pp.~2--3]{hochster}.} \proofstep{1.12-s02-local}{A local ring containing the real numbers}{It is a local ring containing the field $\mathbb R$,} \proofstep{1.12-s03-residue}{The residue field is the complex numbers}{and its residue
+field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$.} \proofstep{1.12-s04-square}{A square root of $-1$ in $R$}{A ring homomorphism $s:\mathbb C\longrightarrow R$
+would send $i$ to an element of $R\subseteq\mathbb R(x)$ with square $-1$.} \proofstep{1.12-s05-none}{No rational function squares to $-1$}{But there is none, since the
+square of a rational function is nonnegative at every real number where it is defined.} \proofstep{1.12-s06-conclusion}{No coefficient field}{So $R$ has no
+coefficient field.}
+\end{examplesresult}
+
+\begin{examplesresult}{example}{1.13}{A coefficient field of the completion}
+\proofstep{1.13-s01-exists}{The completion has a coefficient field}{Completing fixes this: by \itemref{1.10}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{1.12} has
+a coefficient field.} \proofstep{1.13-s02-u}{The element $u$}{Let us find one. Put
+$u=x^2+1$, so that $x^2=-(1-u)$.} \proofstep{1.13-s03-series}{The binomial series converges}{The binomial series
+$(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$,} \proofstep{1.13-s04-iota}{A square root of $-1$}{and
+$\iota=x\,(1-u)^{-1/2}=x\bigl(1+\tfrac12u+\tfrac38u^2+\cdots\bigr)$}
+\proofstep{1.13-s05-square}{Its square is $-1$}{satisfies $\iota^2=x^2/(1-u)=-1$.} \proofstep{1.13-s06-field}{A coefficient field of the completion}{Thus $\mathbb R+\mathbb R\iota$ is a coefficient field of
+$\widehat R$.} \proofstep{1.13-s07-partial}{The partial sums are the lifts}{The partial sums ${x,\ x+\tfrac12xu,\ \dots}$ represent the values $s_1(i),s_2(i),\dots$
+of the lifts $s_n$ in the proof of \itemref{1.2} with $k=\mathbb R$,} \proofstep{1.13-s08-newton}{Each is a Newton step}{and each comes from the one
+before by the Newton step $b\mapsto b-(b^2+1)/(2b)$;} \proofstep{1.13-s09-first}{The first Newton step}{the first step is
+$x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.}
+\end{examplesresult}
+
+\begin{examplesresult}{example}{1.14}{No coefficient field contains the given field}
+\proofstep{1.14-s01-perfect}{A perfect subfield lies in a coefficient field}{By Theorems~\ref{item:1.2} and~\ref{item:1.8}, every perfect subfield of a complete local ring lies
+in a coefficient field.} \proofstep{1.14-s02-imperfect}{An imperfect one need not}{An imperfect one need not.} \proofstep{1.14-s03-setup}{The element $t$}{Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
+$t=\tau^p-u$.} \proofstep{1.14-s04-unit}{A unit}{If $g\in\Fp[T]$ is nonzero, then $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a
+unit,} \proofstep{1.14-s05-field}{The subfield $k$}{and $R$ contains the field $k=\Fp(t)$.} \proofstep{1.14-s06-element}{A lift of the variable of $K$}{A coefficient field that contains $t$ also contains an
+element $\tau+w$ with $w\in(u)$.} \proofstep{1.14-s07-equal}{Two elements with the same residue}{Then
+$(\tau+w)^p=\tau^p+w^p$ and $t$ both have residue $\tau^p$, so they are equal,} \proofstep{1.14-s08-false}{A contradiction}{and
+$u=-w^p\in(u^p)$, which is false.} \proofstep{1.14-s09-none}{No coefficient field contains $k$}{So no coefficient field contains $k$.} \proofstep{1.14-s10-smooth}{Not formally smooth}{By \itemref{1.2}, $K$ is
+not formally smooth over the image $\Fp(\tau^p)$ of $k$;} \proofstep{1.14-s11-imperfect}{The field $k$ is not perfect}{\itemref{1.8} needs $k$ to be perfect,
+which is why the proof of \itemref{1.10} uses $\Fp$.}
 \end{examplesresult}

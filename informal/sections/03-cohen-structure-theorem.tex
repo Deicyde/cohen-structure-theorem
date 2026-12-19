@@ -1,0 +1,76 @@
+% !TEX root = ../main.tex
+We can now put Sections~\ref{sec:1} and~\ref{sec:2} together and prove the theorem for rings that
+contain a field.
+
+\begin{theorem}[id=3.1]{A section and a surjective ring homomorphism}
+Suppose that \hypCompleteLocal, and let $x_1,\dots,x_n$ generate $\fm$. Then there are a section $s:K\longrightarrow R$ of the residue
+map and a surjective ring homomorphism $\varphi:\pow K\longrightarrow R$ with $\varphi|_K=s$ and
+$\varphi(X_i)=x_i$.
+\leanref{TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal}
+\end{theorem}
+
+\begin{proofpassage}{3.1-present}{Proof}{From a coefficient field}
+We need the two arrows into $R$ in the diagram
+\begin{diagram}
+\begin{tikzpicture}[x=3.3cm,y=1cm,>=stealth]
+  \node (K) at (0,0) {$K$};
+  \node (P) at (1,0) {$\pow K$};
+  \node (R) at (2.15,0) {$R$};
+  \node (Q) at (2.95,0) {$K.$};
+  \draw[{Hooks[right,scale=1.7]}->] (K) -- (P);
+  \draw[->>] (P) -- node[above] {$\scriptstyle\varphi$} (R);
+  \draw[->] (R) -- (Q);
+  \draw[->] (K.south east) to[out=-14,in=194] node[below] {$\scriptstyle s$} (R.south west);
+\end{tikzpicture}
+\end{diagram}
+\proofstep{3.1-s01-section}{Choose a coefficient field}{By \itemref{1.10}, $R$ has a coefficient
+field, the image of a section $s$ of the residue map.}
+\proofstep{3.1-s02-present}{Evaluate power series at the generators}{Since the composite of $s$ with
+the residue map is surjective, \itemref{2.1} with $A=K$ and $I=\fm$ gives $\varphi$.}
+\end{proofpassage}
+
+\named\begin{theorem}[id=3.2]{The Cohen structure theorem for rings containing a field}
+\fcref{Tag 032A}
+Suppose that \hypCompleteLocal. Let $\fm$ be \fcnotion[Finitely generated ideal]{Submodule.FG}{finitely generated}, with
+\fcnotion[Minimal number of generators]{Submodule.spanFinrank}{minimal number of generators} $n$.
+Then there are a section ${s:K\longrightarrow R}$ of the residue map and a surjective ring
+homomorphism ${\varphi:\pow K\longrightarrow R}$ with $\varphi|_K=s$ and
+$\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.
+\leanref{TauCeti.exists_surjective_mvPowerSeries_spanFinrank}
+\end{theorem}
+
+\begin{proofpassage}{3.2-minimal}{Proof}{Minimal generators}
+\proofstep{3.2-s01-generators}{Choose a minimal generating family}{With generators $x_1,\dots,x_n$
+of $\fm$,}
+\proofstep{3.2-s02-apply}{Apply the presentation theorem}{\itemref{3.1} gives $\varphi$,}
+\proofstep{3.2-s03-generate}{The images of the variables generate the maximal ideal}{and the
+$\varphi(X_i)=x_i$ generate $\fm$.}
+\end{proofpassage}
+
+In particular, $R$ is Noetherian, as a quotient of $\pow K$; conversely, $\fm$ is finitely
+generated if $R$ is Noetherian. What about $\ker\varphi$? By Nakayama's lemma, $n=\dim_K\fm/\fm^2$,
+so the $x_i$ reduce to a basis of $\fm/\fm^2$, and no element of $\ker\varphi$ has a constant or
+linear term: $\ker\varphi\subseteq(X_1,\dots,X_n)^2$. The kernel is zero exactly when $R$ is regular
+(\itemref{5.5}); in the next example it is $(Y^2-X^3)$.
+
+\named\begin{examplesresult}{example}{3.3}{A cusp}
+\proofstep{3.3-s01-ring}{Series with no term of degree $1$}{Let $K$ be a field, and let $R\subseteq\ps Kt$ be the ring of power series with no term of degree
+$1$.} \proofstep{3.3-s02-local}{A local ring with residue field $K$}{It is a local ring with residue field $K$} \proofstep{3.3-s03-maximal}{The maximal ideal}{and maximal ideal $\fm=(t^2,t^3)$, the set of series
+of order at least $2$.} \proofstep{3.3-s04-powers}{The powers of the maximal ideal}{For $j\ge1$, the power $\fm^j$ is the set of series of order at least $2j$.}
+\proofstep{3.3-s05-complete}{The ring is complete}{Hence $R$ is complete,} \proofstep{3.3-s06-basis}{A basis of the cotangent space}{the classes of $t^2,t^3$ form a basis of $\fm/\fm^2$,} \proofstep{3.3-s07-two}{Two variables}{and \itemref{3.2} uses two
+variables.} \proofstep{3.3-s08-constants}{The constants are a coefficient field}{The constants are a coefficient field,} \proofstep{3.3-s09-surjection}{Evaluation is a surjection}{and by \itemref{2.1}, evaluation at
+$t^2$ and $t^3$ is a surjection $\varphi:\ps K{X,Y}\longrightarrow R$.} \proofstep{3.3-s10-kernel}{An element of the kernel}{Then $Y^2-X^3\in\ker\varphi$.} \proofstep{3.3-s11-division}{Replace $Y^2$ by $X^3$}{Replacing $Y^2$ by $X^3$ in every monomial, as often as possible, changes a series by
+$(Y^2-X^3)G$, where $G$ makes sense because a monomial of degree $j$ contributes to it only in degrees
+$\ge j-2$.} \proofstep{3.3-s12-remainder}{The remainder}{So every series is
+congruent modulo $Y^2-X^3$ to some $F_0(X)+YF_1(X)$,} \proofstep{3.3-s13-injective}{The remainder is determined}{and $\varphi$ sends this to
+$F_0(t^2)+t^3F_1(t^2)$, which is zero only if $F_0=F_1=0$, as the two terms involve even and odd
+powers of $t$.} \proofstep{3.3-s14-presentation}{The presentation of $R$}{Hence $R\cong\ps K{X,Y}/(Y^2-X^3)$.}
+\end{examplesresult}
+
+\begin{examplesresult}{example}{3.4}{A power series ring over the complex numbers}
+\proofstep{3.4-s01-maximal}{The maximal ideal is generated by $u$}{Let us finish the story of Examples~\ref{item:1.12} and~\ref{item:1.13}: the maximal ideal of $\widehat R$ is generated by $u=x^2+1$,} \proofstep{3.4-s02-field}{A coefficient field}{and
+$\mathbb R+\mathbb R\iota$ is a coefficient field,} \proofstep{3.4-s03-surjection}{A surjection from the power series ring}{so \itemref{2.1} gives a surjection
+$\varphi:\ps{\mathbb C}X\longrightarrow\widehat R$ with $\varphi(i)=\iota$ and $\varphi(X)=u$.} \proofstep{3.4-s04-ideals}{The ideals of the power series ring}{The nonzero ideals of $\ps{\mathbb C}X$ are the $(X^j)$,} \proofstep{3.4-s05-powers}{The powers of $u$ are not zero}{and
+$\varphi(X^j)=u^j\ne0$,} \proofstep{3.4-s06-isomorphism}{An isomorphism}{so $\varphi$ is an isomorphism.} \proofstep{3.4-s07-conclusion}{The completion is a power series ring}{Thus $\widehat R\cong\ps{\mathbb C}X$,
+although $R$ contains no square root of $-1$.}
+\end{examplesresult}

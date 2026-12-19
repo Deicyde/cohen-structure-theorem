@@ -91,7 +91,7 @@ that $R$ likewise contains a field $k$ such that the composite
 is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the short exact sequence of
 $k$-vector spaces \mbox{$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$} splits, and we get
 $R=k\oplus\fm$. Hence, if $\fm=(x_1,\dots,x_n)$ is finitely generated, then because $R$ is complete, every element of
-$R$ is a power series in the $x_i$ over $k$. In particular, \itemref{3.1} gives a surjective homomorphism
+$R$ is a power series in the $x_i$ over $k$. In particular, \itemref{2.1} gives a surjective homomorphism
 $\pow k\longrightarrow R$ with $X_i\mapsto x_i$.
 
 \begin{introlemma}
@@ -101,8 +101,8 @@ $R\cong\pow k/I$ for some $n$ and some ideal $I$.
 
 This is the simplest form of Cohen's structure theorem~\cite{cohen}. In order to get the sharp statement, we must
 determine when $R$ has a coefficient field. When $R$ contains a field $k$, it always has a
-coefficient field (\itemref{2.3}), but this may be distinct from $k$ (\itemref{2.6}). In particular, $R$ \emph{always} has a coefficient field when $K$ has characteristic zero, since $R$
-then contains $\Q$ (Section~\ref{sec:5}). Otherwise, when $R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, we replace $k$ above with a
+coefficient field (\itemref{1.10}), but this may be distinct from $k$ (\itemref{1.13}). In particular, $R$ \emph{always} has a coefficient field when $K$ has characteristic zero, since $R$
+then contains $\Q$ (Section~\ref{sec:4}). Otherwise, when $R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, we replace $k$ above with a
 complete discrete valuation ring $(V,(p),K)$, where $p=\operatorname{char}K$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}.
 
 This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-structure-theorem/}{Literature
@@ -111,10 +111,10 @@ in TauCeti~\cite{library} for the case where $R$ contains a field, Axiom's forma
 Stacks project~\cite{axiom} for the general case, and our own repository~\cite{examples} for the
 examples.
 
-Section~\ref{sec:1} studies formally smooth field extensions, and Section~\ref{sec:2} uses them to
-find coefficient fields. Section~\ref{sec:3} evaluates power series in complete rings, and
-Section~\ref{sec:4} proves the theorem for rings that contain a field. Section~\ref{sec:5}
-introduces Witt vectors, and Section~\ref{sec:6} proves the theorem in general and gives its
+Section~\ref{sec:1} studies formally smooth field extensions and uses them to find
+coefficient fields. Section~\ref{sec:2} evaluates power series in complete rings, and
+Section~\ref{sec:3} proves the theorem for rings that contain a field. Section~\ref{sec:4}
+introduces Witt vectors, and Section~\ref{sec:5} proves the theorem in general and gives its
 consequences for regular rings and domains.
 
 \input{sections}
@@ -132,7 +132,7 @@ consequences for regular rings and domains.
   \href{https://github.com/AxiomMath/Stacks/tree/0fda22615cc667db43a1f335ab21abba659c976e}{\texttt{0fda22615cc6}}.
 \bibitem{examples} \emph{Lean proofs of the examples of this paper},
   \href{https://github.com/Deicyde/cohen-examples}{\nolinkurl{github.com/Deicyde/cohen-examples}}, commit
-  \href{https://github.com/Deicyde/cohen-examples/tree/271b72d44784a9e1217ac9f6333b0df500197927}{\texttt{271b72d44784}}.
+  \href{https://github.com/Deicyde/cohen-examples/tree/015334cf0d4c35b740ec6aed40170b051aaf22f1}{\texttt{015334cf0d4c}}.
 \bibitem{mathlib}
   The mathlib community, \emph{Mathlib},
   \href{https://github.com/leanprover-community/mathlib4}{\nolinkurl{github.com/leanprover-community/mathlib4}}, commit

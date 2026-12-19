@@ -9,115 +9,41 @@
   "sections": [
     {
       "number": "1",
-      "title": "Formally smooth field extensions",
+      "title": "Formal smoothness and coefficient fields",
       "slug": "formal-smoothness"
     },
     {
       "number": "2",
-      "title": "Coefficient fields",
-      "slug": "coefficient-fields"
-    },
-    {
-      "number": "3",
       "title": "Power series and complete rings",
       "slug": "power-series"
     },
     {
-      "number": "4",
+      "number": "3",
       "title": "The structure theorem for rings containing a field",
       "slug": "cohen-structure-theorem"
     },
     {
-      "number": "5",
+      "number": "4",
       "title": "Witt vectors and mixed characteristic",
       "slug": "witt-vectors"
     },
     {
-      "number": "6",
+      "number": "5",
       "title": "Coefficient rings and the general structure theorem",
       "slug": "coefficient-rings"
     }
   ],
   "items": [
     {
-      "id": "1.5",
+      "id": "1.2",
       "section": "1",
-      "kind": "lemma",
-      "title": "$b^p$ defines a ring homomorphism",
-      "gist": "If p = 0 in a ring B and I is an ideal of B with square zero, then sending the class of b to its p-th power is a ring homomorphism from B/I to B.",
-      "parts": [],
-      "in_v1": true,
-      "reference": null,
-      "departures": "The library constructs the homomorphism and states its value on a class as a separate theorem.",
-      "declarations": [
-        {
-          "name": "Ideal.Quotient.powLift",
-          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
-          "line": 34,
-          "part": null,
-          "role": "key",
-          "relation": "exactMatch",
-          "junk": [],
-          "hypotheses": [
-            "a prime number",
-            "the prime is zero in the ring",
-            "an ideal of the ring",
-            "the square of the ideal is zero"
-          ]
-        },
-        {
-          "name": "Ideal.Quotient.powLift_mk",
-          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
-          "line": 50,
-          "part": null,
-          "role": "key",
-          "relation": "exactMatch",
-          "junk": [],
-          "hypotheses": [
-            "a prime number",
-            "the prime is zero in the ring",
-            "an ideal of the ring",
-            "the square of the ideal is zero"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "1.7",
-      "section": "1",
-      "kind": "theorem",
-      "title": "Every extension of a perfect field is formally smooth",
-      "gist": "Every field extension of a perfect field is formally smooth over it, with no finiteness hypothesis.",
-      "parts": [],
-      "in_v1": true,
-      "reference": null,
-      "departures": "In characteristic zero the library cites Mathlib's theorem on separably generated extensions, which the text states as a lemma and sketches. In characteristic p the text follows the library's proof; the step that adjoins a p-th root is a private lemma of the library, which the text states as a lemma of its own. The remark in the proof that the lift on the p-th powers is the only lift when the extension field is perfect, so that this field is then formally unramified, is not linked to Lean.",
-      "declarations": [
-        {
-          "name": "TauCeti.formallySmooth_of_perfectField",
-          "module": "TauCeti.RingTheory.Smooth.Field",
-          "line": 253,
-          "part": null,
-          "role": "key",
-          "relation": "exactMatch",
-          "junk": [],
-          "hypotheses": [
-            "a perfect field",
-            "a field extension of it"
-          ]
-        }
-      ]
-    },
-    {
-      "id": "2.2",
-      "section": "2",
       "kind": "theorem",
       "title": "A coefficient field for a formally smooth residue field",
       "gist": "A complete local ring R that contains a field k has a coefficient field containing k when the residue field is formally smooth over k, and exactly one when it is also formally unramified over k.",
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library states the result for sections of the residue map: it names one section that is a k-algebra homomorphism, and proves separately that it is a section and that it is the only one. The text states it for the image of the section, which is a coefficient field (Definition 2.1); a section is a k-algebra homomorphism exactly when its image contains k. The library allows any commutative ring of scalars over which R is an algebra; the text takes a field k contained in R, which is the only case it uses.",
+      "departures": "The library states the result for sections of the residue map: it names one section that is a k-algebra homomorphism, and proves separately that it is a section and that it is the only one. The text states it for the image of the section, which is a coefficient field (see Section 1); a section is a k-algebra homomorphism exactly when its image contains k. The library allows any commutative ring of scalars over which R is an algebra; the text takes a field k contained in R, which is the only case it uses.",
       "declarations": [
         {
           "name": "TauCeti.residueFieldSection",
@@ -170,15 +96,84 @@
       ]
     },
     {
-      "id": "2.3",
-      "section": "2",
+      "id": "1.6",
+      "section": "1",
+      "kind": "lemma",
+      "title": "$b^p$ defines a ring homomorphism",
+      "gist": "If p = 0 in a ring B and I is an ideal of B with square zero, then sending the class of b to its p-th power is a ring homomorphism from B/I to B.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "The library constructs the homomorphism and states its value on a class as a separate theorem.",
+      "declarations": [
+        {
+          "name": "Ideal.Quotient.powLift",
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "line": 34,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a prime number",
+            "the prime is zero in the ring",
+            "an ideal of the ring",
+            "the square of the ideal is zero"
+          ]
+        },
+        {
+          "name": "Ideal.Quotient.powLift_mk",
+          "module": "TauCeti.RingTheory.Ideal.Quotient.SquareZero",
+          "line": 50,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a prime number",
+            "the prime is zero in the ring",
+            "an ideal of the ring",
+            "the square of the ideal is zero"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.8",
+      "section": "1",
+      "kind": "theorem",
+      "title": "Every extension of a perfect field is formally smooth",
+      "gist": "Every field extension of a perfect field is formally smooth over it, with no finiteness hypothesis.",
+      "parts": [],
+      "in_v1": true,
+      "reference": null,
+      "departures": "In characteristic zero the library cites Mathlib's theorem on separably generated extensions, which the text states as a lemma and sketches. In characteristic p the text follows the library's proof; the step that adjoins a p-th root is a private lemma of the library, which the text states as a lemma of its own. The remark in the proof that the lift on the p-th powers is the only lift when the extension field is perfect, so that this field is then formally unramified, is not linked to Lean.",
+      "declarations": [
+        {
+          "name": "TauCeti.formallySmooth_of_perfectField",
+          "module": "TauCeti.RingTheory.Smooth.Field",
+          "line": 253,
+          "part": null,
+          "role": "key",
+          "relation": "exactMatch",
+          "junk": [],
+          "hypotheses": [
+            "a perfect field",
+            "a field extension of it"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "1.10",
+      "section": "1",
       "kind": "theorem",
       "title": "A complete local ring containing a field has a coefficient field",
       "gist": "A complete local ring containing a field has a coefficient field.",
       "parts": [],
       "in_v1": true,
       "reference": null,
-      "departures": "The library states that the residue map has a section that is a ring homomorphism; the text states that R has a coefficient field, which is the image of such a section (Definition 2.1). The hypothesis that R contains a field is stated in the library as R being an algebra over some field. The coefficient field need not contain that field.",
+      "departures": "The library states that the residue map has a section that is a ring homomorphism; the text states that R has a coefficient field, which is the image of such a section (see Section 1). The hypothesis that R contains a field is stated in the library as R being an algebra over some field. The coefficient field need not contain that field.",
       "declarations": [
         {
           "name": "TauCeti.exists_residueFieldSection",
@@ -197,8 +192,8 @@
       ]
     },
     {
-      "id": "3.1",
-      "section": "3",
+      "id": "2.1",
+      "section": "2",
       "kind": "theorem",
       "title": "A surjective ring homomorphism to a complete ring",
       "gist": "If R is complete for an ideal I generated by finitely many elements and a ring homomorphism s from A to R reaches every class modulo I, then there is a surjective ring homomorphism from the power series ring over A in as many variables onto R which is s on constants and sends the variables to the generators.",
@@ -227,8 +222,8 @@
       ]
     },
     {
-      "id": "4.1",
-      "section": "4",
+      "id": "3.1",
+      "section": "3",
       "kind": "theorem",
       "title": "A section and a surjective ring homomorphism",
       "gist": "Given finitely many generators of the maximal ideal of a complete local ring containing a field, there are a coefficient field and a surjection from the power series ring over the residue field which is the coefficient field on constants and sends the variables to the generators.",
@@ -256,8 +251,8 @@
       ]
     },
     {
-      "id": "4.2",
-      "section": "4",
+      "id": "3.2",
+      "section": "3",
       "kind": "theorem",
       "title": "The Cohen structure theorem for rings containing a field",
       "gist": "A complete local ring containing a field whose maximal ideal is finitely generated is a quotient of the power series ring over its residue field in as many variables as the minimal number of generators, by a map that is a coefficient field on constants and sends the variables to generators of the maximal ideal.",
@@ -268,7 +263,7 @@
         "source": "module docstring",
         "declaration": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank"
       },
-      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a complete discrete valuation ring in place of the field when the characteristics differ; Section 6 states that case. The library's theorem is the case of a ring containing a field. It also says that the number of variables is the minimal number of generators, which the tag does not state.",
+      "departures": "The Stacks project proves the theorem for every complete local ring with finitely generated maximal ideal, with a complete discrete valuation ring in place of the field when the characteristics differ; Section 5 states that case. The library's theorem is the case of a ring containing a field. It also says that the number of variables is the minimal number of generators, which the tag does not state.",
       "declarations": [
         {
           "name": "TauCeti.exists_surjective_mvPowerSeries_spanFinrank",

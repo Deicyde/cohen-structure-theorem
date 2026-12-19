@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Add the token hovers of the cards that link to a pinned library outside TauCeti's build.
 
-Two such libraries have cards. The cards of Section 6 show excerpts of the formalization of
+Two such libraries have cards. The cards of Section 5 show excerpts of the formalization of
 the Stacks project by Axiom Math, which has its own Lean toolchain and its own Mathlib. The
 cards of the examples show excerpts of the project's own repository of Lean proofs of the
 examples, which depends on TauCeti but is not part of it. Neither is in the TauCeti build

@@ -1,13 +1,13 @@
 % !TEX root = ../main.tex
-What if $K$ is not perfect? Then \itemref{5.9} does not apply: Witt vectors exist for every field,
+What if $K$ is not perfect? Then \itemref{4.9} does not apply: Witt vectors exist for every field,
 but $W(K)/pW(K)\cong K$ only when $K$ is perfect. Now let $(R,\fm,K)$ be a complete local ring and $p$
 the characteristic of $K$, a prime or zero. For $p>0$, a
 complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$ takes the place of
-$W(K)$, and the successive lifting of \itemref{2.2} maps it to $R$. For the proofs we omit, see Hochster's
+$W(K)$, and the successive lifting of \itemref{1.2} maps it to $R$. For the proofs we omit, see Hochster's
 notes~\cite[pp.~8, 18--26]{hochster}.
 
-\begin{stacksresult}{definition}{6.1}{Coefficient rings}
-\proofstep{6.1-s01-definition}{The definition of a coefficient ring}{A \emph{coefficient ring} of
+\begin{stacksresult}{definition}{5.1}{Coefficient rings}
+\proofstep{5.1-s01-definition}{The definition of a coefficient ring}{A \emph{coefficient ring} of
 $R$ is a subring $V\subseteq R$ that is a complete local ring with maximal ideal $V\cap\fm=pV$ and
 that the residue map sends onto $K$.}
 \end{stacksresult}
@@ -18,28 +18,28 @@ and the coefficient rings of $R$ are its coefficient fields. If $p$ is not nilpo
 valuation ring with maximal ideal $(p)$, like $\Zp$ in $\ps\Zp X$ or in $\Zp[\sqrt p]$. Otherwise the only
 ideals of $V$ are the $(p^i)$, as in $\Z/p^2\Z$, a coefficient ring of itself.
 
-\begin{examplesresult}{example}{6.2}{Two coefficient rings}
-\proofstep{6.2-s01-ring}{The completion of a localization}{Let $C$ be the completion of the localization $\Z[t]_{(p)}$,}
-\proofstep{6.2-s02-dvr}{A complete discrete valuation ring}{a complete discrete valuation ring with maximal ideal $(p)$ and residue field $\Fp(t)$,} \proofstep{6.2-s03-power-series}{The power series ring over $C$}{and let
-$R=\ps CX$.} \proofstep{6.2-s04-constants}{The constants are a coefficient ring}{Then $C$ is a coefficient ring of $R$.} \proofstep{6.2-s05-localization}{The substitution on the localization}{As in \itemref{2.4}, the substitution
-$t\mapsto t+X$ extends to the localization,} \proofstep{6.2-s06-sigma}{The substitution on the completion}{and then, as $R$ is complete, to a ring homomorphism
-$\sigma:C\longrightarrow R$ that induces the identity of $\Fp(t)$;} \proofstep{6.2-s07-another}{Another coefficient ring}{$\sigma(C)$ is another coefficient ring of $R$.} \proofstep{6.2-s08-not-t}{It does not contain $t$}{It does not contain $t$, as
+\begin{examplesresult}{example}{5.2}{Two coefficient rings}
+\proofstep{5.2-s01-ring}{The completion of a localization}{Let $C$ be the completion of the localization $\Z[t]_{(p)}$,}
+\proofstep{5.2-s02-dvr}{A complete discrete valuation ring}{a complete discrete valuation ring with maximal ideal $(p)$ and residue field $\Fp(t)$,} \proofstep{5.2-s03-power-series}{The power series ring over $C$}{and let
+$R=\ps CX$.} \proofstep{5.2-s04-constants}{The constants are a coefficient ring}{Then $C$ is a coefficient ring of $R$.} \proofstep{5.2-s05-localization}{The substitution on the localization}{As in \itemref{1.11}, the substitution
+$t\mapsto t+X$ extends to the localization,} \proofstep{5.2-s06-sigma}{The substitution on the completion}{and then, as $R$ is complete, to a ring homomorphism
+$\sigma:C\longrightarrow R$ that induces the identity of $\Fp(t)$;} \proofstep{5.2-s07-another}{Another coefficient ring}{$\sigma(C)$ is another coefficient ring of $R$.} \proofstep{5.2-s08-not-t}{It does not contain $t$}{It does not contain $t$, as
 $X=(t+X)-t$ is not in $\sigma(C)\cap\fm=p\,\sigma(C)$.}
 \end{examplesresult}
 
-\begin{stacksresult}{theorem}{6.3}{Existence of coefficient rings}
-\proofstep{6.3-s01-statement}{Every complete local ring has a coefficient ring}{Every complete
+\begin{stacksresult}{theorem}{5.3}{Existence of coefficient rings}
+\proofstep{5.3-s01-statement}{Every complete local ring has a coefficient ring}{Every complete
 local ring has a coefficient ring.}
 \end{stacksresult}
 
-\begin{proofpassage}{6.3-lift}{Sketch}{Lifting a discrete valuation ring}
-If $p=0$, then $R$ contains $\Q$, and \itemref{2.3} gives a coefficient field. Let $p>0$.
-\proofstep{6.3-s02-dvr}{A discrete valuation ring with the given residue field}{There is a complete
+\begin{proofpassage}{5.3-lift}{Sketch}{Lifting a discrete valuation ring}
+If $p=0$, then $R$ contains $\Q$, and \itemref{1.10} gives a coefficient field. Let $p>0$.
+\proofstep{5.3-s02-dvr}{A discrete valuation ring with the given residue field}{There is a complete
 discrete valuation ring $C$ with maximal ideal $(p)$ and residue field $K$,}
-\proofstep{6.3-s03-smooth}{Formal smoothness modulo powers of the prime}{and $C/p^nC$ is formally
+\proofstep{5.3-s03-smooth}{Formal smoothness modulo powers of the prime}{and $C/p^nC$ is formally
 smooth over $\Z/p^n\Z$ for every $n\ge1$~\cite[Tags~0328, 0329]{reference}.}
-We prove neither fact; for $n=1$ the second is \itemref{1.7} for the extension $K/\Fp$. Now lift
-as in the proof of \itemref{2.2}, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
+We prove neither fact; for $n=1$ the second is \itemref{1.8} for the extension $K/\Fp$. Now lift
+as in the proof of \itemref{1.2}, starting from the identity $s_1:C/pC\longrightarrow R/\fm$ of $K$,
 with $C/p^nC$ in place of $K$ at step $n$:
 \begin{diagram}
 \begin{tikzpicture}[x=4.4cm,y=0.95cm,>=stealth]
@@ -53,37 +53,37 @@ with $C/p^nC$ in place of $K$ at step $n$:
   \draw[->] (B1) -- (B0);
 \end{tikzpicture}
 \end{diagram}
-\proofstep{6.3-s04-lift}{Lift through the powers of the maximal ideal}{Since $p\in\fm$, the ring
+\proofstep{5.3-s04-lift}{Lift through the powers of the maximal ideal}{Since $p\in\fm$, the ring
 $R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and ${\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has
 square zero, so formal smoothness provides the dashed arrow. The $s_n$ define a ring homomorphism
 ${s:C\longrightarrow R}$ that induces the identity of $K$.}
-\proofstep{6.3-s05-image}{The image is a coefficient ring}{Here $\ker s$ is $0$ or $(p^n)$, and
+\proofstep{5.3-s05-image}{The image is a coefficient ring}{Here $\ker s$ is $0$ or $(p^n)$, and
 $s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
 \end{proofpassage}
 
 Is $C$ unique? It is determined by $K$ up to isomorphism: if $C'$ is another such ring, the sketch
 gives ${s:C\longrightarrow C'}$, which is injective, and surjective because $C'=s(C)+pC'$ and $C$ is
-complete. A coefficient ring need not be unique (\itemref{6.2}), but it is when $K$ is perfect and
+complete. A coefficient ring need not be unique (\itemref{5.2}), but it is when $K$ is perfect and
 $p>0$: by the same argument, every coefficient ring $V$ is the image of the map
-$W(K)\longrightarrow V$ of \itemref{5.7} inducing the identity of $K$, and by \itemref{5.9}
+$W(K)\longrightarrow V$ of \itemref{4.7} inducing the identity of $K$, and by \itemref{4.9}
 only one map $W(K)\longrightarrow R$ does so.
 
-\named\begin{stacksresult}{theorem}{6.4}{The Cohen structure theorem}
-\proofstep{6.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
+\named\begin{stacksresult}{theorem}{5.4}{The Cohen structure theorem}
+\proofstep{5.4-s01-field}{The surjection when the ring contains a field}{Let $(R,\fm,K)$ be a
 complete local ring, and let $x_1,\dots,x_n$ generate $\fm$. If $R$ contains a field, some
 surjective homomorphism $\pow K\longrightarrow\nobreak R$ maps each $X_i$ to $x_i$.}
-\proofstep{6.4-s02-ring}{The surjection from power series over a discrete valuation ring}{Otherwise
+\proofstep{5.4-s02-ring}{The surjection from power series over a discrete valuation ring}{Otherwise
 $p>0$; let $C$ be the complete discrete valuation ring with maximal ideal $(p)$ and residue field
 $K$. Then there is such a surjection from $\pow C$ that maps $C$ onto a coefficient ring of $R$.}
-\proofstep{6.4-s03-quotient}{A quotient of a power series ring}{Thus $R$ is a quotient of a power
+\proofstep{5.4-s03-quotient}{A quotient of a power series ring}{Thus $R$ is a quotient of a power
 series ring over $K$ or over $C$.}
 \end{stacksresult}
 
-\begin{proofpassage}{6.4-present}{Proof}{Evaluation at the generators}
-The first statement is \itemref{4.1}. For the second, let $s:C\longrightarrow R$ be as in the proof
-of \itemref{6.3}.
-\proofstep{6.4-s04-evaluate}{Evaluate power series at the generators}{Its composite with the
-residue map is the reduction $C\longrightarrow K$, which is surjective, so \itemref{3.1} with $A=C$
+\begin{proofpassage}{5.4-present}{Proof}{Evaluation at the generators}
+The first statement is \itemref{3.1}. For the second, let $s:C\longrightarrow R$ be as in the proof
+of \itemref{5.3}.
+\proofstep{5.4-s04-evaluate}{Evaluate power series at the generators}{Its composite with the
+residue map is the reduction $C\longrightarrow K$, which is surjective, so \itemref{2.1} with $A=C$
 and $I=\fm$ gives the surjection $\varphi$.}
 \end{proofpassage}
 
@@ -93,15 +93,15 @@ $\ps\Zp X$, since every series is congruent modulo $X-p$ to its value at $p$.
 A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is
 then a domain.
 
-\begin{stacksresult}{theorem}{6.5}{Complete regular local rings}
-\proofstep{6.5-s01-equal}{A regular ring containing a field}{Let $(R,\fm,K)$ be a complete regular
+\begin{stacksresult}{theorem}{5.5}{Complete regular local rings}
+\proofstep{5.5-s01-equal}{A regular ring containing a field}{Let $(R,\fm,K)$ be a complete regular
 local ring of dimension $d$. If $R$ contains a field, then $R\cong\ps K{X_1,\dots,X_d}$.}
-\proofstep{6.5-s02-mixed}{A regular ring containing no field}{Otherwise
-$R\cong\ps C{X_1,\dots,X_d}/(g)$ for a nonzero power series $g$, where $C$ is as in \itemref{6.4}.}
+\proofstep{5.5-s02-mixed}{A regular ring containing no field}{Otherwise
+$R\cong\ps C{X_1,\dots,X_d}/(g)$ for a nonzero power series $g$, where $C$ is as in \itemref{5.4}.}
 \end{stacksresult}
 
-\begin{proofpassage}{6.5-dimension}{Sketch}{Comparing dimensions}
-Apply \itemref{6.4} to $d$ generators $x_i$ of $\fm$. A quotient of a Noetherian local
+\begin{proofpassage}{5.5-dimension}{Sketch}{Comparing dimensions}
+Apply \itemref{5.4} to $d$ generators $x_i$ of $\fm$. A quotient of a Noetherian local
 domain by a nonzero ideal has smaller dimension, and $\ps K{X_1,\dots,X_d}$ is a domain of dimension $d=\dim R$,
 so in the first case the surjection is injective. In the second, write $p=\sum_ia_ix_i$ in $R$, and
 let power series $t_i$ map to the $a_i$. Then $g=p-\sum_it_iX_i$, which is congruent to $p$ modulo $(X_1,\dots,X_d)$, maps to zero. The ring
@@ -112,28 +112,28 @@ $p\equiv\sum_it_iX_i$. So it is regular, hence a domain, and its surjection onto
 
 If $p\notin\fm^2$, then $p$ can
 be one of the $x_i$, and omitting its variable gives $R\cong\ps C{X_1,\dots,X_{d-1}}$, as for
-$R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$, where $g=p-X^2$ (\itemref{5.10}). By
-\itemref{6.4}, every complete Noetherian local ring is a quotient of a complete regular local ring.
+$R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$, where $g=p-X^2$ (\itemref{4.10}). By
+\itemref{5.4}, every complete Noetherian local ring is a quotient of a complete regular local ring.
 
 Finally, recall that by Noether normalization a finitely generated algebra over a field $k$ is a
 finitely generated module over a subring isomorphic to a polynomial ring over $k$. The local
 analogue has a power series ring in place of the polynomial ring.
 
-\begin{stacksresult}{theorem}{6.6}{Power series subrings}
-\proofstep{6.6-s01-finite}{Finite over a power series ring}{A complete Noetherian local domain is a
+\begin{stacksresult}{theorem}{5.6}{Power series subrings}
+\proofstep{5.6-s01-finite}{Finite over a power series ring}{A complete Noetherian local domain is a
 finitely generated module over a subring isomorphic to a power series ring over a field or over a
 complete discrete valuation ring whose maximal ideal is generated by a prime number.}
 \end{stacksresult}
 
-\begin{proofpassage}{6.6-parameters}{Sketch}{A system of parameters}
+\begin{proofpassage}{5.6-parameters}{Sketch}{A system of parameters}
 Let $d=\dim R$, and choose a system of parameters $x_1,\dots,x_d\in\fm$, so that
 $R/(x_1,\dots,x_d)$ has finite length, with $x_1=p$ if $R$ contains no field, as $p\ne0$ lies in no
-minimal prime of the domain $R$. Approximating as in the proof of \itemref{3.1}, lifts of a basis
+minimal prime of the domain $R$. Approximating as in the proof of \itemref{2.1}, lifts of a basis
 of $R/(x_1,\dots,x_d)$ over $K$ generate $R$ as a module over the image $A$ of
 $\ps K{X_1,\dots,X_d}$, or of $\ps C{X_2,\dots,X_d}$, with $X_i\mapsto x_i$. As $R$ is finite over
-$A$, $\dim A=d$, so the map onto $A$ is injective, as in \itemref{6.5}.
+$A$, $\dim A=d$, so the map onto $A$ is injective, as in \itemref{5.5}.
 \end{proofpassage}
 
-For example, the ring of \itemref{4.3} is free on $1,t^3$ over $\ps K{t^2}$, and $\Zp[\sqrt p]$
+For example, the ring of \itemref{3.3} is free on $1,t^3$ over $\ps K{t^2}$, and $\Zp[\sqrt p]$
 on $1,\sqrt p$ over $\Zp$. Only $x_1=p$ needs $R$ to be a domain: $\ps\Zp X/(pX)$ has
 dimension $1$ but is not finite over $\Zp$.

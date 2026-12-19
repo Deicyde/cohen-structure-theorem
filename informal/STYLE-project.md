@@ -4,6 +4,12 @@ Read this alongside [STYLE.md](STYLE.md). These choices apply to the Cohen
 structure theorem and its pinned TauCeti sources. The numbered statements and
 their source relationships are recorded in [items.json](items.json).
 
+Version 39 merged the first two sections and renumbered the items: old 2.2 is
+now 1.2, old 1.2 to 1.8 are 1.3 to 1.9, old 2.3 to 2.7 are 1.10 to 1.14,
+Definition 2.1 is gone, and an item $N.M$ with $N\ge3$ is now $(N-1).M$. The
+version history below keeps the numbers of its time. From "Each file in
+`informal/sections/`" on, this guide uses the new numbers.
+
 ## Audience and structure
 
 The text is an expository paper of at most ten pages, for a reader who has
@@ -403,71 +409,114 @@ this. Instead just say "Recall that a field is *perfect* if..."". The paragraph
 now reads "Recall that a field $k$ is perfect if every irreducible polynomial
 over $k$ is separable", says when this holds, and no longer states 1.7.
 
+In version 39 the author asked: "Is it possible to combine sections 1 and 2,
+and move Theorem 2.2 to immediately after we introduce the definition of
+formally smooth? I feel like we could even say "The reason for this
+definition is immediately motivated by the following theorem:"". The two
+sections are now one, "Formal smoothness and coefficient fields", and the
+theorem on a formally smooth residue field (old 2.2, now 1.2) follows the
+definition and its diagram. It is introduced by "This definition is
+immediately motivated by the following theorem:", the author's sentence
+without "The reason for", which made a reason the thing motivated.
+Definition 2.1 is gone, since the introduction defines coefficient fields; a
+paragraph between the statement of 1.2 and its proof fixes $(R,\fm,K)$, the
+residue map and sections. The question that opened Section 2 ("We now come
+back to the question of the introduction") now comes before 1.10. Every later
+item moved down a section, and the examples repository followed in its tag v3.
+The author also asked to "Start section 3 by saying "Let (R,m) be local with
+m = (m_1, ..., m_n) is finitely generated and we are given a subring A \subset
+R mapping surjectively onto R/m (in particular, this always holds if A = k is
+a coefficient field). It is clear that we can construct map A[x_1, ..., x_n]
+-> R by taking x_j |-> m_j. When R is local, this map then extends to power
+series A[[x_1, ..., x_n]] -> R. If the map is surjective, this gives the
+desired structure theorem R = A[...]/I. In fact, we can give a stronger proof
+for a any adically complete ring: [Theorem 3.1]"". The paragraph opens what is
+now Section 2. It uses the letters of 2.1 (generators $x_i$, variables
+$X_i$) and says "When $R$ is complete": a power series converges in $R$ only
+when $R$ is complete. It writes $R\cong\pow A/\ker\varphi$, and "a stronger
+statement, for any ring that is complete for a finitely generated ideal".
+Then: "Also cut the explanation of multiindices. In the proof of 3.1 just say
+"For a multi-index d = (d_1, ..., d_n), ..." somewhere before you introduce
+it." The sentence defining $|d|$, $X^d$ and $x^d$ is gone, and the proof of
+2.1 says "where $d=(d_1,\dots,d_n)$ runs over multi-indices" where it defines
+$F_m$.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
 
 A long proof is split into lemmas where the Lean proof is. The lemmas of
-Section 1 are the declarations that TauCeti's proof of 1.7 calls:
+Section 1 are the declarations that TauCeti's proof of 1.8 calls:
 
 | Result | Lean declaration |
 | --- | --- |
-| 1.4, separably generated extensions | Mathlib's `Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable` |
-| 1.5, lifting $p$-th powers | TauCeti's `Ideal.Quotient.powLift` |
-| 1.6, adjoining a $p$-th root | TauCeti's private `PartialLift.exists_le_of_pow_mem` |
-| 1.7, extensions of perfect fields | TauCeti's `formallySmooth_of_perfectField`; in characteristic $p$, the private `exists_comp_eq_of_charP` |
+| 1.5, separably generated extensions | Mathlib's `Algebra.FormallySmooth.of_algebraicIndependent_of_isSeparable` |
+| 1.6, lifting $p$-th powers | TauCeti's `Ideal.Quotient.powLift` |
+| 1.7, adjoining a $p$-th root | TauCeti's private `PartialLift.exists_le_of_pow_mem` |
+| 1.8, extensions of perfect fields | TauCeti's `formallySmooth_of_perfectField`; in characteristic $p$, the private `exists_comp_eq_of_charP` |
 
 The lift $\psi$ on $L^p$ (`powFieldLift`) stays inside the proof of 1.7. It
 could be a fourth lemma, at the cost of about four lines.
 
 1. Open with one step of Newton's method along an ideal of square zero, and
-   ask when homomorphisms lift along such ideals; do not anticipate Section 2.
-   Define formal smoothness and formal unramifiedness in one numbered
-   definition (1.1), as above, and follow it with the author's reformulation
-   and the lifting diagram. The
+   ask when homomorphisms lift along such ideals. Define formal smoothness
+   and formal unramifiedness in one numbered definition (1.1), as above, and
+   follow it with the author's reformulation and the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
-   sentence of its own. Polynomial algebras (1.2), formally smooth but not
-   formally unramified, and $R[X]/(X^2)$ (1.3), not formally smooth, are the examples; in
-   1.3, say why the image of the class of $X$ must square to zero. Then the three lemmas above (1.4 with
-   a sketch of Newton's method, 1.5, 1.6), each placed before its use, and the
-   theorem that every extension of a perfect field is formally smooth (1.7):
-   by 1.4 in characteristic zero, and in characteristic $p$ by the lift on
-   $L^p$ and Zorn's lemma.
-2. Fix the notation $(R,\fm,K)$ of the cited notes for a local ring, its
-   maximal ideal and its residue field, call $R\to K$ the residue map, and
-   say what a section of it is. Define a coefficient field in a numbered
-   definition (2.1): first as the
-   cited notes do, as a subfield that the residue map sends isomorphically
-   onto the residue field, then in the equivalent form that the proofs use,
-   as the image of a section of the residue map. State 2.2 and 2.3 for
+   sentence of its own. Then comes the author's sentence of version 39,
+   "This definition is immediately motivated by the following theorem:", and
+   1.2, which lifts the residue field of a complete local ring one
+   square-zero ideal $\fm^n/\fm^{n+1}$ at a time. Between its statement and
+   its proof, a paragraph fixes the notation $(R,\fm,K)$ of the cited notes
+   for a local ring, its maximal ideal and its residue field, calls $R\to K$
+   the residue map, and says that the coefficient fields are exactly the
+   images of sections of it, the form that the proofs use. There is no
+   numbered definition of a coefficient field since version 39: the
+   introduction defines it, in the author's outline. State 1.2 and 1.10 for
    coefficient fields: "$R$ has a coefficient field", not "the residue map
-   has a section". The author asked for this wording in version 17. Lift the
-   residue field of a complete local ring (2.2), one square-zero ideal
-   $\fm^n/\fm^{n+1}$ at a time, and obtain a coefficient
-   field from the prime field or from a subfield of characteristic zero
-   (2.3). Examples: two coefficient fields (2.4); a ring that is not complete
-   and has no coefficient field (2.5); a coefficient field of its completion,
-   written down (2.6); a subfield that no coefficient field contains (2.7).
-   Examples 2.5 and 2.6 were one example until version 19, when the author
-   asked for it to be split in two. Do not merge them. Each example makes
-   one point. Example 2.4 also identifies its two sections, modulo $x^2$,
-   with the lifts of 1.8, and the remark after it says that a complete $R$
-   has at most one coefficient field when $K$ is algebraic over $\Q$ or
-   perfect of characteristic $p$.
-3. Say first how the theorem will be used. Evaluate power series at
-   generators of an ideal, and prove surjectivity by successive
-   approximation, one degree at a time. The proof uses congruences modulo
-   the powers of $I$ and no topology. Example: the approximation carried out
-   by hand.
-4. The title is "The structure theorem for rings containing a field"; until
+   has a section". The author asked for this wording in version 17.
+   Polynomial algebras (1.3), formally smooth but not formally unramified,
+   and $R[X]/(X^2)$ (1.4), not formally smooth, are the examples; in 1.4,
+   say why the image of the class of $X$ must square to zero. Then the
+   question "Which field extensions are formally smooth?", the three lemmas
+   above (1.5 with a sketch of Newton's method, 1.6, 1.7), each placed
+   before its use, and the theorem that every extension of a perfect field
+   is formally smooth (1.8): by 1.5 in characteristic zero, and in
+   characteristic $p$ by the lift on $L^p$ and Zorn's lemma. Example 1.9
+   runs that proof. The question of the introduction comes back before
+   1.10, which obtains a coefficient field from the prime field or from a
+   subfield of characteristic zero. Examples: two coefficient fields
+   (1.11); a ring that is not complete and has no coefficient field (1.12);
+   a coefficient field of its completion, written down (1.13); a subfield
+   that no coefficient field contains (1.14). Examples 1.12 and 1.13 were
+   one example until version 19, when the author asked for it to be split
+   in two. Do not merge them. Each example makes one point. Example 1.11
+   also identifies its two sections, modulo $x^2$, with the lifts of 1.9,
+   and the remark after it says that a complete $R$ has at most one
+   coefficient field when $K$ is algebraic over $\Q$ or perfect of
+   characteristic $p$.
+2. Open with the author's paragraph of version 39: a local ring $(R,\fm)$
+   with $\fm=(x_1,\dots,x_n)$ and a subring $A$ that maps onto $R/\fm$ (a
+   coefficient field, for one); the map $\pol A\to R$ with $X_i\mapsto x_i$;
+   its extension to power series when $R$ is complete; the structure
+   theorem when that extension is surjective; then "In fact, we can prove a
+   stronger statement, for any ring that is complete for a finitely
+   generated ideal:" and 2.1. Evaluate power series at generators of an
+   ideal, and prove surjectivity by successive approximation, one degree at
+   a time. The proof calls $d=(d_1,\dots,d_n)$ a multi-index where it first
+   appears and does not explain the notation further: the author asked to
+   "cut the explanation of multiindices". The proof uses congruences modulo
+   the powers of $I$ and no topology. Example: the approximation carried
+   out by hand.
+3. The title is "The structure theorem for rings containing a field"; until
    version 22 it was "The Cohen structure theorem", the name of 6.4.
-   Open with what Sections 2 and 3 contribute. Combine the two
-   constructions (4.1, 4.2). After 4.2, say that the rings it covers are the
+   Open with what Sections 1 and 2 contribute. Combine the two
+   constructions (3.1, 3.2). After 3.2, say that the rings it covers are the
    Noetherian ones, give $n$ by Nakayama's lemma, and deduce
    $\ker\varphi\subseteq(X_1,\dots,X_n)^2$.
-   Examples: the cusp (4.3), and the completion of the ring of 2.5, which is
-   $\ps{\mathbb C}X$ (4.4).
-5. Open with the reason that a local ring contains a field exactly when it
+   Examples: the cusp (3.3), and the completion of the ring of 1.12, which is
+   $\ps{\mathbb C}X$ (3.4).
+4. Open with the reason that a local ring contains a field exactly when it
    has the characteristic of its residue field: a few sentences after the
    cited notes, in the running text, not a numbered result. The argument does
    not use the Noetherian hypothesis of the notes. Then mixed characteristic
@@ -475,62 +524,62 @@ could be a fourth lemma, at the cost of about four lines.
    representatives, the ring of Witt vectors by its properties, tilting and
    Fontaine's map, the universal property, and the structure theorem. TauCeti
    has none of this; the results that Mathlib states are linked to Mathlib.
-   Tilting (5.6) and the sketch of 5.7 are the least elementary part of the
+   Tilting (4.6) and the sketch of 4.7 are the least elementary part of the
    paper, and they say why $W(K)$ maps to $R$. After version 20 the author
-   was asked whether to cut them to a bare statement of 5.7, and answered
+   was asked whether to cut them to a bare statement of 4.7, and answered
    "Keep it". Do not cut them, and do not ask again. The section ends with
-   Example 5.10, the ramified ring $\Zp[\sqrt p]$, whose relation $X^2-p$ is
+   Example 4.10, the ramified ring $\Zp[\sqrt p]$, whose relation $X^2-p$ is
    the $g$ of 6.5. The opening ends with "Fix a prime $p$", and perfect
    rings are defined just before Teichmüller representatives, which use
-   them first. A one-line bridge before 5.6 says why tilting is needed: 5.5
+   them first. A one-line bridge before 4.6 says why tilting is needed: 4.5
    maps $W(S)$ only to rings of Witt vectors.
-6. Coefficient rings and the structure theorem for all complete local rings,
+5. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
-   of $R$ with its three cases and their examples (6.1, and the remark after
-   it); a ring of mixed characteristic with two coefficient rings (6.2);
-   existence (6.3);
+   of $R$ with its three cases and their examples (5.1, and the remark after
+   it); a ring of mixed characteristic with two coefficient rings (5.2);
+   existence (5.3);
    uniqueness of the ring $C$, and of the coefficient ring when $K$ is perfect,
-   in the running text; the structure theorem (6.4), proved from 4.1, 6.3 and
-   3.1; complete regular local rings (6.5), with a sketch of its argument and,
+   in the running text; the structure theorem (5.4), proved from 3.1, 5.3 and
+   2.1; complete regular local rings (5.5), with a sketch of its argument and,
    after the sketch, the case $p\notin\fm^2$ and the corollary that every
    complete Noetherian local ring is a quotient of a complete regular one;
-   and finiteness over a power series ring (6.6), with a sketch: a system of
+   and finiteness over a power series ring (5.6), with a sketch: a system of
    parameters, with $x_1=p$ when $R$ contains no field, the approximation of
-   3.1 with module generators, and injectivity by dimension. Examples follow
+   2.1 with module generators, and injectivity by dimension. Examples follow
    the sketch, with $\ps\Zp X/(pX)$ to show why "domain" matters only in mixed
    characteristic. The section opens with
-   the reason that Section 5 is not enough, since $W(K)$ needs a perfect
-   $K$, and closes with the examples after the sketch of 6.6, among them the
-   cusp as a module over $\ps K{t^2}$. The analogy of 6.6 with Noether
-   normalization is the paragraph before it; the geometric meaning of 6.5 was
+   the reason that Section 4 is not enough, since $W(K)$ needs a perfect
+   $K$, and closes with the examples after the sketch of 5.6, among them the
+   cusp as a module over $\ps K{t^2}$. The analogy of 5.6 with Noether
+   normalization is the paragraph before it; the geometric meaning of 5.5 was
    cut in version 26. The
-   uniqueness of the coefficient ring for perfect $K$ goes through 5.7, which
-   holds for every complete local ring; 5.9 needs generators of $\fm$.
-   Each sentence of the statements of 6.4 and 6.5 is a linked
-   step, so that the whole statement is boxed in the viewer. The sketch of 6.3 is the proof in the Stacks
+   uniqueness of the coefficient ring for perfect $K$ goes through 4.7, which
+   holds for every complete local ring; 4.9 needs generators of $\fm$.
+   Each sentence of the statements of 5.4 and 5.5 is a linked
+   step, so that the whole statement is boxed in the viewer. The sketch of 5.3 is the proof in the Stacks
    project: a complete discrete valuation ring $C$ with maximal ideal $(p)$
    and residue field $K$ exists, $C/p^nC$ is formally smooth over
-   $\Z/p^n\Z$, and the successive lifting of 2.2 gives a homomorphism
+   $\Z/p^n\Z$, and the successive lifting of 1.2 gives a homomorphism
    $C\to R$ whose image is a coefficient ring. The first two facts are cited
    and not proved. The text does
    not use the term "Cohen ring", the name of the Stacks project for the
    rings $C$: it says "complete discrete valuation ring with maximal ideal
    $(p)$". The cards explain Lean's `IsCohenRing`.
 
-TauCeti and Mathlib have almost none of Section 6. Its statements are linked to
+TauCeti and Mathlib have almost none of Section 5. Its statements are linked to
 the formalization of the Stacks project by Axiom Math, at a pinned commit: to
-Tag 0326 for 6.1, Tag 032A for 6.3 and 6.4, Tags 0328 and 0329 in the sketch
-of 6.3, Tag 0C0S for the first sentence of 6.5, and Tag 032D for 6.6. The steps
-of the sketch of 6.3 and of the proof of 6.4 are linked to the proof of Tag
+Tag 0326 for 5.1, Tag 032A for 5.3 and 5.4, Tags 0328 and 0329 in the sketch
+of 5.3, Tag 0C0S for the first sentence of 5.5, and Tag 032D for 6.6. The steps
+of the sketch of 5.3 and of the proof of 5.4 are linked to the proof of Tag
 032A in that library. Two sentences are linked elsewhere:
 
-- The first sentence of 6.4, on a ring that contains a field, is Theorem 4.1,
+- The first sentence of 5.4, on a ring that contains a field, is Theorem 3.1,
   and it is linked to TauCeti's theorem.
-- The second sentence of 6.5, on a regular ring that contains no field, is
+- The second sentence of 5.5, on a regular ring that contains no field, is
   linked to `Stacks.SerreIntersection.exists_surjective_mvPowerSeries_ker_eq_span`,
   in the file of that library that proves Serre's inequality on the dimensions
   of intersections. The theorem carries no Stacks tag. It gives the quotient
-  by one nonzero power series $g$; the sketch after 6.5 gives the form of
+  by one nonzero power series $g$; the sketch after 5.5 gives the form of
   $g$, and the paragraph after the sketch the case $p\notin\fm^2$, after
   Hochster's notes, without a link.
 
@@ -540,25 +589,25 @@ checked the proofs. Neither the text nor the README says this: the author had
 that sentence cut from the opening in version 14 and then from the README.
 Do not put it back.
 
-TauCeti exports no statement for the results of Sections 5 and 6, for the
-numbered definitions (1.1, 2.1, 6.1), for the examples, or for Lemmas 1.4 and
-1.6, so they are not in `items.json`. A result that Mathlib proves (1.4 and
-results of Section 5) uses the `mathlibresult` environment, and each of its
-linked steps points into Mathlib. A statement of Section 6 that the
-formalization of the Stacks project states under its tag (6.1, 6.3 to 6.6)
+TauCeti exports no statement for the results of Sections 4 and 5, for the
+numbered definitions (1.1 and 5.1), for the examples, or for Lemmas 1.5 and
+1.7, so they are not in `items.json`. A result that Mathlib proves (1.5 and
+results of Section 4) uses the `mathlibresult` environment, and each of its
+linked steps points into Mathlib. A statement of Section 5 that the
+formalization of the Stacks project states under its tag (5.1, 5.3 to 5.6)
 uses the `stacksresult` environment. Each of its linked steps points into
 that library, or into TauCeti for a part that TauCeti proves, and at least one
 points into that library. Every example uses the `examplesresult`
 environment: each of its sentences is a linked step, which points into the
 repository of Lean proofs of the examples (`Deicyde/cohen-examples`), or into
 Mathlib or TauCeti for a statement or a proof that library gives (the first
-sentence of 1.2, the second of 5.8, and the sentence of 3.2 about the proof of
-3.1). A part label such as "(a)" stays outside the steps. At least one step of
+sentence of 1.3, the second of 4.8, and the sentence of 2.2 about the proof of
+2.1). A part label such as "(a)" stays outside the steps. At least one step of
 each example points into that repository. A lemma that TauCeti proves
-in a private declaration (1.6) uses the `libraryresult` environment: its
+in a private declaration (1.7) uses the `libraryresult` environment: its
 statement is its first linked step, and that step points into TauCeti. A
-definition or a result that no linked library states (1.1, 2.1, 5.4, 5.7,
-5.9) uses the `textresult` environment and has no linked step. No two
+definition or a result that no linked library states (1.1, 4.4, 4.7,
+4.9) uses the `textresult` environment and has no linked step. No two
 numbered results have the same title. A title is a label for the source and
 the viewer; whether the PDF prints it is a separate choice (see "Names of
 results and proofs"). All five kinds are listed under `results` in
@@ -576,13 +625,13 @@ coefficients lie in a subfield that maps isomorphically onto the residue field,
 defines a coefficient field (a field that $R$
 "likewise" contains) with the display
 $k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
-to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
+to get $R=k\oplus\fm$, gets the surjection from \itemref{2.1} when $\fm$ is
 finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
 style `fcplain` of the numbered statements) for a complete local ring with
 finitely generated maximal ideal. The second
-asks when $R$ has a coefficient field (always when it contains a field $k$, 2.3,
-though it may be distinct from $k$, 2.6; in particular, \emph{always} when $K$ has characteristic zero, since $R$ then
-contains $\Q$, Section 5), and says what takes the place of $k$ when $R$
+asks when $R$ has a coefficient field (always when it contains a field $k$, 1.10,
+though it may be distinct from $k$, 1.13; in particular, \emph{always} when $K$ has characteristic zero, since $R$ then
+contains $\Q$, Section 4), and says what takes the place of $k$ when $R$
 contains no field. Until version 34 the paragraph ended with the statement of
 the theorem in one clause, "Cohen's structure theorem [1] says that a complete
 Noetherian local ring $R$ is a quotient of a ring of formal power series over a
@@ -596,7 +645,7 @@ to be read with the Literature Links viewer, which shows the Lean
 formalizations of its statements and proofs, and the paper follows the code in
 TauCeti for rings that contain a field, the formalization of the Stacks
 project for the general case, and its own repository for the examples. It
-does not say "each statement", since 1.1, 2.1, 5.4, 5.7 and 5.9 have no Lean
+does not say "each statement", since 1.1, 4.4, 4.7 and 4.9 have no Lean
 statement. The fourth paragraph is the organization, like a table of contents:
 one clause for what each section does, with no examples and no numbers of
 results. Do not present the paper as an account of the equal characteristic
@@ -609,9 +658,9 @@ collects notation.
 The heading of a result or of a proof carries a name in parentheses only
 where the name helps the reader: where it is the name by which the result is
 known, or where it says what the first sentence does not. Six results have
-one: Theorems 4.2, 5.7, 5.9 and 6.4, and Examples 2.5 and 4.3. No proof has
+one: Theorems 3.2, 4.7, 4.9 and 5.4, and Examples 1.12 and 4.3. No proof has
 one. Do not name a result whose statement says the same thing. Since version
-21 the general theorem, 6.4, is "The Cohen structure theorem", and 4.2 is
+21 the general theorem, 5.4, is "The Cohen structure theorem", and 3.2 is
 "The Cohen structure theorem for rings containing a field".
 
 A proof is headed "Proof." and a sketched proof "Sketch.", not "Sketch of
@@ -620,7 +669,7 @@ proof.": the author's wording, version 17.
 Every result still has a title in the source, and so does every proof: it is
 the label the viewer shows. The PDF prints it only where `\named` comes right
 before the environment, as in
-`\named\begin{theorem}[id=4.2]{The Cohen structure theorem for rings containing a field}`.
+`\named\begin{theorem}[id=3.2]{The Cohen structure theorem for rings containing a field}`.
 
 For the results of `items.json`, `check_items.py` looks for each word of the
 title, of four letters or more, in the item's box on the page. A title that
@@ -638,23 +687,23 @@ it makes unnecessary, and keep the paper within ten pages.
 | Where | Diagram |
 | --- | --- |
 | After Definition 1.1 | The lifting triangle |
-| Proof of 1.7 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
-| Proof of 2.2 | One inductive step: the triangle of 1.1 with $K$, $R/\fm^{n+1}$ and $R/\fm^n$, and the dashed lift $s_{n+1}$ of $s_n$ |
-| Proof of 4.1 | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$ and the surjection $\varphi$: the two parts of the proof are its two arrows into $R$ |
-| Theorem 5.7 | The square that states the universal property of $W(S)$ |
-| Sketch of 6.3 | The same step with $C/p^nC$ in place of $K$, which makes it a square |
+| Proof of 1.8 | The square that defines $\psi$ on $L^p$; it is the linked display step, numbered (1) |
+| Proof of 1.2 | One inductive step: the triangle of 1.1 with $K$, $R/\fm^{n+1}$ and $R/\fm^n$, and the dashed lift $s_{n+1}$ of $s_n$ |
+| Proof of 3.1 | $K\hookrightarrow\pow K\twoheadrightarrow R\to K$ with the section $s$ and the surjection $\varphi$: the two parts of the proof are its two arrows into $R$ |
+| Theorem 4.7 | The square that states the universal property of $W(S)$ |
+| Sketch of 5.3 | The same step with $C/p^nC$ in place of $K$, which makes it a square |
 
 Draw a diagram with TikZ inside the `diagram` environment of `notation.sty`,
 with the options `>=stealth` and plain nodes. A dashed arrow is one whose
 existence the sentence asserts; a hooked arrow is an inclusion and a
 two-headed arrow a surjection. Label an arrow with `\scriptstyle`. The remark
-after 6.4 draws no diagram.
+after 5.4 draws no diagram.
 The environment keeps a diagram on the page of the line that leads to it, and
 inside a statement it also keeps the lines after it there. The introduction has no
 diagram: the author had it moved into the text.
 
 Draw one step, not the whole construction. Versions 13 to 16 drew the tower
-$R\to\dots\to R/\fm^2\to R/\fm$ with all the lifts in the proof of 2.2; the
+$R\to\dots\to R/\fm^2\to R/\fm$ with all the lifts in the proof of 1.2; the
 author found it "more confusing than helpful" and asked for a single
 inductive step.
 
@@ -675,45 +724,45 @@ Keep shared notation in [notation.sty](notation.sty).
 
 | Letter | Meaning |
 | --- | --- |
-| $R$ | In 1.1 to 1.3, the base ring; from Section 2 on, the local ring of $(R,\fm,K)$ |
-| $k$ | The ground field, always a field: perfect in Section 1; in 2.2 and 2.3, a field contained in $R$ |
-| $A$ | In 1.1 to 1.3, an $R$-algebra; in 3.1, the ring of coefficients |
-| $B$, $I$ | The ring and the ideal in a lifting problem; in Section 5, a ring complete for $I$ |
+| $R$ | In 1.1, 1.3 and 1.4, the base ring; in 1.2 and from 1.10 on, the local ring of $(R,\fm,K)$ |
+| $k$ | The ground field, always a field: perfect in 1.8 and 1.9; in 1.2 and 1.10, a field contained in $R$ |
+| $A$ | In 1.1, 1.3 and 1.4, an $R$-algebra; in Section 2, the ring of coefficients |
+| $B$, $I$ | The ring and the ideal in a lifting problem; in Section 4, a ring complete for $I$ |
 | $f$, $g$ | A homomorphism to $B/I$ and a lift of it |
-| $L/k$ | Field extension, with $k$ perfect in 1.7 |
-| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.5 |
+| $L/k$ | Field extension, with $k$ perfect in 1.8 |
+| $\Phi$ | The homomorphism $b+I\mapsto b^p$ of 1.6 |
 | $L^p$, $\psi$ | The subfield of $p$-th powers of $L$, and the lift on it |
-| $J$ | In 1.2, the index set of the variables |
-| $S$, $E$ | In 1.4, an algebraically independent subset of $L$ and the field $k(S)$; in 1.7, $S$ is a transcendence basis; in Section 5, $S$ is a perfect ring in which $p=0$ |
-| $\varepsilon$, $c$ | In 1.8, the class with $\varepsilon^2=0$ in $L[\varepsilon]$ and the coefficient in the lift $h\mapsto h+ch'\varepsilon$; 2.4 sets $\varepsilon=x$ |
-| $\alpha$, $P$, $b$ | In 1.4, an element of $L$, its minimal polynomial over $E$, and a lift of $f(\alpha)$ |
-| $(M,g)$ | In 1.6, a subfield of $L$ and a homomorphism on it; in 1.7, a partial lift |
+| $J$ | Until version 38, the index set of the variables of 1.3, which the author asked to leave implicit |
+| $S$, $E$ | In 1.5, an algebraically independent subset of $L$ and the field $k(S)$; in 1.8, $S$ is a transcendence basis; in Section 4, $S$ is a perfect ring in which $p=0$ |
+| $\varepsilon$, $c$ | In 1.9, the class with $\varepsilon^2=0$ in $L[\varepsilon]$ and the coefficient in the lift $h\mapsto h+ch'\varepsilon$; 1.11 sets $\varepsilon=x$ |
+| $\alpha$, $P$, $b$ | In 1.5, an element of $L$, its minimal polynomial over $E$, and a lift of $f(\alpha)$ |
+| $(M,g)$ | In 1.7, a subfield of $L$ and a homomorphism on it; in 1.8, a partial lift |
 | $(R,\fm,K)$ | Local ring, its maximal ideal, the residue field $K=R/\fm$. The quotient map $R\to K$ is "the residue map" and has no letter |
-| $K$ | The residue field only; in 3.2(b) and 4.3, a field that is the residue field of the ring built from it |
-| $u$, $\iota$ | In 2.6 and 4.4, the element $x^2+1$ and the square root of $-1$ in $\widehat R$ |
-| $s_c$, $a$, $y$ | In the remark after 2.4, the section built from $c\in K$, an element of $K$ that is transcendental or not a $p$-th power, and an element of $\fm\setminus\fm^2$ |
-| $s$ | Section of the residue map; in 3.1, the map $A\to R$; in 5.9, the map $W(K)\to R$; in Section 6, the map $C\to R$ |
+| $K$ | The residue field only; in 2.2(b) and 3.3, a field that is the residue field of the ring built from it |
+| $u$, $\iota$ | In 1.13 and 3.4, the element $x^2+1$ and the square root of $-1$ in $\widehat R$ |
+| $s_c$, $a$, $y$ | In the remark after 1.11, the section built from $c\in K$, an element of $K$ that is transcendental or not a $p$-th power, and an element of $\fm\setminus\fm^2$ |
+| $s$ | Section of the residue map; in 2.1, the map $A\to R$; in 4.9, the map $W(K)\to R$; in Section 5, the map $C\to R$ |
 | $\varphi$ | Evaluation homomorphism on power series |
-| $\eta$, $F_m$ | In 3.1 and 3.2(b), evaluation of polynomials (until version 22 the letter was $\varepsilon$, which clashed with 1.8), and the sum of the terms of degree less than $m$ of a power series $F$ |
-| $I$ | In 3.1, the ideal generated by the $x_i$. The ideal generated by the variables has no letter; the reading notes call it "the ideal of the variables" |
+| $\eta$, $F_m$ | In 2.1 and 2.2(b), evaluation of polynomials (until version 22 the letter was $\varepsilon$, which clashed with 1.9), and the sum of the terms of degree less than $m$ of a power series $F$ |
+| $I$ | In 2.1, the ideal generated by the $x_i$. The ideal generated by the variables has no letter; the reading notes call it "the ideal of the variables" |
 | $d$, $\lvert d\rvert$ | An exponent in $\N^n$ and its degree $d_1+\dots+d_n$ |
-| $c=(c_n)$, $c^\sharp$ | In Section 5, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 5.9 |
+| $c=(c_n)$, $c^\sharp$ | In Section 4, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 4.9 |
 | $[a]$ | Teichmüller representative |
 | $W(S)$ | Ring of Witt vectors of a perfect ring $S$; $W(K)$ when the residue field is perfect |
 | $B^\flat$, $\theta$, $f^\flat$ | Tilt, Fontaine's map, and the map to the tilt induced by $f$ |
-| $p$ | A prime; in Section 6, the characteristic of $K$, a prime or zero |
+| $p$ | A prime; in Section 5, the characteristic of $K$, a prime or zero |
 | $V$ | A coefficient ring of $R$ |
-| $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 6.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
-| $d$, $g$ | In 6.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; in the sketch of 6.6, $d=\dim R$ again, $x_1,\dots,x_d$ is a system of parameters and $A$ the image of the power series ring |
+| $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 5.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
+| $d$, $g$ | In 5.5, the dimension of $R$ and a power series; in its sketch, $a_i$ and $t_i$ are the coefficients of $p$ and their lifts; in the sketch of 5.6, $d=\dim R$ again, $x_1,\dots,x_d$ is a system of parameters and $A$ the image of the power series ring |
 
 The reading notes in `informal/proofsteps.json` use these letters too. The
 `math` column of a notation row is always in the letters of the text, and so
 is a conclusion written in the text's notation, such as one with $c^\sharp$.
-A conclusion may instead use Lean's own names, as in 5.1 ($x$, $y$, $m$),
+A conclusion may instead use Lean's own names, as in 4.1 ($x$, $y$, $m$),
 because its notation rows translate them. When a letter of the text changes,
 change the notes in the same commit. Version 22 renamed $x$ to $c$ in Section
-5 and $S$ to $J$ in 1.2 in the text only, and the notes of nine steps kept
-the old letters until a later fix (it also gave 5.5's expansion the $w$ of
+4 and $S$ to $J$ in 1.3 in the text only, and the notes of nine steps kept
+the old letters until a later fix (it also gave 4.5's expansion the $w$ of
 the text).
 
 Write a kernel with $\ker$, not in words:
@@ -736,59 +785,59 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
 
 - A statement about a local ring begins "Let $(R,\fm,K)$ be a complete local
   ring", which names the maximal ideal and the residue field in the statement
-  itself (2.2, 5.4, 5.9, 6.3 to 6.5), or, in the TauCeti statements 2.3, 4.1
-  and 4.2, "Suppose that `\hypCompleteLocal`". Until version 21 a block of
-  standing assumptions before 4.1 carried this hypothesis; version 22 put it
-  into 4.1 and 4.2, so that the named theorem 4.2 states all its
+  itself (1.2, 4.4, 4.9, 5.3 to 5.5), or, in the TauCeti statements 1.10, 3.1
+  and 3.2, "Suppose that `\hypCompleteLocal`". Until version 21 a block of
+  standing assumptions before 3.1 carried this hypothesis; version 22 put it
+  into 3.1 and 3.2, so that the named theorem 3.2 states all its
   hypotheses. The residue map is called by that
-  name and is not given a letter. Statement 2.2 also says that $K$ is a
+  name and is not given a letter. Statement 1.2 also says that $K$ is a
   $k$-algebra through the residue map; this is the structure that Lean gives
   the residue field of a $k$-algebra.
 - The letters do not change their meaning within a section, and two of them
   have one meaning throughout: $K$ is a residue field and $k$ is a ground
-  field. TauCeti states 2.2 for any commutative ring of scalars over which
+  field. TauCeti states 1.2 for any commutative ring of scalars over which
   $R$ is an algebra; the text states it for a field $k$ contained in $R$,
   which is the only case it uses, so that $k$ is never a ring that is not a
   field.
-- Theorems 2.2 and 2.3 are stated for coefficient fields, and TauCeti's
-  theorems for sections of the residue map. Definition 2.1 translates: a
+- Theorems 1.2 and 1.10 are stated for coefficient fields, and TauCeti's
+  theorems for sections of the residue map. The paragraph after 1.2 translates: a
   coefficient field is the image of a section, and a section is a
   $k$-algebra homomorphism exactly when its image contains $k$. The proof of
-  2.2 says each direction in one sentence. Theorems 4.1 and 4.2 still name
+  1.2 says each direction in one sentence. Theorems 3.1 and 3.2 still name
   the section $s$, because they need the map: $\varphi$ restricts to it.
 - A complete local ring is complete for its maximal ideal, with no Noetherian
   assumption. The text no longer says this in words; each statement names
-  the further hypotheses it needs. Completeness includes $\bigcap_n\fm^n=0$: the proof of 2.2 uses
+  the further hypotheses it needs. Completeness includes $\bigcap_n\fm^n=0$: the proof of 1.2 uses
   both $R=\varprojlim R/\fm^n$ and $\bigcap_n\fm^n=0$, and Mathlib's
-  `IsAdicComplete` provides both. Theorems 6.5 and 6.6 assume that $R$ is
+  `IsAdicComplete` provides both. Theorems 5.5 and 5.6 assume that $R$ is
   Noetherian, and say so.
-- Theorem 4.2 assumes only that $\fm$ is finitely generated. The remark after
+- Theorem 3.2 assumes only that $\fm$ is finitely generated. The remark after
   its proof says that these rings are exactly the Noetherian ones.
-- The coefficient field of 2.3 need not contain the field that $R$ is given
+- The coefficient field of 1.10 need not contain the field that $R$ is given
   with: in characteristic $p$ TauCeti lifts over the prime field, so its
-  section is only a ring homomorphism, and Section 4 says only that.
-  Example 2.7 shows that this is necessary.
+  section is only a ring homomorphism, and Section 3 says only that.
+  Example 1.14 shows that this is necessary.
 - TauCeti indexes the variables by any finite type. The text uses $1,\dots,n$,
   with $n\ge0$.
-- In 1.4, the step of Newton's method is exact, and the sketch shows why:
+- In 1.5, the step of Newton's method is exact, and the sketch shows why:
   $P(b+h)=P(b)+P'(b)h$ for $h\in I$, by the binomial theorem, because
   $h^2=0$. Mathlib uses this identity for the root and for its uniqueness.
-- In 1.4, the lifts over $E$ are $E$-algebra homomorphisms. Uniqueness fails
+- In 1.5, the lifts over $E$ are $E$-algebra homomorphisms. Uniqueness fails
   for lifts that are only $k$-linear.
-- In 1.6, Lean's statement is about an intermediate field of an extension
+- In 1.7, Lean's statement is about an intermediate field of an extension
   $L/k$ and $k$-algebra homomorphisms. The text leaves $k$ out: a ring
   homomorphism that extends a $k$-linear one is $k$-linear.
 - The mixed characteristic case is not in TauCeti at this commit. The
   introduction says that the paper follows TauCeti's code for rings that contain
   a field and the formalization of the Stacks project for the general case.
-  Section 5 links to Mathlib, and Section 6 to the formalization of the
+  Section 4 links to Mathlib, and Section 5 to the formalization of the
   Stacks project.
-- In Section 6, $p$ is the characteristic of $K$, a prime or zero, so that
+- In Section 5, $p$ is the characteristic of $K$, a prime or zero, so that
   the definition of a coefficient ring covers coefficient fields. Hochster's
   notes also call a ring a coefficient ring when it is a field or a complete
   local ring with maximal ideal generated by $p$; the text uses the term only
   for a subring of $R$, as the Stacks project does.
-- In Section 5 a perfect ring is a ring in which $p=0$ and whose Frobenius map
+- In Section 4 a perfect ring is a ring in which $p=0$ and whose Frobenius map
   is bijective. Mathlib's lemmas on Witt vectors and on the tilt assume this,
   and for the tilt that $p$ is not a unit.
 
@@ -809,34 +858,34 @@ printed sentence.
 
 These Lean details belong in the notes, not in the text:
 
-- In 2.2, Mathlib's lemmas on lifting and on uniqueness are stated for
+- In 1.2, Mathlib's lemmas on lifting and on uniqueness are stated for
   nilpotent ideals, and Mathlib derives them from the square-zero case by
   induction on the ideal. The text needs only square-zero ideals.
-- In 1.4, Mathlib chooses $u$ lifting $-1/f(P'(\alpha))$ and takes the root
+- In 1.5, Mathlib chooses $u$ lifting $-1/f(P'(\alpha))$ and takes the root
   $b+uP(b)$. The text writes the same element as $b-P(b)/P'(b)$.
-- In 1.2, Mathlib proves that a polynomial algebra is formally smooth from its
+- In 1.3, Mathlib proves that a polynomial algebra is formally smooth from its
   own definition: the algebra presents itself with kernel zero, so the first
   homology of its cotangent complex vanishes. The text lifts the variables.
 - TauCeti defines $L^{p^n}$ for every $n$ and uses $n=1$.
-- In 1.6, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
+- In 1.7, TauCeti takes the irreducibility of $X^p-a^p$ over $M$ from Mathlib's
   theorem on $X^p-c$ for $c$ without a $p$-th root, which holds in every
   characteristic. The text finds the minimal polynomial directly, which is
   possible in characteristic $p$.
-- In 3.1, Lean evaluates power series by topology: $R$ has the $I$-adic
+- In 2.1, Lean evaluates power series by topology: $R$ has the $I$-adic
   topology, $A$ the discrete one, and evaluation of polynomials extends by
   uniform continuity. The text says the same with congruences modulo $I^m$.
 - Mathlib states successive approximation for modules over the power series
   ring, with arbitrary approximations, so it needs that ring to be complete
   for the ideal of its variables. In the text the approximations are the
   sums $F_m$ of one power series, and their limit is that series.
-- In 5.2, Mathlib's sequence of $p$-power lifts starts with the term $1$, and
+- In 4.2, Mathlib's sequence of $p$-power lifts starts with the term $1$, and
   its sequences $x$ are the elements of the perfection of $B/I$.
-- In 5.5, Mathlib's Teichmüller representative of $a$ is the Witt vector
+- In 4.5, Mathlib's Teichmüller representative of $a$ is the Witt vector
   $(a,0,0,\dots)$, and the entries of a Witt vector are $p$-power powers of
   the coefficients of its Teichmüller expansion.
-- In 5.8, Mathlib builds the isomorphism with the $p$-adic integers from the
+- In 4.8, Mathlib builds the isomorphism with the $p$-adic integers from the
   truncated Witt vectors.
-- In Section 6, `IsCohenRing Λ` is a complete discrete valuation ring whose
+- In Section 5, `IsCohenRing Λ` is a complete discrete valuation ring whose
   maximal ideal is generated by a prime number. The Lean statement of Tag
   032A does not say where the variables of the power series ring go; its
   proof does. In residue characteristic $p$ that proof always uses the
@@ -852,19 +901,19 @@ once for a source that a section follows. A statement that the text proves,
 or that the viewer links to Lean, carries no citation. The citations are:
 
 - The introduction: Cohen for the theorem, and the sources of the Lean code:
-  TauCeti, the formalization of the Stacks project, to which most of Section 6
+  TauCeti, the formalization of the Stacks project, to which most of Section 5
   is linked, and the examples repository.
-- Theorem 4.2: Tag 032A, through `\fcref`, as the reference for the theorem
+- Theorem 3.2: Tag 032A, through `\fcref`, as the reference for the theorem
   of the title.
-- Example 2.4 no longer cites Hochster's notes, p. 13: since version 22 the
+- Example 1.11 no longer cites Hochster's notes, p. 13: since version 22 the
   remark after it says when the coefficient field is unique.
-- Example 2.5: Hochster's notes, pp. 2--3, the source of the example.
-- After 5.5: Mathlib and Rabinoff's notes, as a whole, for the construction of
+- Example 1.12: Hochster's notes, pp. 2--3, the source of the example.
+- After 4.5: Mathlib and Rabinoff's notes, as a whole, for the construction of
   Witt vectors, which the text omits. This is the only citation of Mathlib, which
   the author asked the text not to name.
-- The head of Section 6: Hochster's notes, pp. 8 and 18--26, for the proofs
+- The head of Section 5: Hochster's notes, pp. 8 and 18--26, for the proofs
   that the section omits.
-- The sketch of 6.3: Tags 0328 and 0329, the two facts that it does not prove.
+- The sketch of 5.3: Tags 0328 and 0329, the two facts that it does not prove.
 
 The pages of Hochster's notes that the text follows were read: the
 definitions of coefficient field and mixed characteristic, and
@@ -895,8 +944,8 @@ with `\cite[Tag ...]{reference}` elsewhere. Do not add a tag without reading it.
 These tags were read. Only 032A, 0328 and 0329 are cited in the text;
 the others are reached through the Lean formalization or are background.
 
-- [Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorems 4.2,
-  6.3 and 6.4. Its proof is the successive lifting that the sketch of 6.3
+- [Tag 032A](https://stacks.math.columbia.edu/tag/032A), for Theorems 3.2,
+  5.3 and 6.4. Its proof is the successive lifting that the sketch of 5.3
   follows.
 - [Tag 0326](https://stacks.math.columbia.edu/tag/0326), the definition of a
   coefficient ring, with its remarks on the three cases.
@@ -905,11 +954,11 @@ the others are reached through the Lean formalization or are background.
   residue field. [Tag 0327](https://stacks.math.columbia.edu/tag/0327) names
   these rings; the text does not cite it.
 - [Tag 0329](https://stacks.math.columbia.edu/tag/0329): such a ring modulo
-  $p^n$ is formally smooth over $\Z/p^n\Z$. Cited in the sketch of 6.3, and
+  $p^n$ is formally smooth over $\Z/p^n\Z$. Cited in the sketch of 5.3, and
   not proved in the text.
 - [Tag 0C0S](https://stacks.math.columbia.edu/tag/0C0S), for the first
-  sentence of 6.5: a complete regular local ring containing a field.
-- [Tag 032D](https://stacks.math.columbia.edu/tag/032D), for 6.6: finiteness
+  sentence of 5.5: a complete regular local ring containing a field.
+- [Tag 032D](https://stacks.math.columbia.edu/tag/032D), for 5.6: finiteness
   over a power series ring.
 - [Tag 00TI](https://stacks.math.columbia.edu/tag/00TI), the definition of a
   formally smooth algebra by lifting.
@@ -917,7 +966,7 @@ the others are reached through the Lean formalization or are background.
   formally unramified algebra by uniqueness of lifts.
 - [Tag 05GG](https://stacks.math.columbia.edu/tag/05GG): the completion
   of a ring for a finitely generated ideal is complete for the extended ideal.
-  The proof of 3.1 cited it until version 19. The proof no longer uses the
+  The proof of 2.1 cited it until version 19. The proof no longer uses the
   fact; Lean's proof does, and the reading note on its last step says so.
 
 The Stacks project states both definitions with the lifting diagram.

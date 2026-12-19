@@ -1,0 +1,67 @@
+% !TEX root = ../main.tex
+Let $(R,\fm)$ be a local ring whose maximal ideal $\fm=(x_1,\dots,x_n)$ is finitely generated, and
+suppose that we are given a subring $A\subseteq R$ mapping surjectively onto $R/\fm$ (in particular,
+this always holds if $A=k$ is a coefficient field). It is clear that we can construct a map
+$\pol A\longrightarrow R$ by taking $X_i\mapsto x_i$. When $R$ is complete, this map then extends
+to \fcnotion[Power series ring]{MvPowerSeries}{power series}, $\varphi:\pow A\longrightarrow R$. If
+$\varphi$ is surjective, this gives the desired structure theorem $R\cong\pow A/\ker\varphi$. In
+fact, we can prove a stronger statement, for any ring that is complete for a finitely generated
+ideal:
+
+\begin{theorem}[id=2.1]{A surjective ring homomorphism to a complete ring}
+Let $R$ be a ring that is complete for an ideal $I=(x_1,\dots,x_n)$, and let
+$s:A\longrightarrow R$ be a ring homomorphism whose composite with $R\longrightarrow R/I$ is
+surjective. Then there is a surjective ring homomorphism ${\varphi:\pow A\longrightarrow R}$ with
+$\varphi|_A=s$ and $\varphi(X_i)=x_i$.
+\leanref{MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete}
+\end{theorem}
+
+\begin{proofpassage}{2.1-evaluate}{Proof}{Evaluation and successive approximation}
+Let $\eta:\pol A\longrightarrow R$ be the ring homomorphism with
+$\eta|_A=s$ and $\eta(X_i)=x_i$. For a power series $F=\sum_da_dX^d$, where $d=(d_1,\dots,d_n)$
+runs over multi-indices, let $F_m=\sum_{|d|<m}a_dX^d$.
+\proofstep{2.1-s01-monomials}{Monomials of high degree have values in high powers of the ideal}{Since
+$x^d\in I^{|d|}$,}
+\proofstep{2.1-s02-congruent}{Values depend only on the terms of low degree}{we have
+$\eta(F_{m+1})\equiv\eta(F_m)\pmod{I^m}$.}
+\proofstep{2.1-s03-complete}{Completeness defines the value of a power series}{As $R$ is complete,
+there is a unique $\varphi(F)\in R$ with $\varphi(F)\equiv\eta(F_m)\pmod{I^m}$ for every $m$;}
+\proofstep{2.1-s04-series}{Evaluate a power series as a convergent sum}{we write
+${\varphi(F)=\sum_ds(a_d)x^d}$.}
+\proofstep{2.1-s05-homomorphism}{Evaluation is a ring homomorphism}{So $\varphi$ is a ring
+homomorphism, since $(F+G)_m=F_m+G_m$, and $(FG)_m$ and $F_mG_m$ agree in degrees less than $m$.}
+\proofstep{2.1-s06-values}{Determine the values on constants and variables}{It extends
+$\eta$, so $\varphi|_A=s$ and $\varphi(X_i)=x_i$.}
+
+To show that $\varphi$ is surjective, let $y\in R$. We approximate $y$ one degree at a time,
+choosing $a_d\in A$ by induction on $|d|$ so that the polynomials $F_m=\sum_{|d|<m}a_dX^d$ satisfy
+\proofstep{2.1-s07-sequence}{Construct successive approximations}{$\eta(F_m)\equiv
+y\pmod{I^m}$ for every $m\ge0$.}
+For $m=0$ there is nothing to choose. Suppose that the $a_d$ with $|d|<m$ have been chosen.
+\proofstep{2.1-s08-generate}{The values of the monomials generate the powers of the ideal}{The
+monomials $x^d$ with $|d|=m$ generate $I^m$,}
+\proofstep{2.1-s09-expand}{Expand the error}{so $y-\eta(F_m)=\sum_{|d|=m}r_dx^d$ for some
+$r_d\in R$.}
+\proofstep{2.1-s10-constants}{Approximate the coefficients by constants}{For $|d|=m$, choose
+$a_d\in A$ with $s(a_d)-r_d\in I$.} Then
+\proofstep{2.1-s11-correct}{Improve the approximation by one power}{${y-\eta(F_{m+1})=\sum_{|d|=m}\bigl(r_d-s(a_d)\bigr)x^d}$
+lies in $I^{m+1}$.}
+\proofstep{2.1-s12-limit}{Pass to the limit}{Let $F=\sum_da_dX^d$.}
+\proofstep{2.1-s13-value}{The limit has the required value}{Then
+$y\equiv\eta(F_m)\pmod{I^m}$ for every $m$, so $y=\varphi(F)$ by uniqueness.}
+\end{proofpassage}
+
+\begin{examplesresult}{example}{2.2}{Successive approximation by hand}
+(a) \proofstep{2.2-s01-padic}{The $p$-adic integers}{Take the ring $R=\Zp$ of $p$-adic integers, which is complete for $I=(p)$, and
+$A=\Z$.} \proofstep{2.2-s02-surjection}{Every $p$-adic integer is a sum of multiples of powers of $p$}{The theorem gives a surjection $\ps\Z X\longrightarrow\Zp$ with $X\mapsto p$, so every
+$p$-adic integer is a sum $\sum_na_np^n$ with $a_n\in\Z$.} \proofstep{2.2-s03-one-at-a-time}{The proof finds the coefficients one at a time}{The proof finds the $a_n$ one at a time.} \proofstep{2.2-s04-first-digits}{The first two digits of $1/3$}{For
+$y=1/3$ in $\Z_5$ and $a_n\in\{0,\dots,4\}$, first $3\cdot2\equiv1\pmod5$ gives $a_0=2$; then
+$(y-2)/5=-1/3$ and $3\cdot3\equiv-1\pmod5$ give $a_1=3$.} \proofstep{2.2-s05-continuing}{The expansion of $1/3$}{Continuing,
+$1/3=2+3\cdot5+5^2+3\cdot5^3+5^4+\cdots$, and indeed $3\cdot(2+3\cdot5+5^2)=126\equiv1\pmod{5^3}$.}
+
+(b) \proofstep{2.2-s06-power-series}{Power series in one variable}{Here is a less familiar case. Let $K$ be a field, and let $A=K$, $R=\ps Kt$ and $x_1=t+t^2$, which generates $I=(t)$.} \proofstep{2.2-s07-errors}{The first approximations}{To
+write $y=t$ as $\varphi(F)$, the proof produces $F_2=X$, $F_3=X-X^2$ and $F_4=X-X^2+2X^3$, with
+errors $t-\eta(F_m)$ equal to $-t^2$, $2t^3+t^4$ and $-5t^4-6t^5-2t^6$,
+which lie in $I^2$, $I^3$ and $I^4$.} \proofstep{2.2-s08-result}{The limit of the approximations}{The result is $F=X-X^2+2X^3-5X^4+14X^5-\cdots$, the
+solution of $F+F^2=X$ without constant term;} \proofstep{2.2-s09-catalan}{Its coefficients are Catalan numbers}{up to sign, its coefficients are the Catalan numbers.}
+\end{examplesresult}
