@@ -1,0 +1,87 @@
+{
+  "id": "proof-4.7-s02-power",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.239583, 0.77451, 0.039773]
+      },
+      "title": "A Teichmüller representative is a $p^n$-th power",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.609128, 0.239583, 0.887255, 0.239583, 0.887255, 0.260732, 0.609128, 0.260732],
+            [0.112745, 0.260732, 0.502825, 0.260732, 0.502825, 0.279356, 0.112745, 0.279356]
+          ],
+          "region": "proof-4.7-s02-power@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.teichmuller_eq_pow",
+        "lines": [191, 195],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "A Teichmüller representative is a $p^n$-th power",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s02-power-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L191-L195",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "So $g([a])=g([a^{1/p^n}])^{p^n}$, as $g$ is a ring homomorphism. That $g([a^{1/p^n}])$ reduces to $f(a^{1/p^n})$ is the hypothesis that $g$ lifts $f$.",
+            "conclusion": "$[a]=[a^{1/p^n}]^{p^n}$ for every $a\\in S$ and every $n$.",
+            "declaration": "CohenExamples.WittUniversal.teichmuller_eq_pow",
+            "lines": [191, 195],
+            "notation": [
+              {
+                "lean": "teichmuller p a",
+                "math": "$[a]$"
+              },
+              {
+                "lean": "(iterateFrobeniusEquiv S p n).symm a",
+                "math": "$a^{1/p^n}$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 191,
+            "text": "theorem teichmuller_eq_pow (a : S) (n : ℕ) :\n    teichmuller p a = teichmuller p ((iterateFrobeniusEquiv S p n).symm a) ^ p ^ n := by\n  rw [← map_pow]\n  congr 1\n  exact ((iterateFrobeniusEquiv S p n).apply_symm_apply a).symm"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

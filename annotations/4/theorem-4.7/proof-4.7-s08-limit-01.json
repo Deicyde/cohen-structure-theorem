@@ -1,0 +1,148 @@
+{
+  "id": "proof-4.7-s08-limit",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.352273, 0.774509, 0.035669]
+      },
+      "title": "The limit of the lifts",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.473117, 0.352273, 0.887254, 0.352273, 0.887254, 0.369634, 0.473117, 0.369634],
+            [0.112745, 0.369634, 0.192247, 0.369634, 0.192247, 0.387942, 0.112745, 0.387942]
+          ],
+          "region": "proof-4.7-s08-limit@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.factorPowSucc_comp_liftPow",
+        "lines": [249, 265],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The lifts are compatible",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s08-limit-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L249-L265",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Both reduce to $f$ modulo $I$, so the argument for uniqueness, `sub_mem_pow_succ`, shows that they agree modulo $I^{n+1}$.",
+            "conclusion": "The lift to $B/I^{n+2}$ reduces to the lift to $B/I^{n+1}$.",
+            "declaration": "CohenExamples.WittUniversal.factorPowSucc_comp_liftPow",
+            "lines": [249, 265],
+            "notation": []
+          },
+          "snippet": {
+            "line": 249,
+            "text": "theorem factorPowSucc_comp_liftPow (n : ℕ) :\n    (Ideal.Quotient.factorPowSucc I (n + 1)).comp (liftPow f (n + 1)) = liftPow f n := by\n  ext x\n  have hJ : (I.map (Ideal.Quotient.mk (I ^ (n + 1)))) ^ (n + 1) = ⊥ := by\n    rw [← Ideal.map_pow, Ideal.map_quotient_self]\n  have hpJ : (p : B ⧸ I ^ (n + 1)) ∈ I.map (Ideal.Quotient.mk (I ^ (n + 1))) := by\n    rw [← map_natCast (Ideal.Quotient.mk (I ^ (n + 1)))]\n    exact Ideal.mem_map_of_mem _ hpI.out\n  have key := sub_mem_pow_succ hpJ (g := (Ideal.Quotient.factorPowSucc I (n + 1)).comp\n    (liftPow f (n + 1))) (g' := liftPow f n) (fun y ↦ mem_map_of_reduce_eq_zero (by\n      have h1 : reduce n (Ideal.Quotient.factorPowSucc I (n + 1) (liftPow f (n + 1) y)) =\n          reduce (n + 1) (liftPow f (n + 1) y) := by\n        obtain ⟨b, hb⟩ := Ideal.Quotient.mk_surjective (liftPow f (n + 1) y)\n        rw [← hb]\n        rfl\n      rw [map_sub, RingHom.comp_apply, h1, reduce_liftPow, reduce_liftPow, sub_self])) n x\n  rwa [hJ, Ideal.mem_bot, sub_eq_zero] at key"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.lift",
+        "lines": [270, 271],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "Their limit",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s08-limit-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L270-L271",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "As $B$ is complete for $I$, the compatible maps $W(S)\\to B/I^{n+1}$ define $g:W(S)\\to B$.",
+            "declaration": "CohenExamples.WittUniversal.lift",
+            "lines": [270, 271],
+            "notation": []
+          },
+          "snippet": {
+            "line": 270,
+            "text": "noncomputable def lift : 𝕎 S →+* B :=\n  Order.succ_strictMono.liftRingHom I (liftPow f) (factorPowSucc_comp_liftPow f _)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.mk_comp_lift",
+        "lines": [274, 280],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The limit lifts $f$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s08-limit-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L274-L280",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The composite of $g$ with $B\\to B/I$ is $f$ composed with $W(S)\\to S$.",
+            "declaration": "CohenExamples.WittUniversal.mk_comp_lift",
+            "lines": [274, 280],
+            "notation": []
+          },
+          "snippet": {
+            "line": 274,
+            "text": "theorem mk_comp_lift : (Ideal.Quotient.mk I).comp (lift f) = f.comp constantCoeff := by\n  ext x\n  have h : Ideal.Quotient.mk (I ^ (0 + 1)) (lift f x) = liftPow f 0 x :=\n    Order.succ_strictMono.mk_liftRingHom I (liftPow f) (factorPowSucc_comp_liftPow f _) x\n  calc Ideal.Quotient.mk I (lift f x) = reduce 0 (Ideal.Quotient.mk (I ^ (0 + 1)) (lift f x)) :=\n        rfl\n    _ = f (constantCoeff x) := by rw [h, reduce_liftPow]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The lifts to the rings $B/I^{n+1}$ are compatible, and their limit lifts $f$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

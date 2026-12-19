@@ -1,0 +1,168 @@
+{
+  "id": "proof-4.7-s05-theta",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.115196, 0.29798, 0.669616, 0.018308]
+      },
+      "title": "The case of the ideal $(p)$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.115196, 0.29798, 0.784812, 0.29798, 0.784812, 0.316288, 0.115196, 0.316288]
+          ],
+          "region": "proof-4.7-s05-theta@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.flatHom",
+        "lines": [168, 169],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The map $f^\\flat$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s05-theta-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L168-L169",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "A ring homomorphism $h:S\\to T/pT$ induces $h^\\flat:S\\to T^\\flat$, as $S$ is perfect.",
+            "declaration": "CohenExamples.WittUniversal.flatHom",
+            "lines": [168, 169],
+            "notation": [
+              {
+                "lean": "ModP T p",
+                "math": "$T/pT$"
+              },
+              {
+                "lean": "PreTilt T p",
+                "math": "$T^\\flat$"
+              },
+              {
+                "lean": "flatHom h",
+                "math": "$h^\\flat$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 168,
+            "text": "noncomputable def flatHom (h : S →+* ModP T p) : S →+* PreTilt T p :=\n  Perfection.lift p S (ModP T p) h"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.thetaLift",
+        "lines": [175, 176],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The lift $\\theta\\circ W(f^\\flat)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s05-theta-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L175-L176",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "If $T$ is complete for $(p)$, Fontaine\\'s map gives $\\theta\\circ W(h^\\flat):W(S)\\to T$.",
+            "declaration": "CohenExamples.WittUniversal.thetaLift",
+            "lines": [175, 176],
+            "notation": [
+              {
+                "lean": "fontaineTheta T p",
+                "math": "$\\theta$"
+              },
+              {
+                "lean": "WittVector.map (flatHom h)",
+                "math": "$W(h^\\flat)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 175,
+            "text": "noncomputable def thetaLift (h : S →+* ModP T p) : 𝕎 S →+* T :=\n  (fontaineTheta T p).comp (WittVector.map (flatHom h))"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.mk_thetaLift",
+        "lines": [179, 182],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "It lifts the map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s05-theta-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L179-L182",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$\\theta\\circ W(h^\\flat)$ reduces modulo $p$ to $h$ composed with the reduction $W(S)\\to S$.",
+            "declaration": "CohenExamples.WittUniversal.mk_thetaLift",
+            "lines": [179, 182],
+            "notation": []
+          },
+          "snippet": {
+            "line": 179,
+            "text": "theorem mk_thetaLift (h : S →+* ModP T p) (x : 𝕎 S) :\n    Ideal.Quotient.mk (span {(p : T)}) (thetaLift h x) = h (constantCoeff x) := by\n  rw [thetaLift, RingHom.comp_apply, mk_fontaineTheta, WittVector.map_coeff]\n  rfl"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "When $I=(p)$, Fontaine\\'s map $\\theta$ composed with $W(f^\\flat)$ lifts $f$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

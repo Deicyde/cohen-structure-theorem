@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.teichmullerRep",
         "lines": [85, 86],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L85-L86",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -63,7 +63,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.tendsto_pow_teichmullerRep",
         "lines": [113, 116],
@@ -79,7 +79,7 @@
           },
           "destination": {
             "fragment": "L113-L116",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -98,7 +98,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.TeichmullerFive.tendsto_pow_five_pow",
         "lines": [154, 156],
@@ -114,7 +114,7 @@
           },
           "destination": {
             "fragment": "L154-L156",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/TeichmullerFive.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TeichmullerFive.lean",
             "resolution": "exact"
           },
           "proof_context": {

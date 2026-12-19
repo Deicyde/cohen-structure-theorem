@@ -1,0 +1,92 @@
+{
+  "id": "proof-4.9-s01-section",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.513889, 0.77451, 0.053346]
+      },
+      "title": "A unique homomorphism from the Witt vectors",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.629695, 0.513889, 0.887255, 0.513889, 0.887255, 0.53346, 0.629695, 0.53346],
+            [0.112745, 0.53346, 0.887255, 0.53346, 0.887255, 0.549874, 0.112745, 0.549874],
+            [0.112745, 0.549874, 0.650888, 0.549874, 0.650888, 0.567235, 0.112745, 0.567235]
+          ],
+          "region": "proof-4.9-s01-section@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.PerfectResidueField.existsUnique_section",
+        "lines": [45, 46],
+        "module": "CohenExamples.PerfectResidueField"
+      },
+      "title": "A unique homomorphism from the Witt vectors",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.9-s01-section-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L45-L46",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "That $s$ induces the identity of $K$ means that $s$ followed by the residue map is the reduction $W(K)\\to K$. The generators $x_i$ enter in the second part.",
+            "conclusion": "If $R$ is a complete local ring whose residue field $K$ is perfect of characteristic $p$, exactly one ring homomorphism $s:W(K)\\to R$ induces the identity of $K$.",
+            "declaration": "CohenExamples.PerfectResidueField.existsUnique_section",
+            "lines": [45, 49],
+            "notation": [
+              {
+                "lean": "ResidueField R",
+                "math": "$K$"
+              },
+              {
+                "lean": "residue R",
+                "math": "The residue map"
+              },
+              {
+                "lean": "constantCoeff",
+                "math": "The reduction $W(K)\\to K$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 45,
+            "text": "theorem existsUnique_section [CharP (ResidueField R) p] [PerfectRing (ResidueField R) p] :\n    ∃! s : WittVector p (ResidueField R) →+* R, (residue R).comp s = constantCoeff := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "id": "proof-4.9-s02-surjection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.549874, 0.77451, 0.03851]
+      },
+      "title": "A surjection from power series over the Witt vectors",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.654962, 0.549874, 0.887255, 0.549874, 0.887255, 0.567235, 0.654962, 0.567235],
+            [0.112745, 0.567235, 0.737938, 0.567235, 0.737938, 0.588384, 0.112745, 0.588384]
+          ],
+          "region": "proof-4.9-s02-surjection@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
+        "lines": [55, 59],
+        "module": "CohenExamples.PerfectResidueField"
+      },
+      "title": "A surjection from power series over the Witt vectors",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.9-s02-surjection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L55-L59",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The variables are indexed by a finite type `σ`.",
+            "conclusion": "If $x_1,\\dots,x_n$ generate $\\mathfrak m$ and $s$ is as above, some surjective ring homomorphism $\\varphi:W(K)[[X_1,\\dots,X_n]]\\to R$ restricts to $s$ on $W(K)$ and sends each $X_i$ to $x_i$.",
+            "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
+            "lines": [55, 62],
+            "notation": [
+              {
+                "lean": "MvPowerSeries σ (WittVector p (ResidueField R))",
+                "math": "$W(K)[[X_1,\\dots,X_n]]$"
+              },
+              {
+                "lean": "φ.comp MvPowerSeries.C = s",
+                "math": "$\\varphi|_{W(K)}=s$"
+              },
+              {
+                "lean": "hx",
+                "math": "$x_1,\\dots,x_n$ generate $\\mathfrak m$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 55,
+            "text": "theorem exists_surjective {σ : Type*} [Finite σ] (x : σ → R)\n    (hx : Ideal.span (Set.range x) = maximalIdeal R) (s : WittVector p (ResidueField R) →+* R)\n    (hs : (residue R).comp s = constantCoeff) :\n    ∃ φ : MvPowerSeries σ (WittVector p (ResidueField R)) →+* R,\n      Function.Surjective φ ∧ φ.comp MvPowerSeries.C = s ∧ ∀ i, φ (MvPowerSeries.X i) = x i :="
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

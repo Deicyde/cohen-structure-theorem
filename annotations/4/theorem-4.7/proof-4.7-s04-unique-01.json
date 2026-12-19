@@ -1,0 +1,117 @@
+{
+  "id": "proof-4.7-s04-unique",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.237123, 0.279356, 0.64523, 0.018624]
+      },
+      "title": "The lift is unique",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.237123, 0.279356, 0.882353, 0.279356, 0.882353, 0.29798, 0.237123, 0.29798]
+          ],
+          "region": "proof-4.7-s04-unique@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.sub_mem_pow_succ",
+        "lines": [205, 210],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "Then on all of $W(S)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s04-unique-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L205-L210",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Mathlib proves the last fact with the Teichmüller expansions, `WittVector.eq_of_apply_teichmuller_eq`: modulo $J^{n+1}$, only the terms $[a_k]p^k$ with $k\\le n$ of $\\sum_k[a_k]p^k$ matter.",
+            "conclusion": "So $g\\equiv g'\\pmod{J^{n+1}}$ on all of $W(S)$: in $T/J^{n+1}$, where $p$ is nilpotent, two ring homomorphisms out of $W(S)$ that agree on Teichmüller representatives are equal.",
+            "declaration": "CohenExamples.WittUniversal.sub_mem_pow_succ",
+            "lines": [200, 210],
+            "notation": []
+          },
+          "snippet": {
+            "line": 205,
+            "text": "  have key : (Ideal.Quotient.mk (J ^ (n + 1))).comp g = (Ideal.Quotient.mk (J ^ (n + 1))).comp g' :=\n    by\n    refine eq_of_apply_teichmuller_eq _ _ ⟨n + 1, ?_⟩ fun a ↦ Ideal.Quotient.eq.mpr (hteich a)\n    rw [← map_natCast (Ideal.Quotient.mk (J ^ (n + 1))), ← map_pow, Ideal.Quotient.eq_zero_iff_mem]\n    exact Ideal.pow_mem_pow hpJ _\n  exact Ideal.Quotient.eq.mp (RingHom.congr_fun key x)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.lift_unique",
+        "lines": [216, 228],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "A lift is unique",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s04-unique-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L216-L228",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Two lifts $g,g':W(S)\\to B$ of $f$ agree modulo $I^{n+1}$ for every $n$, so they are equal, as $B$ is complete for $I$.",
+            "declaration": "CohenExamples.WittUniversal.lift_unique",
+            "lines": [216, 228],
+            "notation": [
+              {
+                "lean": "[IsHausdorff I B]",
+                "math": "$B$ is complete for $I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 216,
+            "text": "theorem lift_unique [IsHausdorff I B] (hpI : (p : B) ∈ I) {f : S →+* B ⧸ I} {g g' : 𝕎 S →+* B}\n    (hg : (Ideal.Quotient.mk I).comp g = f.comp constantCoeff)\n    (hg' : (Ideal.Quotient.mk I).comp g' = f.comp constantCoeff) : g = g' := by\n  have h (x : 𝕎 S) : g x - g' x ∈ I := by\n    rw [← Ideal.Quotient.eq]\n    exact (RingHom.congr_fun hg x).trans (RingHom.congr_fun hg' x).symm\n  ext x\n  rw [IsHausdorff.eq_iff_smodEq (I := I)]\n  intro n\n  rw [smul_eq_mul, Ideal.mul_top, SModEq.sub_mem]\n  cases n with\n  | zero => simp\n  | succ n => exact sub_mem_pow_succ hpI h n x"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Two lifts agree on Teichmüller representatives modulo every $I^{n+1}$, so they agree everywhere modulo every $I^{n+1}$, so they are equal."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

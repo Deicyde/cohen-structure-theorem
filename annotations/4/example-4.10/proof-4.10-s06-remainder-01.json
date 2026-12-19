@@ -6,15 +6,15 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.756629, 0.77451, 0.059343]
+        "rect": [0.112745, 0.750158, 0.77451, 0.059501]
       },
       "title": "The remainder and its image",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.812679, 0.756629, 0.887255, 0.756629, 0.887255, 0.776358, 0.812679, 0.776358],
-            [0.112745, 0.776357, 0.887255, 0.776357, 0.887255, 0.794981, 0.112745, 0.794981],
-            [0.112745, 0.794981, 0.248802, 0.794981, 0.248802, 0.815972, 0.112745, 0.815972]
+            [0.812679, 0.750158, 0.887255, 0.750158, 0.887255, 0.769887, 0.812679, 0.769887],
+            [0.112745, 0.769886, 0.887255, 0.769886, 0.887255, 0.78851, 0.112745, 0.78851],
+            [0.112745, 0.78851, 0.248802, 0.78851, 0.248802, 0.809659, 0.112745, 0.809659]
           ],
           "region": "proof-4.10-s06-remainder@p008"
         }
@@ -25,7 +25,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_sub_mem_span",
         "lines": [332, 343],
@@ -41,7 +41,7 @@
           },
           "destination": {
             "fragment": "L332-L343",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

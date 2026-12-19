@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.459754, 0.77451, 0.033301]
+        "rect": [0.112745, 0.453283, 0.77451, 0.033301]
       },
       "title": "The expansions differ from digit expansions",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.28681, 0.459754, 0.887255, 0.459754, 0.887255, 0.476957, 0.28681, 0.476957],
-            [0.112745, 0.476957, 0.392922, 0.476957, 0.392922, 0.493055, 0.112745, 0.493055]
+            [0.28681, 0.453283, 0.887255, 0.453283, 0.887255, 0.470486, 0.28681, 0.470486],
+            [0.112745, 0.470486, 0.392922, 0.470486, 0.392922, 0.486584, 0.112745, 0.486584]
           ],
           "region": "proof-4.8-s03-digits@p008"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.PadicWitt.teichmullerRep_natCast_ne",
         "lines": [49, 58],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L49-L58",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.PadicWitt.teichmullerRep_ne_digit",
         "lines": [64, 68],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L64-L68",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -1,0 +1,111 @@
+{
+  "id": "proof-4.9-s03-universal",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.171048, 0.594381, 0.59777, 0.018308]
+      },
+      "title": "Apply the universal property",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.171048, 0.594381, 0.768818, 0.594381, 0.768818, 0.612689, 0.171048, 0.612689]
+          ],
+          "region": "proof-4.9-s03-universal@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.PerfectResidueField.p_mem_maximalIdeal",
+        "lines": [37, 38],
+        "module": "CohenExamples.PerfectResidueField"
+      },
+      "title": "$p$ lies in the maximal ideal",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.9-s03-universal-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L37-L38",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "$p\\in\\mathfrak m$, as $K$ has characteristic $p$.",
+            "declaration": "CohenExamples.PerfectResidueField.p_mem_maximalIdeal",
+            "lines": [37, 38],
+            "notation": []
+          },
+          "snippet": {
+            "line": 37,
+            "text": "theorem p_mem_maximalIdeal [CharP (ResidueField R) p] : (p : R) ∈ maximalIdeal R := by\n  rw [← residue_eq_zero_iff, map_natCast, CharP.cast_eq_zero]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.PerfectResidueField.existsUnique_section",
+        "lines": [45, 49],
+        "module": "CohenExamples.PerfectResidueField"
+      },
+      "title": "The universal property gives $s$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.9-s03-universal-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L45-L49",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Theorem 4.7 with $S=K$, $B=R$, $I=\\mathfrak m$ and $f=\\mathrm{id}_K$ gives the unique $s$.",
+            "declaration": "CohenExamples.PerfectResidueField.existsUnique_section",
+            "lines": [45, 49],
+            "notation": []
+          },
+          "snippet": {
+            "line": 45,
+            "text": "theorem existsUnique_section [CharP (ResidueField R) p] [PerfectRing (ResidueField R) p] :\n    ∃! s : WittVector p (ResidueField R) →+* R, (residue R).comp s = constantCoeff := by\n  obtain ⟨s, hs, hu⟩ := CohenExamples.WittUniversal.existsUnique_lift (I := maximalIdeal R)\n    (p_mem_maximalIdeal p R) (RingHom.id (ResidueField R))\n  exact ⟨s, hs.trans (RingHom.id_comp _), fun t ht ↦ hu t (ht.trans (RingHom.id_comp _).symm)⟩"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "As $p\\in\\mathfrak m$, Theorem 4.7 applies to $f=\\mathrm{id}_K$ and gives $s$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

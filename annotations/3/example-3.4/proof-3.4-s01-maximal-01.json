@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.LocalizationXSqAddOne.maximalIdeal_eq_span_u",
         "lines": [50, 57],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L50-L57",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.CompletionXSqAddOne.maximalIdeal_eq_span_u",
         "lines": [62, 70],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L62-L70",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/ComplexPowerSeries.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/ComplexPowerSeries.lean",
             "resolution": "exact"
           },
           "proof_context": {

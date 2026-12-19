@@ -1,0 +1,87 @@
+{
+  "id": "proof-4.7-s03-sharp",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.260732, 0.77451, 0.037248]
+      },
+      "title": "The values at Teichmüller representatives",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.508784, 0.260732, 0.887255, 0.260732, 0.887255, 0.279356, 0.508784, 0.279356],
+            [0.112745, 0.279356, 0.229529, 0.279356, 0.229529, 0.29798, 0.112745, 0.29798]
+          ],
+          "region": "proof-4.7-s03-sharp@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.sub_mem_pow_succ",
+        "lines": [202, 204],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "Two lifts agree on Teichmüller representatives",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s03-sharp-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L202-L204",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean compares two lifts $g$ and $g'$ instead of computing $g([a])$: both $g([a^{1/p^n}])$ and $g'([a^{1/p^n}])$ reduce to $f(a^{1/p^n})$, so by Lemma 4.1 their $p^n$-th powers agree modulo $J^{n+1}$. This is the uniqueness of $c^\\sharp$ in Proposition 4.2 for the sequence $c_n=f(a^{1/p^n})$.",
+            "conclusion": "If $g,g':W(S)\\to T$ agree modulo an ideal $J$ containing $p$, then $g([a])\\equiv g'([a])\\pmod{J^{n+1}}$ for every $a\\in S$, by Lemma 4.1.",
+            "declaration": "CohenExamples.WittUniversal.sub_mem_pow_succ",
+            "lines": [200, 210],
+            "notation": [
+              {
+                "lean": "J",
+                "math": "$J$"
+              },
+              {
+                "lean": "g g'",
+                "math": "$g,g'$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 202,
+            "text": "  have hteich (a : S) : g (teichmuller p a) - g' (teichmuller p a) ∈ J ^ (n + 1) := by\n    rw [teichmuller_eq_pow a n, map_pow, map_pow, ← SModEq.sub_mem]\n    exact SModEq.pow_pow_add_one hpJ (SModEq.sub_mem.mpr (h _)) n"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

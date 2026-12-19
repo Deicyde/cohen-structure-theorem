@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.476957, 0.77451, 0.036301]
+        "rect": [0.112745, 0.470486, 0.77451, 0.036143]
       },
       "title": "The expansion of $2$ in the $5$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.398361, 0.476957, 0.887255, 0.476957, 0.887255, 0.493055, 0.398361, 0.493055],
-            [0.112745, 0.493056, 0.737005, 0.493056, 0.737005, 0.513258, 0.112745, 0.513258]
+            [0.398361, 0.470486, 0.887255, 0.470486, 0.887255, 0.486584, 0.398361, 0.486584],
+            [0.112745, 0.486585, 0.737005, 0.486585, 0.737005, 0.506629, 0.112745, 0.506629]
           ],
           "region": "proof-4.8-s04-expansion@p008"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.PadicWitt.toZModPow_teichmullerRep",
         "lines": [79, 99],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L79-L99",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.PadicWitt.two_teichmuller_expansion",
         "lines": [105, 111],
@@ -80,7 +80,7 @@
           },
           "destination": {
             "fragment": "L105-L111",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {

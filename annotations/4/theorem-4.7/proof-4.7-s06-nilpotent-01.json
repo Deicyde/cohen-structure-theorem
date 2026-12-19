@@ -1,0 +1,154 @@
+{
+  "id": "proof-4.7-s06-nilpotent",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.316288, 0.77451, 0.035984]
+      },
+      "title": "A lift modulo $I^m+pB$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.172946, 0.316288, 0.887255, 0.316288, 0.887255, 0.335227, 0.172946, 0.335227],
+            [0.112745, 0.335227, 0.333749, 0.335227, 0.333749, 0.352272, 0.112745, 0.352272]
+          ],
+          "region": "proof-4.7-s06-nilpotent@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.powLift",
+        "lines": [129, 132],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "Raising lifts to the power $p^n$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s06-nilpotent-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L129-L132",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Two lifts differ by an element of the image of $I$, whose $(n+1)$-th power is $0$, and $p^n\\ge n+1$: this is `pow_eq_zero_of_reduceModP_eq_zero`.",
+            "conclusion": "For $y\\in B/I$, the $p^n$-th power of a lift of $y$ to $B/(I^{n+1}+pB)$ does not depend on the lift, and it defines a ring homomorphism $B/I\\to B/(I^{n+1}+pB)$.",
+            "declaration": "CohenExamples.WittUniversal.powLift",
+            "lines": [129, 132],
+            "notation": [
+              {
+                "lean": "ModP (B ⧸ I ^ (n + 1)) p",
+                "math": "$B/(I^{n+1}+pB)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 129,
+            "text": "noncomputable def powLift : B ⧸ I →+* ModP (B ⧸ I ^ (n + 1)) p :=\n  (reduceModP hpI n).liftOfSurjective (reduceModP_surjective hpI n)\n    ⟨iterateFrobenius (ModP (B ⧸ I ^ (n + 1)) p) p n, fun _ hx ↦\n      (RingHom.mem_ker).mpr (pow_eq_zero_of_reduceModP_eq_zero hpI n ((RingHom.mem_ker).mp hx))⟩"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.nilpotentLift",
+        "lines": [152, 153],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The map $a\\mapsto c^\\sharp$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s06-nilpotent-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L152-L153",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean takes $m=n+1$. As the image of $I$ in $B/(I^{n+1}+pB)$ has $(n+1)$-th power zero, the element $c^\\sharp$ of Proposition 4.2 for $c_k=f(a^{1/p^k})$ is $y^{p^n}$ for any $y$ that reduces to $c_n$. Lean defines the map by this formula, without a limit.",
+            "conclusion": "$a\\mapsto y^{p^n}$, where $y$ lifts $f(a^{1/p^n})$, is a ring homomorphism $S\\to B/(I^{n+1}+pB)$.",
+            "declaration": "CohenExamples.WittUniversal.nilpotentLift",
+            "lines": [152, 153],
+            "notation": []
+          },
+          "snippet": {
+            "line": 152,
+            "text": "noncomputable def nilpotentLift : S →+* ModP (B ⧸ I ^ (n + 1)) p :=\n  (powLift hpI n).comp (f.comp (iterateFrobeniusEquiv S p n).symm.toRingHom)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.reduceModP_nilpotentLift",
+        "lines": [156, 159],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "It lifts $f$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s06-nilpotent-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L156-L159",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Its composite with the reduction to $B/I$ is $f$.",
+            "declaration": "CohenExamples.WittUniversal.reduceModP_nilpotentLift",
+            "lines": [156, 159],
+            "notation": []
+          },
+          "snippet": {
+            "line": 156,
+            "text": "theorem reduceModP_nilpotentLift (a : S) : reduceModP hpI n (nilpotentLift hpI n f a) = f a := by\n  rw [nilpotentLift, RingHom.comp_apply, reduceModP_powLift, RingHom.comp_apply, ← map_pow]\n  congr 1\n  exact (iterateFrobeniusEquiv S p n).apply_symm_apply a"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Modulo $I^{n+1}+pB$, the map $a\\mapsto c^\\sharp$ is $a\\mapsto y^{p^n}$ for any lift $y$ of $f(a^{1/p^n})$; it is a ring homomorphism that lifts $f$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

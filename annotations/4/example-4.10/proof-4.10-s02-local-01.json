@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.700758, 0.77451, 0.037563]
+        "rect": [0.112745, 0.694444, 0.77451, 0.037406]
       },
       "title": "A complete local ring with residue field of $p$ elements",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.754285, 0.700758, 0.887255, 0.700758, 0.887255, 0.72096, 0.754285, 0.72096],
-            [0.112745, 0.72096, 0.513213, 0.72096, 0.513213, 0.738321, 0.112745, 0.738321]
+            [0.754285, 0.694444, 0.887255, 0.694444, 0.887255, 0.714488, 0.754285, 0.714488],
+            [0.112745, 0.714489, 0.513213, 0.714489, 0.513213, 0.73185, 0.112745, 0.73185]
           ],
           "region": "proof-4.10-s02-local@p008"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.isLocalRing",
         "lines": [151, 154],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L151-L154",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.isAdicComplete",
         "lines": [198, 234],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L198-L234",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -94,7 +94,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.maximalIdeal_eq",
         "lines": [157, 160],
@@ -110,7 +110,7 @@
           },
           "destination": {
             "fragment": "L157-L160",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -129,7 +129,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.residueFieldEquiv",
         "lines": [163, 165],
@@ -145,7 +145,7 @@
           },
           "destination": {
             "fragment": "L163-L165",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

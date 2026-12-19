@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.24215, 0.440025, 0.640203, 0.019729]
+        "rect": [0.24215, 0.433712, 0.640203, 0.019571]
       },
       "title": "The $p$-adic integers have the properties of Witt vectors",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.24215, 0.440025, 0.882353, 0.440025, 0.882353, 0.459754, 0.24215, 0.459754]
+            [0.24215, 0.433712, 0.882353, 0.433712, 0.882353, 0.453283, 0.24215, 0.453283]
           ],
           "region": "proof-4.8-s01-complete@p008"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "015334cf0d4c35b740ec6aed40170b051aaf22f1",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
       "location": {
         "declaration": "CohenExamples.PadicWitt.complete_mem_nonZeroDivisors_quotient",
         "lines": [40, 45],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L40-L45",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/015334cf0d4c35b740ec6aed40170b051aaf22f1/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -1,0 +1,105 @@
+{
+  "id": "proof-4.7-s01-lift",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.090278, 0.77451, 0.072285]
+      },
+      "title": "Every homomorphism lifts uniquely",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.571701, 0.090278, 0.887255, 0.090278, 0.887255, 0.110007, 0.571701, 0.110007],
+            [0.112745, 0.110006, 0.887255, 0.110006, 0.887255, 0.126578, 0.112745, 0.126578],
+            [0.112745, 0.126578, 0.887255, 0.126578, 0.887255, 0.144255, 0.112745, 0.144255],
+            [0.112745, 0.144255, 0.720299, 0.144255, 0.720299, 0.162563, 0.112745, 0.162563]
+          ],
+          "region": "proof-4.7-s01-lift@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.existsUnique_lift",
+        "lines": [288, 290],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "Every homomorphism lifts uniquely",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s01-lift-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L288-L290",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "The reduction $W(S)\\to S$ modulo $p$ is the first coordinate of a Witt vector, `constantCoeff`. The hypothesis `CharP S p` says that $p=0$ in $S$ and $S\\ne0$.",
+            "conclusion": "If $S$ is a perfect ring in which $p=0$ and $B$ is complete for an ideal $I$ containing $p$, then every ring homomorphism $f:S\\to B/I$ has exactly one lift $g:W(S)\\to B$: the composite of $g$ with $B\\to B/I$ is $f$ composed with the reduction $W(S)\\to S$.",
+            "declaration": "CohenExamples.WittUniversal.existsUnique_lift",
+            "lines": [288, 307],
+            "notation": [
+              {
+                "lean": "𝕎 S",
+                "math": "$W(S)$"
+              },
+              {
+                "lean": "f : S →+* B ⧸ I",
+                "math": "$f$"
+              },
+              {
+                "lean": "g : 𝕎 S →+* B",
+                "math": "$g$"
+              },
+              {
+                "lean": "constantCoeff",
+                "math": "The reduction $W(S)\\to S$"
+              },
+              {
+                "lean": "[CharP S p] [PerfectRing S p]",
+                "math": "$S$ is perfect and $p=0$ in $S$"
+              },
+              {
+                "lean": "[IsAdicComplete I B]",
+                "math": "$B$ is complete for $I$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 288,
+            "text": "theorem existsUnique_lift {B : Type*} [CommRing B] {I : Ideal B} [IsAdicComplete I B]\n    (hpI : (p : B) ∈ I) (f : S →+* B ⧸ I) :\n    ∃! g : 𝕎 S →+* B, (Ideal.Quotient.mk I).comp g = f.comp constantCoeff := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

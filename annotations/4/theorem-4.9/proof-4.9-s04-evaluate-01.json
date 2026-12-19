@@ -1,0 +1,83 @@
+{
+  "id": "proof-4.9-s04-evaluate",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.594381, 0.77451, 0.054924]
+      },
+      "title": "Evaluate power series at the generators",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.775365, 0.594381, 0.887255, 0.594381, 0.887255, 0.612689, 0.775365, 0.612689],
+            [0.112745, 0.612689, 0.887255, 0.612689, 0.887255, 0.630208, 0.112745, 0.630208],
+            [0.112745, 0.630208, 0.35787, 0.630208, 0.35787, 0.649305, 0.112745, 0.649305]
+          ],
+          "region": "proof-4.9-s04-evaluate@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
+        "lines": [55, 62],
+        "module": "CohenExamples.PerfectResidueField"
+      },
+      "title": "Evaluate power series at the generators",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.9-s04-evaluate-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L55-L62",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "As $s$ followed by the residue map is the reduction $W(K)\\to K$, which is surjective since it sends $[a]$ to $a$, Theorem 2.1 with $A=W(K)$ and $I=\\mathfrak m$ gives $\\varphi$.",
+            "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
+            "lines": [55, 62],
+            "notation": [
+              {
+                "lean": "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete",
+                "math": "Theorem 2.1"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 55,
+            "text": "theorem exists_surjective {σ : Type*} [Finite σ] (x : σ → R)\n    (hx : Ideal.span (Set.range x) = maximalIdeal R) (s : WittVector p (ResidueField R) →+* R)\n    (hs : (residue R).comp s = constantCoeff) :\n    ∃ φ : MvPowerSeries σ (WittVector p (ResidueField R)) →+* R,\n      Function.Surjective φ ∧ φ.comp MvPowerSeries.C = s ∧ ∀ i, φ (MvPowerSeries.X i) = x i :=\n  MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete (I := maximalIdeal R) s\n    (fun a ↦ ⟨teichmuller p a, (RingHom.congr_fun hs (teichmuller p a)).trans\n      (teichmuller_coeff_zero (p := p) a)⟩) x hx"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

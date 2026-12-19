@@ -1,0 +1,148 @@
+{
+  "id": "proof-4.7-s07-power",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.335227, 0.77451, 0.034407]
+      },
+      "title": "A lift to $W(S)\\longrightarrow B/I^m$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.339936, 0.335227, 0.887255, 0.335227, 0.887255, 0.352272, 0.339936, 0.352272],
+            [0.112745, 0.352273, 0.467803, 0.352273, 0.467803, 0.369634, 0.112745, 0.369634]
+          ],
+          "region": "proof-4.7-s07-power@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.isAdicComplete_span_p",
+        "lines": [78, 81],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "$B/I^{n+1}$ is complete for $(p)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s07-power-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L78-L81",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "A ring is complete for an ideal whose $(n+1)$-th power is zero, `isAdicComplete_of_pow_eq_bot`.",
+            "conclusion": "As $p^{n+1}\\in I^{n+1}$, the ring $B/I^{n+1}$ is complete for $(p)$.",
+            "declaration": "CohenExamples.WittUniversal.isAdicComplete_span_p",
+            "lines": [78, 81],
+            "notation": []
+          },
+          "snippet": {
+            "line": 78,
+            "text": "instance isAdicComplete_span_p [hpI : Fact ((p : B) ∈ I)] (n : ℕ) :\n    IsAdicComplete (span {(p : B ⧸ I ^ (n + 1))}) (B ⧸ I ^ (n + 1)) :=\n  isAdicComplete_of_pow_eq_bot (m := n + 1) <| by\n    rw [Ideal.span_singleton_pow, Ideal.span_singleton_eq_bot, p_pow_eq_zero hpI.out n]"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.liftPow",
+        "lines": [239, 240],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "The lift to $W(S)\\to B/I^{n+1}$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s07-power-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L239-L240",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "The case $I=(p)$, for the ring $B/I^{n+1}$, applied to the homomorphism $S\\to B/(I^{n+1}+pB)$ above.",
+            "declaration": "CohenExamples.WittUniversal.liftPow",
+            "lines": [239, 240],
+            "notation": []
+          },
+          "snippet": {
+            "line": 239,
+            "text": "noncomputable def liftPow (n : ℕ) : 𝕎 S →+* B ⧸ I ^ (n + 1) :=\n  thetaLift (nilpotentLift hpI.out n f)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "location": {
+        "declaration": "CohenExamples.WittUniversal.reduce_liftPow",
+        "lines": [243, 246],
+        "module": "CohenExamples.WittUniversal"
+      },
+      "title": "It lifts $f$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.7-s07-power-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L243-L246",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "Its composite with the reduction to $B/I$ is $f$ composed with $W(S)\\to S$.",
+            "declaration": "CohenExamples.WittUniversal.reduce_liftPow",
+            "lines": [243, 246],
+            "notation": []
+          },
+          "snippet": {
+            "line": 243,
+            "text": "theorem reduce_liftPow (n : ℕ) (x : 𝕎 S) : reduce n (liftPow f n x) = f (constantCoeff x) := by\n  have : reduce n (liftPow f n x) =\n      reduceModP hpI.out n (Ideal.Quotient.mk _ (liftPow f n x)) := rfl\n  rw [this, liftPow, mk_thetaLift, reduceModP_nilpotentLift]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The case $I=(p)$, for the ring $B/I^{n+1}$, gives a lift $W(S)\\to B/I^{n+1}$ of $f$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}
