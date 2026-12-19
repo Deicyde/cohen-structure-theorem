@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-structure-theorem",
- "source_commit": "fb8db31d8a18638dd7cac597da5571dfbff90ae1",
- "pdf_sha256": "f6563f31e80eababa9a4b927097d7a0abe29e2503841198cb9c51fe84c8915d9",
+ "source_commit": "dfcd4af8064cfbf24d518d45b2853e0e0a0870ba",
+ "pdf_sha256": "d9f718c709253785b64db48fcdb61acc4a33791ec7caa5e1dd4e82fe42e8ee82",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.261257, 0.875473, 0.127998, 0.016888]
+    [1, 0.261257, 0.879893, 0.127998, 0.016888]
    ]
   },
   {
@@ -141,7 +141,7 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.726354, 0.875473, 0.155999, 0.016888]
+    [1, 0.726354, 0.879893, 0.155999, 0.016888]
    ]
   },
   {
