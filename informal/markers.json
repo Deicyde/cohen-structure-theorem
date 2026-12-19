@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-structure-theorem",
- "source_commit": "b605a413e1ac09c5fdee4a379bdc55598349cf0d",
- "pdf_sha256": "55097dab160f63b3186b8ec9cafe8346e05aab8c226aad6604398246d7fb388b",
+ "source_commit": "39b927d04843bd2803427275e23d87d84426a5e9",
+ "pdf_sha256": "71ed469afc6f6c5a95864e85d1e10307d3951ee9fb360032304192113a1e686c",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -74,7 +74,7 @@
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [4, 0.112745, 0.136048, 0.77451, 0.037879]
+    [4, 0.112745, 0.135417, 0.77451, 0.037879]
    ]
   },
   {
@@ -214,7 +214,7 @@
    "number": "n9",
    "title": "Power series ring",
    "boxes": [
-    [4, 0.571295, 0.88447, 0.096846, 0.019255]
+    [4, 0.571295, 0.896938, 0.096846, 0.019413]
    ]
   },
   {
@@ -237,17 +237,17 @@
    "title": "Minimal number of generators",
    "boxes": [
     [5, 0.816127, 0.862689, 0.071128, 0.017361],
-    [5, 0.112745, 0.880051, 0.170276, 0.016572]
+    [5, 0.112745, 0.880051, 0.168816, 0.016572]
    ]
   },
   {
    "id": "notion:PerfectRing",
    "notion": "PerfectRing",
-   "words": "perfect",
+   "words": "\\emph{perfect}",
    "label": "notion:12",
    "number": "n12",
    "boxes": [
-    [7, 0.346662, 0.129577, 0.055977, 0.017677]
+    [7, 0.347228, 0.129577, 0.054467, 0.017677]
    ]
   },
   {
@@ -258,7 +258,7 @@
    "number": "n13",
    "title": "Ring of Witt vectors",
    "boxes": [
-    [7, 0.691065, 0.477904, 0.047584, 0.019255]
+    [7, 0.691065, 0.510732, 0.047584, 0.019255]
    ]
   }
  ]
