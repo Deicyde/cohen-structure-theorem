@@ -14,7 +14,7 @@ by Axiom Math. Every worked example is proved in Lean in
 sentences links to the proof.
 
 **[Read the annotated PDF](https://deicyde.github.io/cohen-structure-theorem/)** ·
-[Download the PDF](https://github.com/Deicyde/cohen-structure-theorem/releases/download/v39/cohen-structure-theorem.pdf) ·
+[Download the PDF](https://github.com/Deicyde/cohen-structure-theorem/releases/download/v40/cohen-structure-theorem.pdf) ·
 [Browse the annotations](annotations/)
 
 | Directory | Contents |

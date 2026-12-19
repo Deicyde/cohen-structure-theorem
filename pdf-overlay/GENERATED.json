@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "2cbb0f540879e08a061d4040f1f0c8aa2edcaef7b25a327dcdacacaaf5d96c99"
+      "sha256": "d2eec96c7b0557e9689cf3472cf03e106741431fbfb867e6c6192f016c190f1c"
     },
     "count": 233,
     "directory": "annotations",
     "export": {
-      "commit": "758f170f0da7dabebee2aa4e38a7f96edcc654c7",
+      "commit": "ec76d3c617275ed27f6618c0d7ddbcf267e0c2b5",
       "convention": "informal-markers",
       "source_id": "cohen-structure-theorem",
       "lean": {
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "af21b0522804dc56d84e24fda35b891345c4bd89b5277ff03f62e5effc53d16f"
+        "sha256": "4b439a8a335cc1f9b0c2299190be33c1f7a18f5584ba98b4043bb934b599b72c"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "85885e2e91cc437c2127716bb275f510de025e8a71d10b5fb5777e1193c29f85"
+        "sha256": "284053a19582161a3672b9a3437780b723ea1612786d5065fbc3dd50009696c3"
       },
       {
         "path": "informal/notation.sty",
@@ -209,7 +209,7 @@
       },
       {
         "path": "informal/sections/04-witt-vectors.tex",
-        "sha256": "1ed9c3c033e761de95e025a36a5394cd62c4dcb530f3d9b6a985895a81207567"
+        "sha256": "9723294933f08b1f2999a0058c76c4626fb6b826c99e36645cdb365971541bfb"
       },
       {
         "path": "informal/sections/05-coefficient-rings.tex",
@@ -228,6 +228,6 @@
         "sha256": "0f3ba61ca9f7d7b529cb12889871b4c3887ee811141296c9fbbf4bd7f794c3f0"
       }
     ],
-    "manifest_sha256": "f84d7b857828e0604605836da28e0e2afa966dbc222531fa97845f56c4926f20"
+    "manifest_sha256": "9cb0d3a84f5cd2f5f01edcba5e771e66eb96d6f6f5eed5bf1915dd5e2ea6cfc0"
   }
 }

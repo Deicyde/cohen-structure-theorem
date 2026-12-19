@@ -3,17 +3,17 @@
   "relation": "exactMatch",
   "subject": {
     "type": "pdf",
-    "uri": "https://github.com/Deicyde/cohen-structure-theorem/releases/download/v39/cohen-structure-theorem.pdf",
-    "sha256": "f6563f31e80eababa9a4b927097d7a0abe29e2503841198cb9c51fe84c8915d9",
+    "uri": "https://github.com/Deicyde/cohen-structure-theorem/releases/download/v40/cohen-structure-theorem.pdf",
+    "sha256": "d9f718c709253785b64db48fcdb61acc4a33791ec7caa5e1dd4e82fe42e8ee82",
     "citation": {
       "type": "book",
-      "URL": "https://github.com/Deicyde/cohen-structure-theorem/releases/download/v39/cohen-structure-theorem.pdf",
+      "URL": "https://github.com/Deicyde/cohen-structure-theorem/releases/download/v40/cohen-structure-theorem.pdf",
       "id": "cohen-structure-theorem",
       "title": "The Cohen Structure Theorem"
     },
     "extensions": {
       "org.mathlib-initiative.formal-companion.overlay": {
-        "bytes": 354340,
+        "bytes": 354419,
         "physical_page_count": 10,
         "source_id": "cohen-structure-theorem"
       }
