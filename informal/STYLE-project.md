@@ -325,6 +325,24 @@ $R$ then contains $\Q$. Otherwise, when $R$ contains no field, ..." Also in
 version 35 the author cut the statement of the theorem and the sentence after
 it from the end of that paragraph, as described below.
 
+In version 36 the author asked for "then because R is complete" in the
+power-series sentence. It now reads "Hence, if $\fm=(x_1,\dots,x_n)$ is finitely
+generated, then because $R$ is complete, every element of $R$ is a power series
+in the $x_i$ over $k$". The author then said that "the opening sentence feels out
+of place now. The second sentence is a complete non-sequitur". The examples had
+led nowhere: the next sentence assumed a coefficient field without saying what
+the examples showed. A sentence now connects them: "In $\pow k$ and
+$k[x]/(x^n)$, the constants form a copy of the residue field". The next sentence
+then assumes that $R$ "likewise" contains such a field. The other two examples,
+$\Zp$ and $\Z/p^n\Z$, return in the second paragraph as rings that contain no
+field.
+
+The author also asked whether the characteristic-zero fact is a lemma of the
+paper, so that it can be cited. It is not a numbered lemma, but the first
+paragraph of Section 5 proves it in prose, so the sentence cites "(Section 5)".
+At the author's request the sentence reads "$R$ \emph{always} has a coefficient
+field", with the emphasis they marked.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -492,15 +510,17 @@ longer and may break across pages.
 The paper opens with an unnumbered Introduction, with no diagram. Its first
 paragraph lists standard examples of complete local rings ($\Zp$; the power
 series rings $\pow k$ over a field $k$; Artinian local rings such as $\Z/p^n\Z$
-and $k[x]/(x^n)$), defines a coefficient field with the display
+and $k[x]/(x^n)$), notes that the constants of $\pow k$ and $k[x]/(x^n)$ form a
+copy of the residue field, defines a coefficient field (a field that $R$
+"likewise" contains) with the display
 $k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
 to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is
 finitely generated, and ends with an unnumbered Lemma (`introlemma`, in the
 style `fcplain` of the numbered statements) for a complete local ring with
 finitely generated maximal ideal. The second
 asks when $R$ has a coefficient field (always when it contains a field $k$, 2.3,
-though it may be distinct from $k$, 2.6; in particular when $K$ has characteristic
-zero, since $R$ then contains $\Q$), and says what takes the place of $k$ when $R$
+though it may be distinct from $k$, 2.6; in particular, \emph{always} when $K$ has characteristic zero, since $R$ then
+contains $\Q$, Section 5), and says what takes the place of $k$ when $R$
 contains no field. Until version 34 the paragraph ended with the statement of
 the theorem in one clause, "Cohen's structure theorem [1] says that a complete
 Noetherian local ring $R$ is a quotient of a ring of formal power series over a

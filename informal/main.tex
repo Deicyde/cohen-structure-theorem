@@ -82,14 +82,14 @@
 
 Consider some examples of complete local rings: the ring $\Zp$ of $p$-adic integers, the power
 series rings $\pow k$ over a field $k$, and Artinian local rings such as $\Z/p^n\Z$ and
-$k[x]/(x^n)$. Let $(R,\fm,K)$ be a complete local ring, and
-let us assume that $R$ contains a field $k$ such that the composite
+$k[x]/(x^n)$. In $\pow k$ and $k[x]/(x^n)$, the constants form a copy of the residue field. Let
+$(R,\fm,K)$ be a complete local ring, and let us assume that $R$ likewise contains a field $k$ such
+that the composite
 \[k\hookrightarrow R\twoheadrightarrow R/\fm=K\]
 is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the short exact sequence of
 $k$-vector spaces \mbox{$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$} splits, and we get
-$R=k\oplus\fm$. Hence, if
-$\fm=(x_1,\dots,x_n)$ is finitely generated, every element of $R$ is a power series in the $x_i$ over $k$, because $R$
-is complete. In particular, \itemref{3.1} gives a surjective homomorphism
+$R=k\oplus\fm$. Hence, if $\fm=(x_1,\dots,x_n)$ is finitely generated, then because $R$ is complete, every element of
+$R$ is a power series in the $x_i$ over $k$. In particular, \itemref{3.1} gives a surjective homomorphism
 $\pow k\longrightarrow R$ with $X_i\mapsto x_i$.
 
 \begin{introlemma}
@@ -99,9 +99,8 @@ $R\cong\pow k/I$ for some $n$ and some ideal $I$.
 
 This is the simplest form of Cohen's structure theorem~\cite{cohen}. In order to get the sharp statement, we must
 determine when $R$ has a coefficient field. When $R$ contains a field $k$, it always has a
-coefficient field (\itemref{2.3}), but this may be distinct from $k$ (\itemref{2.6}). In
-particular, $R$ has a coefficient field when $K$ has characteristic zero, since $R$ then contains
-$\Q$. Otherwise, when $R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, we replace $k$ above with a
+coefficient field (\itemref{2.3}), but this may be distinct from $k$ (\itemref{2.6}). In particular, $R$ \emph{always} has a coefficient field when $K$ has characteristic zero, since $R$
+then contains $\Q$ (Section~\ref{sec:5}). Otherwise, when $R$ contains no field, as for $\Zp$ and $\Z/p^n\Z$ with $n\ge2$, we replace $k$ above with a
 complete discrete valuation ring $(V,(p),K)$, where $p=\operatorname{char}K$; when $K$ is perfect, $V$ is the ring $W(K)$ of \emph{Witt vectors}.
 
 This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-structure-theorem/}{Literature
