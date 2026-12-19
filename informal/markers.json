@@ -2,8 +2,8 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-structure-theorem",
- "source_commit": "f206d20c6643b7a6e4053dd1fc64dde6f87298a7",
- "pdf_sha256": "5f9bc113f31cdce24ee500f0fdb32810a0d7f529ba2f3fdff547f9e4306522d9",
+ "source_commit": "fb8db31d8a18638dd7cac597da5571dfbff90ae1",
+ "pdf_sha256": "f6563f31e80eababa9a4b927097d7a0abe29e2503841198cb9c51fe84c8915d9",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
  "boxes_config": {
@@ -15,42 +15,11 @@
  "box_format": "[page, x, y, w, h]; page 1-based; fractions of the page from the top left",
  "entries": [
   {
-   "id": "1.5",
-   "kind": "lemma",
-   "label": "item:1.5",
-   "number": "1.5",
-   "section": "1",
-   "title": "$b^p$ defines a ring homomorphism",
-   "parts": [],
-   "decls": [
-    "Ideal.Quotient.powLift",
-    "Ideal.Quotient.powLift_mk"
-   ],
-   "boxes": [
-    [2, 0.112745, 0.626894, 0.77451, 0.038194]
-   ]
-  },
-  {
-   "id": "1.7",
+   "id": "1.2",
    "kind": "theorem",
-   "label": "item:1.7",
-   "number": "1.7",
+   "label": "item:1.2",
+   "number": "1.2",
    "section": "1",
-   "title": "Every extension of a perfect field is formally smooth",
-   "parts": [],
-   "decls": [
-    "TauCeti.formallySmooth_of_perfectField"
-   ],
-   "boxes": [
-    [2, 0.112745, 0.850063, 0.77451, 0.020202]
-   ]
-  },
-  {
-   "id": "2.2",
-   "kind": "theorem",
-   "label": "item:2.2",
-   "number": "2.2",
-   "section": "2",
    "title": "A coefficient field for a formally smooth residue field",
    "parts": [],
    "decls": [
@@ -59,22 +28,68 @@
     "TauCeti.eq_residueFieldSection"
    ],
    "boxes": [
-    [3, 0.112745, 0.686237, 0.77451, 0.054924]
+    [2, 0.112745, 0.226957, 0.77451, 0.054924]
    ]
   },
   {
-   "id": "2.3",
+   "id": "1.6",
+   "kind": "lemma",
+   "label": "item:1.6",
+   "number": "1.6",
+   "section": "1",
+   "title": "$b^p$ defines a ring homomorphism",
+   "parts": [],
+   "decls": [
+    "Ideal.Quotient.powLift",
+    "Ideal.Quotient.powLift_mk"
+   ],
+   "boxes": [
+    [3, 0.112745, 0.207071, 0.77451, 0.037879]
+   ]
+  },
+  {
+   "id": "1.8",
    "kind": "theorem",
-   "label": "item:2.3",
-   "number": "2.3",
-   "section": "2",
+   "label": "item:1.8",
+   "number": "1.8",
+   "section": "1",
+   "title": "Every extension of a perfect field is formally smooth",
+   "parts": [],
+   "decls": [
+    "TauCeti.formallySmooth_of_perfectField"
+   ],
+   "boxes": [
+    [3, 0.112745, 0.424242, 0.77451, 0.020202]
+   ]
+  },
+  {
+   "id": "1.10",
+   "kind": "theorem",
+   "label": "item:1.10",
+   "number": "1.10",
+   "section": "1",
    "title": "A complete local ring containing a field has a coefficient field",
    "parts": [],
    "decls": [
     "TauCeti.exists_residueFieldSection"
    ],
    "boxes": [
-    [4, 0.112745, 0.173927, 0.77451, 0.037879]
+    [4, 0.112745, 0.136048, 0.77451, 0.037879]
+   ]
+  },
+  {
+   "id": "2.1",
+   "kind": "theorem",
+   "label": "item:2.1",
+   "number": "2.1",
+   "section": "2",
+   "title": "A surjective ring homomorphism to a complete ring",
+   "parts": [],
+   "decls": [
+    "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
+   ],
+   "boxes": [
+    [5, 0.112745, 0.130997, 0.77451, 0.055556]
    ]
   },
   {
@@ -83,36 +98,21 @@
    "label": "item:3.1",
    "number": "3.1",
    "section": "3",
-   "title": "A surjective ring homomorphism to a complete ring",
-   "parts": [],
-   "decls": [
-    "MvPowerSeries.exists_surjective_ringHom_of_isAdicComplete"
-   ],
-   "boxes": [
-    [5, 0.112745, 0.135417, 0.77451, 0.055871]
-   ]
-  },
-  {
-   "id": "4.1",
-   "kind": "theorem",
-   "label": "item:4.1",
-   "number": "4.1",
-   "section": "4",
    "title": "A section and a surjective ring homomorphism",
    "parts": [],
    "decls": [
     "TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal"
    ],
    "boxes": [
-    [5, 0.112745, 0.650568, 0.77451, 0.055556]
+    [5, 0.112745, 0.656566, 0.77451, 0.055871]
    ]
   },
   {
-   "id": "4.2",
+   "id": "3.2",
    "kind": "theorem",
-   "label": "item:4.2",
-   "number": "4.2",
-   "section": "4",
+   "label": "item:3.2",
+   "number": "3.2",
+   "section": "3",
    "title": "The Cohen structure theorem for rings containing a field",
    "parts": [],
    "decls": [
@@ -130,7 +130,7 @@
    "number": "n1",
    "title": "Formal smoothness and infinitesimal lifting",
    "boxes": [
-    [1, 0.261257, 0.876578, 0.127998, 0.017045]
+    [1, 0.261257, 0.875473, 0.127998, 0.016888]
    ]
   },
   {
@@ -141,17 +141,18 @@
    "number": "n2",
    "title": "Formal unramifiedness and uniqueness of lifts",
    "boxes": [
-    [1, 0.726354, 0.876578, 0.155999, 0.017045]
+    [1, 0.726354, 0.875473, 0.155999, 0.016888]
    ]
   },
   {
-   "id": "notion:PerfectField",
-   "notion": "PerfectField",
-   "words": "\\emph{perfect}",
+   "id": "notion:IsAdicComplete",
+   "notion": "IsAdicComplete",
+   "words": "complete",
    "label": "notion:3",
    "number": "n3",
+   "title": "$I$-adically complete ring",
    "boxes": [
-    [2, 0.676348, 0.366477, 0.054467, 0.018624]
+    [2, 0.394413, 0.226957, 0.070052, 0.019571]
    ]
   },
   {
@@ -161,7 +162,7 @@
    "label": "notion:4",
    "number": "n4",
    "boxes": [
-    [3, 0.518175, 0.582229, 0.075285, 0.017519]
+    [2, 0.480324, 0.28851, 0.075225, 0.019255]
    ]
   },
   {
@@ -171,7 +172,7 @@
    "label": "notion:5",
    "number": "n5",
    "boxes": [
-    [3, 0.656478, 0.582229, 0.111737, 0.017519]
+    [2, 0.618387, 0.28851, 0.111677, 0.019255]
    ]
   },
   {
@@ -181,8 +182,7 @@
    "label": "notion:6",
    "number": "n6",
    "boxes": [
-    [3, 0.825287, 0.582229, 0.061968, 0.017519],
-    [3, 0.112745, 0.599747, 0.037581, 0.017361]
+    [2, 0.786955, 0.28851, 0.095397, 0.019255]
    ]
   },
   {
@@ -193,29 +193,28 @@
    "number": "n7",
    "title": "Residue map",
    "boxes": [
-    [3, 0.478907, 0.599747, 0.072183, 0.017361]
+    [2, 0.437635, 0.307765, 0.071445, 0.017361]
    ]
   },
   {
-   "id": "notion:IsAdicComplete",
-   "notion": "IsAdicComplete",
-   "words": "complete",
+   "id": "notion:PerfectField",
+   "notion": "PerfectField",
+   "words": "\\emph{perfect}",
    "label": "notion:8",
    "number": "n8",
-   "title": "$I$-adically complete ring",
    "boxes": [
-    [3, 0.394413, 0.686237, 0.070052, 0.019571]
+    [2, 0.676348, 0.770833, 0.054467, 0.018624]
    ]
   },
   {
    "id": "notion:MvPowerSeries",
    "notion": "MvPowerSeries",
-   "words": "power series ring",
+   "words": "power series",
    "label": "notion:9",
    "number": "n9",
    "title": "Power series ring",
    "boxes": [
-    [5, 0.166691, 0.109533, 0.133249, 0.022096]
+    [4, 0.571295, 0.88447, 0.096846, 0.019255]
    ]
   },
   {
