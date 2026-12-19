@@ -8,12 +8,12 @@
         "page": 2,
         "rect": [0.112745, 0.364583, 0.77451, 0.036932]
       },
-      "title": "The kernel at each stage has square zero",
+      "title": "The kernel at each stage satisfies $I^2=0$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
             [0.726522, 0.364583, 0.887255, 0.364583, 0.887255, 0.383207, 0.726522, 0.383207],
-            [0.112745, 0.383207, 0.704962, 0.383207, 0.704962, 0.401515, 0.112745, 0.401515]
+            [0.112745, 0.383207, 0.712212, 0.383207, 0.712212, 0.401515, 0.112745, 0.401515]
           ],
           "region": "proof-1.2-s02-kernel@p002"
         }
@@ -30,7 +30,7 @@
         "lines": [48, 51],
         "module": "Mathlib.RingTheory.Smooth.AdicCompletion"
       },
-      "title": "The kernel at each stage has square zero",
+      "title": "The kernel at each stage satisfies $I^2=0$",
       "role": "key",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
@@ -44,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly.",
+            "bookkeeping": "Lean proves that $I^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $I^2=0$, so that the definition of formal smoothness applies directly.",
             "conclusion": "The ideal $\\mathfrak m^n/\\mathfrak m^{n+1}$ of $R/\\mathfrak m^{n+1}$ is nilpotent.",
             "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
             "lines": [36, 52],
@@ -59,7 +59,7 @@
               },
               {
                 "lean": "J",
-                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$"
+                "math": "$I=\\mathfrak m^n/\\mathfrak m^{n+1}$"
               }
             ]
           },

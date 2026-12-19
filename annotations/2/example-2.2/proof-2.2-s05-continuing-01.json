@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.oneThirdDigit",
         "lines": [172, 174],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L172-L174",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -63,7 +63,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.three_mul_sum_oneThirdDigit",
         "lines": [178, 191],
@@ -79,7 +79,7 @@
           },
           "destination": {
             "fragment": "L178-L191",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -98,7 +98,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.SuccessiveApproximation.hasSum_oneThird",
         "lines": [196, 214],
@@ -114,7 +114,7 @@
           },
           "destination": {
             "fragment": "L196-L214",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/SuccessiveApproximation.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/SuccessiveApproximation.lean",
             "resolution": "exact"
           },
           "proof_context": {

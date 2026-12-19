@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.241247, 0.268624, 0.40429, 0.020676]
+        "rect": [0.241247, 0.322917, 0.40429, 0.020833]
       },
       "title": "The completion of a localization",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.241247, 0.268624, 0.645537, 0.268624, 0.645537, 0.2893, 0.241247, 0.2893]
+            [0.241247, 0.322917, 0.645537, 0.322917, 0.645537, 0.34375, 0.241247, 0.34375]
           ],
           "region": "proof-5.2-s01-ring@p009"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.primeIdeal",
         "lines": [106, 107],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L106-L107",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.Loc",
         "lines": [123, 124],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L123-L124",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -98,7 +98,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.RingC",
         "lines": [127, 128],
@@ -114,7 +114,7 @@
           },
           "destination": {
             "fragment": "L127-L128",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {

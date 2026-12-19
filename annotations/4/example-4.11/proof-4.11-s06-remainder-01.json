@@ -1,22 +1,22 @@
 {
-  "id": "proof-4.10-s06-remainder",
+  "id": "proof-4.11-s06-remainder",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.750316, 0.77451, 0.059343]
+        "rect": [0.112745, 0.847854, 0.77451, 0.059343]
       },
       "title": "The remainder and its image",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.861087, 0.750316, 0.887255, 0.750316, 0.887255, 0.770202, 0.861087, 0.770202],
-            [0.112745, 0.770202, 0.887255, 0.770202, 0.887255, 0.788668, 0.112745, 0.788668],
-            [0.112745, 0.788668, 0.30718, 0.788668, 0.30718, 0.809659, 0.112745, 0.809659]
+            [0.861087, 0.847854, 0.887255, 0.847854, 0.887255, 0.86774, 0.861087, 0.86774],
+            [0.112745, 0.86774, 0.887255, 0.86774, 0.887255, 0.886364, 0.112745, 0.886364],
+            [0.112745, 0.886364, 0.30718, 0.886364, 0.30718, 0.907197, 0.112745, 0.907197]
           ],
-          "region": "proof-4.10-s06-remainder@p008"
+          "region": "proof-4.11-s06-remainder@p008"
         }
       }
     }
@@ -25,7 +25,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_sub_mem_span",
         "lines": [332, 343],
@@ -36,12 +36,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s06-remainder-1",
+            "id": "proof-4.11-s06-remainder-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L332-L343",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

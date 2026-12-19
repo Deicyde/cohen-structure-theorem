@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.Cusp.phi_toX",
         "lines": [390, 395],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L390-L395",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -60,7 +60,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.Cusp.eq_zero_of_phi_eq_zero",
         "lines": [399, 414],
@@ -76,7 +76,7 @@
           },
           "destination": {
             "fragment": "L399-L414",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/Cusp.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/Cusp.lean",
             "resolution": "exact"
           },
           "proof_context": {

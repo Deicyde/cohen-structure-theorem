@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PolynomialLifts.exists_lift",
         "lines": [49, 52],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L49-L52",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PolynomialLifts.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PolynomialLifts.lean",
             "resolution": "exact"
           },
           "proof_context": {

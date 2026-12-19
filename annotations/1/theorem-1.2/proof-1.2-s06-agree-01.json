@@ -45,7 +45,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from ideals of square zero. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$.",
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from the case of Definition 1.1. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$.",
             "conclusion": "The maps to $R/\\mathfrak m^n$ induced by $s$ and $t$ are equal.",
             "declaration": "Algebra.FormallyUnramified.ext_of_iInf",
             "lines": [162, 184],

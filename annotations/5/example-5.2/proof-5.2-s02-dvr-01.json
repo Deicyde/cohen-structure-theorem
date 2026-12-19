@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.112745, 0.268624, 0.77451, 0.037878]
+        "rect": [0.112745, 0.322917, 0.77451, 0.038036]
       },
       "title": "A complete discrete valuation ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.650044, 0.268624, 0.887255, 0.268624, 0.887255, 0.2893, 0.650044, 0.2893],
-            [0.112745, 0.289299, 0.511603, 0.289299, 0.511603, 0.306502, 0.112745, 0.306502]
+            [0.650044, 0.322917, 0.887255, 0.322917, 0.887255, 0.34375, 0.650044, 0.34375],
+            [0.112745, 0.34375, 0.511603, 0.34375, 0.511603, 0.360953, 0.112745, 0.360953]
           ],
           "region": "proof-5.2-s02-dvr@p009"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.maximalIdeal_ringC",
         "lines": [140, 142],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L140-L142",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.isDiscreteValuationRing_ringC",
         "lines": [162, 165],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L162-L165",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -94,7 +94,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.residueFieldEquiv",
         "lines": [198, 199],
@@ -110,7 +110,7 @@
           },
           "destination": {
             "fragment": "L198-L199",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -129,7 +129,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.isCompleteDVR_ringC",
         "lines": [216, 221],
@@ -145,7 +145,7 @@
           },
           "destination": {
             "fragment": "L216-L221",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/CompletedLocalization.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/CompletedLocalization.lean",
             "resolution": "exact"
           },
           "proof_context": {

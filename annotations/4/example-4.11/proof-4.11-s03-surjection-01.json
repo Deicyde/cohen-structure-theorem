@@ -1,21 +1,21 @@
 {
-  "id": "proof-4.10-s03-surjection",
+  "id": "proof-4.11-s03-surjection",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.714015, 0.77451, 0.0363]
+        "rect": [0.112745, 0.811711, 0.77451, 0.036143]
       },
       "title": "A surjection from the power series ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.644231, 0.714015, 0.887255, 0.714015, 0.887255, 0.731376, 0.644231, 0.731376],
-            [0.112745, 0.731376, 0.510069, 0.731376, 0.510069, 0.750315, 0.112745, 0.750315]
+            [0.638315, 0.811711, 0.887255, 0.811711, 0.887255, 0.829072, 0.638315, 0.829072],
+            [0.112745, 0.829072, 0.510069, 0.829072, 0.510069, 0.847854, 0.112745, 0.847854]
           ],
-          "region": "proof-4.10-s03-surjection@p008"
+          "region": "proof-4.11-s03-surjection@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_surjection",
         "lines": [258, 269],
@@ -35,16 +35,16 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s03-surjection-1",
+            "id": "proof-4.11-s03-surjection-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L258-L269",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Lean applies Theorem 2.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 4.9 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$.",
+            "bookkeeping": "Lean applies Theorem 2.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 4.10 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$.",
             "conclusion": "There is a surjection $\\varphi:\\mathbb Z_p[[X]]\\to R$ with $X\\mapsto\\sqrt p$ that is the identity on $\\mathbb Z_p$.",
             "declaration": "CohenExamples.RamifiedExtension.exists_surjection",
             "lines": [258, 269],

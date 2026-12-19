@@ -1,20 +1,20 @@
 {
-  "id": "proof-4.10-s01-ring",
+  "id": "proof-4.11-s01-ring",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.252942, 0.692551, 0.612477, 0.021465]
+        "rect": [0.252942, 0.790088, 0.612477, 0.021622]
       },
       "title": "The ring $R$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.252942, 0.692551, 0.865419, 0.692551, 0.865419, 0.714016, 0.252942, 0.714016]
+            [0.252942, 0.790088, 0.865419, 0.790088, 0.865419, 0.81171, 0.252942, 0.81171]
           ],
-          "region": "proof-4.10-s01-ring@p008"
+          "region": "proof-4.11-s01-ring@p008"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.PadicIntSqrt",
         "lines": [54, 55],
@@ -34,12 +34,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s01-ring-1",
+            "id": "proof-4.11-s01-ring-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L54-L55",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -67,7 +67,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.exists_eq_add_mul",
         "lines": [72, 85],
@@ -78,12 +78,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s01-ring-2",
+            "id": "proof-4.11-s01-ring-2",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L72-L85",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -102,7 +102,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.eq_zero_of_add_mul_eq_zero",
         "lines": [89, 101],
@@ -113,12 +113,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s01-ring-3",
+            "id": "proof-4.11-s01-ring-3",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L89-L101",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

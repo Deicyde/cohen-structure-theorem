@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.161301, 0.306503, 0.583974, 0.016256]
+        "rect": [0.161301, 0.360953, 0.583974, 0.016256]
       },
       "title": "The substitution on the localization",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.161301, 0.306503, 0.745275, 0.306503, 0.745275, 0.322759, 0.161301, 0.322759]
+            [0.161301, 0.360953, 0.745275, 0.360953, 0.745275, 0.377209, 0.161301, 0.377209]
           ],
           "region": "proof-5.2-s05-localization@p009"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.substPoly",
         "lines": [235, 236],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L235-L236",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.isUnit_substPoly",
         "lines": [248, 250],
@@ -74,7 +74,7 @@
           },
           "destination": {
             "fragment": "L248-L250",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -93,7 +93,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.substLoc",
         "lines": [253, 254],
@@ -109,7 +109,7 @@
           },
           "destination": {
             "fragment": "L253-L254",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -5,17 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 9,
-        "rect": [0.112745, 0.879735, 0.774509, 0.0363]
+        "page": 10,
+        "rect": [0.226157, 0.109375, 0.615976, 0.018939]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.225643, 0.879735, 0.887254, 0.879735, 0.887254, 0.896938, 0.225643, 0.896938],
-            [0.112745, 0.896938, 0.579474, 0.896938, 0.579474, 0.916035, 0.112745, 0.916035]
+            [0.226157, 0.109375, 0.842133, 0.109375, 0.842133, 0.128314, 0.226157, 0.128314]
           ],
-          "region": "proof-5.4-s04-evaluate@p009"
+          "region": "proof-5.4-s04-evaluate@p010"
         }
       }
     }
@@ -135,8 +134,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [9],
-        "printed": [9]
+        "physical": [10],
+        "printed": [10]
       },
       "proof": {
         "kind": "chain",

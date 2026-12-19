@@ -1,0 +1,148 @@
+{
+  "id": "proof-4.8-s01-bijection",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.398674, 0.77451, 0.038036]
+      },
+      "title": "The bijection",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.248452, 0.398674, 0.887255, 0.398674, 0.887255, 0.417771, 0.248452, 0.417771],
+            [0.112745, 0.417771, 0.668517, 0.417771, 0.668517, 0.43671, 0.112745, 0.43671]
+          ],
+          "region": "proof-4.8-s01-bijection@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.ofTilt",
+        "lines": [75, 76],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "The homomorphism $\\theta\\circ W(h)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s01-bijection-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L75-L76",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean assumes that $p$ is not a unit of $B$, `Fact ¬IsUnit (p : B)`, as Mathlib does for Fontaine\\'s map. This only excludes $B=0$.",
+            "conclusion": "A ring homomorphism $h:S\\to B^\\flat$ gives $\\theta\\circ W(h):W(S)\\to B$, where $\\theta$ is Fontaine\\'s map.",
+            "declaration": "CohenExamples.WittAdjunction.ofTilt",
+            "lines": [75, 76],
+            "notation": [
+              {
+                "lean": "PreTilt B p",
+                "math": "$B^\\flat$"
+              },
+              {
+                "lean": "fontaineTheta B p",
+                "math": "$\\theta$"
+              },
+              {
+                "lean": "WittVector.map h",
+                "math": "$W(h)$"
+              },
+              {
+                "lean": "𝕎 S",
+                "math": "$W(S)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 75,
+            "text": "noncomputable def ofTilt (h : S →+* PreTilt B p) : 𝕎 S →+* B :=\n  (fontaineTheta B p).comp (WittVector.map h)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.homEquiv",
+        "lines": [146, 153],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "The bijection",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s01-bijection-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L146-L153",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "A bijection with a named inverse is an `Equiv` in Lean. The two fields `left_inv` and `right_inv` are the two sentences of the proof.",
+            "conclusion": "If $S$ is a perfect $\\mathbb F_p$-algebra and $B$ is complete for $(p)$, then $h\\mapsto\\theta\\circ W(h)$ is a bijection from the ring homomorphisms $S\\to B^\\flat$ to the ring homomorphisms $W(S)\\to B$. Its inverse sends $g$ to $f^\\flat$, where $f:S\\to B/pB$ is the reduction of $g$ modulo $p$.",
+            "declaration": "CohenExamples.WittAdjunction.homEquiv",
+            "lines": [146, 153],
+            "notation": [
+              {
+                "lean": "toFun := ofTilt",
+                "math": "$h\\mapsto\\theta\\circ W(h)$"
+              },
+              {
+                "lean": "invFun g := flatHom (modP g)",
+                "math": "$g\\mapsto f^\\flat$"
+              },
+              {
+                "lean": "[CharP S p] [PerfectRing S p]",
+                "math": "$S$ is a perfect $\\mathbb F_p$-algebra"
+              },
+              {
+                "lean": "[IsAdicComplete (span {(p : B)}) B]",
+                "math": "$B$ is complete for $(p)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 146,
+            "text": "noncomputable def homEquiv : (S →+* PreTilt B p) ≃ (𝕎 S →+* B) where\n  toFun := ofTilt\n  invFun g := flatHom (modP g)\n  left_inv h := by\n    change flatHom (modP (ofTilt h)) = h\n    rw [modP_ofTilt]\n    exact (Perfection.lift p S (ModP B p)).apply_symm_apply h\n  right_inv := ofTilt_flatHom_modP"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The homomorphism $\\theta\\circ W(h)$, and then the bijection $h\\mapsto\\theta\\circ W(h)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

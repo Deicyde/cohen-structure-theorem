@@ -1,21 +1,21 @@
 {
-  "id": "proof-4.8-s03-digits",
+  "id": "proof-4.9-s03-digits",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.486742, 0.77451, 0.033302]
+        "rect": [0.112745, 0.584438, 0.77451, 0.033144]
       },
       "title": "The expansions differ from digit expansions",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.28681, 0.486742, 0.887255, 0.486742, 0.887255, 0.503945, 0.28681, 0.503945],
-            [0.112745, 0.503946, 0.392922, 0.503946, 0.392922, 0.520044, 0.112745, 0.520044]
+            [0.28681, 0.584438, 0.887255, 0.584438, 0.887255, 0.601483, 0.28681, 0.601483],
+            [0.112745, 0.601484, 0.392922, 0.601484, 0.392922, 0.617582, 0.112745, 0.617582]
           ],
-          "region": "proof-4.8-s03-digits@p008"
+          "region": "proof-4.9-s03-digits@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PadicWitt.teichmullerRep_natCast_ne",
         "lines": [49, 58],
@@ -35,12 +35,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.8-s03-digits-1",
+            "id": "proof-4.9-s03-digits-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L49-L58",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PadicWitt.teichmullerRep_ne_digit",
         "lines": [64, 68],
@@ -75,12 +75,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.8-s03-digits-2",
+            "id": "proof-4.9-s03-digits-2",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L64-L68",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {

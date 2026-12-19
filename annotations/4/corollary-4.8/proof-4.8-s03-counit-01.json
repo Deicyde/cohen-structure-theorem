@@ -1,0 +1,83 @@
+{
+  "id": "proof-4.8-s03-counit",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.417771, 0.77451, 0.037406]
+      },
+      "title": "The counit is Fontaine's map",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.833923, 0.417771, 0.887255, 0.417771, 0.887255, 0.43671, 0.833923, 0.43671],
+            [0.112745, 0.436711, 0.620713, 0.436711, 0.620713, 0.455177, 0.112745, 0.455177]
+          ],
+          "region": "proof-4.8-s03-counit@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.ofTilt_id",
+        "lines": [92, 93],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "The counit is Fontaine's map",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s03-counit-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L92-L93",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Lean states the adjunction through the bijection of the first sentence and its naturality in $S$ and in $B$. It does not bundle the perfect $\\mathbb F_p$-algebras and the rings that are complete for $(p)$ into categories.",
+            "conclusion": "The bijection sends the identity of $B^\\flat$ to $\\theta$. So the counit of the adjunction is Fontaine\\'s map $\\theta:W(B^\\flat)\\to B$.",
+            "declaration": "CohenExamples.WittAdjunction.ofTilt_id",
+            "lines": [92, 93],
+            "notation": [
+              {
+                "lean": "RingHom.id (PreTilt B p)",
+                "math": "The identity of $B^\\flat$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 92,
+            "text": "theorem ofTilt_id : ofTilt (RingHom.id (PreTilt B p)) = fontaineTheta B p := by\n  rw [ofTilt, WittVector.map_id, RingHom.comp_id]"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

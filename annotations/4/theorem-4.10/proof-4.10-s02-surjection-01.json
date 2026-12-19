@@ -1,21 +1,21 @@
 {
-  "id": "proof-4.9-s02-surjection",
+  "id": "proof-4.10-s02-surjection",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.583333, 0.77451, 0.03851]
+        "rect": [0.112745, 0.680871, 0.77451, 0.03851]
       },
       "title": "A surjection from power series over the Witt vectors",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.654962, 0.583333, 0.887255, 0.583333, 0.887255, 0.600694, 0.654962, 0.600694],
-            [0.112745, 0.600694, 0.737938, 0.600694, 0.737938, 0.621843, 0.112745, 0.621843]
+            [0.768945, 0.680871, 0.887255, 0.680871, 0.887255, 0.698232, 0.768945, 0.698232],
+            [0.112745, 0.698232, 0.855011, 0.698232, 0.855011, 0.719381, 0.112745, 0.719381]
           ],
-          "region": "proof-4.9-s02-surjection@p008"
+          "region": "proof-4.10-s02-surjection@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
         "lines": [55, 59],
@@ -35,12 +35,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.9-s02-surjection-1",
+            "id": "proof-4.10-s02-surjection-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L55-L59",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PerfectResidueField.lean",
             "resolution": "exact"
           },
           "proof_context": {

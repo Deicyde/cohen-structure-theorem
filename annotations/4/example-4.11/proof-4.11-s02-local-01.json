@@ -1,21 +1,21 @@
 {
-  "id": "proof-4.10-s02-local",
+  "id": "proof-4.11-s02-local",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.692551, 0.77451, 0.038825]
+        "rect": [0.112745, 0.790088, 0.77451, 0.038984]
       },
       "title": "A complete local ring with residue field of $p$ elements",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.870989, 0.692551, 0.887255, 0.692551, 0.887255, 0.714016, 0.870989, 0.714016],
-            [0.112745, 0.714015, 0.636449, 0.714015, 0.636449, 0.731376, 0.112745, 0.731376]
+            [0.870989, 0.790088, 0.887255, 0.790088, 0.887255, 0.81171, 0.870989, 0.81171],
+            [0.112745, 0.811711, 0.631898, 0.811711, 0.631898, 0.829072, 0.112745, 0.829072]
           ],
-          "region": "proof-4.10-s02-local@p008"
+          "region": "proof-4.11-s02-local@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.isLocalRing",
         "lines": [151, 154],
@@ -35,12 +35,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s02-local-1",
+            "id": "proof-4.11-s02-local-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L151-L154",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.isAdicComplete",
         "lines": [198, 234],
@@ -70,12 +70,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s02-local-2",
+            "id": "proof-4.11-s02-local-2",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L198-L234",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -94,7 +94,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.maximalIdeal_eq",
         "lines": [157, 160],
@@ -105,12 +105,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s02-local-3",
+            "id": "proof-4.11-s02-local-3",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L157-L160",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -129,7 +129,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.residueFieldEquiv",
         "lines": [163, 165],
@@ -140,12 +140,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s02-local-4",
+            "id": "proof-4.11-s02-local-4",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L163-L165",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

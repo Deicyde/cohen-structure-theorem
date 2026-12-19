@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.51457, 0.289299, 0.150144, 0.017203]
+        "rect": [0.51457, 0.34375, 0.150144, 0.017203]
       },
       "title": "The power series ring over $C$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.51457, 0.289299, 0.664714, 0.289299, 0.664714, 0.306502, 0.51457, 0.306502]
+            [0.51457, 0.34375, 0.664714, 0.34375, 0.664714, 0.360953, 0.51457, 0.360953]
           ],
           "region": "proof-5.2-s03-power-series@p009"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.RingR",
         "lines": [213, 214],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L213-L214",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {

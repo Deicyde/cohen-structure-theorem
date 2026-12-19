@@ -1,0 +1,165 @@
+{
+  "id": "proof-4.8-s02-natural",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.672024, 0.417771, 0.156325, 0.018939]
+      },
+      "title": "The bijection is natural",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.672024, 0.417771, 0.828349, 0.417771, 0.828349, 0.43671, 0.672024, 0.43671]
+          ],
+          "region": "proof-4.8-s02-natural@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.ofTilt_comp",
+        "lines": [86, 88],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "Naturality in $S$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s02-natural-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L86-L88",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For a ring homomorphism $u:S'\\to S$, we have $\\theta\\circ W(h\\circ u)=(\\theta\\circ W(h))\\circ W(u)$, as $W$ is a functor.",
+            "declaration": "CohenExamples.WittAdjunction.ofTilt_comp",
+            "lines": [86, 88],
+            "notation": [
+              {
+                "lean": "WittVector.map u",
+                "math": "$W(u)$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 86,
+            "text": "theorem ofTilt_comp {S' : Type*} [CommRing S'] (h : S →+* PreTilt B p) (u : S' →+* S) :\n    ofTilt (h.comp u) = (ofTilt h).comp (WittVector.map u) :=\n  RingHom.ext fun _ ↦ congrArg (fontaineTheta B p) (WittVector.ext fun _ ↦ rfl)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.tiltMap",
+        "lines": [165, 166],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "Tilting is a functor",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s02-natural-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L165-L166",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "A ring homomorphism $v:B\\to B'$ induces $v^\\flat:B^\\flat\\to B'^\\flat$, term by term on sequences.",
+            "declaration": "CohenExamples.WittAdjunction.tiltMap",
+            "lines": [165, 166],
+            "notation": [
+              {
+                "lean": "tiltMap v",
+                "math": "$v^\\flat$"
+              },
+              {
+                "lean": "modPMap v",
+                "math": "$B/pB\\to B'/pB'$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 165,
+            "text": "noncomputable def tiltMap (v : B →+* B') : PreTilt B p →+* PreTilt B' p :=\n  Perfection.map p (modPMap v)"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+        "lines": [174, 175],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "Naturality in $B$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s02-natural-3",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L174-L175",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For a ring homomorphism $v:B\\to B'$ of rings that are complete for $(p)$, we have $v\\circ\\theta\\circ W(h)=\\theta\\circ W(v^\\flat\\circ h)$.",
+            "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+            "lines": [174, 179],
+            "notation": [
+              {
+                "lean": "tiltMap v",
+                "math": "$v^\\flat$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 174,
+            "text": "theorem comp_ofTilt (v : B →+* B') (h : S →+* PreTilt B p) :\n    v.comp (ofTilt h) = ofTilt ((tiltMap v).comp h) := by"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "The bijection commutes with composition by $W(u)$ on the side of $S$, and with composition by $v$ and $v^\\flat$ on the side of $B$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

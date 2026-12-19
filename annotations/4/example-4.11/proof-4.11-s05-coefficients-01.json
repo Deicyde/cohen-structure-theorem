@@ -1,20 +1,20 @@
 {
-  "id": "proof-4.10-s05-coefficients",
+  "id": "proof-4.11-s05-coefficients",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.511242, 0.750316, 0.344564, 0.019886]
+        "rect": [0.511242, 0.847854, 0.344564, 0.019886]
       },
       "title": "The coefficients of $G$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.511242, 0.750316, 0.855806, 0.750316, 0.855806, 0.770202, 0.511242, 0.770202]
+            [0.511242, 0.847854, 0.855806, 0.847854, 0.855806, 0.86774, 0.511242, 0.86774]
           ],
-          "region": "proof-4.10-s05-coefficients@p008"
+          "region": "proof-4.11-s05-coefficients@p008"
         }
       }
     }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.quotientSeries",
         "lines": [294, 295],
@@ -34,12 +34,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s05-coefficients-1",
+            "id": "proof-4.11-s05-coefficients-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L294-L295",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -58,7 +58,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.RamifiedExtension.summable_mul_pow",
         "lines": [272, 277],
@@ -69,12 +69,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.10-s05-coefficients-2",
+            "id": "proof-4.11-s05-coefficients-2",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L272-L277",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/RamifiedExtension.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/RamifiedExtension.lean",
             "resolution": "exact"
           },
           "proof_context": {

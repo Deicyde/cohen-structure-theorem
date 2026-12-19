@@ -1,22 +1,22 @@
 {
-  "id": "proof-4.9-s04-evaluate",
+  "id": "proof-4.10-s04-evaluate",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.627841, 0.77451, 0.05524]
+        "rect": [0.112745, 0.725379, 0.77451, 0.05524]
       },
       "title": "Evaluate power series at the generators",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.775365, 0.627841, 0.887255, 0.627841, 0.887255, 0.646149, 0.775365, 0.646149],
-            [0.112745, 0.646149, 0.887255, 0.646149, 0.887255, 0.663668, 0.112745, 0.663668],
-            [0.112745, 0.663668, 0.35787, 0.663668, 0.35787, 0.683081, 0.112745, 0.683081]
+            [0.775365, 0.725379, 0.887255, 0.725379, 0.887255, 0.743687, 0.775365, 0.743687],
+            [0.112745, 0.743687, 0.887255, 0.743687, 0.887255, 0.761206, 0.112745, 0.761206],
+            [0.112745, 0.761206, 0.35787, 0.761206, 0.35787, 0.780619, 0.112745, 0.780619]
           ],
-          "region": "proof-4.9-s04-evaluate@p008"
+          "region": "proof-4.10-s04-evaluate@p008"
         }
       }
     }
@@ -25,7 +25,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PerfectResidueField.exists_surjective",
         "lines": [55, 62],
@@ -36,12 +36,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.9-s04-evaluate-1",
+            "id": "proof-4.10-s04-evaluate-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L55-L62",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PerfectResidueField.lean",
             "resolution": "exact"
           },
           "proof_context": {

@@ -1,22 +1,22 @@
 {
-  "id": "proof-4.9-s01-section",
+  "id": "proof-4.10-s01-section",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.547348, 0.77451, 0.053346]
+        "rect": [0.112745, 0.644886, 0.77451, 0.053346]
       },
       "title": "A unique homomorphism from the Witt vectors",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.629695, 0.547348, 0.887255, 0.547348, 0.887255, 0.566919, 0.629695, 0.566919],
-            [0.112745, 0.566919, 0.887255, 0.566919, 0.887255, 0.583333, 0.112745, 0.583333],
-            [0.112745, 0.583333, 0.650888, 0.583333, 0.650888, 0.600694, 0.112745, 0.600694]
+            [0.661043, 0.644886, 0.887255, 0.644886, 0.887255, 0.664457, 0.661043, 0.664457],
+            [0.112745, 0.664457, 0.887255, 0.664457, 0.887255, 0.680871, 0.112745, 0.680871],
+            [0.112745, 0.680871, 0.763486, 0.680871, 0.763486, 0.698232, 0.112745, 0.698232]
           ],
-          "region": "proof-4.9-s01-section@p008"
+          "region": "proof-4.10-s01-section@p008"
         }
       }
     }
@@ -25,7 +25,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PerfectResidueField.existsUnique_section",
         "lines": [45, 46],
@@ -36,12 +36,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.9-s01-section-1",
+            "id": "proof-4.10-s01-section-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L45-L46",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PerfectResidueField.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PerfectResidueField.lean",
             "resolution": "exact"
           },
           "proof_context": {

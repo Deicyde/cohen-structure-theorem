@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.112745, 0.322759, 0.77451, 0.036773]
+        "rect": [0.112745, 0.37721, 0.77451, 0.036615]
       },
       "title": "Another coefficient ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.75839, 0.322759, 0.887255, 0.322759, 0.887255, 0.340594, 0.75839, 0.340594],
-            [0.112745, 0.340593, 0.276446, 0.340593, 0.276446, 0.359532, 0.112745, 0.359532]
+            [0.75839, 0.37721, 0.887255, 0.37721, 0.887255, 0.394887, 0.75839, 0.394887],
+            [0.112745, 0.394886, 0.276446, 0.394886, 0.276446, 0.413825, 0.112745, 0.413825]
           ],
           "region": "proof-5.2-s07-another@p009"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.isCoefficientRing_range_sigma",
         "lines": [354, 355],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L354-L355",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.range_sigma_ne_range_C",
         "lines": [386, 388],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L386-L388",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {

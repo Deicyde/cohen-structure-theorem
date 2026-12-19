@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.153461, 0.785038, 0.728892, 0.018782]
+        "rect": [0.153461, 0.854167, 0.728892, 0.018624]
       },
       "title": "The surjection when the ring contains a field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.153461, 0.785038, 0.882353, 0.785038, 0.882353, 0.80382, 0.153461, 0.80382]
+            [0.153461, 0.854167, 0.882353, 0.854167, 0.882353, 0.872791, 0.153461, 0.872791]
           ],
           "region": "proof-5.4-s01-field@p009"
         }

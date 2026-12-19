@@ -12,7 +12,7 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.710235, 0.383207, 0.887255, 0.383207, 0.887255, 0.401515, 0.710235, 0.401515],
+            [0.714956, 0.383207, 0.887255, 0.383207, 0.887255, 0.401515, 0.714956, 0.401515],
             [0.112745, 0.401515, 0.457381, 0.401515, 0.457381, 0.420454, 0.112745, 0.420454]
           ],
           "region": "proof-1.2-s03-lift@p002"
@@ -44,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$. `FormallySmooth.lift` lifts along any nilpotent ideal; Mathlib reduces this to ideals of square zero by induction. Here $J$ itself has square zero.",
+            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $I$, which Lean calls `J`. `FormallySmooth.lift` lifts along any nilpotent ideal, and Mathlib reduces this by induction to the case of Definition 1.1. Here $I^2=0$ already.",
             "conclusion": "Formal smoothness lifts $s_n$ from $R/\\mathfrak m^n$ to $R/\\mathfrak m^{n+1}$.",
             "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
             "lines": [36, 52],

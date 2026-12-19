@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.388852, 0.368056, 0.403402, 0.018939]
+        "rect": [0.388852, 0.368056, 0.403402, 0.019255]
       },
       "title": "The limit of the lifts",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.388852, 0.368056, 0.792254, 0.368056, 0.792254, 0.386995, 0.388852, 0.386995]
+            [0.388852, 0.368056, 0.792254, 0.368056, 0.792254, 0.387311, 0.388852, 0.387311]
           ],
           "region": "proof-4.7-s08-limit@p008"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.factorPowSucc_comp_liftPow",
         "lines": [249, 265],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L249-L265",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -59,7 +59,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.lift",
         "lines": [270, 271],
@@ -75,7 +75,7 @@
           },
           "destination": {
             "fragment": "L270-L271",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -94,7 +94,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.mk_comp_lift",
         "lines": [274, 280],
@@ -110,7 +110,7 @@
           },
           "destination": {
             "fragment": "L274-L280",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {

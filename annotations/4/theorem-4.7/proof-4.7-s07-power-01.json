@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.35101, 0.77451, 0.035985]
+        "rect": [0.112745, 0.35101, 0.77451, 0.036301]
       },
       "title": "A lift to $W(S)\\longrightarrow B/I^m$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
             [0.339936, 0.35101, 0.887255, 0.35101, 0.887255, 0.368055, 0.339936, 0.368055],
-            [0.112745, 0.368056, 0.38338, 0.368056, 0.38338, 0.386995, 0.112745, 0.386995]
+            [0.112745, 0.368056, 0.38338, 0.368056, 0.38338, 0.387311, 0.112745, 0.387311]
           ],
           "region": "proof-4.7-s07-power@p008"
         }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.isAdicComplete_span_p",
         "lines": [78, 81],
@@ -40,7 +40,7 @@
           },
           "destination": {
             "fragment": "L78-L81",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -60,7 +60,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.liftPow",
         "lines": [239, 240],
@@ -76,7 +76,7 @@
           },
           "destination": {
             "fragment": "L239-L240",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -95,7 +95,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.WittUniversal.reduce_liftPow",
         "lines": [243, 246],
@@ -111,7 +111,7 @@
           },
           "destination": {
             "fragment": "L243-L246",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/WittUniversal.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittUniversal.lean",
             "resolution": "exact"
           },
           "proof_context": {

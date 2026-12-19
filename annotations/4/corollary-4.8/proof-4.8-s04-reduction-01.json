@@ -1,0 +1,127 @@
+{
+  "id": "proof-4.8-s04-reduction",
+  "kind": "proof_step",
+  "relation": "closeMatch",
+  "subject": [
+    {
+      "location": {
+        "page": 8,
+        "rect": [0.112745, 0.462753, 0.77451, 0.038036]
+      },
+      "title": "The reduction determines $h$",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "quads": [
+            [0.171048, 0.462753, 0.887255, 0.462753, 0.887255, 0.481692, 0.171048, 0.481692],
+            [0.112745, 0.481692, 0.194559, 0.481692, 0.194559, 0.500789, 0.112745, 0.500789]
+          ],
+          "region": "proof-4.8-s04-reduction@p008"
+        }
+      }
+    }
+  ],
+  "object": [
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.mk_ofTilt",
+        "lines": [79, 82],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "The reduction of $\\theta\\circ W(h)$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s04-reduction-1",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L79-L82",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "conclusion": "For $x\\in W(S)$ with class $a\\in S$ modulo $p$, the element $\\theta(W(h)(x))$ reduces to $h(a)_0$ modulo $p$.",
+            "declaration": "CohenExamples.WittAdjunction.mk_ofTilt",
+            "lines": [79, 82],
+            "notation": [
+              {
+                "lean": "PreTilt.coeff 0",
+                "math": "$c\\mapsto c_0$"
+              },
+              {
+                "lean": "constantCoeff",
+                "math": "The reduction $W(S)\\to S$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 79,
+            "text": "theorem mk_ofTilt (h : S →+* PreTilt B p) (x : 𝕎 S) :\n    Ideal.Quotient.mk (span {(p : B)}) (ofTilt h x) = PreTilt.coeff 0 (h (constantCoeff x)) := by\n  rw [ofTilt, RingHom.comp_apply, mk_fontaineTheta, WittVector.map_coeff]\n  rfl"
+          }
+        }
+      }
+    },
+    {
+      "type": "lean",
+      "uri": "https://github.com/Deicyde/cohen-examples",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
+      "location": {
+        "declaration": "CohenExamples.WittAdjunction.modP_ofTilt",
+        "lines": [131, 134],
+        "module": "CohenExamples.WittAdjunction"
+      },
+      "title": "As a homomorphism from $S$",
+      "role": "key",
+      "extensions": {
+        "org.mathlib-initiative.formal-companion.overlay": {
+          "declaration": {
+            "id": "proof-4.8-s04-reduction-2",
+            "kind": "proof_step"
+          },
+          "destination": {
+            "fragment": "L131-L134",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/WittAdjunction.lean",
+            "resolution": "exact"
+          },
+          "proof_context": {
+            "bookkeeping": "Proposition 4.6 is used in the field `left_inv` of `homEquiv`, through Mathlib\\'s `Perfection.lift`.",
+            "conclusion": "So the homomorphism $S\\to B/pB$ that $\\theta\\circ W(h)$ induces modulo $p$ is $h$ followed by $c\\mapsto c_0$. By Proposition 4.6, this determines $h$.",
+            "declaration": "CohenExamples.WittAdjunction.modP_ofTilt",
+            "lines": [131, 134],
+            "notation": [
+              {
+                "lean": "modP g",
+                "math": "The homomorphism that $g$ induces modulo $p$"
+              }
+            ]
+          },
+          "snippet": {
+            "line": 131,
+            "text": "theorem modP_ofTilt (h : S →+* PreTilt B p) : modP (ofTilt h) = (PreTilt.coeff 0).comp h := by\n  refine RingHom.ext fun a ↦ ?_\n  obtain ⟨x, rfl⟩ := constantCoeff_surjective p a\n  exact (RingHom.congr_fun (modP_comp_constantCoeff (ofTilt h)) x).trans (mk_ofTilt h x)"
+          }
+        }
+      }
+    }
+  ],
+  "extensions": {
+    "org.mathlib-initiative.formal-companion.overlay": {
+      "locator": {
+        "physical": [8],
+        "printed": [8]
+      },
+      "proof": {
+        "kind": "chain",
+        "summary": "Compute the reduction on elements, then as a homomorphism from $S=W(S)/pW(S)$."
+      },
+      "provenance": {
+        "actor": "agent",
+        "confirmed_by_human": false,
+        "method": "agent_annotation"
+      }
+    }
+  }
+}

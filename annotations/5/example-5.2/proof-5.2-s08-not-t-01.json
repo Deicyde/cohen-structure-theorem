@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 9,
-        "rect": [0.281918, 0.340593, 0.550061, 0.018939]
+        "rect": [0.281918, 0.394886, 0.550061, 0.018939]
       },
       "title": "It does not contain $t$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.281918, 0.340593, 0.831979, 0.340593, 0.831979, 0.359532, 0.281918, 0.359532]
+            [0.281918, 0.394886, 0.831979, 0.394886, 0.831979, 0.413825, 0.281918, 0.413825]
           ],
           "region": "proof-5.2-s08-not-t@p009"
         }
@@ -23,7 +23,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.TwoCoefficientRings.C_t_notMem_range_sigma",
         "lines": [358, 383],
@@ -39,7 +39,7 @@
           },
           "destination": {
             "fragment": "L358-L383",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/TwoCoefficientRings.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/TwoCoefficientRings.lean",
             "resolution": "exact"
           },
           "proof_context": {

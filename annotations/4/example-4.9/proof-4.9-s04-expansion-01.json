@@ -1,21 +1,21 @@
 {
-  "id": "proof-4.8-s04-expansion",
+  "id": "proof-4.9-s04-expansion",
   "kind": "proof_step",
   "relation": "closeMatch",
   "subject": [
     {
       "location": {
         "page": 8,
-        "rect": [0.112745, 0.503946, 0.77451, 0.036142]
+        "rect": [0.112745, 0.601484, 0.77451, 0.036458]
       },
       "title": "The expansion of $2$ in the $5$-adic integers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.398361, 0.503946, 0.887255, 0.503946, 0.887255, 0.520044, 0.398361, 0.520044],
-            [0.112745, 0.520044, 0.651295, 0.520044, 0.651295, 0.540088, 0.112745, 0.540088]
+            [0.398361, 0.601484, 0.887255, 0.601484, 0.887255, 0.617582, 0.398361, 0.617582],
+            [0.112745, 0.617582, 0.651295, 0.617582, 0.651295, 0.637942, 0.112745, 0.637942]
           ],
-          "region": "proof-4.8-s04-expansion@p008"
+          "region": "proof-4.9-s04-expansion@p008"
         }
       }
     }
@@ -24,7 +24,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PadicWitt.toZModPow_teichmullerRep",
         "lines": [79, 99],
@@ -35,12 +35,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.8-s04-expansion-1",
+            "id": "proof-4.9-s04-expansion-1",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L79-L99",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {
@@ -64,7 +64,7 @@
     {
       "type": "lean",
       "uri": "https://github.com/Deicyde/cohen-examples",
-      "version": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418",
+      "version": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88",
       "location": {
         "declaration": "CohenExamples.PadicWitt.two_teichmuller_expansion",
         "lines": [105, 111],
@@ -75,12 +75,12 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "declaration": {
-            "id": "proof-4.8-s04-expansion-2",
+            "id": "proof-4.9-s04-expansion-2",
             "kind": "proof_step"
           },
           "destination": {
             "fragment": "L105-L111",
-            "href": "https://github.com/Deicyde/cohen-examples/blob/15b9acf264d40c554fd09bbc3b5fb9d112a6f418/CohenExamples/PadicWitt.lean",
+            "href": "https://github.com/Deicyde/cohen-examples/blob/57a8944b0d4ba5650b5c79ec54d4006f3c425c88/CohenExamples/PadicWitt.lean",
             "resolution": "exact"
           },
           "proof_context": {
