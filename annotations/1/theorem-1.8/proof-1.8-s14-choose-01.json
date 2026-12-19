@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.356977, 0.779987, 0.198773, 0.017045]
+        "rect": [0.356977, 0.780145, 0.198773, 0.017045]
       },
       "title": "Lift the value at the new element",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.356977, 0.779987, 0.55575, 0.779987, 0.55575, 0.797032, 0.356977, 0.797032]
+            [0.356977, 0.780145, 0.55575, 0.780145, 0.55575, 0.79719, 0.356977, 0.79719]
           ],
           "region": "proof-1.8-s14-choose@p003"
         }

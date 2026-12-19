@@ -12,9 +12,9 @@
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.571701, 0.090278, 0.887255, 0.090278, 0.887255, 0.110007, 0.571701, 0.110007],
-            [0.112745, 0.110006, 0.887255, 0.110006, 0.887255, 0.126578, 0.112745, 0.126578],
-            [0.112745, 0.126578, 0.887255, 0.126578, 0.887255, 0.144255, 0.112745, 0.144255],
+            [0.55766, 0.090278, 0.887255, 0.090278, 0.887255, 0.110164, 0.55766, 0.110164],
+            [0.112745, 0.110164, 0.887255, 0.110164, 0.887255, 0.126894, 0.112745, 0.126894],
+            [0.112745, 0.126894, 0.887255, 0.126894, 0.887255, 0.144255, 0.112745, 0.144255],
             [0.112745, 0.144255, 0.720299, 0.144255, 0.720299, 0.162563, 0.112745, 0.162563]
           ],
           "region": "proof-4.7-s01-lift@p008"
@@ -47,7 +47,7 @@
           },
           "proof_context": {
             "bookkeeping": "The reduction $W(S)\\to S$ modulo $p$ is the first coordinate of a Witt vector, `constantCoeff`. The hypothesis `CharP S p` says that $p=0$ in $S$ and $S\\ne0$.",
-            "conclusion": "If $S$ is a perfect ring in which $p=0$ and $B$ is complete for an ideal $I$ containing $p$, then every ring homomorphism $f:S\\to B/I$ has exactly one lift $g:W(S)\\to B$: the composite of $g$ with $B\\to B/I$ is $f$ composed with the reduction $W(S)\\to S$.",
+            "conclusion": "If $S$ is a perfect $\\mathbb F_p$-algebra and $B$ is complete for an ideal $I$ containing $p$, then every ring homomorphism $f:S\\to B/I$ has exactly one lift $g:W(S)\\to B$: the composite of $g$ with $B\\to B/I$ is $f$ composed with the reduction $W(S)\\to S$.",
             "declaration": "CohenExamples.WittUniversal.existsUnique_lift",
             "lines": [288, 307],
             "notation": [
@@ -69,7 +69,7 @@
               },
               {
                 "lean": "[CharP S p] [PerfectRing S p]",
-                "math": "$S$ is perfect and $p=0$ in $S$"
+                "math": "$S$ is a perfect $\\mathbb F_p$-algebra"
               },
               {
                 "lean": "[IsAdicComplete I B]",

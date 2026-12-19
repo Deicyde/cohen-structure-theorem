@@ -6,15 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.112745, 0.704545, 0.77451, 0.05745]
+        "rect": [0.614188, 0.692235, 0.268165, 0.019097]
       },
       "title": "The tilt of a ring",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.649191, 0.704545, 0.887255, 0.704545, 0.887255, 0.723484, 0.649191, 0.723484],
-            [0.112745, 0.723485, 0.887255, 0.723485, 0.887255, 0.743529, 0.112745, 0.743529],
-            [0.112745, 0.743529, 0.214854, 0.743529, 0.214854, 0.761995, 0.112745, 0.761995]
+            [0.614188, 0.692235, 0.882353, 0.692235, 0.882353, 0.711332, 0.614188, 0.711332]
           ],
           "region": "proof-4.6-s01-tilt@p007"
         }
@@ -45,8 +43,8 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "The instances after this definition make it a perfect ring in which $p=0$. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring.",
-            "conclusion": "The tilt of $O$ is the set of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
+            "bookkeeping": "The instances after this definition make it a perfect $\\mathbb F_p$-algebra. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring.",
+            "conclusion": "The tilt of $O$ is the perfection of $O/pO$, the ring of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
             "declaration": "PreTilt",
             "lines": [623, 624],
             "notation": [
@@ -61,6 +59,10 @@
               {
                 "lean": "PreTilt O p",
                 "math": "$B^\\flat$"
+              },
+              {
+                "lean": "Perfection (ModP O p) p",
+                "math": "$(B/pB)^{\\mathrm{perf}}$"
               }
             ]
           },

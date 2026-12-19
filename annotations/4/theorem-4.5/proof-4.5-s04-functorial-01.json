@@ -6,14 +6,14 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.112745, 0.546875, 0.77451, 0.036458]
+        "rect": [0.112745, 0.544981, 0.77451, 0.036458]
       },
       "title": "Witt vectors are functorial",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.272235, 0.546875, 0.887255, 0.546875, 0.887255, 0.564078, 0.272235, 0.564078],
-            [0.112745, 0.564078, 0.630295, 0.564078, 0.630295, 0.583333, 0.112745, 0.583333]
+            [0.4398, 0.544981, 0.887255, 0.544981, 0.887255, 0.562342, 0.4398, 0.562342],
+            [0.112745, 0.562342, 0.850774, 0.562342, 0.850774, 0.581439, 0.112745, 0.581439]
           ],
           "region": "proof-4.5-s04-functorial@p007"
         }
@@ -44,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Mathlib defines `map f` for every ring homomorphism $f$, by applying $f$ to each entry of a Witt vector. Here `teichmuller p r` is the Witt vector $(r,0,0,\\dots)$. For a perfect ring it is the representative $[r]$ of the text: it reduces to $r$, and it is the $p^n$-th power of $(r^{1/p^n},0,0,\\dots)$ for every $n$.",
+            "bookkeeping": "Mathlib defines `map f` for every ring homomorphism $f$, by applying $f$ to each entry of a Witt vector. Here `teichmuller p r` is the Witt vector $(r,0,0,\\dots)$. For a perfect $\\mathbb F_p$-algebra it is the representative $[r]$ of the text: it reduces to $r$, and it is the $p^n$-th power of $(r^{1/p^n},0,0,\\dots)$ for every $n$.",
             "conclusion": "The map induced by $f$ sends the Teichmüller representative of $r$ to that of $f(r)$.",
             "declaration": "WittVector.map_teichmuller",
             "lines": [119, 120],

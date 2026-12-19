@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.434079, 0.581755, 0.251918, 0.020202]
+        "rect": [0.392534, 0.581755, 0.253002, 0.020202]
       },
       "title": "The powers of the maximal ideal intersect in zero",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.434079, 0.581755, 0.685997, 0.581755, 0.685997, 0.601957, 0.434079, 0.601957]
+            [0.392534, 0.581755, 0.645536, 0.581755, 0.645536, 0.601957, 0.392534, 0.601957]
           ],
           "region": "proof-1.2-s07-intersection@p002"
         }

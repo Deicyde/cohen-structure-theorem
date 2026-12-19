@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.191882, 0.249211, 0.453622, 0.018308]
+        "rect": [0.191882, 0.268466, 0.453622, 0.018308]
       },
       "title": "The representative is a limit of powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.191882, 0.249211, 0.645504, 0.249211, 0.645504, 0.267519, 0.191882, 0.267519]
+            [0.191882, 0.268466, 0.645504, 0.268466, 0.645504, 0.286774, 0.191882, 0.286774]
           ],
           "region": "proof-4.3-s02-limit@p007"
         }

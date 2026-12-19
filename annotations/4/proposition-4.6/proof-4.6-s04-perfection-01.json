@@ -6,15 +6,14 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.112745, 0.761995, 0.77451, 0.056502]
+        "rect": [0.112745, 0.79577, 0.77451, 0.040089]
       },
       "title": "Maps from a perfect ring into the tilt",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.641088, 0.761995, 0.887255, 0.761995, 0.887255, 0.780934, 0.641088, 0.780934],
-            [0.112745, 0.780934, 0.887255, 0.780934, 0.887255, 0.797664, 0.112745, 0.797664],
-            [0.112745, 0.797664, 0.376655, 0.797664, 0.376655, 0.818497, 0.112745, 0.818497]
+            [0.153461, 0.79577, 0.887255, 0.79577, 0.887255, 0.815183, 0.153461, 0.815183],
+            [0.112745, 0.815183, 0.882353, 0.815183, 0.882353, 0.835859, 0.112745, 0.835859]
           ],
           "region": "proof-4.6-s04-perfection@p007"
         }
@@ -45,14 +44,14 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect ring $S$ of the text. The tilt of $B$ is the perfection of $B/pB$.",
-            "conclusion": "For a perfect ring $S$ in which $p=0$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
+            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect $\\mathbb F_p$-algebra $S$ of the text. The tilt of $B$ is the perfection of $B/pB$.",
+            "conclusion": "For a perfect $\\mathbb F_p$-algebra $S$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
             "declaration": "Perfection.lift",
             "lines": [319, 335],
             "notation": [
               {
                 "lean": "R",
-                "math": "The perfect ring $S$"
+                "math": "The perfect $\\mathbb F_p$-algebra $S$"
               },
               {
                 "lean": "S",

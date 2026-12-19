@@ -6,15 +6,14 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.112745, 0.790088, 0.77451, 0.054451]
+        "rect": [0.112745, 0.830177, 0.77451, 0.035511]
       },
       "title": "The powers of the lifts converge",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.796028, 0.790088, 0.887255, 0.790088, 0.887255, 0.808554, 0.796028, 0.808554],
-            [0.112745, 0.808554, 0.887255, 0.808554, 0.887255, 0.826546, 0.112745, 0.826546],
-            [0.112745, 0.826547, 0.192538, 0.826547, 0.192538, 0.844539, 0.112745, 0.844539]
+            [0.153461, 0.830177, 0.887255, 0.830177, 0.887255, 0.850221, 0.153461, 0.850221],
+            [0.112745, 0.850221, 0.283644, 0.850221, 0.283644, 0.865688, 0.112745, 0.865688]
           ],
           "region": "proof-4.2-s01-limit@p006"
         }
@@ -45,7 +44,7 @@
             "resolution": "exact"
           },
           "proof_context": {
-            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`.",
+            "bookkeeping": "`Perfection (R ⧸ I) p` is the perfection $(R/I)^{\\mathrm{perf}}$, the ring of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`.",
             "conclusion": "For every $n$ and every $y$ that reduces to $c_n$, the element $c^\\sharp$ is congruent to $y^{p^n}$ modulo $I^{n+1}$.",
             "declaration": "Perfection.teichmuller_sModEq",
             "lines": [110, 113],

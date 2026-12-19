@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.302667, 0.529987, 0.258747, 0.016888]
+        "rect": [0.482805, 0.528409, 0.254571, 0.016572]
       },
       "title": "The prime is not a zero divisor",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.302667, 0.529987, 0.561414, 0.529987, 0.561414, 0.546875, 0.302667, 0.546875]
+            [0.482805, 0.528409, 0.737376, 0.528409, 0.737376, 0.544981, 0.482805, 0.544981]
           ],
           "region": "proof-4.5-s01-torsion@p007"
         }
@@ -50,7 +50,7 @@
             "notation": [
               {
                 "lean": "k",
-                "math": "The perfect ring $S$"
+                "math": "The perfect $\\mathbb F_p$-algebra $S$"
               },
               {
                 "lean": "𝕎 k",

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.115196, 0.285354, 0.192391, 0.017361]
+        "rect": [0.115196, 0.304451, 0.199209, 0.017519]
       },
       "title": "The square of the representative of $2$",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.115196, 0.285354, 0.307587, 0.285354, 0.307587, 0.302715, 0.115196, 0.302715]
+            [0.115196, 0.304451, 0.314405, 0.304451, 0.314405, 0.32197, 0.115196, 0.32197]
           ],
           "region": "proof-4.3-s05-square@p007"
         }

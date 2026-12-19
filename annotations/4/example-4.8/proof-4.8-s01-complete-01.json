@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.24215, 0.432134, 0.640203, 0.019886]
+        "rect": [0.24215, 0.467172, 0.640203, 0.019571]
       },
       "title": "The $p$-adic integers have the properties of Witt vectors",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.24215, 0.432134, 0.882353, 0.432134, 0.882353, 0.45202, 0.24215, 0.45202]
+            [0.24215, 0.467172, 0.882353, 0.467172, 0.882353, 0.486743, 0.24215, 0.486743]
           ],
           "region": "proof-4.8-s01-complete@p008"
         }

@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 6,
-        "rect": [0.372733, 0.227904, 0.50962, 0.01673]
+        "rect": [0.372733, 0.228535, 0.50962, 0.01673]
       },
       "title": "The powers of the maximal ideal",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.372733, 0.227904, 0.882353, 0.227904, 0.882353, 0.244634, 0.372733, 0.244634]
+            [0.372733, 0.228535, 0.882353, 0.228535, 0.882353, 0.245265, 0.372733, 0.245265]
           ],
           "region": "proof-3.3-s04-powers@p006"
         }

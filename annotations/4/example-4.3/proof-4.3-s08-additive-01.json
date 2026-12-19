@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 7,
-        "rect": [0.470515, 0.320707, 0.411838, 0.019255]
+        "rect": [0.410185, 0.339962, 0.411997, 0.019255]
       },
       "title": "The representatives are not additive",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.470515, 0.320707, 0.882353, 0.320707, 0.882353, 0.339962, 0.470515, 0.339962]
+            [0.410185, 0.339962, 0.822182, 0.339962, 0.822182, 0.359217, 0.410185, 0.359217]
           ],
           "region": "proof-4.3-s08-additive@p007"
         }
