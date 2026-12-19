@@ -1,7 +1,9 @@
 % !TEX root = ../main.tex
-If $I$ is an ideal of square zero in a ring $B$, one step of Newton's method lifts a root $\bar b$ of a polynomial $P$ in $B/I$ to a root in $B$, provided that $P'(\bar b)$ is a
-unit. When, more generally, do homomorphisms of algebras lift along such ideals, and when are the
-lifts unique?
+Let $I$ be an ideal of a ring $B$ with $I^2=0$, and let $b\in B$ be a root of a polynomial $P\in B[X]$
+modulo $I$, so that $P(b)\in I$. For $h\in I$ we have $h^2=0$, and hence $P(b+h)=P(b)+P'(b)h$. If
+$P'(b)$ is a unit, then this is zero for $h=-P(b)/P'(b)$, which lies in $I$. In other words, one step of Newton's
+method, replacing $b$ by $b-P(b)/P'(b)$, lifts the root from $B/I$ to a root in $B$. When, more
+generally, do homomorphisms of algebras lift along such ideals, and when are the lifts unique?
 
 \begin{textresult}{definition}{1.1}{Formally smooth and formally unramified algebras}
 Let $A$ be an $R$-algebra. For an $R$-algebra $B$ and an ideal $I\subseteq B$ with $I^2=0$,
@@ -49,8 +51,8 @@ sections.
 \begin{proofpassage}{1.2-successive}{Proof}{Successive lifting}
 We build a section one quotient $R/\fm^n$ at a time.
 \proofstep{1.2-s01-start}{Start from the identity}{Start with $s_1=\id_K$.}
-\proofstep{1.2-s02-kernel}{The kernel at each stage has square zero}{For $n\ge1$, the ideal
-${\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has square zero, because $2n\ge n+1$,}
+\proofstep{1.2-s02-kernel}{The kernel at each stage satisfies $I^2=0$}{For $n\ge1$, the ideal
+${I=\fm^n/\fm^{n+1}=\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ satisfies $I^2=0$, because $2n\ge n+1$,}
 \proofstep{1.2-s03-lift}{Lift to the next quotient}{so formal smoothness lifts $s_n$ to a $k$-algebra
 homomorphism $s_{n+1}$:}
 \begin{diagram}
@@ -92,7 +94,7 @@ $b_j$, the lift is not unique.}
 
 \begin{examplesresult}{example}{1.4}{Not formally smooth}
 \proofstep{1.4-s01-statement}{Not formally smooth}{By contrast, the
-algebra $A=R[X]/(X^2)$ is not formally smooth over $R$.} \proofstep{1.4-s02-extension}{A square-zero extension of the algebra}{Indeed, let $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.4-s03-square-zero}{The ideal has square zero and quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.4-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
+algebra $A=R[X]/(X^2)$ is not formally smooth over $R$.} \proofstep{1.4-s02-extension}{An extension of the algebra by an ideal with $I^2=0$}{Indeed, let $B=R[X]/(X^3)$ and $I=(X^2)/(X^3)$,} \proofstep{1.4-s03-square-zero}{The ideal satisfies $I^2=0$ and has quotient $A$}{so that $I^2=0$ and $B/I=A$.} \proofstep{1.4-s04-lift}{A lift of the identity}{A lift $g$ of $\id_A$ would send
 the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.4-s05-form}{The lift of the class of $X$}{so $b$ would be the class of $X+cX^2$ for some $c\in R$,}
 \proofstep{1.4-s06-square}{The square of the lift is zero}{with $b^2=g(x^2)=0$.} \proofstep{1.4-s07-compute}{Compute the square}{But $b^2$ is the class of $X^2+2cX^3+c^2X^4$, that is, of $X^2$,} \proofstep{1.4-s08-nonzero}{The class of $X^2$ is not zero}{which is not
 zero in $B$.}

@@ -177,44 +177,60 @@ $W(S)\longrightarrow B/I^m$.}
 $g$.}
 \end{proofpassage}
 
+\begin{examplesresult}{corollary}{4.8}{Witt vectors are left adjoint to tilting}
+\proofstep{4.8-s01-bijection}{The bijection}{Let $S$ be a perfect $\Fp$-algebra, and let $B$ be a
+ring that is complete for the ideal $(p)$. Then $h\mapsto\theta\circ W(h)$ is a bijection
+$\Hom(S,B^\flat)\longrightarrow\Hom(W(S),B)$,}
+\proofstep{4.8-s02-natural}{The bijection is natural}{natural in $S$ and $B$.}
+\proofstep{4.8-s03-counit}{The counit is Fontaine's map}{In the language of categories, $W$ is left
+adjoint to tilting, with counit $\theta$.}
+\end{examplesresult}
+
+\begin{proofpassage}{4.8-adjoint}{Proof}{The universal property for the ideal $(p)$}
+\proofstep{4.8-s04-reduction}{The reduction determines $h$}{Modulo $p$, the homomorphism
+$\theta\circ W(h)$ induces $a\mapsto h(a)_0$, which determines $h$ by \itemref{4.6}.}
+\proofstep{4.8-s05-lift}{Every homomorphism is such a lift}{Conversely, if
+$g:W(S)\longrightarrow B$ induces $f:S\longrightarrow B/pB$ modulo $p$, then
+$g=\theta\circ W(f^\flat)$ by the uniqueness in \itemref{4.7}.}
+\proofstep{4.8-s06-unique}{Naturality in $B$}{Naturality in $B$ follows from the same uniqueness.}
+\end{proofpassage}
+
 By \itemref{4.7}, the first three properties in \itemref{4.5} determine $W(S)$ up to isomorphism,
 as the lift of $\id_S$ to another such ring preserves Teichmüller expansions and is thus
-bijective. For $I=(p)$, the theorem and \itemref{4.6} give a bijection
-$\Hom(W(S),B)\cong\Hom(S,B^\flat)$, natural in $S$ and $B$. In the language
-of categories, $W$ is left adjoint to tilting, with counit $\theta$.
+bijective.
 
-\begin{examplesresult}{example}{4.8}{The $p$-adic integers}
-\proofstep{4.8-s01-complete}{The $p$-adic integers have the properties of Witt vectors}{The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.}
-\proofstep{4.8-s02-padic}{Witt vectors of the prime field}{Hence $W(\Fp)\cong\Zp$.} \proofstep{4.8-s03-digits}{The expansions differ from digit expansions}{For $p>2$, the
+\begin{examplesresult}{example}{4.9}{The $p$-adic integers}
+\proofstep{4.9-s01-complete}{The $p$-adic integers have the properties of Witt vectors}{The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.}
+\proofstep{4.9-s02-padic}{Witt vectors of the prime field}{Hence $W(\Fp)\cong\Zp$.} \proofstep{4.9-s03-digits}{The expansions differ from digit expansions}{For $p>2$, the
 Teichmüller expansion of a $p$-adic integer is usually not its expansion in the digits
-$0,\dots,p-1$.} \proofstep{4.8-s04-expansion}{The expansion of $2$ in the $5$-adic integers}{By \itemref{4.3},
+$0,\dots,p-1$.} \proofstep{4.9-s04-expansion}{The expansion of $2$ in the $5$-adic integers}{By \itemref{4.3},
 in $\Z_5$ we have $2-[2]\equiv-55\pmod{125}$, and continuing as after \itemref{4.5} gives
 $2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.}
 \end{examplesresult}
 
-\named\begin{examplesresult}{theorem}{4.9}{The structure theorem for a perfect residue field}
-\proofstep{4.9-s01-section}{A unique homomorphism from the Witt vectors}{Let $(R,\fm,K)$ be a
+\named\begin{examplesresult}{theorem}{4.10}{The structure theorem for a perfect residue field}
+\proofstep{4.10-s01-section}{A unique homomorphism from the Witt vectors}{Let $(R,\fm,K)$ be a
 complete local ring such that $K$ is perfect of characteristic $p$, and let $x_1,\dots,x_n$
 generate $\fm$. Then there is a unique ring homomorphism $s:W(K)\longrightarrow R$ that induces
-the identity of $K$,} \proofstep{4.9-s02-surjection}{A surjection from power series over the Witt
+the identity of $K$,} \proofstep{4.10-s02-surjection}{A surjection from power series over the Witt
 vectors}{and there is a surjective ring homomorphism $\varphi:\pow{W(K)}\longrightarrow R$ with
 $\varphi|_{W(K)}=s$ and $\varphi(X_i)=x_i$.}
 \end{examplesresult}
 
-\begin{proofpassage}{4.9-present}{Proof}{The universal property and evaluation}
-\proofstep{4.9-s03-universal}{Apply the universal property}{Since $p\in\fm$, \itemref{4.7} with
-$S=K$, $B=R$, $I=\fm$ and $f=\id_K$ gives $s$.} \proofstep{4.9-s04-evaluate}{Evaluate power
+\begin{proofpassage}{4.10-present}{Proof}{The universal property and evaluation}
+\proofstep{4.10-s03-universal}{Apply the universal property}{Since $p\in\fm$, \itemref{4.7} with
+$S=K$, $B=R$, $I=\fm$ and $f=\id_K$ gives $s$.} \proofstep{4.10-s04-evaluate}{Evaluate power
 series at the generators}{Its composite with the residue map is the reduction
 $W(K)\longrightarrow K$, which is surjective, so \itemref{2.1} with $A=W(K)$ and $I=\fm$ gives
 $\varphi$.}
 \end{proofpassage}
 
-\begin{examplesresult}{example}{4.10}{A ramified extension of the $p$-adic integers}
-\proofstep{4.10-s01-ring}{The ring $R$}{We end with an example in which $p\in\fm^2$. Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{4.10-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field
-$\Fp$.} \proofstep{4.10-s03-surjection}{A surjection from the power series ring}{As $W(\Fp)\cong\Zp$, \itemref{4.9} gives a surjection
-$\varphi:\ps\Zp X\longrightarrow R$ with $X\mapsto\sqrt p$.} \proofstep{4.10-s04-replace}{Replace the square of the variable by $p$}{As in \itemref{3.3}, replacing $X^2$ by $p$ in every monomial
-changes a series $\sum_ja_jX^j$ by $(X^2-p)G$;} \proofstep{4.10-s05-coefficients}{The coefficients of $G$}{the
-coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$.} \proofstep{4.10-s06-remainder}{The remainder and its image}{So every series is congruent modulo
+\begin{examplesresult}{example}{4.11}{A ramified extension of the $p$-adic integers}
+\proofstep{4.11-s01-ring}{The ring $R$}{We end with an example in which $p\in\fm^2$. Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{4.11-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field
+$\Fp$.} \proofstep{4.11-s03-surjection}{A surjection from the power series ring}{As $W(\Fp)\cong\Zp$, \itemref{4.10} gives a surjection
+$\varphi:\ps\Zp X\longrightarrow R$ with $X\mapsto\sqrt p$.} \proofstep{4.11-s04-replace}{Replace the square of the variable by $p$}{As in \itemref{3.3}, replacing $X^2$ by $p$ in every monomial
+changes a series $\sum_ja_jX^j$ by $(X^2-p)G$;} \proofstep{4.11-s05-coefficients}{The coefficients of $G$}{the
+coefficient of $X^d$ in $G$ is $\sum_{i\ge0}a_{d+2+2i}\,p^i$.} \proofstep{4.11-s06-remainder}{The remainder and its image}{So every series is congruent modulo
 $X^2-p$ to some $a+bX$ with $a,b\in\Zp$, and $\varphi(a+bX)=a+b\sqrt p$ is zero only if $a=b=0$.}
-\proofstep{4.10-s07-presentation}{The presentation of $R$}{Hence $R\cong\ps\Zp X/(X^2-p)$.}
+\proofstep{4.11-s07-presentation}{The presentation of $R$}{Hence $R\cong\ps\Zp X/(X^2-p)$.}
 \end{examplesresult}

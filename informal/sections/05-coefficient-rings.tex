@@ -1,6 +1,5 @@
 % !TEX root = ../main.tex
-It remains to treat residue fields that are not perfect. Witt vectors exist for every field, but
-$W(K)/pW(K)\cong K$ only when $K$ is perfect, so \itemref{4.9} no longer applies. Let $(R,\fm,K)$ be
+It remains to treat residue fields that are not perfect. Let $(R,\fm,K)$ be
 a complete local ring, and let $p$ be the characteristic of $K$. For $p>0$, a
 complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$ takes the place of
 $W(K)$, and the successive lifting of \itemref{1.2} maps it to $R$. For the proofs we omit, see Hochster's
@@ -13,10 +12,10 @@ ring with maximal ideal $V\cap\fm=pV$.}
 \end{stacksresult}
 
 Coefficient rings come in three kinds. Since $V$ is complete, every nonzero element of $V$ is
-a unit times a power of $p$. If $R$ contains a field, then $p=0$ in $R$, so $V$ is a field,
-and the coefficient rings of $R$ are its coefficient fields. If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
+a unit times a power of $p$. If $R$ contains a field, then $p=0$ in $R$, and $V$ is a coefficient
+field. If $p$ is not nilpotent in $R$, then $V$ is a complete discrete
 valuation ring with maximal ideal $(p)$, like $\Zp$ in $\ps\Zp X$ or in $\Zp[\sqrt p]$. Otherwise the only
-ideals of $V$ are the $(p^i)$, as in $\Z/p^2\Z$, which is its own coefficient ring.
+ideals of $V$ are the $(p^i)$, as for $V=R=\Z/p^2\Z$.
 
 \begin{examplesresult}{example}{5.2}{Two coefficient rings}
 \proofstep{5.2-s01-ring}{The completion of a localization}{Let $C$ be the completion of the localization $\Z[t]_{(p)}$,}
@@ -57,18 +56,20 @@ with $C/p^nC$ in place of $K$ at step $n$:
 \end{tikzpicture}
 \end{diagram}
 \proofstep{5.3-s04-lift}{Lift through the powers of the maximal ideal}{Since $p\in\fm$, the ring
-$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and ${\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)}$ has
-square zero, so formal smoothness provides the dashed arrow. The $s_n$ then define a ring homomorphism
+$R/\fm^{n+1}$ is an algebra over $\Z/p^{n+1}\Z$, and ${\ker(R/\fm^{n+1}\longrightarrow R/\fm^n)^2=0}$,
+so formal smoothness gives the dashed arrow. The $s_n$ define a ring homomorphism
 ${s:C\longrightarrow R}$ that induces the identity of $K$.}
-\proofstep{5.3-s05-image}{The image is a coefficient ring}{Here $\ker s$ is $0$ or $(p^n)$, and
-$s(C)$, which is isomorphic to $C$ or to $C/p^nC$, is a coefficient ring of $R$.}
+\proofstep{5.3-s05-image}{The image is a coefficient ring}{Its kernel is $0$ or $(p^n)$, so
+$s(C)\cong C/\ker s$ is a coefficient ring of $R$.}
 \end{proofpassage}
 
-The ring $C$ is determined by $K$ up to isomorphism. Indeed, if $C'$ is another such ring, the
-sketch gives ${s:C\longrightarrow C'}$, which is injective, and surjective because $C'=s(C)+pC'$ and
-$C$ is complete. As a subring of $R$, however, a coefficient ring need not be unique
-(\itemref{5.2}). It is unique when $K$ is perfect and $p>0$, since it is then the image of the
-lift of $\id_K$ to $W(K)$ in \itemref{4.7}.
+The ring $C$ is determined by $K$ up to isomorphism. For another such ring $C'$, the
+sketch gives ${s:C\longrightarrow C'}$. It is injective, because $\ker s$ is $0$ or $(p^n)$, and
+$p^n\ne0$ in $C'$. It is surjective, because by \itemref{2.1} with $A=C$ and
+$I=(p)$, every element of $C'$ is a sum $\sum_is(a_i)p^i$ with $a_i\in C$, which is
+$s(\sum_ia_ip^i)$ as $C$ is complete. As a subring of $R$, however, a coefficient ring need not be
+unique (\itemref{5.2}), unless $K$ is perfect and $p>0$, when it is the image of the lift of
+$\id_K$ in \itemref{4.7}.
 
 \named\begin{stacksresult}{theorem}{5.4}{The Cohen structure theorem}
 \proofstep{5.4-s03-quotient}{A quotient of a power series ring}{Let $(R,\fm,K)$ be a complete local
@@ -79,17 +80,16 @@ variables over a field or over a complete discrete valuation ring.}
 contains a field, there is a surjective homomorphism $\pow K\longrightarrow R$ with
 $X_i\mapsto x_i$.}
 \item[\textbullet] \proofstep{5.4-s02-ring}{The surjection from power series over a discrete valuation ring}{Otherwise
-$p>0$, and such a surjection exists from $\pow C$, where $C$ is the complete discrete valuation
-ring with maximal ideal $(p)$ and residue field $K$; it maps $C$ onto a coefficient ring of $R$.}
+such a surjection exists from $\pow C$, where $C$ is the complete discrete valuation
+ring with maximal ideal $(p)$ and residue field $K$; it maps $C$ onto a coefficient ring.}
 \end{parts}
 \end{stacksresult}
 
 \begin{proofpassage}{5.4-present}{Proof}{Evaluation at the generators}
 The first case is \itemref{3.1}. For the second, let $s:C\longrightarrow R$ be as in the sketch
 of \itemref{5.3}.
-\proofstep{5.4-s04-evaluate}{Evaluate power series at the generators}{Its composite with the
-residue map is the reduction $C\longrightarrow K$, which is surjective, so \itemref{2.1} with $A=C$
-and $I=\fm$ gives the surjection $\varphi$.}
+\proofstep{5.4-s04-evaluate}{Evaluate power series at the generators}{Then $C\longrightarrow R/\fm$
+is surjective, so \itemref{2.1} with $A=C$ and $I=\fm$ applies.}
 \end{proofpassage}
 
 A Noetherian local ring $(R,\fm,K)$ is \emph{regular} if $\dim R$ elements generate $\fm$; it is
@@ -115,7 +115,7 @@ $p\equiv\sum_it_iX_i$. So it is regular, hence a domain, and its surjection onto
 
 If $p\notin\fm^2$, then $p$ can
 be one of the $x_i$, and omitting its variable gives $R\cong\ps C{X_1,\dots,X_{d-1}}$, as for
-$R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$, where $g=p-X^2$ (\itemref{4.10}). By
+$R=\ps\Zp X$; but $p\in\fm^2$ for $R=\Zp[\sqrt p]$, where $g=p-X^2$ (\itemref{4.11}). By
 \itemref{5.4}, every complete Noetherian local ring is a quotient of a complete regular local ring.
 
 Finally, recall that by Noether normalization a finitely generated algebra over a field $k$ is a
@@ -139,4 +139,4 @@ $A$, $\dim A=d$, so the map onto $A$ is injective, as in \itemref{5.5}.
 \end{proofpassage}
 
 For example, the cusp $\ps K{X,Y}/(Y^2-X^3)$ of \itemref{3.3} is free with basis $1,Y$ over
-$\ps KX$, and the ring $\ps\Zp X/(X^2-p)$ of \itemref{4.10} is free with basis $1,X$ over $\Zp$.
+$\ps KX$, and the ring $\ps\Zp X/(X^2-p)$ of \itemref{4.11} is free with basis $1,X$ over $\Zp$.

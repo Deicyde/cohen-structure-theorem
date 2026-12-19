@@ -467,7 +467,7 @@ the grammar. Section 4 no longer sets "mixed characteristic" in italics, since
 the introduction defines it.
 
 In version 41 the author asked "Why are theorem 5.7 and 5.9 untagged?" (now
-4.7 and 4.9) and then "Please fix that". No library that the paper links to
+4.7 and 4.10) and then "Please fix that". No library that the paper links to
 states them, so the repository of examples now proves both
 (`WittUniversal.lean`, `PerfectResidueField.lean`, tag v4), and every sentence
 of their statements and sketches links there. The Lean follows the sketch of
@@ -476,8 +476,9 @@ modulo $I^{n+1}+pB$ the map $a\mapsto c^\sharp$ is defined by its formula
 $y^{p^n}$; the notes of the steps say so. The statement of 4.7 now ends with
 its square, after "makes the following square commute, where the vertical maps
 are the reductions modulo $p$ and modulo $I$:", so that the step ends before
-the diagram, as in the proof of 1.2. The bibliography entry reads "Lean proofs
-of the examples and of Theorems 4.7 and 4.9 of this paper".
+the diagram, as in the proof of 1.2. The bibliography entry read "Lean proofs
+of the examples and of Theorems 4.7 and 4.9 of this paper", in the numbering
+of that version; since version 44 it reads "Lean proofs for this paper".
 
 In version 42 the author wrote of Theorems 5.4, 5.5 and 5.6 that "they seem to
 be saying more or less the same thing?", and accepted one sentence of contrast
@@ -487,7 +488,7 @@ Before 5.6, the paragraph on Noether normalization ends "The local analogue
 puts a power series ring inside $R$, whereas Theorem 5.4 maps one onto $R$".
 The paper's last paragraph shows both descriptions on the two running
 examples: $\ps K{X,Y}/(Y^2-X^3)$ is free on $1,Y$ over $\ps KX$ (3.3), and
-$\ps\Zp X/(X^2-p)$ is free on $1,X$ over $\Zp$ (4.10). It comes after the
+$\ps\Zp X/(X^2-p)$ is free on $1,X$ over $\Zp$ (4.11). It comes after the
 remark that only the choice $x_1=p$ uses that $R$ is a domain, so that the
 paper ends on its examples.
 
@@ -502,12 +503,12 @@ Section 4 the hardest to follow. What changed:
   longer says "in any set of variables", which made "not formally unramified"
   false for no variables: the index set is implicit, as the author asked in
   version 38. The uniqueness of the coefficient ring for perfect $K$ cites
-  4.7, not 4.9. The remark after 1.11 cites "the proofs of" 1.5 and 1.8,
+  4.7, not 4.10. The remark after 1.11 cites "the proofs of" 1.5 and 1.8,
   whose statements say nothing of formal unramifiedness, and says "a complete
   local ring with residue field $K$" for "a complete $R$".
 - No word before its definition, and no preview. The paragraph after 3.2 no
   longer says that the kernel is zero exactly when $R$ is regular. Example
-  4.10 opens with "an example in which $p\in\fm^2$", not "a ramified
+  4.11 opens with "an example in which $p\in\fm^2$", not "a ramified
   example". The remark after 4.6 no longer names what it gives "the existence
   in Theorem 4.7"; it answers the question asked before 4.6 ("This answers
   the question: ..."), and the sketch of 4.7 then says why the square
@@ -517,7 +518,7 @@ Section 4 the hardest to follow. What changed:
   says which elements get canonical lifts: those with $p^n$-th roots for all
   $n$. The sketch of 4.7 says why 4.2 applies in $B/(I^m+pB)$: there $p=0$
   and $I^m=0$. "Perfect" for rings is in italics, as a defined word. The
-  proof of 4.4 and Example 4.8 no longer cite a paragraph by its position.
+  proof of 4.4 and Example 4.9 no longer cite a paragraph by its position.
 - Wording. "There exist a section ... and a surjective ring homomorphism" in
   3.1 and 3.2, and 3.2 ends "such that $\varphi|_K=s$ and the
   $\varphi(X_i)$ generate $\fm$". Definition 5.1 puts "maps onto $K$ under
@@ -588,7 +589,7 @@ $n\ge2$" is now a sentence of its own: "For example, $\Zp$ and $\Z/p^n\Z$
 with $n\ge2$ have mixed characteristic."
 
 To stay within ten pages, version 43 cut the remark after 4.1 that relates it
-to 1.6, the remark after 4.9 that $s$ factors through $K$ when $p=0$ in $R$,
+to 1.6, the remark after 4.10 that $s$ factors through $K$ when $p=0$ in $R$,
 the remark after 5.4 on the kernel for $\Z/p^2\Z$, the remark after the
 sketch of 5.6 on $\ps\Zp X/(pX)$, and, in the opening of Section 4, the
 examples of mixed characteristic and the parenthesis "(some authors also
@@ -597,6 +598,40 @@ perfect $K$ is one clause, which still cites 4.7. Pages 1 to 5 are exactly
 full: one more line anywhere in the introduction or in Sections 1 to 3 moves
 a statement to the next page, and the paper then has eleven pages. Build
 after every change of wording there.
+
+In version 44 the author asked for three changes. Of the opening of Section 1:
+"please explain the Newton's method stuff more clearly. Also just write I^2=0
+instead of saying "square zero"". The opening now takes a root $b$ of $P$
+modulo $I$, expands $P(b+h)=P(b)+P'(b)h$ for $h\in I$, and names the step
+from $b$ to $b-P(b)/P'(b)$. The text and the titles of the steps write
+$I^2=0$ (1.2, 1.4, 5.3). Of the uniqueness of $C$ after the sketch of 5.3,
+which read "which is injective, and surjective because $C'=s(C)+pC'$ and $C$
+is complete": "this needs to be explained more clearly. Injective why?
+Surjective why?" The paragraph now gives both reasons: $\ker s$ is $0$ or
+$(p^n)$, and $p^n\ne0$ in $C'$; and by 2.1 with $A=C$ and $I=(p)$, every
+element of $C'$ is a sum $\sum_is(a_i)p^i$, which is $s(\sum_ia_ip^i)$. Of
+the sentence after the sketch of 4.7 that $W$ is left adjoint to tilting:
+"please write this as a corollary of Theorem 4.7". It is Corollary 4.8. The
+repository of examples proves it (`WittAdjunction.lean`, tag v5) as the
+bijection, its naturality in $S$ and in $B$, and its counit; the two
+categories are not bundled, and the note of the step says so. The items after
+it moved: the 4.8, 4.9 and 4.10 of version 43 are 4.9, 4.10 and 4.11, and this
+guide uses the new numbers throughout.
+
+The corollary and the longer paragraph cost about nine lines on pages 8 and 9.
+To stay within ten pages, version 44 shortened the following, without dropping
+a result or an example. In the introduction, the overview of the sections has
+three lines, which pays for the longer opening of Section 1 on page 1. The
+opening of Section 5 lost the sentence that Witt vectors exist for every field
+but have residue ring $K$ only for a perfect $K$. In the remark after 5.1 the
+first case ends "and $V$ is a coefficient field", and the last "as for
+$V=R=\Z/p^2\Z$". The sketch of 5.3 ends "so $s(C)\cong C/\ker s$ is a
+coefficient ring of $R$". The second case of 5.4 no longer says "$p>0$" or "of
+$R$". The proof of 5.4 ends "Then $C\to R/\fm$ is surjective, so Theorem 2.1
+with $A=C$ and $I=\fm$ applies". The bibliography entry of the repository of
+examples is "Lean proofs for this paper". Pages 8 to 10 now have about half a
+line free each, and the statement of 5.4 is the last thing on page 9: one more
+line before it moves it to page 10, and the paper then has eleven pages.
 
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
@@ -615,15 +650,19 @@ Section 1 are the declarations that TauCeti's proof of 1.8 calls:
 The lift $\psi$ on $L^p$ (`powFieldLift`) stays inside the proof of 1.7. It
 could be a fourth lemma, at the cost of about four lines.
 
-1. Open with one step of Newton's method along an ideal of square zero, and
-   ask when homomorphisms lift along such ideals. Define formal smoothness
+1. Open with one step of Newton's method along an ideal $I$ with $I^2=0$,
+   written out: a root $b$ of $P$ modulo $I$, the expansion
+   $P(b+h)=P(b)+P'(b)h$ for $h\in I$, and the step from $b$ to
+   $b-P(b)/P'(b)$. Then ask when homomorphisms lift along such ideals. The
+   text writes $I^2=0$ and never "square zero"; the author asked for both in
+   version 44. Define formal smoothness
    and formal unramifiedness in one numbered definition (1.1), as above, and
    follow it with the author's reformulation and the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
    sentence of its own. Then comes the author's sentence of version 39,
    "This definition is immediately motivated by the following theorem:", and
-   1.2, which lifts the residue field of a complete local ring one
-   square-zero ideal $\fm^n/\fm^{n+1}$ at a time. Between its statement and
+   1.2, which lifts the residue field of a complete local ring along one
+   ideal $I=\fm^n/\fm^{n+1}$ at a time, with $I^2=0$. Between its statement and
    its proof, a paragraph fixes the notation $(R,\fm,K)$ of the cited notes
    for a local ring, its maximal ideal and its residue field, calls $R\to K$
    the residue map, and says that the coefficient fields are exactly the
@@ -686,7 +725,7 @@ could be a fourth lemma, at the cost of about four lines.
    paper, and they say why $W(K)$ maps to $R$. After version 20 the author
    was asked whether to cut them to a bare statement of 4.7, and answered
    "Keep it". Do not cut them, and do not ask again. The section ends with
-   Example 4.10, the ring $\Zp[\sqrt p]$, in which $p\in\fm^2$ (the text
+   Example 4.11, the ring $\Zp[\sqrt p]$, in which $p\in\fm^2$ (the text
    does not say "ramified", a word it never defines), whose relation $X^2-p$
    is the $g$ of 5.5. The opening ends with "Fix a prime $p$". Since version
    43 the paragraph after 4.1 defines a perfect $\Fp$-algebra ("Generalizing
@@ -696,10 +735,16 @@ could be a fourth lemma, at the cost of about four lines.
    $B^\flat=(B/pB)^{\mathrm{perf}}$. Theorem 4.5 is named "Functoriality of
    $W$" and states that $W$ is a functor. The paragraph before 4.6 says that
    functoriality only gives maps between rings of Witt vectors, and defines
-   the tilt there, outside the statement of 4.6. After the sketch of 4.7 the
-   text says that 4.7 and 4.6 give a bijection
-   $\Hom(W(S),B)\cong\Hom(S,B^\flat)$, natural in $S$ and $B$: $W$ is left
-   adjoint to tilting, with counit $\theta$.
+   the tilt there, outside the statement of 4.6. Corollary 4.8, after the
+   sketch of 4.7, states that $h\mapsto\theta\circ W(h)$ is a bijection
+   $\Hom(S,B^\flat)\to\Hom(W(S),B)$, natural in $S$ and $B$, so that $W$ is
+   left adjoint to tilting, with counit $\theta$. Until version 43 this was
+   a sentence of the running text; the author asked for the corollary in
+   version 44. Its proof has three sentences: the reduction modulo $p$
+   determines $h$ (4.6), every $g$ is the lift of its reduction (the
+   uniqueness in 4.7), and naturality in $B$ follows from the same
+   uniqueness. The remark that 4.7 determines $W(S)$ up to isomorphism comes
+   after it, since Example 4.9 uses it.
 5. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
    of $R$ with its three cases and their examples (5.1, and the remark after
@@ -713,15 +758,16 @@ could be a fourth lemma, at the cost of about four lines.
    and finiteness over a power series ring (5.6), with a sketch: a system of
    parameters, with $x_1=p$ when $R$ contains no field, the approximation of
    2.1 with module generators, and injectivity by dimension. The paper closes
-   with its two running examples, the cusp of 3.3 and the ring of 4.10, each
+   with its two running examples, the cusp of 3.3 and the ring of 4.11, each
    free over a power series subring. The section opens with
-   the reason that Section 4 is not enough, since $W(K)$ needs a perfect
-   $K$. The analogy of 5.6 with Noether
+   one sentence, that residue fields that are not perfect remain; until
+   version 43 it also said that Witt vectors exist for every field but have
+   residue ring $K$ only for perfect $K$, which was cut for space. The analogy of 5.6 with Noether
    normalization is the paragraph before it, which ends with the contrast
    with 5.4; the geometric meaning of 5.5 was
    cut in version 26. The
    uniqueness of the coefficient ring for perfect $K$ goes through 4.7, which
-   holds for every complete local ring; 4.9 needs generators of $\fm$.
+   holds for every complete local ring; 4.10 needs generators of $\fm$.
    Each sentence of the statements of 5.4 and 5.5 is a linked
    step, so that the whole statement is boxed in the viewer. Since version 43
    the first sentence of 5.4 states the theorem, and two bullets give its two
@@ -770,16 +816,16 @@ points into that library. Every example uses the `examplesresult`
 environment: each of its sentences is a linked step, which points into the
 repository of Lean proofs of the examples (`Deicyde/cohen-examples`), or into
 Mathlib or TauCeti for a statement or a proof that library gives (the first
-sentence of 1.3, the second of 4.8, and the sentence of 2.2 about the proof of
+sentence of 1.3, the second of 4.9, and the sentence of 2.2 about the proof of
 2.1). A part label such as "(a)" stays outside the steps. At least one step of
 each example points into that repository. A lemma that TauCeti proves
 in a private declaration (1.7) uses the `libraryresult` environment: its
 statement is its first linked step, and that step points into TauCeti. A
 definition or a result that no linked library states (1.1, 4.4) uses the
-`textresult` environment and has no linked step. Theorems 4.7 and 4.9, which
-no library states either, are proved in the repository of examples and use the
-`examplesresult` environment: every sentence of their statements and of their
-proofs except "First, uniqueness. Let $g$ be such a homomorphism." and "In
+`textresult` environment and has no linked step. Theorem 4.7, Corollary 4.8
+and Theorem 4.10, which no library states either, are proved in the repository
+of examples and use the `examplesresult` environment: every sentence of their
+statements and of their proofs except "First, uniqueness. Let $g$ be such a homomorphism." and "In
 general, fix $m$." is a linked step. No two
 numbered results have the same title. A title is a label for the source and
 the viewer; whether the PDF prints it is a separate choice (see "Names of
@@ -819,8 +865,8 @@ formalizations of its statements and proofs, and the paper follows the code in
 TauCeti for rings that contain a field, the formalization of the Stacks
 project for the general case, and its own repository for the examples. It
 does not say "each statement", since 1.1 and 4.4 have no Lean statement. It
-does not mention that the repository of examples also proves 4.7 and 4.9; the
-bibliography entry for that repository does. The fourth paragraph is the organization, like a table of contents:
+does not mention that the repository of examples also proves 4.7, 4.8 and
+4.10; the bibliography entry, "Lean proofs for this paper", covers them. The fourth paragraph is the organization, like a table of contents:
 one clause for what each section does, with no examples and no numbers of
 results. Do not present the paper as an account of the equal characteristic
 case only.
@@ -832,7 +878,7 @@ collects notation.
 The heading of a result or of a proof carries a name in parentheses only
 where the name helps the reader: where it is the name by which the result is
 known, or where it says what the first sentence does not. Seven results have
-one: Theorems 3.2, 4.5, 4.7, 4.9 and 5.4, and Examples 1.12 and 3.3. No proof
+one: Theorems 3.2, 4.5, 4.7, 4.10 and 5.4, and Examples 1.12 and 3.3. No proof
 has one. Theorem 4.5 is "Functoriality of $W$" at the author's request, in
 version 43. Do not name a result whose statement says the same thing. Since version
 21 the general theorem, 5.4, is "The Cohen structure theorem", and 3.2 is
@@ -916,12 +962,12 @@ Keep shared notation in [notation.sty](notation.sty).
 | $K$ | The residue field only; in 2.2(b) and 3.3, a field that is the residue field of the ring built from it |
 | $u$, $\iota$ | In 1.13 and 3.4, the element $x^2+1$ and the square root of $-1$ in $\widehat R$ |
 | $s_c$, $a$, $y$ | In the remark after 1.11, the section built from $c\in K$, an element of $K$ that is transcendental or not a $p$-th power, and an element of $\fm\setminus\fm^2$ |
-| $s$ | Section of the residue map; in 2.1, the map $A\to R$; in 4.9, the map $W(K)\to R$; in Section 5, the map $C\to R$ |
+| $s$ | Section of the residue map; in 2.1, the map $A\to R$; in 4.10, the map $W(K)\to R$; in Section 5, the map $C\to R$ |
 | $\varphi$ | Evaluation homomorphism on power series |
 | $\eta$, $F_m$ | In 2.1 and 2.2(b), evaluation of polynomials (until version 22 the letter was $\varepsilon$, which clashed with 1.9), and the sum of the terms of degree less than $m$ of a power series $F$ |
 | $I$ | In 2.1, the ideal generated by the $x_i$. The ideal generated by the variables has no letter; the reading notes call it "the ideal of the variables" |
 | $d$, $\lvert d\rvert$ | An exponent in $\N^n$ and its degree $d_1+\dots+d_n$ |
-| $c=(c_n)$, $c^\sharp$ | In Section 4, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 4.9 |
+| $c=(c_n)$, $c^\sharp$ | In Section 4, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 4.10 |
 | $[a]$ | Teichmüller representative |
 | $A^{\mathrm{perf}}$ | Perfection of an $\Fp$-algebra $A$: the ring of sequences $c$ in $A$ with $c_{n+1}^p=c_n$ |
 | $W(S)$ | Ring of Witt vectors of a perfect $\Fp$-algebra $S$; $W(K)$ when the residue field is perfect |
@@ -961,7 +1007,7 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
 
 - A statement about a local ring begins "Let $(R,\fm,K)$ be a complete local
   ring", which names the maximal ideal and the residue field in the statement
-  itself (1.2, 4.4, 4.9, 5.3 to 5.5), or, in the TauCeti statements 1.10, 3.1
+  itself (1.2, 4.4, 4.10, 5.3 to 5.5), or, in the TauCeti statements 1.10, 3.1
   and 3.2, "Suppose that `\hypCompleteLocal`". Until version 21 a block of
   standing assumptions before 3.1 carried this hypothesis; version 22 put it
   into 3.1 and 3.2, so that the named theorem 3.2 states all its
@@ -1036,8 +1082,8 @@ printed sentence.
 These Lean details belong in the notes, not in the text:
 
 - In 1.2, Mathlib's lemmas on lifting and on uniqueness are stated for
-  nilpotent ideals, and Mathlib derives them from the square-zero case by
-  induction on the ideal. The text needs only square-zero ideals.
+  nilpotent ideals, and Mathlib derives them from the case $I^2=0$ by
+  induction on the ideal. The text needs only that case.
 - In 1.5, Mathlib chooses $u$ lifting $-1/f(P'(\alpha))$ and takes the root
   $b+uP(b)$. The text writes the same element as $b-P(b)/P'(b)$.
 - In 1.3, Mathlib proves that a polynomial algebra is formally smooth from its
@@ -1060,7 +1106,7 @@ These Lean details belong in the notes, not in the text:
 - In 4.5, Mathlib's Teichmüller representative of $a$ is the Witt vector
   $(a,0,0,\dots)$, and the entries of a Witt vector are $p$-power powers of
   the coefficients of its Teichmüller expansion.
-- In 4.8, Mathlib builds the isomorphism with the $p$-adic integers from the
+- In 4.9, Mathlib builds the isomorphism with the $p$-adic integers from the
   truncated Witt vectors.
 - In Section 5, `IsCohenRing Λ` is a complete discrete valuation ring whose
   maximal ideal is generated by a prime number. The Lean statement of Tag

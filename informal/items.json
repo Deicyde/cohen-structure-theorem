@@ -100,7 +100,7 @@
       "section": "1",
       "kind": "lemma",
       "title": "$b^p$ defines a ring homomorphism",
-      "gist": "If p = 0 in a ring B and I is an ideal of B with square zero, then sending the class of b to its p-th power is a ring homomorphism from B/I to B.",
+      "gist": "If p = 0 in a ring B and I is an ideal of B with I^2 = 0, then sending the class of b to its p-th power is a ring homomorphism from B/I to B.",
       "parts": [],
       "in_v1": true,
       "reference": null,

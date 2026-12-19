@@ -16,7 +16,7 @@
     },
     "examples": {
       "url": "https://github.com/Deicyde/cohen-examples",
-      "commit": "15b9acf264d40c554fd09bbc3b5fb9d112a6f418"
+      "commit": "57a8944b0d4ba5650b5c79ec54d4006f3c425c88"
     }
   },
   "results": [
@@ -142,18 +142,24 @@
     },
     {
       "id": "4.8",
+      "kind": "corollary",
+      "title": "Witt vectors are left adjoint to tilting",
+      "links": "examples"
+    },
+    {
+      "id": "4.9",
       "kind": "example",
       "title": "The $p$-adic integers",
       "links": "examples"
     },
     {
-      "id": "4.9",
+      "id": "4.10",
       "kind": "theorem",
       "title": "The structure theorem for a perfect residue field",
       "links": "examples"
     },
     {
-      "id": "4.10",
+      "id": "4.11",
       "kind": "example",
       "title": "A ramified extension of the $p$-adic integers",
       "links": "examples"
@@ -278,7 +284,7 @@
       "id": "1.2-s02-kernel",
       "item": "1.2",
       "label": "Step",
-      "title": "The kernel at each stage has square zero",
+      "title": "The kernel at each stage satisfies $I^2=0$",
       "span": "inline",
       "targets": [
         {
@@ -290,7 +296,7 @@
             51
           ],
           "sha256": "e6e4963560607a506738839a4b7053b56c0041dd76e3ee88ee70292486ee3ba6",
-          "title": "The kernel at each stage has square zero",
+          "title": "The kernel at each stage satisfies $I^2=0$",
           "role": "key",
           "context": {
             "declaration": "Algebra.FormallySmooth.liftAdicCompletionAux",
@@ -310,11 +316,11 @@
                 "lean": "T"
               },
               {
-                "math": "$\\mathfrak m^n/\\mathfrak m^{n+1}$",
+                "math": "$I=\\mathfrak m^n/\\mathfrak m^{n+1}$",
                 "lean": "J"
               }
             ],
-            "bookkeeping": "Lean proves that $J^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $J^2=0$, so that the definition of formal smoothness applies directly."
+            "bookkeeping": "Lean proves that $I^{n+1}=0$, which is what its lifting lemma asks for. The text uses the stronger fact that $I^2=0$, so that the definition of formal smoothness applies directly."
           }
         }
       ],
@@ -359,7 +365,7 @@
                 "lean": "FormallySmooth.lift J ⟨m + 1 + 1, this⟩ q"
               }
             ],
-            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $J$. `FormallySmooth.lift` lifts along any nilpotent ideal; Mathlib reduces this to ideals of square zero by induction. Here $J$ itself has square zero."
+            "bookkeeping": "The map `q` is $s_n$ after the identification of $R/\\mathfrak m^n$ with the quotient of $R/\\mathfrak m^{n+1}$ by $I$, which Lean calls `J`. `FormallySmooth.lift` lifts along any nilpotent ideal, and Mathlib reduces this by induction to the case of Definition 1.1. Here $I^2=0$ already."
           }
         }
       ],
@@ -535,7 +541,7 @@
                 "lean": "i"
               }
             ],
-            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from ideals of square zero. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$."
+            "bookkeeping": "The case $n=0$ is trivial and is treated separately. The ideal `I.map (algebraMap _ _)` is $\\mathfrak m/\\mathfrak m^n$. Lean gets the equality in one step, from the uniqueness of lifts along the nilpotent ideal $\\mathfrak m/\\mathfrak m^n$, which Mathlib proves by induction from the case of Definition 1.1. The text carries out that induction along the ideals $\\mathfrak m^j/\\mathfrak m^{j+1}$."
           }
         }
       ],
@@ -939,7 +945,7 @@
       "id": "1.4-s02-extension",
       "item": "1.4",
       "label": "Step",
-      "title": "A square-zero extension of the algebra",
+      "title": "An extension of the algebra by an ideal with $I^2=0$",
       "span": "inline",
       "targets": [
         {
@@ -1006,7 +1012,7 @@
       "id": "1.4-s03-square-zero",
       "item": "1.4",
       "label": "Step",
-      "title": "The ideal has square zero and quotient $A$",
+      "title": "The ideal satisfies $I^2=0$ and has quotient $A$",
       "span": "inline",
       "targets": [
         {
@@ -1018,7 +1024,7 @@
             59
           ],
           "sha256": "968c8d215d6383db2110a62049581a32360e80f0c45af675d85d710280a69418",
-          "title": "The ideal has square zero",
+          "title": "The ideal satisfies $I^2=0$",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.NotFormallySmooth.sq_I",
@@ -3206,7 +3212,7 @@
             63
           ],
           "sha256": "e8ac1cb74a1e22f36f27c2756a7cdd9801823ba31a7931181a48ebb8e2fb59b4",
-          "title": "The ideal has square zero",
+          "title": "The ideal satisfies $I^2=0$",
           "role": "key",
           "context": {
             "declaration": "CohenExamples.DualNumbers.sq_I",
@@ -10158,8 +10164,435 @@
       }
     },
     {
-      "id": "4.8-s01-complete",
+      "id": "4.8-s01-bijection",
       "item": "4.8",
+      "label": "Step",
+      "title": "The bijection",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.ofTilt",
+          "lines": [
+            75,
+            76
+          ],
+          "sha256": "67e250e211da4bc0ef859b7c1e1b392a761a1350e818adfcc9c563f07ae2766a",
+          "title": "The homomorphism $\\theta\\circ W(h)$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.ofTilt",
+            "lines": [
+              75,
+              76
+            ],
+            "sha256": "67e250e211da4bc0ef859b7c1e1b392a761a1350e818adfcc9c563f07ae2766a",
+            "conclusion": "A ring homomorphism $h:S\\to B^\\flat$ gives $\\theta\\circ W(h):W(S)\\to B$, where $\\theta$ is Fontaine\\'s map.",
+            "notation": [
+              {
+                "math": "$B^\\flat$",
+                "lean": "PreTilt B p"
+              },
+              {
+                "math": "$\\theta$",
+                "lean": "fontaineTheta B p"
+              },
+              {
+                "math": "$W(h)$",
+                "lean": "WittVector.map h"
+              },
+              {
+                "math": "$W(S)$",
+                "lean": "𝕎 S"
+              }
+            ],
+            "bookkeeping": "Lean assumes that $p$ is not a unit of $B$, `Fact ¬IsUnit (p : B)`, as Mathlib does for Fontaine\\'s map. This only excludes $B=0$."
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.homEquiv",
+          "lines": [
+            146,
+            153
+          ],
+          "sha256": "a8085adb5e23c871c56c1c247621451af1a079612678ac2f905698a7c32d1d30",
+          "title": "The bijection",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.homEquiv",
+            "lines": [
+              146,
+              153
+            ],
+            "sha256": "a8085adb5e23c871c56c1c247621451af1a079612678ac2f905698a7c32d1d30",
+            "conclusion": "If $S$ is a perfect $\\mathbb F_p$-algebra and $B$ is complete for $(p)$, then $h\\mapsto\\theta\\circ W(h)$ is a bijection from the ring homomorphisms $S\\to B^\\flat$ to the ring homomorphisms $W(S)\\to B$. Its inverse sends $g$ to $f^\\flat$, where $f:S\\to B/pB$ is the reduction of $g$ modulo $p$.",
+            "notation": [
+              {
+                "math": "$h\\mapsto\\theta\\circ W(h)$",
+                "lean": "toFun := ofTilt"
+              },
+              {
+                "math": "$g\\mapsto f^\\flat$",
+                "lean": "invFun g := flatHom (modP g)"
+              },
+              {
+                "math": "$S$ is a perfect $\\mathbb F_p$-algebra",
+                "lean": "[CharP S p] [PerfectRing S p]"
+              },
+              {
+                "math": "$B$ is complete for $(p)$",
+                "lean": "[IsAdicComplete (span {(p : B)}) B]"
+              }
+            ],
+            "bookkeeping": "A bijection with a named inverse is an `Equiv` in Lean. The two fields `left_inv` and `right_inv` are the two sentences of the proof."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "The homomorphism $\\theta\\circ W(h)$, and then the bijection $h\\mapsto\\theta\\circ W(h)$."
+      }
+    },
+    {
+      "id": "4.8-s02-natural",
+      "item": "4.8",
+      "label": "Step",
+      "title": "The bijection is natural",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.ofTilt_comp",
+          "lines": [
+            86,
+            88
+          ],
+          "sha256": "1ace61ca7401ccecab74c9202bf68af5521646db7a78c006fdac120fd412e05b",
+          "title": "Naturality in $S$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.ofTilt_comp",
+            "lines": [
+              86,
+              88
+            ],
+            "sha256": "1ace61ca7401ccecab74c9202bf68af5521646db7a78c006fdac120fd412e05b",
+            "conclusion": "For a ring homomorphism $u:S'\\to S$, we have $\\theta\\circ W(h\\circ u)=(\\theta\\circ W(h))\\circ W(u)$, as $W$ is a functor.",
+            "notation": [
+              {
+                "math": "$W(u)$",
+                "lean": "WittVector.map u"
+              }
+            ]
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.tiltMap",
+          "lines": [
+            165,
+            166
+          ],
+          "sha256": "f48661172d7c7a0bcb252e914fd17d60fa4721d9e13270a29f19f14560580ab3",
+          "title": "Tilting is a functor",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.tiltMap",
+            "lines": [
+              165,
+              166
+            ],
+            "sha256": "f48661172d7c7a0bcb252e914fd17d60fa4721d9e13270a29f19f14560580ab3",
+            "conclusion": "A ring homomorphism $v:B\\to B'$ induces $v^\\flat:B^\\flat\\to B'^\\flat$, term by term on sequences.",
+            "notation": [
+              {
+                "math": "$v^\\flat$",
+                "lean": "tiltMap v"
+              },
+              {
+                "math": "$B/pB\\to B'/pB'$",
+                "lean": "modPMap v"
+              }
+            ]
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+          "lines": [
+            174,
+            175
+          ],
+          "sha256": "e16deb65862579e77610f1b7300ee51b2a7a27eb0c012011c21e8d56d9de8412",
+          "title": "Naturality in $B$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+            "lines": [
+              174,
+              179
+            ],
+            "sha256": "f5cd83d31a80fd6f96861b9a11d7ec30b6153cbe52ebd902dd8237531438debf",
+            "conclusion": "For a ring homomorphism $v:B\\to B'$ of rings that are complete for $(p)$, we have $v\\circ\\theta\\circ W(h)=\\theta\\circ W(v^\\flat\\circ h)$.",
+            "notation": [
+              {
+                "math": "$v^\\flat$",
+                "lean": "tiltMap v"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "The bijection commutes with composition by $W(u)$ on the side of $S$, and with composition by $v$ and $v^\\flat$ on the side of $B$."
+      }
+    },
+    {
+      "id": "4.8-s03-counit",
+      "item": "4.8",
+      "label": "Step",
+      "title": "The counit is Fontaine's map",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.ofTilt_id",
+          "lines": [
+            92,
+            93
+          ],
+          "sha256": "cca51e858c3d2998fc8f279faaa391349bf4f95b069dc88db1ab2107b8fa4e77",
+          "title": "The counit is Fontaine's map",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.ofTilt_id",
+            "lines": [
+              92,
+              93
+            ],
+            "sha256": "cca51e858c3d2998fc8f279faaa391349bf4f95b069dc88db1ab2107b8fa4e77",
+            "conclusion": "The bijection sends the identity of $B^\\flat$ to $\\theta$. So the counit of the adjunction is Fontaine\\'s map $\\theta:W(B^\\flat)\\to B$.",
+            "notation": [
+              {
+                "math": "The identity of $B^\\flat$",
+                "lean": "RingHom.id (PreTilt B p)"
+              }
+            ],
+            "bookkeeping": "Lean states the adjunction through the bijection of the first sentence and its naturality in $S$ and in $B$. It does not bundle the perfect $\\mathbb F_p$-algebras and the rings that are complete for $(p)$ into categories."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.8-s04-reduction",
+      "item": "4.8",
+      "label": "Step",
+      "title": "The reduction determines $h$",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.mk_ofTilt",
+          "lines": [
+            79,
+            82
+          ],
+          "sha256": "b92a597ca8c7d8ce8aa5bd13da592057c1add17e89f4b523e0ed2fabd9842092",
+          "title": "The reduction of $\\theta\\circ W(h)$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.mk_ofTilt",
+            "lines": [
+              79,
+              82
+            ],
+            "sha256": "b92a597ca8c7d8ce8aa5bd13da592057c1add17e89f4b523e0ed2fabd9842092",
+            "conclusion": "For $x\\in W(S)$ with class $a\\in S$ modulo $p$, the element $\\theta(W(h)(x))$ reduces to $h(a)_0$ modulo $p$.",
+            "notation": [
+              {
+                "math": "$c\\mapsto c_0$",
+                "lean": "PreTilt.coeff 0"
+              },
+              {
+                "math": "The reduction $W(S)\\to S$",
+                "lean": "constantCoeff"
+              }
+            ]
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.modP_ofTilt",
+          "lines": [
+            131,
+            134
+          ],
+          "sha256": "84f9ae4689a979895aa394fe9dc5210160b6457dc321ca3a965390f28607a5a2",
+          "title": "As a homomorphism from $S$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.modP_ofTilt",
+            "lines": [
+              131,
+              134
+            ],
+            "sha256": "84f9ae4689a979895aa394fe9dc5210160b6457dc321ca3a965390f28607a5a2",
+            "conclusion": "So the homomorphism $S\\to B/pB$ that $\\theta\\circ W(h)$ induces modulo $p$ is $h$ followed by $c\\mapsto c_0$. By Proposition 4.6, this determines $h$.",
+            "notation": [
+              {
+                "math": "The homomorphism that $g$ induces modulo $p$",
+                "lean": "modP g"
+              }
+            ],
+            "bookkeeping": "Proposition 4.6 is used in the field `left_inv` of `homEquiv`, through Mathlib\\'s `Perfection.lift`."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "Compute the reduction on elements, then as a homomorphism from $S=W(S)/pW(S)$."
+      }
+    },
+    {
+      "id": "4.8-s05-lift",
+      "item": "4.8",
+      "label": "Step",
+      "title": "Every homomorphism is such a lift",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.modP",
+          "lines": [
+            105,
+            112
+          ],
+          "sha256": "a6a2e3f513f3a701028b94b88d6b70af344143f072d48baad5fbc4f1d860d574",
+          "title": "The homomorphism that $g$ induces modulo $p$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.modP",
+            "lines": [
+              105,
+              112
+            ],
+            "sha256": "a6a2e3f513f3a701028b94b88d6b70af344143f072d48baad5fbc4f1d860d574",
+            "conclusion": "A ring homomorphism $g:W(S)\\to B$ maps $pW(S)$ into $pB$, so it induces $f:S\\to B/pB$, as $W(S)/pW(S)=S$.",
+            "notation": [
+              {
+                "math": "$f$",
+                "lean": "modP g"
+              },
+              {
+                "math": "$B/pB$",
+                "lean": "ModP B p"
+              },
+              {
+                "math": "The kernel of $W(S)\\to S$ is $(p)$",
+                "lean": "ker_constantCoeff"
+              }
+            ]
+          }
+        },
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.ofTilt_flatHom_modP",
+          "lines": [
+            138,
+            141
+          ],
+          "sha256": "e862848036a207b7877496736ee301d4cb5b828c47a6ac6fdec106a2d34a09bb",
+          "title": "Then $g=\\theta\\circ W(f^\\flat)$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.ofTilt_flatHom_modP",
+            "lines": [
+              138,
+              141
+            ],
+            "sha256": "e862848036a207b7877496736ee301d4cb5b828c47a6ac6fdec106a2d34a09bb",
+            "conclusion": "Both $g$ and $\\theta\\circ W(f^\\flat)$ lift $f$, so they are equal by the uniqueness in Theorem 4.7.",
+            "notation": [
+              {
+                "math": "$f^\\flat$",
+                "lean": "flatHom (modP g)"
+              },
+              {
+                "math": "The uniqueness in Theorem 4.7",
+                "lean": "lift_unique"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "chain",
+        "summary": "Define $f$ from $g$, then compare $g$ with the lift $\\theta\\circ W(f^\\flat)$ of $f$."
+      }
+    },
+    {
+      "id": "4.8-s06-unique",
+      "item": "4.8",
+      "label": "Step",
+      "title": "Naturality in $B$",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "examples",
+          "module": "CohenExamples.WittAdjunction",
+          "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+          "lines": [
+            176,
+            179
+          ],
+          "sha256": "3e9f573a48ff1d93109f67ef1e74dd6bcfa98972e98357a325904ced739dbef4",
+          "title": "Naturality in $B$",
+          "role": "key",
+          "context": {
+            "declaration": "CohenExamples.WittAdjunction.comp_ofTilt",
+            "lines": [
+              174,
+              179
+            ],
+            "sha256": "f5cd83d31a80fd6f96861b9a11d7ec30b6153cbe52ebd902dd8237531438debf",
+            "conclusion": "Both $v\\circ\\theta\\circ W(h)$ and $\\theta\\circ W(v^\\flat\\circ h)$ reduce modulo $p$ to $h$ followed by $c\\mapsto c_0$ and $B/pB\\to B'/pB'$. So they are equal by the uniqueness in Theorem 4.7.",
+            "notation": [
+              {
+                "math": "$B/pB\\to B'/pB'$",
+                "lean": "modPMap v"
+              },
+              {
+                "math": "The uniqueness in Theorem 4.7",
+                "lean": "lift_unique"
+              }
+            ]
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
+      "id": "4.9-s01-complete",
+      "item": "4.9",
       "label": "Step",
       "title": "The $p$-adic integers have the properties of Witt vectors",
       "span": "inline",
@@ -10202,8 +10635,8 @@
       }
     },
     {
-      "id": "4.8-s02-padic",
-      "item": "4.8",
+      "id": "4.9-s02-padic",
+      "item": "4.9",
       "label": "Step",
       "title": "Witt vectors of the prime field",
       "span": "inline",
@@ -10247,8 +10680,8 @@
       }
     },
     {
-      "id": "4.8-s03-digits",
-      "item": "4.8",
+      "id": "4.9-s03-digits",
+      "item": "4.9",
       "label": "Step",
       "title": "The expansions differ from digit expansions",
       "span": "inline",
@@ -10310,8 +10743,8 @@
       }
     },
     {
-      "id": "4.8-s04-expansion",
-      "item": "4.8",
+      "id": "4.9-s04-expansion",
+      "item": "4.9",
       "label": "Step",
       "title": "The expansion of $2$ in the $5$-adic integers",
       "span": "inline",
@@ -10373,8 +10806,8 @@
       }
     },
     {
-      "id": "4.9-s01-section",
-      "item": "4.9",
+      "id": "4.10-s01-section",
+      "item": "4.10",
       "label": "Step",
       "title": "A unique homomorphism from the Witt vectors",
       "span": "inline",
@@ -10422,8 +10855,8 @@
       }
     },
     {
-      "id": "4.9-s02-surjection",
-      "item": "4.9",
+      "id": "4.10-s02-surjection",
+      "item": "4.10",
       "label": "Step",
       "title": "A surjection from power series over the Witt vectors",
       "span": "inline",
@@ -10471,8 +10904,8 @@
       }
     },
     {
-      "id": "4.9-s03-universal",
-      "item": "4.9",
+      "id": "4.10-s03-universal",
+      "item": "4.10",
       "label": "Step",
       "title": "Apply the universal property",
       "span": "inline",
@@ -10528,8 +10961,8 @@
       }
     },
     {
-      "id": "4.9-s04-evaluate",
-      "item": "4.9",
+      "id": "4.10-s04-evaluate",
+      "item": "4.10",
       "label": "Step",
       "title": "Evaluate power series at the generators",
       "span": "inline",
@@ -10568,8 +11001,8 @@
       }
     },
     {
-      "id": "4.10-s01-ring",
-      "item": "4.10",
+      "id": "4.11-s01-ring",
+      "item": "4.11",
       "label": "Step",
       "title": "The ring $R$",
       "span": "inline",
@@ -10656,8 +11089,8 @@
       }
     },
     {
-      "id": "4.10-s02-local",
-      "item": "4.10",
+      "id": "4.11-s02-local",
+      "item": "4.11",
       "label": "Step",
       "title": "A complete local ring with residue field of $p$ elements",
       "span": "inline",
@@ -10757,8 +11190,8 @@
       }
     },
     {
-      "id": "4.10-s03-surjection",
-      "item": "4.10",
+      "id": "4.11-s03-surjection",
+      "item": "4.11",
       "label": "Step",
       "title": "A surjection from the power series ring",
       "span": "inline",
@@ -10792,7 +11225,7 @@
                 "lean": "φ"
               }
             ],
-            "bookkeeping": "Lean applies Theorem 2.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 4.9 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$."
+            "bookkeeping": "Lean applies Theorem 2.1 directly, with $A=\\mathbb Z_p$, $I=(\\sqrt p)$ and $x_1=\\sqrt p$. The text reaches the same map through Theorem 4.10 and $W(\\mathbb F_p)\\cong\\mathbb Z_p$."
           }
         }
       ],
@@ -10802,8 +11235,8 @@
       }
     },
     {
-      "id": "4.10-s04-replace",
-      "item": "4.10",
+      "id": "4.11-s04-replace",
+      "item": "4.11",
       "label": "Step",
       "title": "Replace the square of the variable by $p$",
       "span": "inline",
@@ -10846,8 +11279,8 @@
       }
     },
     {
-      "id": "4.10-s05-coefficients",
-      "item": "4.10",
+      "id": "4.11-s05-coefficients",
+      "item": "4.11",
       "label": "Step",
       "title": "The coefficients of $G$",
       "span": "inline",
@@ -10903,8 +11336,8 @@
       }
     },
     {
-      "id": "4.10-s06-remainder",
-      "item": "4.10",
+      "id": "4.11-s06-remainder",
+      "item": "4.11",
       "label": "Step",
       "title": "The remainder and its image",
       "span": "inline",
@@ -10938,8 +11371,8 @@
       }
     },
     {
-      "id": "4.10-s07-presentation",
-      "item": "4.10",
+      "id": "4.11-s07-presentation",
+      "item": "4.11",
       "label": "Step",
       "title": "The presentation of $R$",
       "span": "inline",
