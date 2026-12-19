@@ -2,7 +2,7 @@
  "schema": "formal-companion/informalize-markers",
  "schema_version": 1,
  "job": "cohen-structure-theorem",
- "source_commit": "39b927d04843bd2803427275e23d87d84426a5e9",
+ "source_commit": "d1bbdd8a88578a155e7f6906fd805784313986d4",
  "pdf_sha256": "71ed469afc6f6c5a95864e85d1e10307d3951ee9fb360032304192113a1e686c",
  "pages": 10,
  "page_size_pt": [612.0, 792.0],
