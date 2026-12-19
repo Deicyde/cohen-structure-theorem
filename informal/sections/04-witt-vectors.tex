@@ -126,10 +126,12 @@ element of $W(B^\flat)$ is $[c]$ plus a multiple of $p$, and $\theta([c])=c^\sha
 so $\theta$ lifts the map $c\mapsto c_0$ from $B^\flat$ to $B/pB$. As $f(a)=f^\flat(a)_0$, the
 composite $\theta\circ W(f^\flat)$ then lifts $f$, which is the existence in \itemref{4.7} for $I=(p)$.
 
-\named\begin{textresult}{theorem}{4.7}{The universal property of Witt vectors}
-Let $S$ be a perfect ring in which $p=0$, and let $B$ be a ring that is complete for an ideal
-$I$ containing $p$. Then every ring homomorphism $f:S\longrightarrow B/I$ lifts uniquely to
-$W(S)$: exactly one ring homomorphism $g$ makes the square
+\named\begin{examplesresult}{theorem}{4.7}{The universal property of Witt vectors}
+\proofstep{4.7-s01-lift}{Every homomorphism lifts uniquely}{Let $S$ be a perfect ring in which
+$p=0$, and let $B$ be a ring that is complete for an ideal $I$ containing $p$. Then every ring
+homomorphism $f:S\longrightarrow B/I$ lifts uniquely to $W(S)$: exactly one ring homomorphism $g$
+makes the following square commute, where the vertical maps are the reductions modulo $p$ and
+modulo $I$:}
 \begin{diagram}
 \begin{tikzpicture}[x=3.6cm,y=0.95cm,>=stealth]
   \node (W) at (0,1) {$W(S)$};
@@ -142,18 +144,26 @@ $W(S)$: exactly one ring homomorphism $g$ makes the square
   \draw[->] (B) -- (Q);
 \end{tikzpicture}
 \end{diagram}
-commute, where the vertical maps are the reductions modulo $p$ and modulo $I$.
-\end{textresult}
+\end{examplesresult}
 
 \begin{proofpassage}{4.7-lift}{Sketch}{Teichmüller expansions and Fontaine's map}
-First, uniqueness. Let $g$ be such a homomorphism. For $a\in S$, the element $g([a^{1/p^n}])$ reduces to
-$f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$. By \itemref{4.2}, $g([a])=c^\sharp$ for the
-sequence $c_n=f(a^{1/p^n})$. Since $g(p^nW(S))\subseteq I^n$, this determines $g$ on every sum
-$\sum_n[a_n]p^n$, so $g$ is unique. For existence, if $I=(p)$, the remark after \itemref{4.6} gives the lift
-$\theta\circ W(f^\flat)$. In general, fix $m$. In $B/(I^m+pB)$, where $p=0$, \itemref{4.2} makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$,
-a ring homomorphism that lifts $f$. As $p^m\in I^m$, the ring $B/I^m$ is complete for $(p)$, and
-the case $I=(p)$ lifts this homomorphism to $W(S)\longrightarrow B/I^m$. These maps are compatible
-by uniqueness, and their limit is $g$.
+First, uniqueness. Let $g$ be such a homomorphism.
+\proofstep{4.7-s02-power}{A Teichmüller representative is a $p^n$-th power}{For $a\in S$, the
+element $g([a^{1/p^n}])$ reduces to $f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$.}
+\proofstep{4.7-s03-sharp}{The values at Teichmüller representatives}{By \itemref{4.2},
+$g([a])=c^\sharp$ for the sequence $c_n=f(a^{1/p^n})$.}
+\proofstep{4.7-s04-unique}{The lift is unique}{Since $g(p^nW(S))\subseteq I^n$, this determines $g$
+on every sum $\sum_n[a_n]p^n$, so $g$ is unique.}
+\proofstep{4.7-s05-theta}{The case of the ideal $(p)$}{For existence, if $I=(p)$, the remark after
+\itemref{4.6} gives the lift $\theta\circ W(f^\flat)$.}
+In general, fix $m$.
+\proofstep{4.7-s06-nilpotent}{A lift modulo $I^m+pB$}{In $B/(I^m+pB)$, where $p=0$, \itemref{4.2}
+makes $a\mapsto c^\sharp$, with $c_n=f(a^{1/p^n})$, a ring homomorphism that lifts $f$.}
+\proofstep{4.7-s07-power}{A lift to $W(S)\longrightarrow B/I^m$}{As $p^m\in I^m$, the ring $B/I^m$
+is complete for $(p)$, and the case $I=(p)$ lifts this homomorphism to
+$W(S)\longrightarrow B/I^m$.}
+\proofstep{4.7-s08-limit}{The limit of the lifts}{These maps are compatible by uniqueness, and their
+limit is $g$.}
 \end{proofpassage}
 
 By \itemref{4.7}, the first three properties in \itemref{4.5} determine $W(S)$ up to isomorphism:
@@ -168,18 +178,21 @@ in $\Z_5$ we have $2-[2]\equiv-55\pmod{125}$, and continuing as in the proof of 
 $2=[2]+[4]\cdot5+[3]\cdot5^2+\cdots$.}
 \end{examplesresult}
 
-\named\begin{textresult}{theorem}{4.9}{The structure theorem for a perfect residue field}
-Let $(R,\fm,K)$ be a complete local ring such that $K$ is perfect of characteristic $p$, and
-let $x_1,\dots,x_n$ generate $\fm$. Then there is a unique ring homomorphism
-$s:W(K)\longrightarrow R$ that induces the identity of $K$, and there is a surjective
-ring homomorphism $\varphi:\pow{W(K)}\longrightarrow R$ with $\varphi|_{W(K)}=s$ and
-$\varphi(X_i)=x_i$.
-\end{textresult}
+\named\begin{examplesresult}{theorem}{4.9}{The structure theorem for a perfect residue field}
+\proofstep{4.9-s01-section}{A unique homomorphism from the Witt vectors}{Let $(R,\fm,K)$ be a
+complete local ring such that $K$ is perfect of characteristic $p$, and let $x_1,\dots,x_n$
+generate $\fm$. Then there is a unique ring homomorphism $s:W(K)\longrightarrow R$ that induces
+the identity of $K$,} \proofstep{4.9-s02-surjection}{A surjection from power series over the Witt
+vectors}{and there is a surjective ring homomorphism $\varphi:\pow{W(K)}\longrightarrow R$ with
+$\varphi|_{W(K)}=s$ and $\varphi(X_i)=x_i$.}
+\end{examplesresult}
 
 \begin{proofpassage}{4.9-present}{Proof}{The universal property and evaluation}
-Since $p\in\fm$, \itemref{4.7} with $S=K$, $B=R$, $I=\fm$ and $f=\id_K$ gives $s$. Its composite
-with the residue map is the reduction $W(K)\longrightarrow K$, which is surjective, so
-\itemref{2.1} with $A=W(K)$ and $I=\fm$ gives $\varphi$.
+\proofstep{4.9-s03-universal}{Apply the universal property}{Since $p\in\fm$, \itemref{4.7} with
+$S=K$, $B=R$, $I=\fm$ and $f=\id_K$ gives $s$.} \proofstep{4.9-s04-evaluate}{Evaluate power
+series at the generators}{Its composite with the residue map is the reduction
+$W(K)\longrightarrow K$, which is surjective, so \itemref{2.1} with $A=W(K)$ and $I=\fm$ gives
+$\varphi$.}
 \end{proofpassage}
 
 If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover

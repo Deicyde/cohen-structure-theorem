@@ -459,6 +459,19 @@ mixed characteristic" for the author's "we call R mixed characteristic", for
 the grammar. Section 4 no longer sets "mixed characteristic" in italics, since
 the introduction defines it.
 
+In version 41 the author asked "Why are theorem 5.7 and 5.9 untagged?" (now
+4.7 and 4.9) and then "Please fix that". No library that the paper links to
+states them, so the repository of examples now proves both
+(`WittUniversal.lean`, `PerfectResidueField.lean`, tag v4), and every sentence
+of their statements and sketches links there. The Lean follows the sketch of
+4.7: uniqueness compares two lifts on Teichmüller representatives by 4.1, and
+modulo $I^{n+1}+pB$ the map $a\mapsto c^\sharp$ is defined by its formula
+$y^{p^n}$; the notes of the steps say so. The statement of 4.7 now ends with
+its square, after "makes the following square commute, where the vertical maps
+are the reductions modulo $p$ and modulo $I$:", so that the step ends before
+the diagram, as in the proof of 1.2. The bibliography entry reads "Lean proofs
+of the examples and of Theorems 4.7 and 4.9 of this paper".
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -624,8 +637,12 @@ sentence of 1.3, the second of 4.8, and the sentence of 2.2 about the proof of
 each example points into that repository. A lemma that TauCeti proves
 in a private declaration (1.7) uses the `libraryresult` environment: its
 statement is its first linked step, and that step points into TauCeti. A
-definition or a result that no linked library states (1.1, 4.4, 4.7,
-4.9) uses the `textresult` environment and has no linked step. No two
+definition or a result that no linked library states (1.1, 4.4) uses the
+`textresult` environment and has no linked step. Theorems 4.7 and 4.9, which
+no library states either, are proved in the repository of examples and use the
+`examplesresult` environment: every sentence of their statements and of their
+proofs except "First, uniqueness. Let $g$ be such a homomorphism." and "In
+general, fix $m$." is a linked step. No two
 numbered results have the same title. A title is a label for the source and
 the viewer; whether the PDF prints it is a separate choice (see "Names of
 results and proofs"). All five kinds are listed under `results` in
@@ -663,8 +680,9 @@ to be read with the Literature Links viewer, which shows the Lean
 formalizations of its statements and proofs, and the paper follows the code in
 TauCeti for rings that contain a field, the formalization of the Stacks
 project for the general case, and its own repository for the examples. It
-does not say "each statement", since 1.1, 4.4, 4.7 and 4.9 have no Lean
-statement. The fourth paragraph is the organization, like a table of contents:
+does not say "each statement", since 1.1 and 4.4 have no Lean statement. It
+does not mention that the repository of examples also proves 4.7 and 4.9; the
+bibliography entry for that repository does. The fourth paragraph is the organization, like a table of contents:
 one clause for what each section does, with no examples and no numbers of
 results. Do not present the paper as an account of the equal characteristic
 case only.
