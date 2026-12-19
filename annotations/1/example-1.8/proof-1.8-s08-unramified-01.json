@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.445787, 0.45565, 0.313358, 0.02036]
+        "rect": [0.445787, 0.543403, 0.313358, 0.02036]
       },
       "title": "The field is not formally unramified",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.445787, 0.45565, 0.759145, 0.45565, 0.759145, 0.47601, 0.445787, 0.47601]
+            [0.445787, 0.543403, 0.759145, 0.543403, 0.759145, 0.563763, 0.445787, 0.563763]
           ],
           "region": "proof-1.8-s08-unramified@p003"
         }

@@ -5,7 +5,7 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.816127, 0.833333, 0.071128, 0.017361]
+        "rect": [0.816127, 0.862689, 0.071128, 0.017361]
       },
       "title": "Minimal number of generators",
       "extensions": {
@@ -17,7 +17,7 @@
     {
       "location": {
         "page": 5,
-        "rect": [0.112745, 0.850694, 0.170276, 0.016572]
+        "rect": [0.112745, 0.880051, 0.170276, 0.016572]
       },
       "title": "Minimal number of generators",
       "extensions": {

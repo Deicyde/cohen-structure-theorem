@@ -5,30 +5,16 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.753902, 0.885574, 0.133353, 0.019097]
-      },
-      "title": "Two sections agree modulo every power",
-      "extensions": {
-        "org.mathlib-initiative.formal-companion.overlay": {
-          "quads": [
-            [0.753902, 0.885574, 0.887255, 0.885574, 0.887255, 0.904671, 0.753902, 0.904671]
-          ],
-          "region": "proof-2.2-s06-agree@p003"
-        }
-      }
-    },
-    {
-      "location": {
         "page": 4,
-        "rect": [0.112745, 0.089015, 0.77451, 0.040404]
+        "rect": [0.112745, 0.147254, 0.77451, 0.054135]
       },
       "title": "Two sections agree modulo every power",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.112745, 0.089015, 0.887255, 0.089015, 0.887255, 0.109217, 0.112745, 0.109217],
-            [0.112745, 0.109217, 0.428702, 0.109217, 0.428702, 0.129419, 0.112745, 0.129419]
+            [0.753902, 0.147254, 0.887255, 0.147254, 0.887255, 0.163668, 0.753902, 0.163668],
+            [0.112745, 0.163668, 0.887255, 0.163668, 0.887255, 0.181345, 0.112745, 0.181345],
+            [0.112745, 0.181345, 0.428702, 0.181345, 0.428702, 0.201389, 0.112745, 0.201389]
           ],
           "region": "proof-2.2-s06-agree@p004"
         }
@@ -89,8 +75,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3, 4],
-        "printed": [3, 4]
+        "physical": [4],
+        "printed": [4]
       },
       "proof": {
         "kind": "helper",

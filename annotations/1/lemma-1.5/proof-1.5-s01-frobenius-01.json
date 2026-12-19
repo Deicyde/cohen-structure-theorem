@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 2,
-        "rect": [0.171048, 0.613005, 0.514961, 0.017519]
+        "rect": [0.171048, 0.720013, 0.514961, 0.017519]
       },
       "title": "The $p$-th power map is a ring endomorphism",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.171048, 0.613005, 0.686009, 0.613005, 0.686009, 0.630524, 0.171048, 0.630524]
+            [0.171048, 0.720013, 0.686009, 0.720013, 0.686009, 0.737532, 0.171048, 0.737532]
           ],
           "region": "proof-1.5-s01-frobenius@p002"
         }

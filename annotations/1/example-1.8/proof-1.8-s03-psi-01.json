@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 3,
-        "rect": [0.46855, 0.42077, 0.27565, 0.01815]
+        "rect": [0.46855, 0.508523, 0.27565, 0.01815]
       },
       "title": "The inclusion of the $p$-th powers",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.46855, 0.42077, 0.7442, 0.42077, 0.7442, 0.43892, 0.46855, 0.43892]
+            [0.46855, 0.508523, 0.7442, 0.508523, 0.7442, 0.526673, 0.46855, 0.526673]
           ],
           "region": "proof-1.8-s03-psi@p003"
         }
