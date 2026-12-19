@@ -9866,7 +9866,7 @@
               176
             ],
             "sha256": "45f8cee149ab679931e7d755a94b52f1f05eab0c5d0c223b86fa0475602a4d82",
-            "conclusion": "If $T$ is complete for $(p)$, Fontaine\\'s map gives $\\theta\\circ W(h^\\flat):W(S)\\to T$.",
+            "conclusion": "If $T$ is complete for $(p)$, Fontaine's map gives $\\theta\\circ W(h^\\flat):W(S)\\to T$.",
             "notation": [
               {
                 "math": "$\\theta$",
@@ -9904,7 +9904,7 @@
       ],
       "proof": {
         "kind": "chain",
-        "summary": "When $I=(p)$, Fontaine\\'s map $\\theta$ composed with $W(f^\\flat)$ lifts $f$."
+        "summary": "When $I=(p)$, Fontaine's map $\\theta$ composed with $W(f^\\flat)$ lifts $f$."
       }
     },
     {
