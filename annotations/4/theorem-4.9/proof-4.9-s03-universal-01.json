@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 8,
-        "rect": [0.171048, 0.594381, 0.59777, 0.018308]
+        "rect": [0.171048, 0.593119, 0.59777, 0.018308]
       },
       "title": "Apply the universal property",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.171048, 0.594381, 0.768818, 0.594381, 0.768818, 0.612689, 0.171048, 0.612689]
+            [0.171048, 0.593119, 0.768818, 0.593119, 0.768818, 0.611427, 0.171048, 0.611427]
           ],
           "region": "proof-4.9-s03-universal@p008"
         }

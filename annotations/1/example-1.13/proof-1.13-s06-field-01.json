@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.487596, 0.583333, 0.298893, 0.02036]
+        "rect": [0.487596, 0.596591, 0.298893, 0.020202]
       },
       "title": "A coefficient field of the completion",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.487596, 0.583333, 0.786489, 0.583333, 0.786489, 0.603693, 0.487596, 0.603693]
+            [0.487596, 0.596591, 0.786489, 0.596591, 0.786489, 0.616793, 0.487596, 0.616793]
           ],
           "region": "proof-1.13-s06-field@p004"
         }
