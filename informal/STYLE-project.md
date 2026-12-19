@@ -441,6 +441,24 @@ it." The sentence defining $|d|$, $X^d$ and $x^d$ is gone, and the proof of
 2.1 says "where $d=(d_1,\dots,d_n)$ runs over multi-indices" where it defines
 $F_m$.
 
+In version 40 the author, reading the first paragraph of Section 4, wrote:
+"woah woah this is big. We should emphasize in the intro that we wish to obtain
+a sharp statement.we prof : When char R = char K , then we call R
+*equicharactaristic* and we then show that R has a coefficient field.
+Alternatively we call R *mixed charactaristic* and we must modify the lemma
+above by replacing k with a complete DVR." The paragraph after the lemma of the
+introduction now says "We wish to obtain a sharp statement, so we must
+determine exactly when $R$ has a coefficient field". It defines
+*equicharacteristic* ($\operatorname{char}R=\operatorname{char}K$; then $R$
+contains a field by Section 4, and has a coefficient field by 1.10) and
+*mixed characteristic* (otherwise; then $R$ contains no field, and $k$ is
+replaced by a complete discrete valuation ring). It keeps the author's earlier
+sentences: a coefficient field need not contain a given field (1.13), and $R$
+*always* has one when $K$ has characteristic zero. It says "we say that $R$ has
+mixed characteristic" for the author's "we call R mixed characteristic", for
+the grammar. Section 4 no longer sets "mixed characteristic" in italics, since
+the introduction defines it.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
