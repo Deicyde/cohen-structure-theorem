@@ -6,13 +6,13 @@
     {
       "location": {
         "page": 4,
-        "rect": [0.535279, 0.285354, 0.300237, 0.020202]
+        "rect": [0.535279, 0.25584, 0.300237, 0.020044]
       },
       "title": "Apply the argument over the prime field",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.535279, 0.285354, 0.835516, 0.285354, 0.835516, 0.305556, 0.535279, 0.305556]
+            [0.535279, 0.25584, 0.835516, 0.25584, 0.835516, 0.275884, 0.535279, 0.275884]
           ],
           "region": "proof-2.3-s03-charp@p004"
         }

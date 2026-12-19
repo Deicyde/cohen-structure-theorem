@@ -5,17 +5,17 @@
   "subject": [
     {
       "location": {
-        "page": 3,
-        "rect": [0.112745, 0.090278, 0.77451, 0.036616]
+        "page": 2,
+        "rect": [0.112745, 0.877525, 0.77451, 0.03851]
       },
       "title": "The remaining algebraic extension is separable",
       "extensions": {
         "org.mathlib-initiative.formal-companion.overlay": {
           "quads": [
-            [0.859502, 0.090278, 0.887255, 0.090278, 0.887255, 0.109691, 0.859502, 0.109691],
-            [0.112745, 0.109691, 0.702579, 0.109691, 0.702579, 0.126894, 0.112745, 0.126894]
+            [0.859502, 0.877525, 0.887255, 0.877525, 0.887255, 0.89678, 0.859502, 0.89678],
+            [0.112745, 0.89678, 0.702579, 0.89678, 0.702579, 0.916035, 0.112745, 0.916035]
           ],
-          "region": "proof-1.7-s02-separable@p003"
+          "region": "proof-1.7-s02-separable@p002"
         }
       }
     }
@@ -65,8 +65,8 @@
   "extensions": {
     "org.mathlib-initiative.formal-companion.overlay": {
       "locator": {
-        "physical": [3],
-        "printed": [3]
+        "physical": [2],
+        "printed": [2]
       },
       "proof": {
         "kind": "direct",

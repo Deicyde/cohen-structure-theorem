@@ -140,12 +140,12 @@
   "annotations": {
     "bundle": {
       "path": "annotations.bundle.json",
-      "sha256": "6b96a2e64cc8ec254e4fe213d0ea14a49d944d9f2e0e9d2eef3d0029a7938548"
+      "sha256": "441be507b634b96e6a46de64f5042e122f900fd5b44a41c7eaf3874f79e053f1"
     },
-    "count": 236,
+    "count": 233,
     "directory": "annotations",
     "export": {
-      "commit": "fc150ae313fc94514783ab4f9321b609935f7fd2",
+      "commit": "ee0b46242043f16663cb81620df7a3bcfc57a11d",
       "convention": "informal-markers",
       "source_id": "cohen-structure-theorem",
       "lean": {
@@ -173,11 +173,11 @@
       },
       {
         "path": "informal/main.tex",
-        "sha256": "f83f038b53193636efb179010141eae488e301e606ad278240191b73ecabf775"
+        "sha256": "8e2095d16e7b78856e02a2e8e52546c56bbbab92b873d3e41c6fe47d41777355"
       },
       {
         "path": "informal/markers.json",
-        "sha256": "6ad427f3fe5ad920e66280dc27920362db68cc50895d4b19a83934486025dc9f"
+        "sha256": "040bd6cf53d16e71ef753eabd5efa35582fe4a6ad56b598f0de395c563475ffb"
       },
       {
         "path": "informal/notation.sty",
@@ -185,7 +185,7 @@
       },
       {
         "path": "informal/proofsteps.json",
-        "sha256": "7b6f2eee07ab3fcb2c4a365c0068c1745b07c0d67739775b4e3374182d5d2e8e"
+        "sha256": "2545adab8fc10ca991950b77100e61a76a6b323b55a63609d3b6490687091050"
       },
       {
         "path": "informal/proofsteps.sty",
@@ -197,7 +197,7 @@
       },
       {
         "path": "informal/sections/01-formal-smoothness.tex",
-        "sha256": "9b6e4069deff9613fe0c3f46516c734529eee862aee878272f19e92fcd0a86e7"
+        "sha256": "5b4d76db39cd0c6ad991fd58d98303f6ff4dc2c0ba3f2602f2ffd1183e5f04b2"
       },
       {
         "path": "informal/sections/02-coefficient-fields.tex",
@@ -232,6 +232,6 @@
         "sha256": "0f3ba61ca9f7d7b529cb12889871b4c3887ee811141296c9fbbf4bd7f794c3f0"
       }
     ],
-    "manifest_sha256": "c0290010a120527dcfdc5691fa0f21a4df217d9af26b0dddf8aef75c662c0f30"
+    "manifest_sha256": "488be69e927045f9f89d5b0d9c8fe724c6700b5ed94533bed9000772bef240dd"
   }
 }
