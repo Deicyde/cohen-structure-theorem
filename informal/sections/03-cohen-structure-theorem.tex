@@ -3,7 +3,7 @@ We can now put Sections~\ref{sec:1} and~\ref{sec:2} together and prove the theor
 contain a field.
 
 \begin{theorem}[id=3.1]{A section and a surjective ring homomorphism}
-Suppose that \hypCompleteLocal, and let $x_1,\dots,x_n$ generate $\fm$. Then there are a section $s:K\longrightarrow R$ of the residue
+Suppose that \hypCompleteLocal, and let $x_1,\dots,x_n$ generate $\fm$. Then there exist a section $s:K\longrightarrow R$ of the residue
 map and a surjective ring homomorphism $\varphi:\pow K\longrightarrow R$ with $\varphi|_K=s$ and
 $\varphi(X_i)=x_i$.
 \leanref{TauCeti.exists_surjective_mvPowerSeries_of_span_eq_maximalIdeal}
@@ -33,9 +33,9 @@ the residue map is surjective, \itemref{2.1} with $A=K$ and $I=\fm$ gives $\varp
 \fcref{Tag 032A}
 Suppose that \hypCompleteLocal. Let $\fm$ be \fcnotion[Finitely generated ideal]{Submodule.FG}{finitely generated}, with
 \fcnotion[Minimal number of generators]{Submodule.spanFinrank}{minimal number of generators} $n$.
-Then there are a section ${s:K\longrightarrow R}$ of the residue map and a surjective ring
-homomorphism ${\varphi:\pow K\longrightarrow R}$ with $\varphi|_K=s$ and
-$\varphi(X_1),\dots,\varphi(X_n)$ generate $\fm$.
+Then there exist a section ${s:K\longrightarrow R}$ of the residue map and a surjective ring
+homomorphism ${\varphi:\pow K\longrightarrow R}$ such that $\varphi|_K=s$ and the
+$\varphi(X_i)$ generate $\fm$.
 \leanref{TauCeti.exists_surjective_mvPowerSeries_spanFinrank}
 \end{theorem}
 
@@ -50,8 +50,7 @@ $\varphi(X_i)=x_i$ generate $\fm$.}
 In particular, $R$ is Noetherian, as a quotient of $\pow K$; conversely, $\fm$ is finitely
 generated if $R$ is Noetherian. What about $\ker\varphi$? By Nakayama's lemma, $n=\dim_K\fm/\fm^2$,
 so the $x_i$ reduce to a basis of $\fm/\fm^2$, and no element of $\ker\varphi$ has a constant or
-linear term: $\ker\varphi\subseteq(X_1,\dots,X_n)^2$. The kernel is zero exactly when $R$ is regular
-(\itemref{5.5}); in the next example it is $(Y^2-X^3)$.
+linear term: $\ker\varphi\subseteq(X_1,\dots,X_n)^2$. In the next example it is $(Y^2-X^3)$.
 
 \named\begin{examplesresult}{example}{3.3}{A cusp}
 \proofstep{3.3-s01-ring}{Series with no term of degree $1$}{Let $K$ be a field, and let $R\subseteq\ps Kt$ be the ring of power series with no term of degree
@@ -60,7 +59,7 @@ of order at least $2$.} \proofstep{3.3-s04-powers}{The powers of the maximal ide
 \proofstep{3.3-s05-complete}{The ring is complete}{Hence $R$ is complete,} \proofstep{3.3-s06-basis}{A basis of the cotangent space}{the classes of $t^2,t^3$ form a basis of $\fm/\fm^2$,} \proofstep{3.3-s07-two}{Two variables}{and \itemref{3.2} uses two
 variables.} \proofstep{3.3-s08-constants}{The constants are a coefficient field}{The constants are a coefficient field,} \proofstep{3.3-s09-surjection}{Evaluation is a surjection}{and by \itemref{2.1}, evaluation at
 $t^2$ and $t^3$ is a surjection $\varphi:\ps K{X,Y}\longrightarrow R$.} \proofstep{3.3-s10-kernel}{An element of the kernel}{Then $Y^2-X^3\in\ker\varphi$.} \proofstep{3.3-s11-division}{Replace $Y^2$ by $X^3$}{Replacing $Y^2$ by $X^3$ in every monomial, as often as possible, changes a series by
-$(Y^2-X^3)G$, where $G$ makes sense because a monomial of degree $j$ contributes to it only in degrees
+$(Y^2-X^3)G$, where the series $G$ is well defined because a monomial of degree $j$ contributes to it only in degrees
 $\ge j-2$.} \proofstep{3.3-s12-remainder}{The remainder}{So every series is
 congruent modulo $Y^2-X^3$ to some $F_0(X)+YF_1(X)$,} \proofstep{3.3-s13-injective}{The remainder is determined}{and $\varphi$ sends this to
 $F_0(t^2)+t^3F_1(t^2)$, which is zero only if $F_0=F_1=0$, as the two terms involve even and odd
@@ -72,5 +71,5 @@ powers of $t$.} \proofstep{3.3-s14-presentation}{The presentation of $R$}{Hence 
 $\mathbb R+\mathbb R\iota$ is a coefficient field,} \proofstep{3.4-s03-surjection}{A surjection from the power series ring}{so \itemref{2.1} gives a surjection
 $\varphi:\ps{\mathbb C}X\longrightarrow\widehat R$ with $\varphi(i)=\iota$ and $\varphi(X)=u$.} \proofstep{3.4-s04-ideals}{The ideals of the power series ring}{The nonzero ideals of $\ps{\mathbb C}X$ are the $(X^j)$,} \proofstep{3.4-s05-powers}{The powers of $u$ are not zero}{and
 $\varphi(X^j)=u^j\ne0$,} \proofstep{3.4-s06-isomorphism}{An isomorphism}{so $\varphi$ is an isomorphism.} \proofstep{3.4-s07-conclusion}{The completion is a power series ring}{Thus $\widehat R\cong\ps{\mathbb C}X$,
-although $R$ contains no square root of $-1$.}
+although $R$ has no square root of $-1$.}
 \end{examplesresult}

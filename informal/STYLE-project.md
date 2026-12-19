@@ -453,8 +453,13 @@ determine exactly when $R$ has a coefficient field". It defines
 contains a field by Section 4, and has a coefficient field by 1.10) and
 *mixed characteristic* (otherwise; then $R$ contains no field, and $k$ is
 replaced by a complete discrete valuation ring). It keeps the author's earlier
-sentences: a coefficient field need not contain a given field (1.13), and $R$
-*always* has one when $K$ has characteristic zero. It says "we say that $R$ has
+sentences: the coefficient field may be distinct from the field $k$ that $R$
+contains (1.13), and $R$ *always* has one when $K$ has characteristic zero.
+Version 40 had reworded the first as "it may not contain a given field $k$
+(Example 1.13)", which is the point of 1.14 and not of 1.13; version 42
+restored the author's "it may be distinct from $k$", and names the field:
+"then $R$ contains a field $k$ (Section 4)". "Distinct from $k$" goes with
+1.13, "need not contain $k$" with 1.14. It says "we say that $R$ has
 mixed characteristic" for the author's "we call R mixed characteristic", for
 the grammar. Section 4 no longer sets "mixed characteristic" in italics, since
 the introduction defines it.
@@ -471,6 +476,55 @@ its square, after "makes the following square commute, where the vertical maps
 are the reductions modulo $p$ and modulo $I$:", so that the step ends before
 the diagram, as in the proof of 1.2. The bibliography entry reads "Lean proofs
 of the examples and of Theorems 4.7 and 4.9 of this paper".
+
+In version 42 the author wrote of Theorems 5.4, 5.5 and 5.6 that "they seem to
+be saying more or less the same thing?", and accepted one sentence of contrast
+before 5.5 and one before 5.6 ("Add them"). Before 5.5: "When such a ring is
+complete, we can describe the kernel of the surjection in Theorem 5.4:".
+Before 5.6, the paragraph on Noether normalization ends "The local analogue
+puts a power series ring inside $R$, whereas Theorem 5.4 maps one onto $R$".
+The paper's last paragraph shows both descriptions on the two running
+examples: $\ps K{X,Y}/(Y^2-X^3)$ is free on $1,Y$ over $\ps KX$ (3.3), and
+$\ps\Zp X/(X^2-p)$ is free on $1,X$ over $\Zp$ (4.10). It comes after the
+remark that only the choice $x_1=p$ uses that $R$ is a domain, so that the
+paper ends on its examples.
+
+In the same version the author asked for a last pass: "go over the paper one
+more time in detail. Look at my notes and feedback from the last 42 revisions
+so you can understand my general writing style. Try to get a clean, final
+version that flows well". Two independent readings, one of the mathematics and
+one of the flow, found no mathematical error of substance; the second found
+Section 4 the hardest to follow. What changed:
+
+- Corrections. The reference in the introduction (above). Example 1.3 no
+  longer says "in any set of variables", which made "not formally unramified"
+  false for no variables: the index set is implicit, as the author asked in
+  version 38. The uniqueness of the coefficient ring for perfect $K$ cites
+  4.7, not 4.9. The remark after 1.11 cites "the proofs of" 1.5 and 1.8,
+  whose statements say nothing of formal unramifiedness, and says "a complete
+  local ring with residue field $K$" for "a complete $R$".
+- No word before its definition, and no preview. The paragraph after 3.2 no
+  longer says that the kernel is zero exactly when $R$ is regular. Example
+  4.10 opens with "an example in which $p\in\fm^2$", not "a ramified
+  example". The remark after 4.6 no longer names what it gives "the existence
+  in Theorem 4.7"; it answers the question asked before 4.6 ("This answers
+  the question: ..."), and the sketch of 4.7 then says why the square
+  commutes.
+- Section 4. A sentence after 4.4 says why $K$ must be replaced when
+  $p\ne0$ in $R$ ("just as $\Zp$ replaces $\Fp$"). The sentence before 4.2
+  says which elements get canonical lifts: those with $p^n$-th roots for all
+  $n$. The sketch of 4.7 says why 4.2 applies in $B/(I^m+pB)$: there $p=0$
+  and $I^m=0$. "Perfect" for rings is in italics, as a defined word. The
+  proof of 4.4 and Example 4.8 no longer cite a paragraph by its position.
+- Wording. "There exist a section ... and a surjective ring homomorphism" in
+  3.1 and 3.2, and 3.2 ends "such that $\varphi|_K=s$ and the
+  $\varphi(X_i)$ generate $\fm$". Definition 5.1 puts "maps onto $K$ under
+  the residue map" first. The sketch of 5.6 takes $x_1=p$ in a sentence of
+  its own. The statement of 5.5 ends "with $g\ne0$ and $C$ as in Theorem
+  5.4".
+
+Every page starts where it did in version 41. The statement of 3.2 still ends
+page 5, with its one-line proof on page 6.
 
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
@@ -523,9 +577,9 @@ could be a fourth lemma, at the cost of about four lines.
    one example until version 19, when the author asked for it to be split
    in two. Do not merge them. Each example makes one point. Example 1.11
    also identifies its two sections, modulo $x^2$, with the lifts of 1.9,
-   and the remark after it says that a complete $R$ has at most one
-   coefficient field when $K$ is algebraic over $\Q$ or perfect of
-   characteristic $p$.
+   and the remark after it says that a complete local ring with residue
+   field $K$ has at most one coefficient field when $K$ is algebraic over
+   $\Q$ or perfect of characteristic $p$.
 2. Open with the author's paragraph of version 39: a local ring $(R,\fm)$
    with $\fm=(x_1,\dots,x_n)$ and a subring $A$ that maps onto $R/\fm$ (a
    coefficient field, for one); the map $\pol A\to R$ with $X_i\mapsto x_i$;
@@ -559,8 +613,9 @@ could be a fourth lemma, at the cost of about four lines.
    paper, and they say why $W(K)$ maps to $R$. After version 20 the author
    was asked whether to cut them to a bare statement of 4.7, and answered
    "Keep it". Do not cut them, and do not ask again. The section ends with
-   Example 4.10, the ramified ring $\Zp[\sqrt p]$, whose relation $X^2-p$ is
-   the $g$ of 6.5. The opening ends with "Fix a prime $p$", and perfect
+   Example 4.10, the ring $\Zp[\sqrt p]$, in which $p\in\fm^2$ (the text
+   does not say "ramified", a word it never defines), whose relation $X^2-p$
+   is the $g$ of 5.5. The opening ends with "Fix a prime $p$", and perfect
    rings are defined just before Teichmüller representatives, which use
    them first. A one-line bridge before 4.6 says why tilting is needed: 4.5
    maps $W(S)$ only to rings of Witt vectors.
@@ -576,13 +631,15 @@ could be a fourth lemma, at the cost of about four lines.
    complete Noetherian local ring is a quotient of a complete regular one;
    and finiteness over a power series ring (5.6), with a sketch: a system of
    parameters, with $x_1=p$ when $R$ contains no field, the approximation of
-   2.1 with module generators, and injectivity by dimension. Examples follow
-   the sketch, with $\ps\Zp X/(pX)$ to show why "domain" matters only in mixed
-   characteristic. The section opens with
+   2.1 with module generators, and injectivity by dimension. After the sketch,
+   $\ps\Zp X/(pX)$ shows why "domain" matters only in mixed characteristic,
+   and the paper closes with both descriptions of its two running examples:
+   the cusp of 3.3 and the ring of 4.10, each a quotient of a power series
+   ring and free over a power series subring. The section opens with
    the reason that Section 4 is not enough, since $W(K)$ needs a perfect
-   $K$, and closes with the examples after the sketch of 5.6, among them the
-   cusp as a module over $\ps K{t^2}$. The analogy of 5.6 with Noether
-   normalization is the paragraph before it; the geometric meaning of 5.5 was
+   $K$. The analogy of 5.6 with Noether
+   normalization is the paragraph before it, which ends with the contrast
+   with 5.4; the geometric meaning of 5.5 was
    cut in version 26. The
    uniqueness of the coefficient ring for perfect $K$ goes through 4.7, which
    holds for every complete local ring; 4.9 needs generators of $\fm$.
