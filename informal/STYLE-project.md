@@ -260,7 +260,9 @@ one?", "What if $K$ is not perfect?"), the text says "we" and "let us", and a
 few short questions join results ("Are there others?", "What about
 $\ker\varphi$?", "Is $C$ unique?"). Keep that tone, but keep the questions few:
 at most one where a section, an example or a proof turns, not one in every
-paragraph. The statements, the step ids and titles, and the reading notes did
+paragraph. In version 43 the author found even those too frequent and
+formulaic (see below): one direct question remains, at the opening of
+Section 1, and the others are statements. The statements, the step ids and titles, and the reading notes did
 not change; only the printed text of some steps did. To keep ten pages,
 version 30 prints the title and the author with less space around them and no
 date line (the `\@maketitle` of `main.tex`), and drops a few redundant words and
@@ -526,6 +528,76 @@ Section 4 the hardest to follow. What changed:
 Every page starts where it did in version 41. The statement of 3.2 still ends
 page 5, with its one-line proof on page 6.
 
+In version 43 the author asked for a final pass for style and named three
+habits of the text to drop.
+
+- Asides: "Please try to remove the random asides like "a prime or zero"".
+  A fact added in passing, in apposition, is now a sentence of its own or is
+  gone.
+- Questions: "too often using questions like "Is C unique?" "What do
+  coefficient rings look like?" This is okay framing, but try to make this
+  less formulaic". One direct question remains, at the opening of Section 1.
+  The others are statements: "In order to apply Theorem 1.2, we must know
+  which field extensions are formally smooth", "Coefficient rings come in
+  three kinds", "The ring $C$ is determined by $K$ up to isomorphism".
+- Short sentences that end in a colon to announce the next one, such as "Only
+  the choice $x_1=p$ uses that $R$ is a domain:" and "Our examples show both
+  descriptions:". A colon now introduces only a display or a statement, as in
+  the author's own sentences.
+
+Of "We prove neither fact", in the sketch of 5.3, the author wrote: "Please
+explain why you don't prove the facts and what it might require". The sketch
+now says that both proofs need tools that the paper has not developed: the
+ring $C$ is built by a transfinite recursion, adjoining lifts of the elements
+of $K$ to $\Zp$ one at a time, and then completing; and the smoothness of
+$C/p^nC$ is an induction on $n$ that starts from 1.8 and uses a criterion for
+formal smoothness in terms of differentials. In the same way the text after
+4.6 says that the additivity of $\theta$ requires the universal polynomials
+of Witt's construction.
+
+The author asked why Section 4 recalls the definition of "perfect" again.
+Section 1 recalls perfect fields, and Section 4 needs perfect rings, which
+version 42 defined without saying that the notion was being extended. The
+text now says "Generalizing perfect fields, we call an $\Fp$-algebra $A$
+perfect if ...".
+
+Long statements are broken up, as the author asked ("break up some of the
+longer proposition statements like 4.2, 4.6 ... or 5.4 by breaking it into
+bullet point cases"). The `parts` environment of `main.tex` sets the parts of
+a statement as a compact list on which the page does not break: (a), (b), (c)
+in 4.2 and 4.6, and two bullets for the two cases of 5.4. No step was added
+or removed and no target changed. The step `4.6-s01-tilt` moved to the
+paragraph before 4.6, and `5.4-s03-quotient` is now the first sentence of
+5.4, so the steps of 5.4 changed order in `proofsteps.json`. A step cannot
+start before a list and end inside it. The sentence that the parts share is
+therefore a step of its own in 5.4, and carries no link in 4.2 and 4.6, where
+it only fixes notation.
+
+Theorem 4.5 is named "Functoriality of $W$": "Call 4.5 the "functoriality of
+W" and do your best to emphasize a categorical perspective". The outline of
+Section 4 above says where the functor, the tilt and the adjunction are
+stated.
+
+Two sentences that the author found unclear or awkward were rewritten. Before
+5.6, "The local analogue puts a power series ring inside $R$, whereas Theorem
+5.4 maps one onto $R$" is now "The same holds for complete Noetherian local
+domains, with power series in place of polynomials. Thus such a ring is a
+quotient of one power series ring (Theorem 5.4) and a finitely generated
+module over another." In the introduction, "as do $\Zp$ and $\Z/p^n\Z$ with
+$n\ge2$" is now a sentence of its own: "For example, $\Zp$ and $\Z/p^n\Z$
+with $n\ge2$ have mixed characteristic."
+
+To stay within ten pages, version 43 cut the remark after 4.1 that relates it
+to 1.6, the remark after 4.9 that $s$ factors through $K$ when $p=0$ in $R$,
+the remark after 5.4 on the kernel for $\Z/p^2\Z$, the remark after the
+sketch of 5.6 on $\ps\Zp X/(pX)$, and, in the opening of Section 4, the
+examples of mixed characteristic and the parenthesis "(some authors also
+require characteristic zero)". The uniqueness of the coefficient ring for
+perfect $K$ is one clause, which still cites 4.7. Pages 1 to 5 are exactly
+full: one more line anywhere in the introduction or in Sections 1 to 3 moves
+a statement to the next page, and the paper then has eleven pages. Build
+after every change of wording there.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -562,8 +634,9 @@ could be a fourth lemma, at the cost of about four lines.
    has a section". The author asked for this wording in version 17.
    Polynomial algebras (1.3), formally smooth but not formally unramified,
    and $R[X]/(X^2)$ (1.4), not formally smooth, are the examples; in 1.4,
-   say why the image of the class of $X$ must square to zero. Then the
-   question "Which field extensions are formally smooth?", the three lemmas
+   say why the image of the class of $X$ must square to zero. Then a sentence
+   that to apply 1.2 we must know which field extensions are formally
+   smooth, the three lemmas
    above (1.5 with a sketch of Newton's method, 1.6, 1.7), each placed
    before its use, and the theorem that every extension of a perfect field
    is formally smooth (1.8): by 1.5 in characteristic zero, and in
@@ -615,10 +688,18 @@ could be a fourth lemma, at the cost of about four lines.
    "Keep it". Do not cut them, and do not ask again. The section ends with
    Example 4.10, the ring $\Zp[\sqrt p]$, in which $p\in\fm^2$ (the text
    does not say "ramified", a word it never defines), whose relation $X^2-p$
-   is the $g$ of 5.5. The opening ends with "Fix a prime $p$", and perfect
-   rings are defined just before Teichmüller representatives, which use
-   them first. A one-line bridge before 4.6 says why tilting is needed: 4.5
-   maps $W(S)$ only to rings of Witt vectors.
+   is the $g$ of 5.5. The opening ends with "Fix a prime $p$". Since version
+   43 the paragraph after 4.1 defines a perfect $\Fp$-algebra ("Generalizing
+   perfect fields, we call an $\Fp$-algebra $A$ perfect if ...") and the
+   perfection $A^{\mathrm{perf}}$ of an $\Fp$-algebra, so that 4.2 takes
+   $c\in(B/I)^{\mathrm{perf}}$ and the tilt is
+   $B^\flat=(B/pB)^{\mathrm{perf}}$. Theorem 4.5 is named "Functoriality of
+   $W$" and states that $W$ is a functor. The paragraph before 4.6 says that
+   functoriality only gives maps between rings of Witt vectors, and defines
+   the tilt there, outside the statement of 4.6. After the sketch of 4.7 the
+   text says that 4.7 and 4.6 give a bijection
+   $\Hom(W(S),B)\cong\Hom(S,B^\flat)$, natural in $S$ and $B$: $W$ is left
+   adjoint to tilting, with counit $\theta$.
 5. Coefficient rings and the structure theorem for all complete local rings,
    in the language of Hochster's notes: the definition of a coefficient ring
    of $R$ with its three cases and their examples (5.1, and the remark after
@@ -631,11 +712,9 @@ could be a fourth lemma, at the cost of about four lines.
    complete Noetherian local ring is a quotient of a complete regular one;
    and finiteness over a power series ring (5.6), with a sketch: a system of
    parameters, with $x_1=p$ when $R$ contains no field, the approximation of
-   2.1 with module generators, and injectivity by dimension. After the sketch,
-   $\ps\Zp X/(pX)$ shows why "domain" matters only in mixed characteristic,
-   and the paper closes with both descriptions of its two running examples:
-   the cusp of 3.3 and the ring of 4.10, each a quotient of a power series
-   ring and free over a power series subring. The section opens with
+   2.1 with module generators, and injectivity by dimension. The paper closes
+   with its two running examples, the cusp of 3.3 and the ring of 4.10, each
+   free over a power series subring. The section opens with
    the reason that Section 4 is not enough, since $W(K)$ needs a perfect
    $K$. The analogy of 5.6 with Noether
    normalization is the paragraph before it, which ends with the contrast
@@ -644,12 +723,14 @@ could be a fourth lemma, at the cost of about four lines.
    uniqueness of the coefficient ring for perfect $K$ goes through 4.7, which
    holds for every complete local ring; 4.9 needs generators of $\fm$.
    Each sentence of the statements of 5.4 and 5.5 is a linked
-   step, so that the whole statement is boxed in the viewer. The sketch of 5.3 is the proof in the Stacks
+   step, so that the whole statement is boxed in the viewer. Since version 43
+   the first sentence of 5.4 states the theorem, and two bullets give its two
+   cases. The sketch of 5.3 is the proof in the Stacks
    project: a complete discrete valuation ring $C$ with maximal ideal $(p)$
    and residue field $K$ exists, $C/p^nC$ is formally smooth over
    $\Z/p^n\Z$, and the successive lifting of 1.2 gives a homomorphism
    $C\to R$ whose image is a coefficient ring. The first two facts are cited
-   and not proved. The text does
+   and not proved, and the sketch says what each proof needs. The text does
    not use the term "Cohen ring", the name of the Stacks project for the
    rings $C$: it says "complete discrete valuation ring with maximal ideal
    $(p)$". The cards explain Lean's `IsCohenRing`.
@@ -661,7 +742,7 @@ of 5.3, Tag 0C0S for the first sentence of 5.5, and Tag 032D for 6.6. The steps
 of the sketch of 5.3 and of the proof of 5.4 are linked to the proof of Tag
 032A in that library. Two sentences are linked elsewhere:
 
-- The first sentence of 5.4, on a ring that contains a field, is Theorem 3.1,
+- The first case of 5.4, on a ring that contains a field, is Theorem 3.1,
   and it is linked to TauCeti's theorem.
 - The second sentence of 5.5, on a regular ring that contains no field, is
   linked to `Stacks.SerreIntersection.exists_surjective_mvPowerSeries_ker_eq_span`,
@@ -750,9 +831,10 @@ collects notation.
 
 The heading of a result or of a proof carries a name in parentheses only
 where the name helps the reader: where it is the name by which the result is
-known, or where it says what the first sentence does not. Six results have
-one: Theorems 3.2, 4.7, 4.9 and 5.4, and Examples 1.12 and 4.3. No proof has
-one. Do not name a result whose statement says the same thing. Since version
+known, or where it says what the first sentence does not. Seven results have
+one: Theorems 3.2, 4.5, 4.7, 4.9 and 5.4, and Examples 1.12 and 3.3. No proof
+has one. Theorem 4.5 is "Functoriality of $W$" at the author's request, in
+version 43. Do not name a result whose statement says the same thing. Since version
 21 the general theorem, 5.4, is "The Cohen structure theorem", and 3.2 is
 "The Cohen structure theorem for rings containing a field".
 
@@ -841,8 +923,9 @@ Keep shared notation in [notation.sty](notation.sty).
 | $d$, $\lvert d\rvert$ | An exponent in $\N^n$ and its degree $d_1+\dots+d_n$ |
 | $c=(c_n)$, $c^\sharp$ | In Section 4, a sequence with $c_{n+1}^p=c_n$ and its limit of $p$-power lifts. Until version 21 the letter was $x$, which clashed with the generators $x_1,\dots,x_n$ of $\fm$ in 4.9 |
 | $[a]$ | Teichmüller representative |
-| $W(S)$ | Ring of Witt vectors of a perfect ring $S$; $W(K)$ when the residue field is perfect |
-| $B^\flat$, $\theta$, $f^\flat$ | Tilt, Fontaine's map, and the map to the tilt induced by $f$ |
+| $A^{\mathrm{perf}}$ | Perfection of an $\Fp$-algebra $A$: the ring of sequences $c$ in $A$ with $c_{n+1}^p=c_n$ |
+| $W(S)$ | Ring of Witt vectors of a perfect $\Fp$-algebra $S$; $W(K)$ when the residue field is perfect |
+| $B^\flat$, $\theta$, $f^\flat$ | Tilt $(B/pB)^{\mathrm{perf}}$, Fontaine's map, and the map to the tilt induced by $f$ |
 | $p$ | A prime; in Section 5, the characteristic of $K$, a prime or zero |
 | $V$ | A coefficient ring of $R$ |
 | $C$, $\sigma$ | A complete discrete valuation ring with maximal ideal $(p)$ and residue field $K$; in 5.2, the homomorphism $C\to\ps CX$ with $t\mapsto t+X$ |
@@ -930,8 +1013,9 @@ field”. It stands for Lean's field $k$ with an algebra structure on $R$.
   notes also call a ring a coefficient ring when it is a field or a complete
   local ring with maximal ideal generated by $p$; the text uses the term only
   for a subring of $R$, as the Stacks project does.
-- In Section 4 a perfect ring is a ring in which $p=0$ and whose Frobenius map
-  is bijective. Mathlib's lemmas on Witt vectors and on the tilt assume this,
+- In Section 4 a perfect $\Fp$-algebra is a ring in which $p=0$ and whose
+  Frobenius map is bijective. Until version 42 the text said "perfect ring in
+  which $p=0$". Mathlib's lemmas on Witt vectors and on the tilt assume this,
   and for the tilt that $p$ is not a unit.
 
 ## Proof tags and reading notes

@@ -41,9 +41,10 @@ formally unramified over $k$, then $R$ has only one such coefficient field.
 Here, as in the introduction, $(R,\fm,K)$ is a \fcnotion{IsLocalRing}{local ring} $R$ with
 \fcnotion{IsLocalRing.maximalIdeal}{maximal ideal} $\fm$ and
 \fcnotion{IsLocalRing.ResidueField}{residue field} $K=R/\fm$, and we call the quotient map
-\fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} the \emph{residue map}. The
-coefficient fields of $R$ are exactly the images of \emph{sections} of the residue map, the ring
-homomorphisms $s:K\longrightarrow R$ whose composite with it is the identity of $K$.
+\fcnotion[Residue map]{IsLocalRing.residue}{$R\longrightarrow K$} the \emph{residue map}. A
+\emph{section} of the residue map is a ring homomorphism $s:K\longrightarrow R$ whose composite
+with it is the identity of $K$, and the coefficient fields of $R$ are exactly the images of such
+sections.
 
 \begin{proofpassage}{1.2-successive}{Proof}{Successive lifting}
 We build a section one quotient $R/\fm^n$ at a time.
@@ -70,9 +71,9 @@ So $s(K)$ is a coefficient field, and it contains $k$ because $s$ is $k$-linear.
 
 For uniqueness, suppose that $K$ is also formally unramified over $k$. Two coefficient fields that
 contain $k$ are the images of sections $s$ and $s'$ that are $k$-algebra homomorphisms.
-\proofstep{1.2-s06-agree}{Two sections agree modulo every power}{By induction on $n$, they agree
-modulo $\fm^n$ for every $n$: if they agree modulo $\fm^n$, then modulo $\fm^{n+1}$ they are two lifts
-of the same map, so they are equal.}
+\proofstep{1.2-s06-agree}{Two sections agree modulo every power}{If they agree modulo $\fm^n$, then
+modulo $\fm^{n+1}$ they are two lifts of the same map, so they are equal. By induction, they agree
+modulo $\fm^n$ for every $n$.}
 \proofstep{1.2-s07-intersection}{The powers of the maximal ideal intersect in zero}{Since $R$ is
 complete, $\bigcap_n\fm^n=0$,}
 \proofstep{1.2-s08-equal}{Conclude that the sections agree}{and therefore $s=s'$.}
@@ -97,7 +98,7 @@ the class $x\in A$ of $X$ to a lift $b\in B$ of $x$,} \proofstep{1.4-s05-form}{T
 zero in $B$.}
 \end{examplesresult}
 
-Which field extensions are formally smooth? Recall that a field $k$ is \fcnotion{PerfectField}{\emph{perfect}}
+In order to apply \itemref{1.2}, we must know which field extensions are formally smooth. Recall that a field $k$ is \fcnotion{PerfectField}{\emph{perfect}}
 if every irreducible polynomial over $k$ is separable. This holds in characteristic zero, and in
 characteristic $p>0$ exactly when every element is a $p$-th power.
 
@@ -142,8 +143,8 @@ $\Phi:B/I\longrightarrow B$.
 \begin{proofpassage}{1.6-descend}{Proof}{The Frobenius endomorphism}
 \proofstep{1.6-s01-frobenius}{The $p$-th power map is a ring endomorphism}{Since $p=0$ in $B$,
 the map $b\mapsto b^p$ is a ring endomorphism of $B$.}
-\proofstep{1.6-s02-vanish}{The endomorphism vanishes on the ideal}{It kills $I$: if $i\in I$, then
-$i^2=0$, so $i^p=0$.}
+\proofstep{1.6-s02-vanish}{The endomorphism vanishes on the ideal}{It kills $I$, since $i^2=0$ implies
+$i^p=0$ for every $i\in I$.}
 Hence it factors through $B/I$.
 \end{proofpassage}
 
@@ -184,7 +185,7 @@ $f:L\longrightarrow B/I$ be as in \itemref{1.1}, with $R=k$ and $A=L$; we constr
 Write $L^p$ for the subfield of $p$-th powers in $L$.
 \proofstep{1.8-s05-powers}{The $p$-th powers form an intermediate field}{Since $k$ is perfect,
 $k=k^p\subseteq L^p$.}
-On $L^p$ there is no choice: a lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$.
+On $L^p$ there is no choice, since a lift $g$ of $f$ must satisfy $g(a^p)=g(a)^p=\Phi(f(a))$ for $a\in L$.
 As $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, there is a ring homomorphism $\psi$ with
 \proofequation[eq:1.8-psi]{1.8-s06-psi}{Define the lift on $p$-th powers}{
   \begin{tikzpicture}[x=3cm,y=0.95cm,>=stealth,baseline=(current bounding box.center)]
@@ -203,7 +204,7 @@ As $a\mapsto a^p$ is an isomorphism from $L$ to $L^p$, there is a ring homomorph
 since an element of $k$ has the form $c^p$ with $c\in k$, and $\psi(c^p)=\Phi(f(c))=c^p$.}
 \proofstep{1.8-s08-reduce}{The map on $p$-th powers lifts the given map}{It lifts $f|_{L^p}$, since
 $\Phi(f(a))$ reduces to $f(a)^p=f(a^p)$ modulo $I$.}
-If $L$ is perfect, then $L^p=L$, and $\psi$ is a lift of $f$, the only one; so $L$ is then also
+If $L$ is perfect, then $L^p=L$, and $\psi$ is the only lift of $f$; so $L$ is then also
 formally unramified over $k$.
 
 In general, we extend $\psi$ one element at a time.
@@ -237,8 +238,8 @@ $t\mapsto t+c\varepsilon$, for any $c\in L$,} \proofstep{1.9-s06-formula}{A form
 $h'=dh/dt$.} \proofstep{1.9-s07-different}{Different values give different lifts}{Different $c$ give different lifts,} \proofstep{1.9-s08-unramified}{The field is not formally unramified}{so $L$ is not formally unramified over $\Fp$.}
 \end{examplesresult}
 
-We now come back to the question of the introduction: when does a complete local ring have a
-coefficient field?
+We now return to the question of the introduction, namely when a complete local ring has a
+coefficient field.
 
 \begin{theorem}[id=1.10]{A complete local ring containing a field has a coefficient field}
 Suppose that \hypCompleteLocal. Then $R$ has a coefficient field.
@@ -258,9 +259,9 @@ over $\Fp$.}
 
 \begin{examplesresult}{example}{1.11}{Two coefficient fields}
 \proofstep{1.11-s01-ring}{A power series ring over $K$}{Let $K=\Fp(t)$ and $R=\ps Kx$,} \proofstep{1.11-s02-local}{A complete local ring with residue field $K$}{a complete local ring with maximal ideal $(x)$ and residue
-field $K$.} \proofstep{1.11-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{1.11-s04-constant-term}{The constant term of $g(t+x)$}{Are there others? If $g\in\Fp[t]$
+field $K$.} \proofstep{1.11-s03-constants}{The constants form a coefficient field}{The constants form a coefficient field.} \proofstep{1.11-s04-constant-term}{The constant term of $g(t+x)$}{To find another, note that if $g\in\Fp[t]$
 is nonzero, then the series $g(t+x)$ has constant term $g(t)\ne0$,} \proofstep{1.11-s05-unit}{So $g(t+x)$ is a unit}{so it is a unit of $R$.} \proofstep{1.11-s06-section}{Extend to a ring homomorphism}{Hence
-$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$,} \proofstep{1.11-s07-residue}{A section of the residue map}{a section of the residue map.} \proofstep{1.11-s08-image}{The image is a coefficient field}{Its image $\Fp(t+x)$ is a coefficient
+$t\mapsto t+x$ extends to a ring homomorphism $s:K\longrightarrow R$,} \proofstep{1.11-s07-residue}{A section of the residue map}{which is a section of the residue map.} \proofstep{1.11-s08-image}{The image is a coefficient field}{Its image $\Fp(t+x)$ is a coefficient
 field} \proofstep{1.11-s09-not-t}{The image does not contain $t$}{that does not contain $t$, because its only element with residue $t$ is $t+x$.} \proofstep{1.11-s10-unramified}{The field is not formally unramified}{By
 \itemref{1.2} with $k=\Fp$, the field $K$ is therefore not formally unramified over $\Fp$;} \proofstep{1.11-s11-dual}{The two sections modulo $x^2$}{modulo
 $x^2$, the two sections are the lifts of \itemref{1.9} with $c=0$ and $c=1$, for $\varepsilon=x$.}
@@ -271,8 +272,8 @@ formally unramified over its prime field (see the proofs of \itemref{1.5} and \i
 complete local ring with residue field $K$ has at most one coefficient field.
 
 \named\begin{examplesresult}{example}{1.12}{Completeness is needed}
-\proofstep{1.12-s01-ring}{The localization at $x^2+1$}{Let $R$ be the localization of $\mathbb R[x]$ at the maximal ideal $(x^2+1)$, an example
-from~\cite[pp.~2--3]{hochster}.} \proofstep{1.12-s02-local}{A local ring containing the real numbers}{It is a local ring containing the field $\mathbb R$,} \proofstep{1.12-s03-residue}{The residue field is the complex numbers}{and its residue
+\proofstep{1.12-s01-ring}{The localization at $x^2+1$}{Following~\cite[pp.~2--3]{hochster}, let $R$ be the localization of $\mathbb R[x]$ at the maximal
+ideal $(x^2+1)$.} \proofstep{1.12-s02-local}{A local ring containing the real numbers}{It is a local ring containing the field $\mathbb R$,} \proofstep{1.12-s03-residue}{The residue field is the complex numbers}{and its residue
 field is $\mathbb R[x]/(x^2+1)\cong\mathbb C$.} \proofstep{1.12-s04-square}{A square root of $-1$ in $R$}{A ring homomorphism $s:\mathbb C\longrightarrow R$
 would send $i$ to an element of $R\subseteq\mathbb R(x)$ with square $-1$.} \proofstep{1.12-s05-none}{No rational function squares to $-1$}{But there is none, since the
 square of a rational function is nonnegative at every real number where it is defined.} \proofstep{1.12-s06-conclusion}{No coefficient field}{So $R$ has no
@@ -280,7 +281,7 @@ coefficient field.}
 \end{examplesresult}
 
 \begin{examplesresult}{example}{1.13}{A coefficient field of the completion}
-\proofstep{1.13-s01-exists}{The completion has a coefficient field}{Completing fixes this: by \itemref{1.10}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{1.12} has
+\proofstep{1.13-s01-exists}{The completion has a coefficient field}{By \itemref{1.10}, the completion $\widehat R=\invlim R/\fm^n$ of the ring $R$ of \itemref{1.12} does have
 a coefficient field.} \proofstep{1.13-s02-u}{The element $u$}{Let us find one. Put
 $u=x^2+1$, so that $x^2=-(1-u)$.} \proofstep{1.13-s03-series}{The binomial series converges}{The binomial series
 $(1-u)^{-1/2}=\sum_n\binom{2n}{n}(u/4)^n$ converges in $\widehat R$,} \proofstep{1.13-s04-iota}{A square root of $-1$}{and
@@ -294,10 +295,10 @@ $x-(x^2+1)/(2x)=x+xu/(2(1-u))\equiv x+\tfrac12xu\pmod{u^2}$.}
 
 \begin{examplesresult}{example}{1.14}{No coefficient field contains the given field}
 \proofstep{1.14-s01-perfect}{A perfect subfield lies in a coefficient field}{By Theorems~\ref{item:1.2} and~\ref{item:1.8}, every perfect subfield of a complete local ring lies
-in a coefficient field.} \proofstep{1.14-s02-imperfect}{An imperfect one need not}{An imperfect one need not.} \proofstep{1.14-s03-setup}{The element $t$}{Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
+in a coefficient field,} \proofstep{1.14-s02-imperfect}{An imperfect one need not}{but an imperfect one need not.} \proofstep{1.14-s03-setup}{The element $t$}{Let $K=\Fp(\tau)$ and $R=\ps Ku$, and let
 $t=\tau^p-u$.} \proofstep{1.14-s04-unit}{A unit}{If $g\in\Fp[T]$ is nonzero, then $g(t)$ has constant term $g(\tau^p)\ne0$, so it is a
-unit,} \proofstep{1.14-s05-field}{The subfield $k$}{and $R$ contains the field $k=\Fp(t)$.} \proofstep{1.14-s06-element}{A lift of the variable of $K$}{A coefficient field that contains $t$ also contains an
-element $\tau+w$ with $w\in(u)$.} \proofstep{1.14-s07-equal}{Two elements with the same residue}{Then
+unit,} \proofstep{1.14-s05-field}{The subfield $k$}{and $R$ contains the field $k=\Fp(t)$.} \proofstep{1.14-s06-element}{A lift of the variable of $K$}{A coefficient field containing $t$ also contains some
+$\tau+w$ with $w\in(u)$.} \proofstep{1.14-s07-equal}{Two elements with the same residue}{Then
 $(\tau+w)^p=\tau^p+w^p$ and $t$ both have residue $\tau^p$, so they are equal,} \proofstep{1.14-s08-false}{A contradiction}{and
 $u=-w^p\in(u^p)$, which is false.} \proofstep{1.14-s09-none}{No coefficient field contains $k$}{So no coefficient field contains $k$.} \proofstep{1.14-s10-smooth}{Not formally smooth}{By \itemref{1.2}, $K$ is
 not formally smooth over the image $\Fp(\tau^p)$ of $k$;} \proofstep{1.14-s11-imperfect}{The field $k$ is not perfect}{\itemref{1.8} needs $k$ to be perfect,

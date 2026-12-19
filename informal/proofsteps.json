@@ -125,7 +125,7 @@
     {
       "id": "4.5",
       "kind": "theorem",
-      "title": "Witt vectors",
+      "title": "Functoriality of $W$",
       "links": "mathlib"
     },
     {
@@ -8623,7 +8623,7 @@
                 "lean": "teichmuller p I x"
               }
             ],
-            "bookkeeping": "`Perfection (R ⧸ I) p` is the set of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`."
+            "bookkeeping": "`Perfection (R ⧸ I) p` is the perfection $(R/I)^{\\mathrm{perf}}$, the ring of sequences $(c_n)$ in $R/I$ with $c_{n+1}^p=c_n$, and the hypothesis `CharP (R ⧸ I) p` says that $p\\in I$ and $I\\ne R$. That only one element satisfies these congruences is `teichmuller_spec`."
           }
         }
       ],
@@ -9183,7 +9183,7 @@
             "conclusion": "If $xp=0$ in $W(S)$, then $x=0$.",
             "notation": [
               {
-                "math": "The perfect ring $S$",
+                "math": "The perfect $\\mathbb F_p$-algebra $S$",
                 "lean": "k"
               },
               {
@@ -9330,7 +9330,7 @@
                 "lean": "teichmuller p r"
               }
             ],
-            "bookkeeping": "Mathlib defines `map f` for every ring homomorphism $f$, by applying $f$ to each entry of a Witt vector. Here `teichmuller p r` is the Witt vector $(r,0,0,\\dots)$. For a perfect ring it is the representative $[r]$ of the text: it reduces to $r$, and it is the $p^n$-th power of $(r^{1/p^n},0,0,\\dots)$ for every $n$."
+            "bookkeeping": "Mathlib defines `map f` for every ring homomorphism $f$, by applying $f$ to each entry of a Witt vector. Here `teichmuller p r` is the Witt vector $(r,0,0,\\dots)$. For a perfect $\\mathbb F_p$-algebra it is the representative $[r]$ of the text: it reduces to $r$, and it is the $p^n$-th power of $(r^{1/p^n},0,0,\\dots)$ for every $n$."
           }
         }
       ],
@@ -9413,7 +9413,7 @@
               624
             ],
             "sha256": "f54ad26f2919e6ea9ca70285ed06909497cc0b2e6eaf7491ce25d52f59ecafce",
-            "conclusion": "The tilt of $O$ is the set of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
+            "conclusion": "The tilt of $O$ is the perfection of $O/pO$, the ring of sequences $(c_n)$ in $O/pO$ with $c_{n+1}^p=c_n$.",
             "notation": [
               {
                 "math": "$B$",
@@ -9426,9 +9426,13 @@
               {
                 "math": "$B^\\flat$",
                 "lean": "PreTilt O p"
+              },
+              {
+                "math": "$(B/pB)^{\\mathrm{perf}}$",
+                "lean": "Perfection (ModP O p) p"
               }
             ],
-            "bookkeeping": "The instances after this definition make it a perfect ring in which $p=0$. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring."
+            "bookkeeping": "The instances after this definition make it a perfect $\\mathbb F_p$-algebra. They assume that $p$ is not a unit of $O$, so that $O/pO$ is not the zero ring."
           }
         }
       ],
@@ -9560,10 +9564,10 @@
               335
             ],
             "sha256": "02b0b1df2c9cccbf5c15fbf6a7850993bb0af606017f0f88f560feefbe321fc4",
-            "conclusion": "For a perfect ring $S$ in which $p=0$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
+            "conclusion": "For a perfect $\\mathbb F_p$-algebra $S$, the homomorphisms $S\\to B/pB$ correspond bijectively to the homomorphisms from $S$ to the perfection of $B/pB$.",
             "notation": [
               {
-                "math": "The perfect ring $S$",
+                "math": "The perfect $\\mathbb F_p$-algebra $S$",
                 "lean": "R"
               },
               {
@@ -9583,7 +9587,7 @@
                 "lean": "invFun"
               }
             ],
-            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect ring $S$ of the text. The tilt of $B$ is the perfection of $B/pB$."
+            "bookkeeping": "Both rings have characteristic $p$. Lean's `S` is the ring $B/pB$, not the perfect $\\mathbb F_p$-algebra $S$ of the text. The tilt of $B$ is the perfection of $B/pB$."
           }
         }
       ],
@@ -9617,7 +9621,7 @@
               307
             ],
             "sha256": "d509dabc05b0d999e19cedf6529695e74fe6c21920c5025f77ff1600bad89cc8",
-            "conclusion": "If $S$ is a perfect ring in which $p=0$ and $B$ is complete for an ideal $I$ containing $p$, then every ring homomorphism $f:S\\to B/I$ has exactly one lift $g:W(S)\\to B$: the composite of $g$ with $B\\to B/I$ is $f$ composed with the reduction $W(S)\\to S$.",
+            "conclusion": "If $S$ is a perfect $\\mathbb F_p$-algebra and $B$ is complete for an ideal $I$ containing $p$, then every ring homomorphism $f:S\\to B/I$ has exactly one lift $g:W(S)\\to B$: the composite of $g$ with $B\\to B/I$ is $f$ composed with the reduction $W(S)\\to S$.",
             "notation": [
               {
                 "math": "$W(S)$",
@@ -9636,7 +9640,7 @@
                 "lean": "constantCoeff"
               },
               {
-                "math": "$S$ is perfect and $p=0$ in $S$",
+                "math": "$S$ is a perfect $\\mathbb F_p$-algebra",
                 "lean": "[CharP S p] [PerfectRing S p]"
               },
               {
@@ -11873,6 +11877,63 @@
       }
     },
     {
+      "id": "5.4-s03-quotient",
+      "item": "5.4",
+      "label": "Step",
+      "title": "A quotient of a power series ring",
+      "span": "inline",
+      "targets": [
+        {
+          "package": "stacks",
+          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
+          "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+          "lines": [
+            676,
+            679
+          ],
+          "sha256": "86713173452402a988d8dec56448f4484e91906b51fb14edc67765586a86b01c",
+          "title": "A quotient of a power series ring",
+          "role": "key",
+          "context": {
+            "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
+            "lines": [
+              673,
+              682
+            ],
+            "sha256": "7d162f27f2dee521d1a36116064d8f8b31ca6536900015de51b19647b8ccf4a3",
+            "conclusion": "If $\\mathfrak m$ is finitely generated, there is a surjective ring homomorphism onto $R$ from a power series ring in finitely many variables over a ring that is a field or a complete discrete valuation ring. This is the second of the two parts of the Lean theorem.",
+            "notation": [
+              {
+                "math": "$\\mathfrak m$ is finitely generated",
+                "lean": "(maximalIdeal R).FG"
+              },
+              {
+                "math": "The field or the ring $C$",
+                "lean": "Λ"
+              },
+              {
+                "math": "$C$ is a complete discrete valuation ring",
+                "lean": "IsCohenRing Λ"
+              },
+              {
+                "math": "The power series ring in $n$ variables",
+                "lean": "MvPowerSeries (Fin n) Λ"
+              },
+              {
+                "math": "The surjection",
+                "lean": "f"
+              }
+            ],
+            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. The Lean statement does not say where the variables go, nor what the map is on constants; the proof, linked from the proof in the text, evaluates at generators of $\\mathfrak m$. In the proof the ring `Λ` is a field only when $K$ has characteristic zero. When $K$ has characteristic $p$ it is $C$, also if $R$ contains a field, and then the surjection factors through the power series ring over $C/pC=K$."
+          }
+        }
+      ],
+      "proof": {
+        "kind": "direct",
+        "summary": ""
+      }
+    },
+    {
       "id": "5.4-s01-field",
       "item": "5.4",
       "label": "Step",
@@ -12090,63 +12151,6 @@
       "proof": {
         "kind": "chain",
         "summary": "The ring $C$ with its homomorphism to $R$, its existence, its image, and the evaluation of power series."
-      }
-    },
-    {
-      "id": "5.4-s03-quotient",
-      "item": "5.4",
-      "label": "Step",
-      "title": "A quotient of a power series ring",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "stacks",
-          "module": "StacksFrontier.RingTheory.CompleteLocalRing.CohenStructureTheorem.CoefficientRing",
-          "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
-          "lines": [
-            676,
-            679
-          ],
-          "sha256": "86713173452402a988d8dec56448f4484e91906b51fb14edc67765586a86b01c",
-          "title": "A quotient of a power series ring",
-          "role": "key",
-          "context": {
-            "declaration": "IsLocalRing.exists_isCoefficientRing_and_exists_surjective_mvPowerSeries",
-            "lines": [
-              673,
-              682
-            ],
-            "sha256": "7d162f27f2dee521d1a36116064d8f8b31ca6536900015de51b19647b8ccf4a3",
-            "conclusion": "If $\\mathfrak m$ is finitely generated, there is a surjective ring homomorphism onto $R$ from a power series ring in finitely many variables over a ring that is a field or a complete discrete valuation ring. This is the second of the two parts of the Lean theorem.",
-            "notation": [
-              {
-                "math": "$\\mathfrak m$ is finitely generated",
-                "lean": "(maximalIdeal R).FG"
-              },
-              {
-                "math": "The field or the ring $C$",
-                "lean": "Λ"
-              },
-              {
-                "math": "$C$ is a complete discrete valuation ring",
-                "lean": "IsCohenRing Λ"
-              },
-              {
-                "math": "The power series ring in $n$ variables",
-                "lean": "MvPowerSeries (Fin n) Λ"
-              },
-              {
-                "math": "The surjection",
-                "lean": "f"
-              }
-            ],
-            "bookkeeping": "`IsCohenRing Λ` is the Lean name, after the Stacks project (Tag 0327), for a complete discrete valuation ring whose maximal ideal is generated by a prime number. The Lean statement does not say where the variables go, nor what the map is on constants; the proof, linked from the proof in the text, evaluates at generators of $\\mathfrak m$. In the proof the ring `Λ` is a field only when $K$ has characteristic zero. When $K$ has characteristic $p$ it is $C$, also if $R$ contains a field, and then the surjection factors through the power series ring over $C/pC=K$."
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
       }
     },
     {

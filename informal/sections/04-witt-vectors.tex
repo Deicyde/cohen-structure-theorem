@@ -1,12 +1,11 @@
 % !TEX root = ../main.tex
-So far $R$ contained a field. When does a local ring $(R,\fm,K)$ contain one? Exactly when $R$ and
-$K$ have the same characteristic. Indeed, a field $k\subseteq R$
+So far, we have assumed that $R$ contains a field. A local ring $(R,\fm,K)$ contains a field exactly
+when $R$ and $K$ have the same characteristic. Indeed, a field $k\subseteq R$
 embeds in $K$, since $k\cap\fm=0$, so $R$ and $K$ both have the characteristic of $k$. Conversely, if $R$ has prime characteristic $p$,
 then it contains $\Fp$; and if $K$ has characteristic zero, then every nonzero integer has nonzero
-image in $K$, so it is a unit of $R$, and $R$ contains $\Q$. In the remaining case $R$ has mixed characteristic: the
-characteristic of $K$ is a prime $p$, and $p\ne0$ in $R$, as for $\Zp$ and $\Z/p^2\Z$ (some authors
-also require characteristic zero). Such a ring has no coefficient field. When $K$ is perfect, the
-ring $W(K)$ of Witt vectors takes its place, and we map it to $R$ through canonical lifts built from $p^n$-th
+image in $K$, so it is a unit of $R$, and $R$ contains $\Q$. Otherwise $R$ has mixed characteristic, so $K$ has
+prime characteristic $p$ and $p\ne0$ in $R$. When $K$ is perfect, the
+ring $W(K)$ of Witt vectors takes the place of a coefficient field, and we map it to $R$ by canonical lifts built from $p^n$-th
 powers. Fix a prime $p$.
 
 \begin{mathlibresult}{lemma}{4.1}{Congruences between $p$-th powers}
@@ -23,20 +22,25 @@ $a^p-b^p=(a-b)\sum_{i=0}^{p-1}a^ib^{p-1-i}$. The first factor lies in $I^m$. Sin
 $a\equiv b\pmod I$, the second is congruent to $pb^{p-1}$ modulo $I$, so it lies in $I$.}
 \end{proofpassage}
 
-For $I^2=0$ and $m=1$, the lemma says that $b^p$ depends only on $b+I$, the fact behind
-\itemref{1.6}. Iterating it in a complete ring gives canonical lifts of elements with $p^n$-th
-roots for all $n$.
+Generalizing perfect fields, we call an $\Fp$-algebra $A$
+\fcnotion{PerfectRing}{\emph{perfect}} if $x\mapsto x^p$ is bijective, so that each $x\in A$ has a
+unique $p^n$-th root $x^{1/p^n}$. The \emph{perfection} of an $\Fp$-algebra $A$ is the ring
+$A^{\mathrm{perf}}$ of sequences $c=(c_0,c_1,\dots)$ in $A$ with $c_{n+1}^p=c_n$ for every $n$,
+added and multiplied term by term; it is perfect. Iterating \itemref{4.1} in a complete ring, we can
+lift the first term of such a sequence canonically.
 
 \begin{mathlibresult}{proposition}{4.2}{Limits of $p$-power lifts}
-Let $B$ be a ring that is complete for an ideal $I$ containing $p$. Let $c=(c_0,c_1,\dots)$ be a
-sequence in $B/I$ with $c_{n+1}^p=c_n$ for every $n$, and choose $y_n\in B$ that reduces to $c_n$.
-\proofstep{4.2-s01-limit}{The powers of the lifts converge}{Then there is a unique $c^\sharp\in B$
-with $c^\sharp\equiv y_n^{p^n}\pmod{I^{n+1}}$ for every $n$, and it does not depend on the choice of
-the $y_n$.}
-\proofstep{4.2-s02-reduce}{The limit lifts the first term}{It reduces to $c_0$ modulo $I$,}
-\proofstep{4.2-s03-multiplicative}{The limit is multiplicative}{and $(cc')^\sharp=c^\sharp c'^\sharp$
-for two such sequences, multiplied term by term.}
-If $p=0$ in $B$, then also $(c+c')^\sharp=c^\sharp+c'^\sharp$.
+Let $B$ be a ring that is complete for an ideal $I$ containing $p$. Let
+$c\in(B/I)^{\mathrm{perf}}$, and for each $n$ choose $y_n\in B$ that reduces to $c_n$.
+\begin{parts}
+\item[\textup{(a)}] \proofstep{4.2-s01-limit}{The powers of the lifts converge}{There is a unique
+$c^\sharp\in B$ with $c^\sharp\equiv y_n^{p^n}\pmod{I^{n+1}}$ for every $n$, and it does not depend
+on the choice of the $y_n$.}
+\item[\textup{(b)}] \proofstep{4.2-s02-reduce}{The limit lifts the first term}{The element
+$c^\sharp$ reduces to $c_0$ modulo $I$.}
+\item[\textup{(c)}] \proofstep{4.2-s03-multiplicative}{The limit is multiplicative}{The map
+$c\mapsto c^\sharp$ is multiplicative,} and it is additive if $p=0$ in $B$.
+\end{parts}
 \end{mathlibresult}
 
 \begin{proofpassage}{4.2-limit}{Proof}{A sequence of $p$-power lifts}
@@ -47,23 +51,22 @@ Since $B$ is complete, there is a unique $c^\sharp$ as stated.
 \proofstep{4.2-s05-independent}{Any lift may be used}{By \itemref{4.1}, if $z_n$ also reduces to $c_n$, then
 $z_n^{p^n}\equiv y_n^{p^n}\pmod{I^{n+1}}$, so $c^\sharp$ does not depend on the
 choice.}
-The rest follows by taking first $n=0$, then the lifts $y_ny'_n$ of $c_nc'_n$ and, if $p=0$ in
+Part (b) is the case $n=0$. For (c), take the lifts $y_ny'_n$ of $c_nc'_n$ and, if $p=0$ in
 $B$, the lifts $y_n+y'_n$ of $c_n+c'_n$, as $(y_n+y'_n)^{p^n}=y_n^{p^n}+y_n'^{p^n}$.
 \end{proofpassage}
 
-A ring $S$ in which $p=0$ is \fcnotion{PerfectRing}{\emph{perfect}} if $x\mapsto x^p$ is bijective; then
-each $x\in S$ has a unique $p^n$-th root $x^{1/p^n}$. If $B/I$ is perfect, each $a\in B/I$ is the
-first term of exactly one sequence as in \itemref{4.2}, namely $c_n=a^{1/p^n}$, and the
+Suppose now that $B/I$ is perfect. Then each $a\in B/I$ is the first term of exactly one element
+of $(B/I)^{\mathrm{perf}}$, namely $c=(a^{1/p^n})_n$, and the
 \emph{Teichmüller representative} of $a$ is $[a]=c^\sharp$. It reduces to $a$, and $[\,\cdot\,]$ is
 multiplicative. Moreover, $[a]=[a^{1/p^n}]^{p^n}$ is the only lift of $a$ that is a $p^n$-th power
-for every $n$: if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
+for every $n$. Indeed, if $z=w_n^{p^n}$ reduces to $a$, then $w_n$ reduces to $a^{1/p^n}$, so
 $z\equiv[a]\pmod{I^{n+1}}$.
 
 \begin{examplesresult}{example}{4.3}{Teichmüller representatives of the $5$-adic integers}
 \proofstep{4.3-s01-residues}{The residue field of the $5$-adic integers}{Let us compute some of them. Let $B=\Z_5$ and $I=(5)$, so that $B/I=\mathbb F_5$ and $a^{1/5}=a$.} \proofstep{4.3-s02-limit}{The representative is a limit of powers}{Then $[a]$ is the limit of
 $y^{5^n}$ for any integer $y$ with residue $a$.} \proofstep{4.3-s03-two}{The representative of $2$ modulo $125$}{For $a=2$ the sequence begins $2$, $2^5=32$, $2^{25}$,
 so $[2]$ is congruent to $2$, $7$ and $57$ modulo $5$, $25$ and $125$.}
-\proofstep{4.3-s04-four}{The representative of $4$}{Since $[4]=\lim(-1)^{5^n}=-1$,} \proofstep{4.3-s05-square}{The square of the representative of $2$}{we have $[2]^2=[4]=-1$:} \proofstep{4.3-s06-root}{A square root of $-1$}{the representative $[2]$ is the square root
+\proofstep{4.3-s04-four}{The representative of $4$}{Since $[4]=\lim(-1)^{5^n}=-1$,} \proofstep{4.3-s05-square}{The square of the representative of $2$}{we have $[2]^2=[4]=-1$.} \proofstep{4.3-s06-root}{A square root of $-1$}{Thus $[2]$ is the square root
 of $-1$ in $\Z_5$ that is congruent to $2$ modulo $5$, and indeed $57^2=3249\equiv-1\pmod{125}$.} \proofstep{4.3-s07-roots}{The fourth roots of unity}{The
 representatives of the nonzero residues are the fourth roots of unity $1$, $[2]$, $-1$,
 $-[2]$.} \proofstep{4.3-s08-additive}{The representatives are not additive}{The map $[\,\cdot\,]$ is not additive, since $[1]+[1]=2\ne[2]$.}
@@ -77,64 +80,67 @@ field of $R$. It consists of the elements of $R$ that are $p^n$-th powers for ev
 
 \begin{proofpassage}{4.4-unique}{Proof}{Roots of every order}
 By \itemref{4.2} with $B=R$ and $I=\fm$, the map $[\,\cdot\,]$ is multiplicative and additive, and
-$[a]$ has residue $a$. A section $s$ of the residue map has $s(a)=s(a^{1/p^n})^{p^n}$, a $p^n$-th
-power for every $n$, so $s(a)=[a]$, the only such lift of $a$; this also gives the last statement.
+$[a]$ has residue $a$. If $s$ is a section of the residue map, then $s(a)=s(a^{1/p^n})^{p^n}$ is a
+$p^n$-th power for every $n$, so $s(a)=[a]$, because $[a]$ is the only such lift of $a$. This also
+gives the last statement.
 \end{proofpassage}
 
-When $p\ne0$ in $R$, the map $[\,\cdot\,]$ is not additive, as in \itemref{4.3}, and $K$ must be
-replaced by a ring in which $p\ne0$, just as $\Zp$ replaces $\Fp$.
+If $p\ne0$ in $R$, then $[\,\cdot\,]$ is not additive, and $W(K)$ must replace $K$, just as $\Zp$
+replaces $\Fp$.
 
-\begin{mathlibresult}{theorem}{4.5}{Witt vectors}
-Let $S$ be a perfect ring in which $p=0$. There is a
-ring \fcnotion[Ring of Witt vectors]{WittVector}{$W(S)$}, the ring of \emph{Witt vectors} of
-$S$, such that
+\named\begin{mathlibresult}{theorem}{4.5}{Functoriality of $W$}
+There is a functor $W$ from perfect $\Fp$-algebras to rings, sending $S$ to its ring
+\fcnotion[Ring of Witt vectors]{WittVector}{$W(S)$} of \emph{Witt vectors}, such that
 \proofstep{4.5-s01-torsion}{The prime is not a zero divisor}{$p$ is not a zero divisor in
 $W(S)$,}
 \proofstep{4.5-s02-complete}{The ring of Witt vectors is complete}{$W(S)$ is complete for the
 ideal $(p)$,}
 \proofstep{4.5-s03-quotient}{Reduction modulo the prime}{and $W(S)/pW(S)\cong S$.}
-\proofstep{4.5-s04-functorial}{Witt vectors are functorial}{A ring homomorphism
-$f:S\longrightarrow S'$ of such rings induces a ring homomorphism
-$W(f):W(S)\longrightarrow W(S')$ with $W(f)([a])=[f(a)]$ for every $a\in S$.}
+\proofstep{4.5-s04-functorial}{Witt vectors are functorial}{For a homomorphism
+$f:S\longrightarrow S'$ of perfect $\Fp$-algebras, the ring homomorphism
+$W(f):W(S)\longrightarrow W(S')$ satisfies $W(f)([a])=[f(a)]$ for every $a\in S$.}
 \end{mathlibresult}
 
-Here $[a]\in W(S)$ is the Teichmüller representative of $a$, for $B=W(S)$ and $I=(p)$. We
-do not construct $W(S)$; see~\cite{mathlib,rabinoff}. In Witt's construction, its elements are sequences in
-$S$, which are added and multiplied by universal polynomials.
+Here $[a]\in W(S)$ is the Teichmüller representative of $a$, for $B=W(S)$ and $I=(p)$.
+We refer to~\cite{mathlib,rabinoff} for Witt's construction of $W(S)$, in which the elements are
+sequences in $S$ that are added and multiplied by universal polynomials.
 \proofstep{4.5-s05-series}{Teichmüller expansions}{Every element $w$ of $W(S)$ is a sum
 $\sum_{n\ge0}[a_n]p^n$ for a unique sequence $(a_n)$ in $S$, its \emph{Teichmüller expansion}.}
 To see this, let $a_0$ be the class of $w$ modulo $p$. Then $w-[a_0]=pw_1$ for a unique $w_1$,
 because $p$ is not a zero divisor, and we continue with $w_1$.
 
-How do we map $W(S)$ to a ring $B$ that is not a ring of Witt vectors? We use the tilt of $B$.
+Functoriality only gives maps between rings of Witt vectors. To map $W(S)$ to a ring $B$ that is
+not of this form, we first pass from $B$ to a perfect $\Fp$-algebra.
+\proofstep{4.6-s01-tilt}{The tilt of a ring}{The \emph{tilt} of $B$ is
+$B^\flat=(B/pB)^{\mathrm{perf}}$.}
+For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence constant.
 
 \begin{mathlibresult}{proposition}{4.6}{Tilting}
 Let $B$ be a ring that is complete for the ideal $(p)$.
-\proofstep{4.6-s01-tilt}{The tilt of a ring}{The sequences $c=(c_0,c_1,\dots)$ in $B/pB$ with
-$c_{n+1}^p=c_n$ for every $n$, added and multiplied term by term, form a perfect ring $B^\flat$ in
-which $p=0$,} called the \emph{tilt} of $B$.
-\proofstep{4.6-s02-theta}{Fontaine's map}{There is a ring homomorphism
+\begin{parts}
+\item[\textup{(a)}] \proofstep{4.6-s02-theta}{Fontaine's map}{There is a ring homomorphism
 $\theta:W(B^\flat)\longrightarrow B$}
 \proofstep{4.6-s03-value}{The value on a Teichmüller representative}{with $\theta([c])=c^\sharp$
-for every $c\in B^\flat$,} where $c^\sharp$ is as in \itemref{4.2} with $I=(p)$.
-\proofstep{4.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $S$ is a perfect ring
-in which $p=0$, then for every ring homomorphism $f:S\longrightarrow B/pB$ there is a unique ring
-homomorphism $f^\flat:S\longrightarrow B^\flat$ with $f^\flat(a)_0=f(a)$,} namely
-$f^\flat(a)=(f(a^{1/p^n}))_n$.
+for every $c\in B^\flat$, where $c^\sharp$ is as in \itemref{4.2} with $I=(p)$.}
+\item[\textup{(b)}] \proofstep{4.6-s04-perfection}{Maps from a perfect ring into the tilt}{If $S$
+is a perfect $\Fp$-algebra, then composing ring homomorphisms $S\longrightarrow B^\flat$ with
+$c\mapsto c_0$ gives a bijection $\Hom(S,B^\flat)\longrightarrow\Hom(S,B/pB)$. Its inverse sends
+$f$ to $f^\flat$, where $f^\flat(a)=(f(a^{1/p^n}))_n$.}
+\end{parts}
 \end{mathlibresult}
 
-For example, $\Zp^\flat=\Fp$, as $c^p=c$ in $\Fp$ makes every sequence constant. Only the existence
-of $\theta$, Fontaine's map, is not routine; we do not prove it. This answers the question: a ring
-homomorphism $f:S\longrightarrow B/pB$ gives $\theta\circ W(f^\flat):W(S)\longrightarrow B$, which
-sends $[a]$ to $\theta([f^\flat(a)])=f^\flat(a)^\sharp$, and this reduces to $f^\flat(a)_0=f(a)$
-modulo $p$.
+Only the existence of Fontaine's map $\theta$ is not routine. Showing that $\theta$ is additive
+requires the universal polynomials of Witt's construction, so we omit the proof. Now a ring
+homomorphism $f:S\longrightarrow B/pB$ gives
+$\theta\circ W(f^\flat):W(S)\longrightarrow B$, which sends $[a]$ to
+$\theta([f^\flat(a)])=f^\flat(a)^\sharp$, and this reduces to $f^\flat(a)_0=f(a)$ modulo $p$.
 
 \named\begin{examplesresult}{theorem}{4.7}{The universal property of Witt vectors}
-\proofstep{4.7-s01-lift}{Every homomorphism lifts uniquely}{Let $S$ be a perfect ring in which
-$p=0$, and let $B$ be a ring that is complete for an ideal $I$ containing $p$. Then every ring
-homomorphism $f:S\longrightarrow B/I$ lifts uniquely to $W(S)$: exactly one ring homomorphism $g$
-makes the following square commute, where the vertical maps are the reductions modulo $p$ and
-modulo $I$:}
+\proofstep{4.7-s01-lift}{Every homomorphism lifts uniquely}{Let $S$ be a perfect
+$\Fp$-algebra, and let $B$ be a ring that is complete for an ideal $I$ containing $p$. Then every ring
+homomorphism $f:S\longrightarrow B/I$ lifts uniquely to $W(S)$. That is, exactly one ring
+homomorphism $g$ makes the following square commute, where the vertical maps are the reductions
+modulo $p$ and modulo $I$:}
 \begin{diagram}
 \begin{tikzpicture}[x=3.6cm,y=0.95cm,>=stealth]
   \node (W) at (0,1) {$W(S)$};
@@ -150,7 +156,7 @@ modulo $I$:}
 \end{examplesresult}
 
 \begin{proofpassage}{4.7-lift}{Sketch}{Teichmüller expansions and Fontaine's map}
-First, uniqueness. Let $g$ be a lift.
+For uniqueness, let $g$ be a lift.
 \proofstep{4.7-s02-power}{A Teichmüller representative is a $p^n$-th power}{For $a\in S$, the
 element $g([a^{1/p^n}])$ reduces to $f(a^{1/p^n})$, and its $p^n$-th power is $g([a])$.}
 \proofstep{4.7-s03-sharp}{The values at Teichmüller representatives}{By \itemref{4.2},
@@ -171,8 +177,11 @@ $W(S)\longrightarrow B/I^m$.}
 $g$.}
 \end{proofpassage}
 
-By \itemref{4.7}, the first three properties in \itemref{4.5} determine $W(S)$ up to isomorphism:
-the lift of $\id_S$ to another such ring preserves Teichmüller expansions, so it is bijective.
+By \itemref{4.7}, the first three properties in \itemref{4.5} determine $W(S)$ up to isomorphism,
+as the lift of $\id_S$ to another such ring preserves Teichmüller expansions and is thus
+bijective. For $I=(p)$, the theorem and \itemref{4.6} give a bijection
+$\Hom(W(S),B)\cong\Hom(S,B^\flat)$, natural in $S$ and $B$. In the language
+of categories, $W$ is left adjoint to tilting, with counit $\theta$.
 
 \begin{examplesresult}{example}{4.8}{The $p$-adic integers}
 \proofstep{4.8-s01-complete}{The $p$-adic integers have the properties of Witt vectors}{The ring $\Zp$ is complete for $(p)$, $p$ is not a zero divisor in it, and $\Zp/p\Zp=\Fp$.}
@@ -199,9 +208,6 @@ series at the generators}{Its composite with the residue map is the reduction
 $W(K)\longrightarrow K$, which is surjective, so \itemref{2.1} with $A=W(K)$ and $I=\fm$ gives
 $\varphi$.}
 \end{proofpassage}
-
-If $p=0$ in $R$, then $s$ factors through $W(K)/pW(K)=K$, and we recover
-\itemref{3.1} with the coefficient field of \itemref{4.4}.
 
 \begin{examplesresult}{example}{4.10}{A ramified extension of the $p$-adic integers}
 \proofstep{4.10-s01-ring}{The ring $R$}{We end with an example in which $p\in\fm^2$. Let $R=\Zp[\sqrt p]=\Zp\oplus\Zp\sqrt p$,} \proofstep{4.10-s02-local}{A complete local ring with residue field of $p$ elements}{a complete local ring with maximal ideal $(\sqrt p)$ and residue field

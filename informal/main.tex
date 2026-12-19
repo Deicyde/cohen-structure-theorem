@@ -65,6 +65,15 @@
   \par\vskip 1em}
 \makeatother
 
+% The parts of a long statement, as a compact list.  Inside the statement of a numbered
+% result, where lines are kept together, a page does not break in or around the list.
+\makeatletter
+\newenvironment{parts}{\begin{list}{}{\setlength\topsep{2pt}\setlength\partopsep{0pt}%
+  \setlength\itemsep{0pt}\setlength\parsep{0pt}\setlength\leftmargin{2.1em}%
+  \setlength\labelwidth{1.6em}\setlength\labelsep{.5em}%
+  \@beginparpenalty\@M \@itempenalty\interlinepenalty \@endparpenalty\interlinepenalty}}{\end{list}}
+\makeatother
+
 % The unnumbered lemma of the introduction, in the style of the numbered statements.
 \theoremstyle{fcplain}
 \newtheorem*{introlemma}{Lemma}
@@ -82,7 +91,7 @@
 
 Consider some examples of complete local rings: the ring $\Zp$ of $p$-adic integers, and Artinian
 local rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$, for a field $k$. Each of them looks like a ring of
-power series: elements of $\Zp$ are series $\sum_{i\ge0}a_ip^i$ with digits $0\le a_i<p$, elements
+power series. Elements of $\Zp$ are series $\sum_{i\ge0}a_ip^i$ with digits $0\le a_i<p$, elements
 of $\Z/p^n\Z$ are such sums with $i<n$, and elements of $k[x]/(x^n)$ are sums $\sum_{i<n}a_ix^i$
 with $a_i\in k$. In the last example, the coefficients lie in a subfield $k$ that maps
 isomorphically onto the residue field. Let $(R,\fm,K)$ be a complete local ring, and let us assume
@@ -105,10 +114,10 @@ $\operatorname{char}R=\operatorname{char}K$, we call $R$ \emph{equicharacteristi
 contains a field $k$ (Section~\ref{sec:4}), and we show that $R$ has a coefficient field
 (\itemref{1.10}), though it may be distinct from $k$ (\itemref{1.13}). In particular, $R$
 \emph{always} has a coefficient field when $K$ has characteristic zero. Otherwise, we say that $R$
-has \emph{mixed characteristic}, as do $\Zp$ and $\Z/p^n\Z$ with $n\ge2$. Then $R$ contains no
+has \emph{mixed characteristic}. Then $R$ contains no
 field, and we must modify the lemma above by replacing $k$ with a complete discrete valuation ring
 $(V,(p),K)$, where $p=\operatorname{char}K$; when $K$ is perfect, $V$ is the ring $W(K)$ of
-\emph{Witt vectors}.
+\emph{Witt vectors}. For example, $\Zp$ and $\Z/p^n\Z$ with $n\ge2$ have mixed characteristic.
 
 This PDF is meant to be read with the \href{https://deicyde.github.io/cohen-structure-theorem/}{Literature
 Links viewer}, which shows the Lean formalizations of its statements and proofs. We follow the code
