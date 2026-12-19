@@ -35,7 +35,7 @@
     {
       "id": "1.3",
       "kind": "example",
-      "title": "Neither formally smooth nor formally unramified",
+      "title": "Not formally smooth",
       "links": "examples"
     },
     {
@@ -392,50 +392,6 @@
       }
     },
     {
-      "id": "1.2-s05-any-ideal",
-      "item": "1.2",
-      "label": "Step",
-      "title": "No hypothesis on the ideal",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "examples",
-          "module": "CohenExamples.PolynomialLifts",
-          "declaration": "CohenExamples.PolynomialLifts.exists_lift",
-          "lines": [
-            45,
-            46
-          ],
-          "sha256": "2399723a0a4e2f12158ee2d774f8c7b79b9bf2207676d92217e34b6319725d4c",
-          "title": "No hypothesis on the ideal",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.PolynomialLifts.exists_lift",
-            "lines": [
-              45,
-              52
-            ],
-            "sha256": "be8cdd12877aa82731303178528956debfbbc72a23190cc09ab761d23ff4a6b4",
-            "conclusion": "Every $R$-algebra homomorphism from a polynomial algebra to $B/I$ lifts to $B$, for every ideal $I$ of $B$.",
-            "notation": [
-              {
-                "math": "$R[X_j:j\\in J]$",
-                "lean": "MvPolynomial σ R"
-              },
-              {
-                "math": "$I$",
-                "lean": "I : Ideal B"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "direct",
-        "summary": ""
-      }
-    },
-    {
       "id": "1.2-s06-not-unique",
       "item": "1.2",
       "label": "Step",
@@ -507,107 +463,10 @@
       }
     },
     {
-      "id": "1.2-s07-dual-numbers",
-      "item": "1.2",
-      "label": "Step",
-      "title": "A nonzero ideal of square zero",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "examples",
-          "module": "CohenExamples.PolynomialLifts",
-          "declaration": "CohenExamples.PolynomialLifts.sq_span_eps",
-          "lines": [
-            84,
-            85
-          ],
-          "sha256": "1c3fc86ac080c7c30357abcb2be13c52eafa670264d47d41dae281534b39e9f8",
-          "title": "The ideal has square zero",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.PolynomialLifts.sq_span_eps",
-            "lines": [
-              84,
-              85
-            ],
-            "sha256": "1c3fc86ac080c7c30357abcb2be13c52eafa670264d47d41dae281534b39e9f8",
-            "conclusion": "In $B=R[\\varepsilon]$, where $\\varepsilon^2=0$, the ideal $I=(\\varepsilon)$ has square zero.",
-            "notation": [
-              {
-                "math": "$R[\\varepsilon]$",
-                "lean": "R[ε]"
-              },
-              {
-                "math": "$(\\varepsilon)$",
-                "lean": "Ideal.span {ε}"
-              }
-            ]
-          }
-        },
-        {
-          "package": "examples",
-          "module": "CohenExamples.PolynomialLifts",
-          "declaration": "CohenExamples.PolynomialLifts.span_eps_ne_bot",
-          "lines": [
-            88,
-            91
-          ],
-          "sha256": "c85f27761d5edcb66584e4e7260d12d587cdd2d0d0dfea44f56a4fad5b93b79b",
-          "title": "The ideal is not zero",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.PolynomialLifts.span_eps_ne_bot",
-            "lines": [
-              88,
-              91
-            ],
-            "sha256": "c85f27761d5edcb66584e4e7260d12d587cdd2d0d0dfea44f56a4fad5b93b79b",
-            "conclusion": "When $R\\ne0$, the ideal $(\\varepsilon)$ is not zero, since $\\varepsilon\\ne0$.",
-            "notation": []
-          }
-        },
-        {
-          "package": "examples",
-          "module": "CohenExamples.PolynomialLifts",
-          "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
-          "lines": [
-            99,
-            104
-          ],
-          "sha256": "72bf35bf28cc0ed9db80af2d70c4fcfbc784665cc2345ec316604d6b8ce70032",
-          "title": "Two different lifts",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.PolynomialLifts.not_formallyUnramified",
-            "lines": [
-              96,
-              104
-            ],
-            "sha256": "017990433a46905f4fa7be120be83710d182a962d67565f0ac5c3d37372ccad0",
-            "conclusion": "So a homomorphism to $B/I$ has two different lifts to $B$, and the polynomial algebra is not formally unramified.",
-            "notation": [
-              {
-                "math": "$f$",
-                "lean": "aeval fun _ ↦ 0"
-              },
-              {
-                "math": "$g$, $g'$",
-                "lean": "g, g'"
-              }
-            ]
-          }
-        }
-      ],
-      "proof": {
-        "kind": "chain",
-        "summary": "In $B=R[\\varepsilon]$, the ideal $I=(\\varepsilon)$ has square zero and is not zero, so the lifts to $B$ are not unique."
-      }
-    },
-    {
       "id": "1.3-s01-statement",
       "item": "1.3",
       "label": "Step",
-      "title": "Neither formally smooth nor formally unramified",
+      "title": "Not formally smooth",
       "span": "inline",
       "targets": [
         {
@@ -640,42 +499,11 @@
               }
             ]
           }
-        },
-        {
-          "package": "examples",
-          "module": "CohenExamples.NotFormallySmooth",
-          "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
-          "lines": [
-            144,
-            144
-          ],
-          "sha256": "ddf1fa1f20922d835cffcaff2e231f3b7cc620ec18b5bc193f916da199df0513",
-          "title": "Not formally unramified",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
-            "lines": [
-              144,
-              153
-            ],
-            "sha256": "570882c8e0d2ee51cbcee837ef6e0aab50fd7d603899463fdf312609e51c6a63",
-            "conclusion": "$A$ is not formally unramified over $R$ when $R$ is nonzero.",
-            "notation": [
-              {
-                "math": "$A$",
-                "lean": "A R"
-              },
-              {
-                "math": "$R$ is nonzero",
-                "lean": "[Nontrivial R]"
-              }
-            ]
-          }
         }
       ],
       "proof": {
-        "kind": "chain",
-        "summary": "$A=R[X]/(X^2)$ is neither formally smooth nor formally unramified over a nonzero ring $R$."
+        "kind": "direct",
+        "summary": ""
       }
     },
     {
@@ -1043,95 +871,6 @@
       "proof": {
         "kind": "chain",
         "summary": "The class of $X^2$ is not zero, which contradicts $b^2=0$."
-      }
-    },
-    {
-      "id": "1.3-s09-unramified",
-      "item": "1.3",
-      "label": "Step",
-      "title": "Many lifts to the dual numbers",
-      "span": "inline",
-      "targets": [
-        {
-          "package": "examples",
-          "module": "CohenExamples.NotFormallySmooth",
-          "declaration": "CohenExamples.NotFormallySmooth.liftEps",
-          "lines": [
-            121,
-            124
-          ],
-          "sha256": "e03f24dfaa9da23ca31c9c9851cd1782703a6b01514524d1680f2b05f28043d6",
-          "title": "The lifts $x\\mapsto a\\varepsilon$",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.NotFormallySmooth.liftEps",
-            "lines": [
-              121,
-              124
-            ],
-            "sha256": "e03f24dfaa9da23ca31c9c9851cd1782703a6b01514524d1680f2b05f28043d6",
-            "conclusion": "For every $a\\in R$, the $R$-algebra homomorphism $A\\to R[\\varepsilon]$ with $x\\mapsto a\\varepsilon$, which exists since $(a\\varepsilon)^2=0$.",
-            "notation": [
-              {
-                "math": "$a\\varepsilon$",
-                "lean": "algebraMap R R[ε] a * ε"
-              },
-              {
-                "math": "$x$",
-                "lean": "Ideal.Quotient.mk _ X"
-              }
-            ],
-            "bookkeeping": "Lean writes $a\\varepsilon$ as the product of the image of $a$ in $R[\\varepsilon]$ with $\\varepsilon$."
-          }
-        },
-        {
-          "package": "examples",
-          "module": "CohenExamples.NotFormallySmooth",
-          "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
-          "lines": [
-            134,
-            140
-          ],
-          "sha256": "10f858ad1a6cd0715634b6bdecb457641f4af5b11a542e7984a47317deecdb3c",
-          "title": "They lift one map",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.NotFormallySmooth.mkₐ_comp_liftEps",
-            "lines": [
-              134,
-              140
-            ],
-            "sha256": "10f858ad1a6cd0715634b6bdecb457641f4af5b11a542e7984a47317deecdb3c",
-            "conclusion": "Composed with $R[\\varepsilon]\\to R[\\varepsilon]/(\\varepsilon)=R$, these homomorphisms all give the map with $x\\mapsto0$, since $a\\varepsilon\\in(\\varepsilon)$.",
-            "notation": []
-          }
-        },
-        {
-          "package": "examples",
-          "module": "CohenExamples.NotFormallySmooth",
-          "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
-          "lines": [
-            146,
-            153
-          ],
-          "sha256": "e5dcb41387e3ad2154e8ad48a80f16bb285b9845e2873846adb327161325b482",
-          "title": "Two different lifts",
-          "role": "key",
-          "context": {
-            "declaration": "CohenExamples.NotFormallySmooth.not_formallyUnramified",
-            "lines": [
-              144,
-              153
-            ],
-            "sha256": "570882c8e0d2ee51cbcee837ef6e0aab50fd7d603899463fdf312609e51c6a63",
-            "conclusion": "Since $(\\varepsilon)$ has square zero, formal unramifiedness would make the lifts for $a=1$ and $a=0$ equal, and then $\\varepsilon=0$.",
-            "notation": []
-          }
-        }
-      ],
-      "proof": {
-        "kind": "chain",
-        "summary": "The homomorphisms $x\\mapsto a\\varepsilon$ all lift the map with $x\\mapsto0$, and they differ since $\\varepsilon\\ne0$; so $A$ is not formally unramified."
       }
     },
     {

@@ -365,6 +365,44 @@ lines short of the foot. Page 2 opens with the reformulation and the diagram,
 which stay together, since the diagram environment forbids a page break before
 itself.
 
+In version 38 the author rewrote Example 1.2. They asked to "remove the j in
+J index set, and just leave it implicit also cut the R≠0 caveat", and gave the
+explanation "Given f : R[X_j] -> B/I choose elements b_j \in B with [b_j] =
+f(X\j). Then there is an algebra homomorphism g : R[X_j] -> B defined by g(X_j)
+= b_j which lifts f. Since there are many possible choices of b_j, the lift is
+not unique." The text follows it with two small changes: the class of $b_j$ is
+written $b_j+I$, the paper's notation (as after Lemma 5.1), and the homomorphism
+is an "$R$-algebra homomorphism". The steps "We never used $I^2=0$" (1.2-s05)
+and the dual numbers (1.2-s07) are gone from the text and from
+`proofsteps.json`. The hypotheses $R\ne0$ and $J\ne\emptyset$ stay in the Lean.
+
+The author also asked that Example 1.3 not specify that $R$ is nonzero, and not
+mention that $R[X]/(X^2)$ is not formally smooth. I asked whether they meant
+"not formally smooth", since dropping it leaves only the sentence on lifts to
+$R[\varepsilon]$, which makes the same point as 1.2. They chose to drop "not
+formally unramified" instead. So 1.3 says only that $A=R[X]/(X^2)$ is not
+formally smooth over $R$, with its argument. The sentence on lifts to
+$R[\varepsilon]$ (1.3-s09) is gone, and the titles of 1.3 and of its first step
+are now "Not formally smooth".
+
+The author called the version 36 sentence connecting the opening examples to
+coefficient fields ("the constants form a copy of the residue field") "not the
+right explanation": "I wanted you to point out how each of these spaces "looks
+like" a power series. Actually, don't use a plain power series at all since
+that sorta spoils the examples". The examples are now $\Zp$ and Artinian local
+rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$. A sentence says how each looks like
+a ring of power series: series $\sum a_ip^i$ with digits $0\le a_i<p$, or sums
+$\sum_{i<n}a_ix^i$ with $a_i\in k$. The next sentence notes that in
+$k[x]/(x^n)$ the coefficients lie in a subfield that maps isomorphically onto
+the residue field; this is what "likewise" in the definition of a coefficient
+field refers to. Do not list a power series ring among the examples.
+
+The author also asked not to pre-empt Theorem 1.7 after the question "Which
+field extensions are formally smooth?": "No need to pre-empt Theorem 1.7 like
+this. Instead just say "Recall that a field is *perfect* if..."". The paragraph
+now reads "Recall that a field $k$ is perfect if every irreducible polynomial
+over $k$ is separable", says when this holds, and no longer states 1.7.
+
 Each file in `informal/sections/` starts with `% !TEX root = ../main.tex`, so that
 TeXShop and VS Code typeset the whole paper from a section file. It was added in
 version 31 for editing offline; keep it.
@@ -389,7 +427,7 @@ could be a fourth lemma, at the cost of about four lines.
    and the lifting diagram. The
    diagram shows what a lift is, so the text does not define the word in a
    sentence of its own. Polynomial algebras (1.2), formally smooth but not
-   formally unramified, and $R[X]/(X^2)$ (1.3), neither, are the examples; in
+   formally unramified, and $R[X]/(X^2)$ (1.3), not formally smooth, are the examples; in
    1.3, say why the image of the class of $X$ must square to zero. Then the three lemmas above (1.4 with
    a sketch of Newton's method, 1.5, 1.6), each placed before its use, and the
    theorem that every extension of a perfect field is formally smooth (1.7):
@@ -531,10 +569,11 @@ results and proofs"). All five kinds are listed under `results` in
 longer and may break across pages.
 
 The paper opens with an unnumbered Introduction, with no diagram. Its first
-paragraph lists standard examples of complete local rings ($\Zp$; the power
-series rings $\pow k$ over a field $k$; Artinian local rings such as $\Z/p^n\Z$
-and $k[x]/(x^n)$), notes that the constants of $\pow k$ and $k[x]/(x^n)$ form a
-copy of the residue field, defines a coefficient field (a field that $R$
+paragraph lists standard examples of complete local rings ($\Zp$; Artinian
+local rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$; no plain power series ring),
+says how each looks like a ring of power series, notes that in $k[x]/(x^n)$ the
+coefficients lie in a subfield that maps isomorphically onto the residue field,
+defines a coefficient field (a field that $R$
 "likewise" contains) with the display
 $k\hookrightarrow R\twoheadrightarrow R/\fm=K$, splits the short exact sequence
 to get $R=k\oplus\fm$, gets the surjection from \itemref{3.1} when $\fm$ is

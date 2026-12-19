@@ -80,11 +80,13 @@
 
 \section*{Introduction}
 
-Consider some examples of complete local rings: the ring $\Zp$ of $p$-adic integers, the power
-series rings $\pow k$ over a field $k$, and Artinian local rings such as $\Z/p^n\Z$ and
-$k[x]/(x^n)$. In $\pow k$ and $k[x]/(x^n)$, the constants form a copy of the residue field. Let
-$(R,\fm,K)$ be a complete local ring, and let us assume that $R$ likewise contains a field $k$ such
-that the composite
+Consider some examples of complete local rings: the ring $\Zp$ of $p$-adic integers, and Artinian
+local rings such as $\Z/p^n\Z$ and $k[x]/(x^n)$, for a field $k$. Each of them looks like a ring of
+power series: elements of $\Zp$ are series $\sum_{i\ge0}a_ip^i$ with digits $0\le a_i<p$, elements
+of $\Z/p^n\Z$ are such sums with $i<n$, and elements of $k[x]/(x^n)$ are sums $\sum_{i<n}a_ix^i$
+with $a_i\in k$. In the last example, the coefficients lie in a subfield $k$ that maps
+isomorphically onto the residue field. Let $(R,\fm,K)$ be a complete local ring, and let us assume
+that $R$ likewise contains a field $k$ such that the composite
 \[k\hookrightarrow R\twoheadrightarrow R/\fm=K\]
 is an isomorphism; we call $k$ a \emph{coefficient field} of $R$. Then the short exact sequence of
 $k$-vector spaces \mbox{$0\longrightarrow\fm\longrightarrow R\longrightarrow K\longrightarrow0$} splits, and we get
